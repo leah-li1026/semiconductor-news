@@ -1,41 +1,51 @@
 {
-  "date": "2026-09-22",
+  "date": "2026-09-28",
   "generated_by": "template",
   "highlights": [
     {
       "num": 1,
-      "title": "PCIe3.0 256GB 月跌-49.3%",
-      "desc": "PCIe3.0 256GB最新报价$38.0，月度变化-49.3%。",
-      "tag": "降价"
-    },
-    {
-      "num": 2,
-      "title": "PCIe4.0 512GB 月跌-43.7%",
-      "desc": "PCIe4.0 512GB最新报价$80.0，月度变化-43.7%。",
-      "tag": "降价"
-    },
-    {
-      "num": 3,
-      "title": "PCIe4.0 1TB 月跌-43.5%",
-      "desc": "PCIe4.0 1TB最新报价$130.0，月度变化-43.5%。",
-      "tag": "降价"
-    },
-    {
-      "num": 4,
-      "title": "0402 1uF X5R 10V Samsung +89.7%",
-      "desc": "MLCC0402 1uF X5R 10V(Samsung)最新¥0.0442，月度变化+89.7%。",
+      "title": "TrendForce：企业级SSD Q4继续涨价",
+      "desc": "北美CSP上调SSD采购预期，TLC/QLC双线需求增长，Q4价格预计继续上行。",
       "tag": "涨价"
     },
     {
+      "num": 2,
+      "title": "DRAM模组市场2025年营收$212亿暴增59%",
+      "desc": "全球DRAM模组市场营收达212亿美元，同比暴增59%，AI服务器需求是核心驱动力。",
+      "tag": "暴涨"
+    },
+    {
+      "num": 3,
+      "title": "日韩MLCC厂商砍消费产能转AI",
+      "desc": "日本村田、三星电机等MLCC龙头减少消费级供给，中国供应商正切入全球品牌供应链。",
+      "tag": "结构转变"
+    },
+    {
+      "num": 4,
+      "title": "长鑫存储第5代DRAM平台量产",
+      "desc": "G5平台LPDDR5X产品已量产，单颗Die容量24Gb，密度提升50%。",
+      "tag": "国产突破"
+    },
+    {
       "num": 5,
-      "title": "0402 1uF X5R 10V Yageo -27.0%",
-      "desc": "MLCC0402 1uF X5R 10V(Yageo)最新¥0.0544，月度变化-27.0%。",
-      "tag": "降价"
+      "title": "台积电2nm产能加速，年底12万片/月",
+      "desc": "苹果/英伟达/AMD追加2nm预订，年底目标提前一年达成。",
+      "tag": "扩产"
     }
   ],
   "stock_mapping": [],
   "opportunities": {
-    "alerts": [],
-    "supply_advice": []
+    "alerts": [
+      "企业级SSD：TrendForce预计Q4继续涨价",
+      "DDR5 RDIMM：9月续涨+3%",
+      "MLCC：日韩砍消费产能转AI",
+      "HBM3e：极度紧缺，交期>6个月"
+    ],
+    "supply_advice": [
+      "企业级SSD：Q4涨价预期明确，提前锁定库存",
+      "DDR5服务器内存：9月续涨+3%，Q4合约价看涨",
+      "HBM3e：极度紧缺，交期>6个月",
+      "高端MLCC：AI挤占产能，日韩转产高端"
+    ]
   }
 }
