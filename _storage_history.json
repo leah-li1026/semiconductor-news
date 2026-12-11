@@ -514,5 +514,38 @@
       "512Gb TLC": 22.0,
       "256Gb TLC": 11.0
     }
+  },
+  "2026-12-11": {
+    "dram": {
+      "DDR4 16Gb 3200": 50.0,
+      "DDR4 8Gb 3200": 22.4,
+      "DDR5 24Gb Major": 58.0,
+      "DDR5 16Gb Major": 46.0,
+      "DDR5 16Gb eTT": 27.0
+    },
+    "rdimm": {
+      "DDR5 RDIMM 32GB": 1100.0,
+      "DDR5 RDIMM 64GB": 1900.0,
+      "DDR5 RDIMM 96GB": 3025.0
+    },
+    "lpddr": {
+      "LPDDR5X 128Gb": 235.0,
+      "LPDDR5X 96Gb": 175.0,
+      "LPDDR5X 64Gb": 114.0
+    },
+    "consumer_ssd": {
+      "PCIe3.0 256GB": 60.0,
+      "PCIe3.0 512GB": 105.0,
+      "PCIe3.0 1TB": 185.0,
+      "PCIe4.0 512GB": 132.0,
+      "PCIe4.0 1TB": 220.0,
+      "PCIe4.0 2TB": 385.0
+    },
+    "nand_wafer": {
+      "1Tb QLC": 18.0,
+      "1Tb TLC": 29.0,
+      "512Gb TLC": 14.0,
+      "256Gb TLC": 9.0
+    }
   }
 }

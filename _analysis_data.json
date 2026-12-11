@@ -1,51 +1,55 @@
 {
-  "date": "2026-09-28",
-  "generated_by": "template",
+  "date": "2026-12-11",
+  "generated_by": "claude(基于 chinaflashmarket 真实抓取价格)",
   "highlights": [
     {
       "num": 1,
-      "title": "TrendForce：企业级SSD Q4继续涨价",
-      "desc": "北美CSP上调SSD采购预期，TLC/QLC双线需求增长，Q4价格预计继续上行。",
+      "title": "🔴 服务器内存大涨：DDR5 RDIMM 较9月末 +14%~18%",
+      "desc": "DDR5 RDIMM 32GB 930→1100 元（+18.3%）、64GB +16.6%、96GB +14.2%，AI 服务器需求持续挤占供给，模组端量价齐升。",
       "tag": "涨价"
     },
     {
       "num": 2,
-      "title": "DRAM模组市场2025年营收$212亿暴增59%",
-      "desc": "全球DRAM模组市场营收达212亿美元，同比暴增59%，AI服务器需求是核心驱动力。",
-      "tag": "暴涨"
+      "title": "🔴 消费级 SSD 现货飙升：较9月末 +40%~69%",
+      "desc": "PCIe4.0 1TB 130→220 元（+69.2%）、PCIe3.0 1TB +59.5%、PCIe4.0 512GB +65%，渠道补库与终端备货集中释放，现货紧俏。",
+      "tag": "涨价"
     },
     {
       "num": 3,
-      "title": "日韩MLCC厂商砍消费产能转AI",
-      "desc": "日本村田、三星电机等MLCC龙头减少消费级供给，中国供应商正切入全球品牌供应链。",
-      "tag": "结构转变"
+      "title": "🟡 DDR5 现货稳步上行，DDR4 小幅跟涨",
+      "desc": "DDR5 24Gb Major 55→58 美元（+5.5%）、16Gb +2.2%、16Gb eTT +3.8%；DDR4 8Gb 3200 +1.8%、16Gb 持平，代际分化延续。",
+      "tag": "上行"
     },
     {
       "num": 4,
-      "title": "长鑫存储第5代DRAM平台量产",
-      "desc": "G5平台LPDDR5X产品已量产，单颗Die容量24Gb，密度提升50%。",
-      "tag": "国产突破"
+      "title": "🟢 NAND Wafer 现货走弱，与成品 SSD 走势背离",
+      "desc": "512Gb TLC 22→14 美元（-36.4%）、1Tb QLC -30.8%、256Gb TLC -18.2%（1Tb TLC 持平）；晶圆端回调而成品端大涨，关注原厂产品结构调整与口径差异。",
+      "tag": "分化"
     },
     {
       "num": 5,
-      "title": "台积电2nm产能加速，年底12万片/月",
-      "desc": "苹果/英伟达/AMD追加2nm预订，年底目标提前一年达成。",
-      "tag": "扩产"
+      "title": "⚪ LPDDR5X 与企业级 SSD 报价持稳",
+      "desc": "LPDDR5X 全系与 9 月末持平（128Gb 235 美元）；企业级 SSD 各容量持平，AI 手机/服务器长协支撑价格，暂无松动。",
+      "tag": "持稳"
     }
   ],
-  "stock_mapping": [],
+  "stock_mapping": [
+    { "category": "DDR5 RDIMM / 服务器内存", "stocks": "澜起科技（内存接口）、聚辰股份（SPD）" },
+    { "category": "消费级 SSD / 存储模组", "stocks": "江波龙、佰维存储、德明利" },
+    { "category": "DRAM / 利基存储", "stocks": "兆易创新、北京君正" },
+    { "category": "NAND / 晶圆", "stocks": "兆易创新（NAND）、普冉股份" }
+  ],
   "opportunities": {
     "alerts": [
-      "企业级SSD：TrendForce预计Q4继续涨价",
-      "DDR5 RDIMM：9月续涨+3%",
-      "MLCC：日韩砍消费产能转AI",
-      "HBM3e：极度紧缺，交期>6个月"
+      "DDR5 RDIMM：较9月末 +14%~18%，服务器内存缺口延续，Q1 合约价仍有上行动力",
+      "消费级 SSD：现货较9月末 +40%~69%，渠道回补进行中，注意原厂控货节奏",
+      "NAND Wafer：现货 -18%~-36% 与成品价背离，警惕原厂产品结构调整带来的口径波动"
     ],
     "supply_advice": [
-      "企业级SSD：Q4涨价预期明确，提前锁定库存",
-      "DDR5服务器内存：9月续涨+3%，Q4合约价看涨",
-      "HBM3e：极度紧缺，交期>6个月",
-      "高端MLCC：AI挤占产能，日韩转产高端"
+      "服务器内存（RDIMM）：趋势明确上行，建议提前锁定 Q1 需求量与价格",
+      "消费级 SSD：涨幅已大，按需备货为主，避免追高；优先关注涨幅相对小的低容量型号",
+      "NAND Wafer：处于低位，可关注战略备货窗口，但先确认规格口径再下单",
+      "LPDDR5X / 企业级 SSD：价格持稳，按正常节奏采购即可"
     ]
   }
 }

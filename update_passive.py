@@ -35,7 +35,7 @@ USER_AGENTS = [
     'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36',
     'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36',
     'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36',
-    'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:133.0) Gecko/20100101 Firefox/133.0',
+    # 2026-12-11 修：去掉 Firefox UA——Chrome 浏览器报 Firefox 指纹不符会被立创风控软拦（大批 no_results 的元凶）
 ]
 
 SCRIPT_DIR = Path(__file__).parent
@@ -56,8 +56,24 @@ def save_history(data):
     print("  [OK] History saved")
 
 
-def scrape_lcsc(driver, keyword, max_retries=3):
-    """搜索立创商城，返回价格（带重试机制）"""
+def spec_tokens(item_name):
+    """从物料名提取规格校验词：封装(0402等) + 参数值(10uF/10K/1uH等)。
+    2026-12-11：搜索首匹配会命错SKU（出现+715%离谱趋势），改为商品标题须含这些词。"""
+    s = item_name.replace('Ω', '').replace('±', '').replace('%', '')
+    toks = re.findall(r'[0-9A-Za-z.]+', s)
+    pi = next((i for i, t in enumerate(toks) if re.fullmatch(r'\d{4}', t)), None)
+    if pi is not None:
+        pkg = toks[pi]
+        val = next((t for t in toks[pi + 1:] if t not in ('1', '5', '0.5')), None)
+    else:
+        pkg = None
+        val = next((t for t in toks if re.fullmatch(r'\d+(\.\d+)?[A-Za-z]{1,4}', t)), None)
+    return [t.lower() for t in (pkg, val) if t]
+
+
+def scrape_lcsc(driver, keyword, must=None, max_retries=3):
+    """搜索立创商城，返回价格（带重试机制 + 规格校验）"""
+    must = [m.lower() for m in (must or [])]
     for attempt in range(max_retries):
         try:
             driver.get(f'https://so.szlcsc.com/global.html?k={keyword}')
@@ -73,18 +89,25 @@ def scrape_lcsc(driver, keyword, max_retries=3):
 
             links = re.findall(r'item\.szlcsc\.com/(\d+)\.html', page)
             if not links:
+                # 可能是软拦截：退避后重试而非直接放弃（2026-12-11）
+                if attempt < max_retries - 1:
+                    print(f"      ⚠️ 无商品链接，疑似软拦截，退避重试 ({attempt+1}/{max_retries})", flush=True)
+                    time.sleep(8 + random.uniform(4, 10))
+                    continue
                 return None, None, 'no_results'
 
-            pid = links[0]
-            driver.get(f'https://item.szlcsc.com/{pid}.html')
-            time.sleep(3 + random.uniform(1, 2))
-
-            page = driver.page_source
-            prices = re.findall(r'"price"\s*:\s*"?(\d+\.?\d*)"?', page)
-            brand = re.search(r'"brand"[^}]*"name"\s*:\s*"([^"]+)"', page)
-
-            if prices:
-                return float(prices[0]), brand.group(1) if brand else None, None
+            # 规格校验：逐个候选商品，标题/页面须含封装+参数值（防命错SKU）
+            for pid in links[:4]:
+                driver.get(f'https://item.szlcsc.com/{pid}.html')
+                time.sleep(3 + random.uniform(1, 2))
+                page = driver.page_source
+                title = (driver.title or '').lower()
+                if must and not all(m in title or m in page.lower()[:20000] for m in must):
+                    continue
+                prices = re.findall(r'"price"\s*:\s*"?(\d+\.?\d*)"?', page)
+                brand = re.search(r'"brand"[^}]*"name"\s*:\s*"([^"]+)"', page)
+                if prices:
+                    return float(prices[0]), brand.group(1) if brand else None, None
             return None, None, 'no_price'
         except Exception as e:
             print(f"      ❌ 异常 (尝试 {attempt+1}/{max_retries}): {e}")
@@ -101,19 +124,27 @@ def scrape_all(history):
         print("  [WARN] Selenium not installed")
         return {}, 0
 
-    options = Options()
-    options.add_argument('--headless=new')
-    options.add_argument('--no-sandbox')
-    options.add_argument('--disable-dev-shm-usage')
-    options.add_argument(f'--user-agent={random.choice(USER_AGENTS)}')
-    # 降低自动化检测风险
-    options.add_argument('--disable-blink-features=AutomationControlled')
+    def make_driver():
+        options = Options()
+        options.add_argument('--headless=new')
+        options.add_argument('--no-sandbox')
+        options.add_argument('--disable-dev-shm-usage')
+        options.add_argument(f'--user-agent={random.choice(USER_AGENTS)}')
+        # 页面加载超时，防卡死（2026-12-11）
+        options.set_capability('pageLoadStrategy', 'eager')
+        # 降低自动化检测风险
+        options.add_argument('--disable-blink-features=AutomationControlled')
+        drv = webdriver.Chrome(options=options)
+        drv.set_page_load_timeout(45)
+        # 隐藏 webdriver 特征
+        drv.execute_cdp_cmd('Page.addScriptToEvaluateOnNewDocument', {
+            'source': 'Object.defineProperty(navigator, "webdriver", {get: () => undefined})'
+        })
+        return drv
 
-    driver = webdriver.Chrome(options=options)
-    # 隐藏 webdriver 特征
-    driver.execute_cdp_cmd('Page.addScriptToEvaluateOnNewDocument', {
-        'source': 'Object.defineProperty(navigator, "webdriver", {get: () => undefined})'
-    })
+    SESSION_BATCH = 3  # 立创按会话限流：同会话连3个请求即软拦截，每3个物料换新会话（2026-12-11）
+    driver = make_driver()
+    used_in_session = 0
 
     results = {}
     scraped = 0
@@ -130,7 +161,17 @@ def scrape_all(history):
                     if not kw:
                         continue
 
-                    price, real_brand, err = scrape_lcsc(driver, kw)
+                    if used_in_session >= SESSION_BATCH:
+                        try:
+                            driver.quit()
+                        except Exception:
+                            pass
+                        driver = make_driver()
+                        used_in_session = 0
+                        time.sleep(2 + random.uniform(1, 3))
+                    used_in_session += 1
+
+                    price, real_brand, err = scrape_lcsc(driver, kw, must=spec_tokens(item_name))
                     if price:
                         if item_name not in results:
                             results[item_name] = {}
