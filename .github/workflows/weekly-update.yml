@@ -2,10 +2,11 @@ name: 每周一自动更新价格数据
 
 on:
   schedule:
-    # 每周一 09:00 UTC+8 (01:00 UTC) — 主调度
-    - cron: '0 1 * * 1'
-    # 每周一 12:00 UTC+8 (04:00 UTC) — 备用调度（主调度失败时兜底）
-    - cron: '0 4 * * 1'
+    # 每周一 08:23 UTC+8 (00:23 UTC) — 主调度
+    # 注意：避开整点/半点（GitHub 调度器在整点高负载时可能丢弃任务）
+    - cron: '23 0 * * 1'
+    # 每周一 11:47 UTC+8 (03:47 UTC) — 备用调度（主调度失败时兜底）
+    - cron: '47 3 * * 1'
   workflow_dispatch:
     inputs:
       force:
@@ -94,6 +95,18 @@ jobs:
           echo "" >> $GITHUB_STEP_SUMMARY
           echo "📅 执行时间: $(date '+%Y-%m-%d %H:%M:%S %Z')" >> $GITHUB_STEP_SUMMARY
 
+      - name: 检查是否有变更
+        id: changes
+        run: |
+          if git diff --quiet; then
+            echo "changed=false" >> $GITHUB_OUTPUT
+            echo "No price changes this week"
+          else
+            echo "changed=true" >> $GITHUB_OUTPUT
+            echo "Prices updated"
+            git diff --stat
+          fi
+
       - name: 飞书通知
         if: always() && secrets.FEISHU_WEBHOOK_URL != ''
         env:
@@ -180,18 +193,6 @@ jobs:
                 ]
               }
             }"
-
-      - name: 检查是否有变更
-        id: changes
-        run: |
-          if git diff --quiet; then
-            echo "changed=false" >> $GITHUB_OUTPUT
-            echo "No price changes this week"
-          else
-            echo "changed=true" >> $GITHUB_OUTPUT
-            echo "Prices updated"
-            git diff --stat
-          fi
 
       - name: 提交并推送
         if: steps.changes.outputs.changed == 'true'
