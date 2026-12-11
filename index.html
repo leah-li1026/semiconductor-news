@@ -424,6 +424,134 @@
             .header-inner { flex-direction: column; gap: 10px; text-align: center; }
             .header-right { justify-content: center; }
         }
+        /* ========== 路由导航（锚点样式） ========== */
+        .nav-btn { display: inline-block; text-decoration: none; }
+        .page-section { display: none; }
+        .page-section[data-page="home"] { display: block; }
+
+        /* ========== 价格速览（首页） ========== */
+        .quick-grid {
+            display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 12px; margin-bottom: 24px;
+        }
+        .quick-card {
+            background: #111827; border: 1px solid #1e293b; border-radius: 12px;
+            padding: 14px 16px; text-decoration: none; display: block;
+            transition: border-color 0.2s, transform 0.15s;
+        }
+        .quick-card:hover { border-color: #3b82f6; transform: translateY(-2px); }
+        .quick-label { font-size: 11px; color: #64748b; margin-bottom: 6px; }
+        .quick-value { font-size: 20px; font-weight: 700; color: #f1f5f9; font-variant-numeric: tabular-nums; }
+        .quick-change { font-size: 12px; font-weight: 600; margin-top: 4px; }
+        .quick-date { font-size: 10px; color: #475569; margin-top: 4px; }
+        .q-up { color: #f87171; } .q-down { color: #4ade80; } .q-flat { color: #64748b; }
+
+        /* ========== 价格页控件：品类子导航 + 时间范围 ========== */
+        .price-controls {
+            display: flex; justify-content: space-between; align-items: center;
+            gap: 12px; flex-wrap: wrap; margin-bottom: 16px;
+        }
+        .price-subnav { display: flex; gap: 6px; flex-wrap: wrap; }
+        .subnav-btn {
+            padding: 8px 16px; border-radius: 8px; cursor: pointer; font-size: 13px;
+            background: #111827; border: 1px solid #1e293b; color: #94a3b8;
+            transition: all 0.2s;
+        }
+        .subnav-btn:hover { border-color: #334155; color: #e2e8f0; }
+        .subnav-btn.active { background: #1e3a5f; border-color: #3b82f6; color: #e2e8f0; }
+        .range-pills { display: flex; align-items: center; gap: 6px; }
+        .range-label { font-size: 11px; color: #64748b; margin-right: 2px; }
+        .pill {
+            padding: 6px 12px; border-radius: 999px; cursor: pointer; font-size: 12px;
+            background: transparent; border: 1px solid #1e293b; color: #64748b;
+            transition: all 0.2s;
+        }
+        .pill:hover { border-color: #334155; color: #94a3b8; }
+        .pill.active { background: rgba(59,130,246,0.15); border-color: #3b82f6; color: #93c5fd; }
+
+        /* ========== 涨跌排行 ========== */
+        .rank-list { display: flex; flex-direction: column; gap: 6px; }
+        .rank-row {
+            display: grid;
+            grid-template-columns: 32px 1fr 110px 170px 90px;
+            gap: 10px; align-items: center;
+            background: #111827; border: 1px solid #1e293b; border-radius: 10px;
+            padding: 10px 14px; font-size: 13px;
+        }
+        .rank-idx {
+            width: 24px; height: 24px; border-radius: 6px; background: #1e293b;
+            color: #94a3b8; font-size: 11px; display: flex; align-items: center; justify-content: center;
+        }
+        .rank-name { color: #e2e8f0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+        .rank-group {
+            font-size: 11px; color: #64748b; background: #1e293b;
+            padding: 2px 8px; border-radius: 6px; text-align: center;
+        }
+        .rank-prices { color: #94a3b8; font-size: 12px; font-variant-numeric: tabular-nums; }
+        .rank-change { font-weight: 700; text-align: right; font-variant-numeric: tabular-nums; }
+        .rank-up { color: #f87171; } .rank-down { color: #4ade80; } .rank-flat { color: #64748b; }
+
+        /* ========== 新闻页 ========== */
+        .news-summary {
+            display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 12px; margin-bottom: 18px;
+        }
+        .summary-col {
+            background: linear-gradient(135deg, #1a1f3a 0%, #0f1629 100%);
+            border: 1px solid #2a3158; border-radius: 12px; padding: 14px 16px;
+        }
+        .summary-col h4 {
+            font-size: 13px; color: #f1f5f9; margin-bottom: 10px;
+            padding-bottom: 8px; border-bottom: 1px solid rgba(255,255,255,0.06);
+        }
+        .summary-col ul { list-style: none; }
+        .summary-col li {
+            font-size: 12px; color: #94a3b8; line-height: 1.55;
+            padding: 5px 0 5px 12px; position: relative;
+        }
+        .summary-col li::before {
+            content: ''; position: absolute; left: 0; top: 11px;
+            width: 4px; height: 4px; border-radius: 50%; background: #3b82f6;
+        }
+        .summary-empty { color: #475569 !important; }
+        .news-tabs { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 14px; }
+        .news-tab {
+            padding: 7px 14px; border-radius: 999px; cursor: pointer; font-size: 12px;
+            background: #111827; border: 1px solid #1e293b; color: #94a3b8;
+            transition: all 0.2s;
+        }
+        .news-tab:hover { border-color: #334155; color: #e2e8f0; }
+        .news-tab.active { background: rgba(59,130,246,0.15); border-color: #3b82f6; color: #93c5fd; }
+        .news-list { display: flex; flex-direction: column; gap: 8px; }
+        .news-item {
+            display: flex; gap: 12px; align-items: flex-start;
+            background: #111827; border: 1px solid #1e293b; border-radius: 12px;
+            padding: 14px 16px; text-decoration: none;
+            transition: border-color 0.2s;
+        }
+        .news-item:hover { border-color: #334155; }
+        .news-quad {
+            flex-shrink: 0; font-size: 11px; padding: 3px 8px; border-radius: 6px;
+            margin-top: 2px;
+        }
+        .news-quad.q-ind { background: rgba(59,130,246,0.12); color: #60a5fa; }
+        .news-quad.q-fin { background: rgba(245,158,11,0.12); color: #fbbf24; }
+        .news-item-main { flex: 1; min-width: 0; }
+        .news-item-title { font-size: 14px; font-weight: 600; color: #f1f5f9; line-height: 1.45; }
+        .news-item-desc {
+            font-size: 12px; color: #94a3b8; margin-top: 5px; line-height: 1.55;
+            display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+        }
+        .news-item-meta {
+            display: flex; gap: 12px; margin-top: 8px;
+            font-size: 11px; color: #64748b;
+        }
+        .news-item-tags { display: flex; flex-direction: column; gap: 4px; flex-shrink: 0; }
+        .news-chip {
+            font-size: 10px; color: #94a3b8; background: #1e293b;
+            padding: 2px 8px; border-radius: 6px; text-align: center;
+        }
+
     </style>
 </head>
 <body>
@@ -445,17 +573,15 @@
 </div>
 
 <div class="nav">
-    <button class="nav-btn active" onclick="switchTab('all', this)">📋 全部</button>
-    <button class="nav-btn" onclick="switchTab('highlights', this)">⭐ 今日要点</button>
-    <button class="nav-btn" onclick="switchTab('price', this)">📈 价格走势</button>
-    <button class="nav-btn" onclick="switchTab('opportunity', this)">🎯 产业机会</button>
-    <button class="nav-btn" onclick="switchTab('news', this)">📰 行业新闻</button>
+    <a class="nav-btn active" href="#/" data-route="/">🏠 总览</a>
+    <a class="nav-btn" href="#/news" data-route="/news">📰 新闻</a>
+    <a class="nav-btn" href="#/prices" data-route="/prices">📈 价格走势</a>
 </div>
 
 <div class="container" id="mainContainer">
 
     <!-- ===== 今日要点 ===== -->
-    <div class="section tab-section" data-tab="highlights">
+    <div class="section page-section" data-page="home">
         <div class="highlights">
             <div class="highlights-title"><span>⭐</span> 今日产业五大要点</div>
             <ul class="highlight-list" id="highlightList">
@@ -503,15 +629,44 @@
         </div>
     </div>
 
-    <!-- ===== 价格走势 ===== -->
-    <div class="section tab-section" data-tab="price">
+    <!-- ===== 价格速览（首页） ===== -->
+    <div class="section page-section" data-page="home">
         <div class="section-header">
+            <span class="section-icon">💹</span>
+            <span class="section-title">价格速览</span>
+            <a href="#/prices" class="section-link">查看完整价格走势 →</a>
+        </div>
+        <div class="quick-grid" id="priceQuickView">
+            <div class="loading">加载中...</div>
+        </div>
+    </div>
+
+    <!-- ===== 价格走势 ===== -->
+    <div class="section page-section" data-page="prices">
+        <!-- 品类切换 + 时间范围（作用于本页全部图表） -->
+        <div class="price-controls">
+            <div class="price-subnav" id="priceSubnav">
+                <button class="subnav-btn active" data-pane="storage">💾 存储</button>
+                <button class="subnav-btn" data-pane="passive">🔌 阻容感</button>
+                <button class="subnav-btn" data-pane="pcb">🟫 PCB</button>
+                <button class="subnav-btn" data-pane="rank">📊 涨跌排行</button>
+            </div>
+            <div class="range-pills" id="rangePills">
+                <span class="range-label">时间范围</span>
+                <button class="pill" data-days="30">1月</button>
+                <button class="pill" data-days="90">3月</button>
+                <button class="pill" data-days="180">半年</button>
+                <button class="pill active" data-days="0">全部</button>
+            </div>
+        </div>
+
+        <div class="section-header" data-pane="storage">
             <span class="section-icon">📈</span>
             <span class="section-title">存储芯片价格走势</span>
             <a href="https://www.chinaflashmarket.com/" target="_blank" class="section-link">数据来源：中国闪存市场 →</a>
         </div>
 
-        <div class="price-grid">
+        <div class="price-grid" data-pane="storage">
             <!-- DRAM 现货价 -->
             <div class="price-card">
                 <div class="price-card-header">
@@ -641,7 +796,7 @@
         </div>
 
         <!-- 阻容感 PCB 手动更新区 -->
-        <div class="section-header" style="margin-top: 8px;">
+        <div class="section-header" data-pane="passive" style="margin-top: 8px;">
             <span class="section-icon">🔧</span>
             <span class="section-title">阻容感 / PCB 价格行情</span>
             <span class="section-badge" id="passive-update-badge">手动更新</span>
@@ -654,7 +809,7 @@
             </div>
         </div>
         <div class="price-grid">
-            <div class="price-card">
+            <div class="price-card" data-pane="passive">
                 <div class="price-card-header">
                     <div>
                         <div class="price-card-title">⚡ MLCC 贴片电容</div>
@@ -675,7 +830,7 @@
                 <div class="manual-notice">📝 数据来源：<a href="https://www.szlcsc.com/" target="_blank" style="color:#60a5fa;text-decoration:none;">立创商城</a> / <a href="https://www.hqchip.com/" target="_blank" style="color:#60a5fa;text-decoration:none;">华秋商城</a> · 批量价仅供参考，需定期手动更新</div>
             </div>
 
-            <div class="price-card">
+            <div class="price-card" data-pane="passive">
                 <div class="price-card-header">
                     <div>
                         <div class="price-card-title">🔌 贴片电阻</div>
@@ -695,7 +850,7 @@
                 <div class="manual-notice">📝 数据来源：<a href="https://www.szlcsc.com/" target="_blank" style="color:#60a5fa;text-decoration:none;">立创商城</a> / <a href="https://www.hqchip.com/" target="_blank" style="color:#60a5fa;text-decoration:none;">华秋商城</a> · 批量价仅供参考，需定期手动更新</div>
             </div>
 
-            <div class="price-card">
+            <div class="price-card" data-pane="passive">
                 <div class="price-card-header">
                     <div>
                         <div class="price-card-title">🧲 贴片电感</div>
@@ -715,7 +870,7 @@
                 <div class="manual-notice">📝 数据来源：<a href="https://www.szlcsc.com/" target="_blank" style="color:#60a5fa;text-decoration:none;">立创商城</a> / <a href="https://www.sekorm.com/" target="_blank" style="color:#60a5fa;text-decoration:none;">世强硬创</a> · 批量价仅供参考，需定期手动更新</div>
             </div>
 
-            <div class="price-card">
+            <div class="price-card" data-pane="pcb">
                 <div class="price-card-header">
                     <div>
                         <div class="price-card-title">📋 PCB 板材/覆铜板</div>
@@ -735,10 +890,20 @@
                 <div class="manual-notice">📝 数据来源：<a href="https://www.sekorm.com/" target="_blank" style="color:#60a5fa;text-decoration:none;">世强硬创</a> / <a href="https://www.trendforce.com/" target="_blank" style="color:#60a5fa;text-decoration:none;">TrendForce</a> · 行业参考价，需定期手动更新</div>
             </div>
         </div>
+
+        <!-- 涨跌排行 -->
+        <div class="rank-pane" data-pane="rank">
+            <div class="section-header">
+                <span class="section-icon">🔥</span>
+                <span class="section-title">涨跌幅排行</span>
+                <span class="section-badge">按所选时间范围的涨跌幅排序</span>
+            </div>
+            <div class="rank-list" id="rankList"><div class="loading">加载中...</div></div>
+        </div>
     </div>
 
     <!-- ===== 价格-股票映射 ===== -->
-    <div class="section tab-section mapping-section" data-tab="opportunity">
+    <div class="section page-section mapping-section" data-page="home">
         <div class="section-header">
             <span class="section-icon">🔗</span>
             <span class="section-title">存储价格 → 关联上市公司</span>
@@ -1027,7 +1192,7 @@
     </div>
 
     <!-- ===== 产业机会 ===== -->
-    <div class="section tab-section" data-tab="opportunity">
+    <div class="section page-section" data-page="home">
         <div class="section-header">
             <span class="section-icon">🎯</span>
             <span class="section-title">产业机会与供应链动态</span>
@@ -1119,846 +1284,32 @@
         </div>
     </div>
 
-    <!-- ===== 行业新闻 ===== -->
-    <div class="section tab-section" data-tab="news">
+    <!-- ===== 新闻 ===== -->
+    <div class="section page-section" data-page="news">
         <div class="section-header">
             <span class="section-icon">📰</span>
-            <span class="section-title">行业新闻</span>
-            <span class="section-badge" id="newsCount">16条</span>
+            <span class="section-title">新闻 · 国内外产业与金融</span>
+            <span class="section-badge" id="newsCount">加载中</span>
         </div>
-        <div id="newsContainer">
-            <div class="news-grid">
-                <a class="news-card" href="https://www.trendforce.com/presscenter" target="_blank">
-                    <span class="news-tag tag-hot">🔥 涨价</span>
-                    <div class="news-title">TrendForce：北美需求增强，企业级SSD Q4继续涨价</div>
-                    <div class="news-desc">美国CSP近期上调企业级SSD需求预测，部署加速叠加SSD应用场景扩展。高性能TLC和高性价比QLC产品均成为重要增长催化剂，Q4价格预计继续上行。</div>
-                    <div class="news-meta"><span>TrendForce</span><span>2026-09-21</span></div>
-                </a>
-                <a class="news-card" href="https://www.trendforce.com/presscenter" target="_blank">
-                    <span class="news-tag tag-market">📈 市场</span>
-                    <div class="news-title">DRAM模组市场2025年营收$212亿暴增59%</div>
-                    <div class="news-desc">全球DRAM模组市场营收达212亿美元，同比暴增59%，远超2024年7%增速。"挤出效应"压缩芯片供给，AI服务器需求是核心驱动力。</div>
-                    <div class="news-meta"><span>TrendForce</span><span>2026-09-22</span></div>
-                </a>
-                <a class="news-card" href="https://www.trendforce.com/presscenter" target="_blank">
-                    <span class="news-tag tag-tech">🔧 供应链</span>
-                    <div class="news-title">日韩MLCC厂商砍消费产能转AI，中国供应商切入全球品牌</div>
-                    <div class="news-desc">日本村田、三星电机等MLCC龙头减少消费级供给、产能向AI应用倾斜。中国供应商正加速通过Dell、HP、华硕等全球品牌认证，填补消费市场空缺。</div>
-                    <div class="news-meta"><span>TrendForce</span><span>2026-09-24</span></div>
-                </a>
-                <a class="news-card" href="https://www.chinaflashmarket.com/" target="_blank">
-                    <span class="news-tag tag-company">🏭 制造</span>
-                    <div class="news-title">台积电2nm产能加速，年底目标12万片/月</div>
-                    <div class="news-desc">苹果、英伟达、AMD、高通、联发科追加10-20%的2nm产能预订。台积电年底目标12万片/月，比原2027年目标提前一年。</div>
-                    <div class="news-meta"><span>中国闪存市场</span><span>2026-09-28</span></div>
-                </a>
-                <a class="news-card" href="https://www.chinaflashmarket.com/" target="_blank">
-                    <span class="news-tag tag-company">🏭 扩产</span>
-                    <div class="news-title">三星加速平泽P5工厂建设，设备安装提前至Q2</div>
-                    <div class="news-desc">三星正与设备供应商讨论将P5首条量产线设备安装从明年Q3提前至Q2，以应对AI相关DRAM和NAND需求激增。</div>
-                    <div class="news-meta"><span>中国闪存市场</span><span>2026-09-28</span></div>
-                </a>
-                <a class="news-card" href="https://www.chinaflashmarket.com/" target="_blank">
-                    <span class="news-tag tag-tech">🔧 DDR5</span>
-                    <div class="news-title">澜起科技DDR5第5代RCD芯片（RCD05）量产</div>
-                    <div class="news-desc">新一代RCD05芯片支持8000 MT/s速率，较RCD04提升约11%，面向下一代服务器平台，搭载高性能低抖动PLL时钟驱动电路。</div>
-                    <div class="news-meta"><span>中国闪存市场</span><span>2026-09-28</span></div>
-                </a>
-                <a class="news-card" href="https://www.chinaflashmarket.com/" target="_blank">
-                    <span class="news-tag tag-company">🇨🇳 国产</span>
-                    <div class="news-title">长鑫存储第5代DRAM平台量产，LPDDR5X密度提升50%</div>
-                    <div class="news-desc">G5平台LPDDR5X产品已量产，单颗Die容量24Gb（较上代提升50%），496-ball和245-ball封装批量出货手机和消费电子。</div>
-                    <div class="news-meta"><span>中国闪存市场</span><span>2026-09-20</span></div>
-                </a>
-                <a class="news-card" href="https://www.chinaflashmarket.com/" target="_blank">
-                    <span class="news-tag tag-hot">⚖️ 专利</span>
-                    <div class="news-title">长江存储在德国胜诉，美光产品被禁售</div>
-                    <div class="news-desc">慕尼黑地区法院裁定美光侵犯两项长江存储德国实用新型专利，发布禁令停止侵权产品在德国销售。</div>
-                    <div class="news-meta"><span>中国闪存市场</span><span>2026-09-23</span></div>
-                </a>
-                <a class="news-card" href="https://www.chinaflashmarket.com/" target="_blank">
-                    <span class="news-tag tag-company">📱 LPDDR6</span>
-                    <div class="news-title">三星LPDDR6通过高通平台验证，拓展AI数据中心</div>
-                    <div class="news-desc">三星正将LPDDR从手机拓展至AI数据中心，开发服务器内存模组（SOCAMM2）和LPDDR-PIM存算一体产品，面向边缘AI应用。</div>
-                    <div class="news-meta"><span>中国闪存市场</span><span>2026-09-23</span></div>
-                </a>
-                <a class="news-card" href="https://www.chinaflashmarket.com/" target="_blank">
-                    <span class="news-tag tag-company">💰 收购</span>
-                    <div class="news-title">华邦电子$11.2亿收购英飞凌NOR Flash和F-RAM业务</div>
-                    <div class="news-desc">华邦电子宣布收购英飞凌NOR Flash和F-RAM业务，扩展非易失性存储产品组合，增强在汽车和工业市场的竞争力。</div>
-                    <div class="news-meta"><span>中国闪存市场</span><span>2026-09-17</span></div>
-                </a>
-                <a class="news-card" href="https://www.chinaflashmarket.com/" target="_blank">
-                    <span class="news-tag tag-market">📊 预测</span>
-                    <div class="news-title">宏碁CEO：内存价格高位震荡，2027年成本或缓解</div>
-                    <div class="news-desc">宏碁CEO指出当前内存供给不缺但价格高企，预计Q4 2026至Q1 2027终端价格可能上涨5-20%，价格高峰预计在2027年中。</div>
-                    <div class="news-meta"><span>中国闪存市场</span><span>2026-09-20</span></div>
-                </a>
-                <a class="news-card" href="https://www.chinaflashmarket.com/" target="_blank">
-                    <span class="news-tag tag-market">📈 市场</span>
-                    <div class="news-title">长鑫科技IPO超募368.1亿元，投建研发及测试基地</div>
-                    <div class="news-desc">长鑫科技IPO超募资金130亿元投向新研发项目，50亿元用于子公司晶圆后端测试基地二期，扩大DRAM产能基础设施。</div>
-                    <div class="news-meta"><span>中国闪存市场</span><span>2026-09-28</span></div>
-                </a>
-                <a class="news-card" href="https://www.trendforce.com/presscenter" target="_blank">
-                    <span class="news-tag tag-market">📱 手机</span>
-                    <div class="news-title">提前备货拉升2026智能手机产量，全年上调至10.7亿部</div>
-                    <div class="news-desc">Q2全球智能手机产量2.75亿部，同比降8%但优于预期。存储供给紧张和涨价加剧成本压力，品牌厂加速采购。</div>
-                    <div class="news-meta"><span>TrendForce</span><span>2026-09-08</span></div>
-                </a>
-                <a class="news-card" href="https://www.chinaflashmarket.com/" target="_blank">
-                    <span class="news-tag tag-market">📊 现货</span>
-                    <div class="news-title">假期临近存储现货整体横盘整理，降价促销效果有限</div>
-                    <div class="news-desc">中秋国庆假期临近，市场活跃度大幅下降。多数供应商维持报价稳定，即便主动降价也未能有效刺激需求。</div>
-                    <div class="news-meta"><span>中国闪存市场</span><span>2026-09-22</span></div>
-                </a>
-                <a class="news-card" href="https://www.chinaflashmarket.com/" target="_blank">
-                    <span class="news-tag tag-tech">⚖️ 调查</span>
-                    <div class="news-title">美国ITC对DRAM器件发起337调查</div>
-                    <div class="news-desc">ITC投票决定对特定DRAM器件及下游产品/组件发起337调查，美光、惠普、联想等公司被列入调查名单。</div>
-                    <div class="news-meta"><span>中国闪存市场</span><span>2026-09-24</span></div>
-                </a>
-            </div>
+
+        <!-- AI 每日要点（四象限） -->
+        <div class="news-summary" id="newsSummary"></div>
+
+        <!-- 四象限筛选 -->
+        <div class="news-tabs" id="newsTabs">
+            <button class="news-tab active" data-q="all">全部</button>
+            <button class="news-tab" data-q="domestic_industry">🇨🇳 国内产业</button>
+            <button class="news-tab" data-q="international_industry">🌍 国际产业</button>
+            <button class="news-tab" data-q="domestic_finance">💰 国内金融</button>
+            <button class="news-tab" data-q="international_finance">🏛️ 国际金融</button>
         </div>
+
+        <!-- 时间线列表 -->
+        <div id="newsContainer"><div class="loading">加载中...</div></div>
     </div>
-</div>
 
-<div class="source-links">
-    <div style="font-size:12px;color:#475569;margin-bottom:8px;">📡 数据与信息来源</div>
-    <div class="source-link-list">
-        <a href="https://www.chinaflashmarket.com/" target="_blank" class="source-link" style="background:rgba(239,68,68,0.1);border-color:rgba(239,68,68,0.2);color:#f87171;">🔥 中国闪存市场（存储价格）</a>
-        <a href="https://www.szlcsc.com/" target="_blank" class="source-link" style="background:rgba(59,130,246,0.1);border-color:rgba(59,130,246,0.2);color:#60a5fa;">立创商城（阻容感价格）</a>
-        <a href="https://www.hqchip.com/" target="_blank" class="source-link">华秋商城</a>
-        <a href="https://www.sekorm.com/" target="_blank" class="source-link">世强硬创</a>
-        <a href="https://www.trendforce.com/" target="_blank" class="source-link">TrendForce</a>
-        <a href="https://www.icsmart.cn/" target="_blank" class="source-link">芯智讯</a>
-        <a href="https://36kr.com/newsflashes" target="_blank" class="source-link">36氪快讯</a>
-    </div>
-</div>
 
-<div class="footer">
-    半导体产业每日情报站 · 价格数据来源于 <a href="https://www.chinaflashmarket.com/" target="_blank" style="color:#60a5fa;text-decoration:none;">中国闪存市场</a> / <a href="https://www.trendforce.com/" target="_blank" style="color:#60a5fa;text-decoration:none;">TrendForce</a> · 新闻来源于 <a href="https://www.icsmart.cn/" target="_blank" style="color:#60a5fa;text-decoration:none;">芯智讯</a> / <a href="https://36kr.com/newsflashes" target="_blank" style="color:#60a5fa;text-decoration:none;">36氪</a> · 仅供学习参考<br>
-    <span style="color:#1e293b;">🌐 </span><a href="https://leah-li1026.github.io/semiconductor-news/" target="_blank" style="color:#475569;text-decoration:none;font-size:10px;">leah-li1026.github.io/semiconductor-news</a>
-</div>
-
-<script>
-// ===== Tab Switching =====
-function switchTab(tab, btn) {
-    document.querySelectorAll('.nav-btn').forEach(b => b.classList.remove('active'));
-    btn.classList.add('active');
-    document.querySelectorAll('.tab-section').forEach(s => {
-        s.style.display = (tab === 'all' || s.dataset.tab === tab) ? 'block' : 'none';
-    });
-}
-
-// ===== Date =====
-function setDate() {
-    const now = new Date();
-    document.getElementById('currentDate').textContent =
-        now.toLocaleDateString('zh-CN', { year: 'numeric', month: 'long', day: 'numeric', weekday: 'long' });
-}
-
-// ===== Charts =====
-// 存储芯片图表颜色
-const STORAGE_COLORS = ['#3b82f6','#8b5cf6','#f472b6','#fb923c','#4ade80','#06b6d4','#eab308','#ef4444'];
-let storageHistoryData = null;
-
-async function initCharts() {
-    Chart.defaults.color = '#64748b';
-    Chart.defaults.borderColor = 'rgba(255,255,255,0.05)';
-    Chart.defaults.font.family = '-apple-system, PingFang SC, Microsoft YaHei, sans-serif';
-
-    // 加载存储历史数据
-    try {
-        const resp = await fetch('_storage_history.json?' + Date.now());
-        if (resp.ok) storageHistoryData = await resp.json();
-    } catch (e) { console.log('storage history load failed:', e); }
-
-    if (!storageHistoryData) return;
-
-    const dates = Object.keys(storageHistoryData).sort();
-    const labels = dates.map(d => d.substring(5));
-
-    // DRAM 现货价 - 折线图
-    renderStorageChart('dramChart', 'line', dates, labels, storageHistoryData, 'dram',
-        ['DDR5 16Gb Major','DDR5 24Gb Major','DDR4 8Gb 3200','DDR4 16Gb 3200','DDR5 16Gb eTT']);
-
-    // DDR5 RDIMM 合约价 - 柱状图
-    renderStorageChart('rdimmChart', 'bar', dates, labels, storageHistoryData, 'rdimm',
-        ['DDR5 RDIMM 32GB','DDR5 RDIMM 64GB','DDR5 RDIMM 96GB']);
-
-    // LPDDR5X - 折线图
-    renderStorageChart('lpddrChart', 'line', dates, labels, storageHistoryData, 'lpddr',
-        ['LPDDR5X 128Gb','LPDDR5X 96Gb','LPDDR5X 64Gb']);
-
-    // 企业级SSD - 折线图
-    renderStorageChart('essdChart', 'line', dates, labels, storageHistoryData, 'enterprise_ssd',
-        ['PCIe4.0 2TB','PCIe4.0 1TB','PCIe3.0 1TB','PCIe4.0 512GB','PCIe3.0 512GB','PCIe3.0 256GB']);
-
-    // 消费级SSD - 折线图
-    renderStorageChart('cssdChart', 'line', dates, labels, storageHistoryData, 'consumer_ssd',
-        ['PCIe4.0 2TB','PCIe4.0 1TB','PCIe3.0 1TB','PCIe4.0 512GB','PCIe3.0 512GB','PCIe3.0 256GB']);
-
-    // NAND Wafer - 折线图
-    renderStorageChart('nandChart', 'line', dates, labels, storageHistoryData, 'nand_wafer',
-        ['1Tb TLC','1Tb QLC','512Gb TLC','256Gb TLC']);
-}
-
-function renderStorageChart(canvasId, chartType, dates, labels, allData, category, productOrder) {
-    const canvas = document.getElementById(canvasId);
-    if (!canvas) return;
-
-    // 收集该品类所有产品的价格序列
-    const allPrices = [];
-    const datasets = [];
-    let ci = 0;
-
-    for (const product of productOrder) {
-        const priceData = [];
-        for (const date of dates) {
-            const val = (allData[date] || {})[category]?.[product];
-            priceData.push(val ?? null);
-            if (val != null) allPrices.push(val);
-        }
-        // 跳过全空的产品
-        if (priceData.every(v => v == null)) continue;
-
-        const color = STORAGE_COLORS[ci % STORAGE_COLORS.length];
-        const ds = {
-            label: product,
-            data: priceData,
-            borderColor: color,
-            tension: 0.35,
-            pointRadius: 4,
-            pointHoverRadius: 6,
-            borderWidth: 2
-        };
-        if (chartType === 'line') {
-            ds.backgroundColor = color + '1a';
-            ds.fill = false;
-        } else {
-            ds.backgroundColor = color + '99';
-            ds.borderRadius = 4;
-        }
-        datasets.push(ds);
-        ci++;
-    }
-
-    if (!datasets.length) return;
-
-    const maxP = allPrices.length ? Math.max(...allPrices) : 100;
-    const dec = maxP >= 100 ? 0 : maxP >= 10 ? 1 : 2;
-
-    new Chart(canvas, {
-        type: chartType,
-        data: { labels, datasets },
-        options: {
-            responsive: true, maintainAspectRatio: false,
-            interaction: { mode: 'index', intersect: false },
-            plugins: {
-                legend: {
-                    position: 'top',
-                    labels: { boxWidth: 10, padding: 6, font: { size: 10 }, usePointStyle: true }
-                },
-                tooltip: {
-                    backgroundColor: 'rgba(15,22,41,0.95)', titleColor: '#e2e8f0', bodyColor: '#94a3b8',
-                    borderColor: '#334155', borderWidth: 1, padding: 10, cornerRadius: 8,
-                    callbacks: {
-                        label: function(ctx) {
-                            const v = ctx.parsed.y;
-                            if (v == null) return ctx.dataset.label + ': —';
-                            let txt = ctx.dataset.label + ': $' + v.toFixed(dec);
-                            const idx = ctx.dataIndex;
-                            if (idx > 0) {
-                                const prev = ctx.dataset.data[idx - 1];
-                                if (prev != null && prev > 0) {
-                                    const pct = (v - prev) / prev * 100;
-                                    if (Math.abs(pct) >= 0.01) {
-                                        const sign = pct >= 0 ? '+' : '';
-                                        txt += ` (${sign}${pct.toFixed(1)}%)`;
-                                    }
-                                }
-                            }
-                            return txt;
-                        }
-                    }
-                }
-            },
-            scales: {
-                y: {
-                    grid: { color: 'rgba(255,255,255,0.03)' },
-                    ticks: { callback: function(v) { return '$' + (maxP >= 100 ? v.toFixed(0) : v.toFixed(dec)); } }
-                },
-                x: { grid: { display: false } }
-            }
-        }
-    });
-}
-
-
-    
-
-// ===== News =====
-const RSS2JSON_API = 'https://api.rss2json.com/v1/api.json?rss_url=';
-const RSS_SOURCES = [
-    { name: '芯智讯', url: 'https://www.icsmart.cn/rss', icon: '🔍' },
-    { name: '36氪-快讯', url: 'https://rsshub.rssforever.com/36kr/newsflashes', icon: '🚀' },
-    { name: '36氪-快讯2', url: 'https://hub.slarker.me/36kr/newsflashes', icon: '📰' }
-];
-
-let allNewsData = [];
-
-async function fetchRSS(source) {
-    try {
-        const r = await fetch(RSS2JSON_API + encodeURIComponent(source.url), { signal: AbortSignal.timeout(10000) });
-        if (!r.ok) return [];
-        const data = await r.json();
-        if (data.status !== 'ok' || !data.items) return [];
-        return data.items.slice(0, 8).map((item, i) => {
-            const title = item.title || '无标题';
-            const desc = (item.description || item.content || '').replace(/<[^>]*>/g, '').substring(0, 150);
-            const link = item.link || '#';
-            const pubDate = item.pubDate || '';
-            let cat = 'hot';
-            if (/市场|营收|份额|出货|股价|市值/.test(title)) cat = 'market';
-            else if (/技术|工艺|制程|架构|EDA|芯片|AI|GPU/.test(title)) cat = 'tech';
-            else if (/政策|法规|补贴|管制|出口|制裁/.test(title)) cat = 'policy';
-            else if (/公司|产能|良率|发布|扩产|收购|融资/.test(title)) cat = 'company';
-            return { id: `${source.name}-${i}`, title, desc, link: link || SOURCE_URLS[source.name] || '#', source: source.name, icon: source.icon, category: cat, pubDate, time: fmtTime(pubDate) };
-        });
-    } catch { return []; }
-}
-
-function fmtTime(d) {
-    if (!d) return '刚刚';
-    try {
-        const m = Math.floor((Date.now() - new Date(d)) / 60000);
-        if (m < 60) return `${m}分钟前`;
-        if (m < 1440) return `${Math.floor(m/60)}小时前`;
-        return `${Math.floor(m/1440)}天前`;
-    } catch { return '刚刚'; }
-}
-
-function getCatTag(c) {
-    return { hot:{t:'🔥 热点',c:'tag-hot'}, market:{t:'📊 市场',c:'tag-market'}, tech:{t:'⚙️ 技术',c:'tag-tech'}, policy:{t:'📋 政策',c:'tag-policy'}, company:{t:'🏢 企业',c:'tag-company'} }[c] || {t:'🔥 热点',c:'tag-hot'};
-}
-
-const SOURCE_URLS = {
-    '芯智讯': 'https://www.icsmart.cn/',
-    '半导体行业观察': 'https://www.icsmart.cn/',
-    '36氪': 'https://36kr.com/',
-    '36氪-快讯': 'https://36kr.com/newsflashes',
-    '36氪-快讯2': 'https://36kr.com/newsflashes',
-    '中国闪存市场': 'https://www.chinaflashmarket.com/',
-    'TrendForce': 'https://www.trendforce.com/presscenter',
-    'SEMI': 'https://www.semi.org/en'
-};
-
-function mockNews() {
-    const now = Date.now();
-    return [
-        { t: '聚焦AI时代发展机遇，上海加快打造全球RISC-V产业高地', d: '上海发布RISC-V产业发展行动方案，目标到2028年形成千亿级产业集群，重点布局AIoT、汽车电子、工业控制三大领域。', s: '芯智讯', i: '🔍', c: 'policy', h: 2, lk: 'https://www.icsmart.cn/' },
-        { t: 'Anthropic据悉洽购AI初创公司Decart，交易估值约60亿美元', d: 'Anthropic正与AI初创公司Decart进行收购谈判，估值约60亿美元，此举将加强其在AI基础设施领域的能力。', s: '36氪-快讯', i: '🚀', c: 'company', h: 3, lk: 'https://36kr.com/newsflashes' },
-        { t: '上海：推广发放"算力券""模型券""语料券"', d: '上海发布新政，降低公共数据、算力、模型、语料等数字要素的使用成本，加速AI产业发展。', s: '36氪-快讯', i: '🚀', c: 'policy', h: 4, lk: 'https://36kr.com/newsflashes' },
-        { t: '台积电3nm产能满载，AI芯片订单排至2027年', d: '受AI芯片需求激增影响，台积电3nm先进制程产能持续满载，主要客户苹果和英伟达的订单已排至2027年。', s: '芯智讯', i: '🔍', c: 'hot', h: 5, lk: 'https://www.icsmart.cn/' },
-        { t: '英伟达H200供不应求，数据中心建设加速', d: '英伟达最新一代AI加速卡H200全球供不应求，分析师预计2026年AI芯片市场规模突破800亿美元。', s: '芯智讯', i: '🔍', c: 'market', h: 6, lk: 'https://www.icsmart.cn/' },
-        { t: 'ASML High-NA EUV光刻机交付量创新高', d: 'ASML宣布2026年上半年High-NA EUV光刻机交付12台，创历史新高，单台售价超3.5亿欧元。', s: '芯智讯', i: '🔍', c: 'tech', h: 7, lk: 'https://www.icsmart.cn/' },
-        { t: '国务院发布集成电路产业新一轮扶持政策', d: '国务院办公厅印发新政，在税收优惠、人才引进、研发补贴等方面加大支持力度，有效期至2030年。', s: '芯智讯', i: '🔍', c: 'policy', h: 8, lk: 'https://www.icsmart.cn/' },
-        { t: '华为海思新一代手机芯片流片成功', d: '华为海思新一代旗舰手机SoC已完成流片，采用先进制程，预计年底发布。', s: '芯智讯', i: '🔍', c: 'hot', h: 9, lk: 'https://www.icsmart.cn/' },
-        { t: '全球半导体设备市场突破1200亿美元', d: 'SEMI报告2026年全球半导体设备市场预计达1250亿美元，同比增长15%。', s: '芯智讯', i: '🔍', c: 'market', h: 10, lk: 'https://www.icsmart.cn/' },
-        { t: '长江存储232层NAND闪存良率大幅提升', d: '长江存储232层3D NAND良率已提升至90%以上，计划下半年扩大产能。', s: '芯智讯', i: '🔍', c: 'company', h: 11, lk: 'https://www.icsmart.cn/' },
-        { t: 'RISC-V架构在中国市场渗透率持续提升', d: '2026上半年中国RISC-V芯片出货量同比增长超60%，在IoT、汽车电子等领域应用扩大。', s: '芯智讯', i: '🔍', c: 'tech', h: 12, lk: 'https://www.icsmart.cn/' },
-        { t: '中国半导体自给率首次突破30%', d: '中国半导体行业协会数据，2026上半年芯片自给率首次突破30%，较去年同期提升5个百分点。', s: '芯智讯', i: '🔍', c: 'hot', h: 15, lk: 'https://www.icsmart.cn/' },
-    ].map((x, i) => ({ id: `m${i}`, title: x.t, desc: x.d, link: x.lk || SOURCE_URLS[x.s] || '#', source: x.s, icon: x.i, category: x.c, pubDate: new Date(now - x.h*3600000).toISOString(), time: `${x.h}小时前` }));
-}
-
-function renderNews(items) {
-    const c = document.getElementById('newsContainer');
-    if (!items.length) { c.innerHTML = '<div class="loading">暂无新闻</div>'; return; }
-    c.innerHTML = `<div class="news-grid">${items.map(n => {
-        const t = getCatTag(n.category);
-        const srcUrl = n.link && n.link !== '#' ? n.link : (SOURCE_URLS[n.source] || '#');
-        const srcLink = `<a href="${srcUrl}" target="_blank" onclick="event.stopPropagation()" style="color:#60a5fa;text-decoration:none;">${n.icon} ${n.source}</a>`;
-        return `<a href="${srcUrl}" target="_blank" class="news-card">
-            <span class="news-tag ${t.c}">${t.t}</span>
-            <div class="news-title">${n.title}</div>
-            <div class="news-desc">${n.desc}</div>
-            <div class="news-meta"><span>${srcLink}</span><span>${n.time}</span></div>
-        </a>`;
-    }).join('')}</div>`;
-}
-
-async function loadNews() {
-    try {
-        const results = await Promise.all(RSS_SOURCES.map(s => fetchRSS(s)));
-        let news = results.flat();
-        if (!news.length) news = mockNews();
-        news.sort((a, b) => new Date(b.pubDate) - new Date(a.pubDate));
-        allNewsData = news;
-    } catch { allNewsData = mockNews(); }
-    document.getElementById('newsCount').textContent = `${allNewsData.length} 条`;
-    renderNews(allNewsData);
-}
-
-// ===== LLM 分析数据 =====
-let analysisData = null;
-
-async function loadAnalysisData() {
-    try {
-        const resp = await fetch('_analysis_data.json?' + Date.now());
-        if (!resp.ok) return;
-        analysisData = await resp.json();
-        if (analysisData.highlights && analysisData.highlights.length) renderHighlights(analysisData.highlights);
-        if (analysisData.stock_mapping && analysisData.stock_mapping.length) renderStockMapping(analysisData.stock_mapping);
-        if (analysisData.opportunities) renderOpportunities(analysisData.opportunities);
-        console.log('✅ 分析数据已加载 (' + (analysisData.generated_by || 'unknown') + ')');
-    } catch (e) {
-        console.log('分析数据加载失败，使用默认内容:', e);
-    }
-}
-
-function renderHighlights(items) {
-    const list = document.getElementById('highlightList');
-    if (!list) return;
-    const colorMap = { '暴涨': 'htag-up', '涨价': 'htag-up', '降价': 'htag-down', '待传导': 'htag-alert', '企稳': 'htag-info', '紧缺': 'htag-up', '放量': 'htag-up' };
-    const numClass = ['n1', 'n2', 'n3', 'n4', 'n5'];
-    list.innerHTML = items.slice(0, 5).map((h, i) => `
-        <li class="highlight-item">
-            <div class="highlight-num ${numClass[i] || 'n5'}">${h.num || i + 1}</div>
-            <div class="highlight-text">
-                <strong>${h.title || ''}</strong>
-                <p>${h.desc || ''}</p>
-            </div>
-            <span class="highlight-tag ${colorMap[h.tag] || 'htag-info'}">${h.tag || ''}</span>
-        </li>
-    `).join('');
-}
-
-function renderStockMapping(items) {
-    const grid = document.getElementById('mappingGrid');
-    if (!grid) return;
-    grid.innerHTML = items.map(m => {
-        const colorStyle = m.signal_color === 'red' ? 'background:rgba(239,68,68,0.15);color:#f87171'
-            : m.signal_color === 'yellow' ? 'background:rgba(245,158,11,0.15);color:#fbbf24'
-            : 'background:rgba(100,116,139,0.15);color:#94a3b8';
-        const stocks = (m.stocks || []).map(s => `<span class="map-stk">${s.name} ${s.tag}</span>`).join('');
-        return `
-            <div class="map-card">
-                <div class="map-card-hd">
-                    <span class="map-card-cat">${m.category || ''}</span>
-                    <span class="map-card-signal" style="${colorStyle}">${m.signal || ''}</span>
-                </div>
-                <div class="map-card-title">${m.title || ''}</div>
-                <div class="map-card-price">${m.price_line || ''}</div>
-                <div class="map-card-stocks">${stocks}</div>
-                <div class="map-card-note">${m.note || ''}</div>
-            </div>
-        `;
-    }).join('');
-}
-
-function renderOpportunities(opps) {
-    const alertList = document.getElementById('oppoAlertList');
-    if (alertList && opps.alerts && opps.alerts.length) {
-        alertList.innerHTML = opps.alerts.map(a =>
-            `<li class="oppo-item"><span class="oppo-item-name">${a.name || ''}</span><span class="oppo-item-tag ${a.tag || 'tag-watch'}">${a.text || ''}</span></li>`
-        ).join('');
-    }
-    const adviceList = document.getElementById('oppoAdviceList');
-    if (adviceList && opps.supply_advice && opps.supply_advice.length) {
-        adviceList.innerHTML = opps.supply_advice.map(a => {
-            const nameHtml = a.url ? `<a href="${a.url}" target="_blank" style="color:#60a5fa;text-decoration:none;">${a.name || ''}</a>` : (a.name || '');
-            return `<li class="oppo-item"><span class="oppo-item-name">${nameHtml}</span><span class="oppo-item-tag ${a.tag || 'tag-watch'}">${a.text || ''}</span></li>`;
-        }).join('');
-    }
-}
-
-// ===== Init =====
-async function init() {
-    setDate();
-    await initCharts();
-    await loadPassiveHistory();
-    await loadAnalysisData();
-    makeStorageProductsClickable();
-    loadNews();
-}
-
-document.addEventListener('DOMContentLoaded', function() { init().catch(function(e) { console.error('Init error:', e); }); });
-
-// ===== 阻容感历史追踪 =====
-let passiveHistoryData = null;
-
-async function loadPassiveHistory() {
-    try {
-        const resp = await fetch('passive_history.json?' + Date.now());
-        if (!resp.ok) return;
-        passiveHistoryData = await resp.json();
-        renderPassiveTrendSummary();
-        renderPassiveCharts();
-        updatePassiveDates();
-    } catch (e) {
-        console.log('passive_history.json 加载失败:', e);
-    }
-}
-
-function updatePassiveDates() {
-    if (!passiveHistoryData) return;
-    const lastUpdate = passiveHistoryData.last_update;
-    document.querySelectorAll('[id^="passive-date-"]').forEach(el => {
-        el.textContent = '更新日期：' + lastUpdate;
-    });
-    const badge = document.getElementById('passive-update-badge');
-    if (badge) badge.textContent = '自动追踪 · ' + lastUpdate;
-}
-
-function renderPassiveTrendSummary() {
-    if (!passiveHistoryData) return;
-    const container = document.getElementById('passive-trend-summary');
-    if (!container) return;
-    container.innerHTML = '';
-    for (const [catName, catData] of Object.entries(passiveHistoryData.categories || {})) {
-        let hasUp = false, hasDown = false;
-        for (const item of Object.values(catData.items || {})) {
-            for (const brand of Object.values(item.brands || {})) {
-                const hist = brand.history || [];
-                if (hist.length >= 2) {
-                    const latest = hist[hist.length - 1].price;
-                    const prev = hist[hist.length - 2].price;
-                    if (latest > prev) hasUp = true;
-                    else if (latest < prev) hasDown = true;
-                }
-            }
-        }
-        let cls = 'flat', icon = '→';
-        if (hasUp) { cls = 'up'; icon = '↑'; }
-        if (hasDown) { cls = 'down'; icon = '↓'; }
-        container.innerHTML += `<span class="trend-tag ${cls}">${catName} ${icon}</span>`;
-    }
-}
-
-function renderPassiveCharts() {
-    if (!passiveHistoryData) return;
-    const COLORS = ['#3b82f6', '#8b5cf6', '#f472b6', '#fb923c', '#4ade80', '#06b6d4', '#eab308'];
-    for (const [catName, catData] of Object.entries(passiveHistoryData.categories || {})) {
-        if (catName === 'PCB') continue;
-        const canvasId = 'passiveChart_' + catName;
-        const canvas = document.getElementById(canvasId);
-        if (!canvas) continue;
-        const items = catData.items || {};
-        const allDates = new Set();
-        for (const item of Object.values(items)) {
-            for (const brand of Object.values(item.brands || {})) {
-                for (const h of (brand.history || [])) allDates.add(h.date);
-            }
-        }
-        const dates = [...allDates].sort();
-        if (dates.length < 2) continue;
-        const labels = dates.map(d => d.substring(5));
-        const datasets = [];
-        let ci = 0;
-        for (const [itemName, itemData] of Object.entries(items)) {
-            for (const [brandName, brandData] of Object.entries(itemData.brands || {})) {
-                if (!(brandData.history || []).length) continue;
-                const priceMap = {};
-                for (const h of brandData.history) priceMap[h.date] = h.price;
-                const shortItem = itemName.length > 10 ? itemName.substring(0, 10) + '…' : itemName;
-                const borderColor = COLORS[ci % COLORS.length];
-                datasets.push({
-                    label: shortItem + ' · ' + brandName,
-                    data: dates.map(d => priceMap[d] ?? null),
-                    borderColor: borderColor,
-                    backgroundColor: borderColor + '1a',
-                    fill: false, tension: 0.35, pointRadius: 4, pointHoverRadius: 6,
-                    borderWidth: 2
-                });
-                ci++;
-            }
-        }
-        if (!datasets.length) continue;
-        // 判断价格量级决定小数位
-        const allPrices = datasets.flatMap(ds => ds.data.filter(v => v != null));
-        const maxPrice = Math.max(...allPrices);
-        const decimals = maxPrice >= 100 ? 0 : maxPrice >= 1 ? 2 : maxPrice >= 0.01 ? 4 : 6;
-        new Chart(canvas, {
-            type: 'line',
-            data: { labels, datasets },
-            options: {
-                responsive: true, maintainAspectRatio: false,
-                interaction: { mode: 'index', intersect: false },
-                plugins: {
-                    legend: { position: 'top', labels: { boxWidth: 10, padding: 6, font: { size: 10 }, usePointStyle: true } },
-                    tooltip: {
-                        backgroundColor: 'rgba(15,22,41,0.95)', titleColor: '#e2e8f0', bodyColor: '#94a3b8',
-                        borderColor: '#334155', borderWidth: 1, padding: 10, cornerRadius: 8,
-                        callbacks: {
-                            label: function(ctx) {
-                                const v = ctx.parsed.y;
-                                if (v == null) return ctx.dataset.label + ': —';
-                                return ctx.dataset.label + ': ¥' + v.toFixed(decimals);
-                            }
-                        }
-                    }
-                },
-                scales: {
-                    y: {
-                        grid: { color: 'rgba(255,255,255,0.03)' },
-                        ticks: { callback: function(v) { return '¥' + (maxPrice >= 100 ? v.toFixed(0) : v.toFixed(decimals)); } }
-                    },
-                    x: { grid: { display: false } }
-                }
-            }
-        });
-    }
-}
-
-function showPassiveDetail(catName) {
-    if (!passiveHistoryData) { alert('历史数据加载中，请稍后重试'); return; }
-    const catData = (passiveHistoryData.categories || {})[catName];
-    if (!catData) { alert('暂无「' + catName + '」的历史数据'); return; }
-    const items = catData.items || {};
-
-    // 收集所有日期（跨品牌）
-    const allDates = new Set();
-    for (const item of Object.values(items)) {
-        for (const brand of Object.values(item.brands || {})) {
-            for (const h of (brand.history || [])) allDates.add(h.date);
-        }
-    }
-    const dates = [...allDates].sort();
-    if (!dates.length) { alert('暂无历史数据'); return; }
-
-    // 构建弹窗：每个物料一个子表，行=日期，列=品牌
-    let html = '';
-    const COLORS = ['#3b82f6', '#8b5cf6', '#f472b6', '#fb923c', '#4ade80'];
-
-    for (const [itemName, itemData] of Object.entries(items)) {
-        const brands = itemData.brands || {};
-        const brandNames = Object.keys(brands);
-        const unit = itemData.unit || '';
-
-        html += `<div style="margin-bottom:20px">`;
-        html += `<div style="font-size:14px;font-weight:600;color:#e2e8f0;margin-bottom:8px">${itemName}</div>`;
-        html += `<table class="detail-table"><thead><tr><th>日期</th>`;
-        for (const b of brandNames) html += `<th>${b}</th>`;
-        html += `</tr></thead><tbody>`;
-
-        for (let di = 0; di < dates.length; di++) {
-            const d = dates[di];
-            html += `<tr><td class="week-col">${d}</td>`;
-            for (const brandName of brandNames) {
-                const hist = (brands[brandName] || {}).history || [];
-                const entry = hist.find(h => h.date === d);
-                if (entry) {
-                    let changeHtml = '';
-                    if (di > 0) {
-                        const prev = hist.find(h => h.date === dates[di - 1]);
-                        if (prev) {
-                            const pct = (entry.price - prev.price) / prev.price * 100;
-                            if (Math.abs(pct) >= 0.5) {
-                                const cls = pct > 0 ? 'change-up' : 'change-down';
-                                changeHtml = `<br><span class="${cls}" style="font-size:10px">${pct > 0 ? '+' : ''}${pct.toFixed(1)}%</span>`;
-                            }
-                        }
-                    }
-                    const pStr = entry.price >= 1 ? '¥' + entry.price.toFixed(2) : '¥' + entry.price;
-                    html += `<td>${pStr}${changeHtml}</td>`;
-                } else {
-                    html += `<td style="color:#334155">—</td>`;
-                }
-            }
-            html += `</tr>`;
-        }
-        html += `</tbody></table>`;
-
-        // 每个物料的小趋势图
-        if (catName !== 'PCB' && dates.length >= 2) {
-            const canvasId = `detailChart_${catName}_${itemName.replace(/\s/g, '')}`;
-            html += `<div class="detail-chart-area"><canvas id="${canvasId}"></canvas></div>`;
-        }
-        html += `</div>`;
-    }
-
-    const label = catData.label || catName;
-    document.getElementById('detailModalTitle').innerHTML = label + ' · 价格走势详情（按品牌）';
-    document.getElementById('detailModalBody').innerHTML = html;
-    document.getElementById('detailModal').classList.add('show');
-
-    // 渲染每个物料的趋势图（按品牌对比）
-    if (catName !== 'PCB' && dates.length >= 2) {
-        for (const [itemName, itemData] of Object.entries(items)) {
-            const brands = itemData.brands || {};
-            const canvasId = `detailChart_${catName}_${itemName.replace(/\s/g, '')}`;
-            const canvas = document.getElementById(canvasId);
-            if (!canvas) continue;
-            const labels = dates.map(d => d.substring(5));
-            const datasets = [];
-            let bi = 0;
-            const allPrices = [];
-            for (const [brandName, brandData] of Object.entries(brands)) {
-                const priceMap = {};
-                for (const h of (brandData.history || [])) { priceMap[h.date] = h.price; allPrices.push(h.price); }
-                datasets.push({
-                    label: brandName,
-                    data: dates.map(d => priceMap[d] ?? null),
-                    borderColor: COLORS[bi % COLORS.length],
-                    backgroundColor: COLORS[bi % COLORS.length] + '1a',
-                    fill: false, tension: 0.35, pointRadius: 5, pointHoverRadius: 7, borderWidth: 2.5
-                });
-                bi++;
-            }
-            if (!datasets.length) continue;
-            const maxP = Math.max(...allPrices);
-            const dec = maxP >= 100 ? 0 : maxP >= 1 ? 2 : maxP >= 0.01 ? 4 : 6;
-            new Chart(canvas, {
-                type: 'line',
-                data: { labels, datasets },
-                options: {
-                    responsive: true, maintainAspectRatio: false,
-                    interaction: { mode: 'index', intersect: false },
-                    plugins: {
-                        legend: { position: 'top', labels: { boxWidth: 12, padding: 10, font: { size: 11 }, usePointStyle: true } },
-                        tooltip: {
-                            backgroundColor: 'rgba(15,22,41,0.95)', titleColor: '#e2e8f0', bodyColor: '#94a3b8',
-                            borderColor: '#334155', borderWidth: 1, padding: 12, cornerRadius: 8,
-                            callbacks: {
-                                label: function(ctx) {
-                                    const v = ctx.parsed.y;
-                                    if (v == null) return ctx.dataset.label + ': —';
-                                    let txt = ctx.dataset.label + ': ¥' + v.toFixed(dec);
-                                    // 显示环比变化
-                                    const idx = ctx.dataIndex;
-                                    if (idx > 0) {
-                                        const prev = ctx.dataset.data[idx - 1];
-                                        if (prev != null && prev > 0) {
-                                            const pct = (v - prev) / prev * 100;
-                                            const sign = pct >= 0 ? '+' : '';
-                                            txt += ` (${sign}${pct.toFixed(1)}%)`;
-                                        }
-                                    }
-                                    return txt;
-                                }
-                            }
-                        }
-                    },
-                    scales: {
-                        y: {
-                            grid: { color: 'rgba(255,255,255,0.03)' },
-                            ticks: { callback: function(v) { return '¥' + (maxP >= 100 ? v.toFixed(0) : v.toFixed(dec)); } }
-                        },
-                        x: { grid: { display: false } }
-                    }
-                }
-            });
-        }
-    }
-}
-
-function closePassiveDetail() {
-    document.getElementById('detailModal').classList.remove('show');
-}
-
-// ===== 产品介绍弹窗 =====
-const PRODUCT_INFO = {
-    // DRAM
-    'DDR4 16Gb 3200': { name: 'DDR4 16Gb 3200', cat: 'DRAM', icon: '💾', desc: 'DDR4 SDRAM 16Gb（2GB）容量颗粒，3200Mbps速率。用于服务器UDIMM/RDIMM内存条、高端台式机内存。', usage: '服务器内存条、台式机内存、工控设备', share: '服务器BOM成本约占3-5%，消费PC约占4-6%', tags: ['服务器','PC','工控'] },
-    'DDR4 8Gb 3200': { name: 'DDR4 8Gb 3200', cat: 'DRAM', icon: '💾', desc: 'DDR4 SDRAM 8Gb（1GB）容量颗粒，3200Mbps速率。目前最主流的DDR4规格，广泛用于消费级PC和入门级服务器。', usage: '消费PC内存条、路由器/交换机、嵌入式系统', share: '消费PC内存BOM约占3-5%，路由器约占1-2%', tags: ['PC','网络设备','嵌入式'] },
-    'DDR5 24Gb Major': { name: 'DDR5 24Gb Major', cat: 'DRAM', icon: '💾', desc: 'DDR5 SDRAM 24Gb（3GB）大容量颗粒，最新一代内存标准。用于AI服务器、高性能计算等对带宽要求极高的场景。', usage: 'AI服务器HBM配套、高端工作站、数据中心', share: 'AI服务器BOM中DRAM约占15-25%', tags: ['AI服务器','数据中心','HPC'] },
-    'DDR5 16Gb Major': { name: 'DDR5 16Gb Major', cat: 'DRAM', icon: '💾', desc: 'DDR5 SDRAM 16Gb（2GB）主流颗粒。新一代内存标准，频率更高、功耗更低，正在快速替代DDR4。', usage: '新一代服务器RDIMM、高端笔记本、游戏PC', share: '服务器RDIMM BOM约占20-30%', tags: ['服务器','笔记本','游戏PC'] },
-    'DDR5 16Gb eTT': { name: 'DDR5 16Gb eTT', cat: 'DRAM', icon: '💾', desc: 'DDR5 16Gb eTT（enhanced Tier Test）等级颗粒，经过增强测试筛选，性价比高，用于对可靠性要求稍低的场景。', usage: '消费级内存条、SSD缓存、显卡显存', share: '消费内存BOM约占3-5%', tags: ['消费电子','SSD','显卡'] },
-    // RDIMM
-    'DDR5 RDIMM 32GB': { name: 'DDR5 RDIMM 32GB', cat: '服务器内存', icon: '🖥️', desc: 'DDR5寄存式内存模组32GB，服务器主流配置。单条32GB可满足大多数虚拟化和数据库场景。', usage: '2路/4路服务器、云主机、虚拟化平台', share: '单台服务器配置4-12条，内存BOM约占25-35%', tags: ['服务器','云计算','虚拟化'] },
-    'DDR5 RDIMM 64GB': { name: 'DDR5 RDIMM 64GB', cat: '服务器内存', icon: '🖥️', desc: 'DDR5寄存式内存模组64GB，大容量服务器内存。用于内存密集型应用如大数据分析、内存数据库。', usage: '大数据服务器、SAP HANA、内存数据库', share: '内存密集型服务器BOM约占30-40%', tags: ['大数据','内存数据库','SAP'] },
-    'DDR5 RDIMM 96GB': { name: 'DDR5 RDIMM 96GB', cat: '服务器内存', icon: '🖥️', desc: 'DDR5寄存式内存模组96GB，超大容量。用于AI训练/推理服务器，配合GPU大显存需求。', usage: 'AI训练服务器、大模型推理、HPC集群', share: 'AI服务器单机内存BOM可达$5,000-15,000', tags: ['AI训练','大模型','HPC'] },
-    // LPDDR5X
-    'LPDDR5X 128Gb': { name: 'LPDDR5X 128Gb', cat: '移动内存', icon: '📱', desc: 'LPDDR5X 128Gb（16GB）低功耗内存颗粒，最高端手机/平板配置。支持旗舰SoC的大内存需求。', usage: '旗舰手机（16GB RAM）、高端平板、AI PC', share: '旗舰手机BOM约占8-12%', tags: ['旗舰手机','平板','AI PC'] },
-    'LPDDR5X 96Gb': { name: 'LPDDR5X 96Gb', cat: '移动内存', icon: '📱', desc: 'LPDDR5X 96Gb（12GB）低功耗内存颗粒，高端手机主流配置。', usage: '高端手机（12GB RAM）、轻薄笔记本', share: '高端手机BOM约占6-10%', tags: ['手机','笔记本'] },
-    'LPDDR5X 64Gb': { name: 'LPDDR5X 64Gb', cat: '移动内存', icon: '📱', desc: 'LPDDR5X 64Gb（8GB）低功耗内存颗粒，中高端手机和轻薄本常用。', usage: '中高端手机（8GB RAM）、Chromebook、IoT网关', share: '中端手机BOM约占5-8%', tags: ['手机','Chromebook','IoT'] },
-    // SSD
-    'PCIe3.0 256GB': { name: 'PCIe 3.0 256GB', cat: 'SSD', icon: '💿', desc: 'PCIe 3.0接口256GB固态硬盘，入门级容量。用于轻薄本出厂标配、瘦客户机、POS终端。', usage: '轻薄本标配、POS终端、瘦客户机、工控机', share: '笔记本BOM约占3-5%', tags: ['笔记本','POS','工控'] },
-    'PCIe3.0 512GB': { name: 'PCIe 3.0 512GB', cat: 'SSD', icon: '💿', desc: 'PCIe 3.0接口512GB固态硬盘，消费级主流容量。性价比高，满足日常办公和娱乐需求。', usage: '主流笔记本、台式机、NAS缓存', share: '笔记本BOM约占4-6%', tags: ['笔记本','台式机','NAS'] },
-    'PCIe3.0 1TB': { name: 'PCIe 3.0 1TB', cat: 'SSD', icon: '💿', desc: 'PCIe 3.0接口1TB固态硬盘，大容量消费级。适合需要大存储空间的用户。', usage: '游戏PC、内容创作者工作站、监控存储', share: '游戏PC BOM约占4-6%', tags: ['游戏PC','创作者','监控'] },
-    'PCIe4.0 512GB': { name: 'PCIe 4.0 512GB', cat: 'SSD', icon: '💿', desc: 'PCIe 4.0接口512GB固态硬盘，新一代高速接口。顺序读取速度可达7000MB/s，是PCIe 3.0的两倍。', usage: '高性能笔记本、PS5扩展、视频剪辑', share: '高端笔记本BOM约占5-7%', tags: ['高性能','PS5','视频剪辑'] },
-    'PCIe4.0 1TB': { name: 'PCIe 4.0 1TB', cat: 'SSD', icon: '💿', desc: 'PCIe 4.0接口1TB固态硬盘，高性能大容量。适合游戏玩家和专业创作者。', usage: '游戏PC、4K/8K视频工作站、数据库缓存', share: '高端PC BOM约占5-8%', tags: ['游戏','视频','数据库'] },
-    'PCIe4.0 2TB': { name: 'PCIe 4.0 2TB', cat: 'SSD', icon: '💿', desc: 'PCIe 4.0接口2TB固态硬盘，超大容量旗舰级。适合对容量和速度都有极致要求的专业场景。', usage: '专业工作站、AI数据集存储、企业级缓存', share: '专业工作站BOM约占8-12%', tags: ['专业工作站','AI','企业'] },
-    // NAND Wafer
-    '1Tb QLC': { name: '1Tb QLC NAND', cat: 'NAND Flash', icon: '🧱', desc: '1Tb QLC（4bit/cell）NAND Flash晶圆，每单元存储4bit，容量密度最高、成本最低。适合大容量存储场景。', usage: '消费级SSD、U盘、SD卡、企业级大容量SSD', share: 'SSD BOM中NAND约占60-70%', tags: ['SSD','U盘','SD卡'] },
-    '1Tb TLC': { name: '1Tb TLC NAND', cat: 'NAND Flash', icon: '🧱', desc: '1Tb TLC（3bit/cell）NAND Flash晶圆，每单元存储3bit，兼顾性能和成本。是当前SSD的主力颗粒。', usage: '主流SSD、企业级SSD、手机存储', share: 'SSD BOM中NAND约占60-70%', tags: ['SSD','手机','企业'] },
-    '512Gb TLC': { name: '512Gb TLC NAND', cat: 'NAND Flash', icon: '🧱', desc: '512Gb TLC NAND Flash晶圆，中等容量颗粒。用于中低容量SSD和嵌入式存储。', usage: '轻薄本SSD、嵌入式eMMC/UFS、汽车存储', share: '嵌入式存储BOM约占15-25%', tags: ['嵌入式','汽车','轻薄本'] },
-    '256Gb TLC': { name: '256Gb TLC NAND', cat: 'NAND Flash', icon: '🧱', desc: '256Gb TLC NAND Flash晶圆，小容量颗粒。用于入门级存储和特殊应用。', usage: '入门SSD、USB闪存盘、IoT设备存储', share: 'IoT设备BOM约占5-10%', tags: ['IoT','USB','入门SSD'] },
-
-    // ===== 阻容感 PCB =====
-    // MLCC 贴片电容
-    '0402 1uF X5R 10V': { name: '0402 1uF X5R 10V', cat: 'MLCC 贴片电容', icon: '⚡', desc: '0402封装（1.0×0.5mm）1微法X5R材质MLCC，最常用的旁路/去耦电容。每部手机用量约500-800颗，每台服务器约2000-5000颗。', usage: '手机主板去耦、服务器电源滤波、IoT模块旁路', share: '手机BOM约占1-2%（$0.5-1.5），服务器BOM约占0.5-1%', tags: ['手机','服务器','IoT','去耦'] },
-    '0201 100nF X5R 16V': { name: '0201 100nF X5R 16V', cat: 'MLCC 贴片电容', icon: '⚡', desc: '0201封装（0.6×0.3mm）100nF超小型MLCC，用于空间极度受限的场景。可穿戴设备和TWS耳机的核心元件。', usage: 'TWS耳机、智能手表、手机射频前端', share: 'TWS耳机BOM约占2-3%（$0.05-0.15/副）', tags: ['TWS','可穿戴','手机'] },
-    '0603 10uF X5R 10V': { name: '0603 10uF X5R 10V', cat: 'MLCC 贴片电容', icon: '⚡', desc: '0603封装（1.6×0.8mm）10微法MLCC，中等容量去耦电容。用于MCU电源旁路和DC-DC输出滤波。', usage: 'MCU电源去耦、DC-DC转换器输出、LED驱动', share: 'IoT模组BOM约占1-2%，工控板约占0.5-1%', tags: ['MCU','DC-DC','LED','工控'] },
-    '0805 22uF X5R 6.3V': { name: '0805 22uF X5R 6.3V', cat: 'MLCC 贴片电容', icon: '⚡', desc: '0805封装（2.0×1.25mm）22微法大容量MLCC，用于电源输出滤波和bulk去耦。AI服务器GPU供电每颗GPU需20-40颗。', usage: 'GPU/CPU供电滤波、服务器VRM、电源模块', share: 'AI服务器BOM中MLCC约占$50-200/台', tags: ['AI服务器','GPU','电源'] },
-
-    // 贴片电阻
-    '0402 10KΩ ±1%': { name: '0402 10KΩ ±1%', cat: '贴片电阻', icon: '🔌', desc: '0402封装10KΩ精密电阻（±1%），最常用的上拉/分压电阻。每部手机用量约300-500颗。', usage: '信号上拉/下拉、I2C/SPI总线、GPIO配置', share: '手机BOM约占0.3-0.5%（$0.1-0.3）', tags: ['手机','上拉','总线'] },
-    '0603 100Ω ±1%': { name: '0603 100Ω ±1%', cat: '贴片电阻', icon: '🔌', desc: '0603封装100Ω电阻，用于信号阻抗匹配和限流。USB/HDMI等高速差分线终端常用。', usage: 'USB终端电阻、HDMI阻抗匹配、LED限流', share: 'PC主板BOM约占0.2-0.4%', tags: ['USB','HDMI','阻抗匹配'] },
-    '0805 4.7KΩ ±1%': { name: '0805 4.7KΩ ±1%', cat: '贴片电阻', icon: '🔌', desc: '0805封装4.7KΩ电阻，I2C总线标准上拉电阻值。也是EN使能引脚的常用上拉。', usage: 'I2C上拉、EN使能、复位电路、JTAG', share: '所有PCB板通用，单板用量5-20颗', tags: ['I2C','复位','通用'] },
-
-    // 贴片电感
-    '0402 1uH ±5%': { name: '0402 1uH ±5%', cat: '贴片电感', icon: '🧲', desc: '0402封装1微亨贴片电感，用于射频匹配和小功率LC滤波。手机射频前端每台约30-60颗。', usage: '手机射频匹配、Wi-Fi天线匹配、EMI滤波', share: '手机BOM约占0.3-0.5%（$0.1-0.4）', tags: ['手机','射频','Wi-Fi'] },
-    '0603 4.7uH ±5%': { name: '0603 4.7uH ±5%', cat: '贴片电感', icon: '🧲', desc: '0603封装4.7微亨电感，用于DC-DC转换器的储能电感和EMI抑制。', usage: 'DC-DC升压/降压、USB PD滤波、音频滤波', share: 'IoT模组BOM约占0.5-1%', tags: ['DC-DC','USB PD','IoT'] },
-    '功率电感 10uH 3A': { name: '功率电感 10uH 3A', cat: '功率电感', icon: '🧲', desc: '大电流功率电感10μH/3A，用于DC-DC转换器主电感。服务器主板每板需4-12颗，笔记本需2-4颗。', usage: '服务器VRM供电、笔记本DC-DC、显卡供电', share: '服务器BOM中电感约占$5-15/台', tags: ['服务器','VRM','显卡'] },
-
-    // PCB 板材
-    'FR-4 双面板 (1.6mm)': { name: 'FR-4 双面板 (1.6mm)', cat: 'PCB 板材', icon: '📋', desc: 'FR-4环氧树脂玻璃布基板，1.6mm厚度双面板。最基础的PCB材料，全球用量最大。', usage: '家电控制板、LED灯板、充电器、简单工控', share: '简单电子产品BOM约占3-8%', tags: ['家电','LED','充电器'] },
-    'FR-4 四层板': { name: 'FR-4 四层板', cat: 'PCB 板材', icon: '📋', desc: 'FR-4四层板，含独立电源层和地层。主流消费电子和通信设备的标准选择。', usage: '手机主板、路由器、交换机、工控主板', share: '手机BOM约占3-5%（$2-5），路由器约占5-8%', tags: ['手机','路由器','工控'] },
-    'HDI板': { name: 'HDI板', cat: 'PCB 板材', icon: '📋', desc: '高密度互连板（HDI），采用微盲孔/埋孔技术。旗舰手机主板标配，层数可达10-16层。', usage: '旗舰手机主板、可穿戴设备、高端服务器', share: '旗舰手机BOM约占5-8%（$3-8）', tags: ['旗舰手机','可穿戴','高端'] },
-    '高频板 (Rogers)': { name: '高频板 (Rogers)', cat: 'PCB 板材', icon: '📋', desc: 'Rogers等高频材料PCB，介电常数稳定、损耗极低。5G基站和毫米波雷达的必选材料。', usage: '5G基站天线、毫米波雷达、卫星通信、射频前端', share: '5G基站BOM中PCB约占8-15%（$200-500/站）', tags: ['5G','雷达','卫星','射频'] },
-};
-
-function showProductInfo(productKey) {
-    const info = PRODUCT_INFO[productKey];
-    if (!info) return;
-    document.getElementById('prodInfoTitle').innerHTML = info.icon + ' ' + info.name;
-    let html = '';
-    html += '<div class="product-info-section"><div class="product-info-label">分类</div><div class="product-info-value">' + info.cat + '</div></div>';
-    html += '<div class="product-info-section"><div class="product-info-label">简介</div><div class="product-info-value">' + info.desc + '</div></div>';
-    html += '<div class="product-info-section"><div class="product-info-label">主要用途</div><div class="product-info-value">' + info.usage + '</div></div>';
-    html += '<div class="product-info-section"><div class="product-info-label">终端产品BOM占比</div><div class="product-info-value">' + info.share + '</div></div>';
-    if (info.tags) {
-        html += '<div class="product-info-tags">' + info.tags.map(function(t) { return '<span class="product-info-tag">' + t + '</span>'; }).join('') + '</div>';
-    }
-    document.getElementById('prodInfoBody').innerHTML = html;
-    document.getElementById('productInfoModal').classList.add('show');
-}
-
-function closeProductInfo() {
-    document.getElementById('productInfoModal').classList.remove('show');
-}
-
-// 为价格表格中的产品名添加点击事件（存储+阻容感）
-function makeStorageProductsClickable() {
-    document.querySelectorAll('.price-table tbody tr').forEach(function(row) {
-        var td = row.querySelector('td:first-child');
-        if (!td) return;
-        var name = td.textContent.trim();
-        if (td.querySelector('.product-link')) return; // 已处理
-        // 匹配产品库（精确匹配优先）
-        var matchKey = null;
-        // 精确匹配
-        if (PRODUCT_INFO[name]) {
-            matchKey = name;
-        } else {
-            // 模糊匹配
-            var norm = name.replace(/\s+/g,'').replace('SSD(','PCIe').replace(')','').replace(/GB/i,'GB');
-            matchKey = Object.keys(PRODUCT_INFO).find(function(k) {
-                var kn = k.replace(/\s+/g,'');
-                return name.includes(k) || k.includes(name) ||
-                       norm === kn || norm.includes(kn) || kn.includes(norm);
-            });
-        }
-        if (matchKey) {
-            td.innerHTML = '<span class="product-link" onclick="showProductInfo(\'' + matchKey + '\')">' + name + '</span>';
-            td.style.cursor = 'pointer';
-        }
-    });
-}
-
-</script>
+<script src="app.js"></script>
 
 <!-- 阻容感详情弹窗 -->
 <div class="detail-modal-overlay" id="detailModal" onclick="if(event.target===this)closePassiveDetail()">

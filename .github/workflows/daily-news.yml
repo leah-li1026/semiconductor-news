@@ -1,0 +1,50 @@
+name: 每日新闻抓取归档
+
+on:
+  schedule:
+    # 每天 07:23 UTC+8 (23:23 UTC) — 避开整点（GitHub 调度器整点高负载会丢任务）
+    - cron: '23 23 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-news
+  cancel-in-progress: true
+
+jobs:
+  update-news:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: 检出代码
+        uses: actions/checkout@v4
+
+      - name: 设置 Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: 安装依赖
+        run: pip install requests
+
+      - name: 抓取新闻并生成每日要点
+        env:
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          LLM_BASE_URL: ${{ secrets.LLM_BASE_URL }}
+          LLM_MODEL: ${{ secrets.LLM_MODEL }}
+        run: python update_news.py
+
+      - name: 提交并推送
+        run: |
+          git add news_history.json
+          if git diff --cached --quiet; then
+            echo "无新新闻"
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "github-actions[bot]@users.noreply.github.com"
+            git commit -m "chore: 每日新闻归档 $(date +%Y-%m-%d)"
+            git push
+          fi
