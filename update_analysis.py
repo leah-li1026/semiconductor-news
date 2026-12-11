@@ -11,6 +11,7 @@
 """
 
 import json
+import re
 import sys
 import io
 import os
@@ -24,6 +25,112 @@ SCRIPT_DIR = Path(__file__).parent
 STORAGE_FILE = SCRIPT_DIR / '_storage_history.json'
 PASSIVE_FILE = SCRIPT_DIR / 'passive_history.json'
 OUTPUT_FILE = SCRIPT_DIR / '_analysis_data.json'
+METRICS_FILE = SCRIPT_DIR / 'metrics.json'
+
+
+def unify_with_metrics(result):
+    """用 metrics.json 校正输出的数字（亮点/映射价格行），保证全站同一口径"""
+    metrics = load_json(METRICS_FILE) or {}
+    items = metrics.get('items', [])
+    if not items:
+        return result
+
+    # 1. 五大要点直接采用指标层生成的（数字+窗口标签一致）
+    result['highlights'] = [
+        {'num': i + 1, 'title': h['title'], 'desc': h['desc'], 'tag': h['tag']}
+        for i, h in enumerate(metrics.get('highlights', []))
+    ]
+
+    # 2. stock_mapping 缺失时按统一指标 + 固定标的表生成（数字永远一致）
+    mapping_generated = False
+    if not result.get('stock_mapping'):
+        result['stock_mapping'] = generate_mapping_from_metrics(metrics)
+        mapping_generated = True
+
+    # 3. LLM 生成的 stock_mapping 的 price_line 替换为统一口径（自产卡跳过，防止误匹配覆盖）
+    if mapping_generated:
+        return result
+
+    def match_item(text):
+        """按固定标的表标题的 token 重合度匹配品类（避免 'DDR5' 之类关键词碰撞）"""
+        t = (text or '').lower()
+        best, best_score = None, 0
+        for g, cfg in STATIC_STOCK_MAP.items():
+            toks = [x.lower() for x in re.findall(r'[A-Za-z]+|[一-龥]{2,}', cfg['title']) if len(x) >= 2]
+            score = sum(1 for x in toks if x in t)
+            if score > best_score:
+                cand = [x for x in items if x['group'] == g and not x.get('trust_note')]
+                if cand:
+                    best = max(cand, key=lambda x: abs(x['windows']['d30']['pct'] or 0))
+                    best_score = score
+        return best
+
+    for card in result.get('stock_mapping', []):
+        it = match_item(f"{card.get('title', '')} {card.get('category', '')}")
+        if not it:
+            continue
+        w = it['windows']['d30']
+        pct = w['pct']
+        if pct is None:
+            txt = f"{it['currency']}{it['price']} · 基线重建中"
+        else:
+            txt = f"{it['currency']}{it['price']} · 30天{pct:+.1f}%"
+            if not w.get('exact', True):
+                txt += f"（跨度{w['span_days']}天）"
+        card['price_line'] = txt
+    return result
+
+
+# 品类 → 关联上市公司（固定标的表，走势/标签由统一指标驱动）
+STATIC_STOCK_MAP = {
+    'nand_wafer':     {'cat': '存储芯片', 'title': 'NAND Wafer 现货', 'stocks': ['兆易创新', '东芯股份', '三星电子', 'SK海力士', '美光科技']},
+    'dram':           {'cat': '存储芯片', 'title': 'DRAM 颗粒现货', 'stocks': ['兆易创新', '北京君正', '澜起科技', '普冉股份']},
+    'rdimm':          {'cat': '服务器', 'title': 'DDR5 RDIMM 合约价', 'stocks': ['澜起科技', '工业富联', '沪电股份']},
+    'enterprise_ssd': {'cat': '存储芯片', 'title': '企业级SSD', 'stocks': ['佰维存储', '江波龙', '德明利']},
+    'consumer_ssd':   {'cat': '存储芯片', 'title': '消费级SSD', 'stocks': ['江波龙', '佰维存储', '德明利']},
+    'lpddr':          {'cat': '存储芯片', 'title': 'LPDDR5X 移动端', 'stocks': ['兆易创新', '北京君正', '三星电子']},
+    'MLCC':           {'cat': '被动元件', 'title': 'MLCC 贴片电容', 'stocks': ['三环集团', '风华高科', '村田', '三星电机']},
+    '电阻':           {'cat': '被动元件', 'title': '贴片电阻', 'stocks': ['风华高科', '天二科技', '厚声']},
+    '电感':           {'cat': '被动元件', 'title': '贴片电感/功率电感', 'stocks': ['顺络电子', '麦捷科技', '奇力新']},
+    'PCB':            {'cat': 'PCB/覆铜板', 'title': 'PCB 板材/覆铜板', 'stocks': ['沪电股份', '深南电路', '生益科技']},
+}
+
+
+def generate_mapping_from_metrics(metrics):
+    """由统一指标生成股票映射卡（无 LLM 时也保持数字一致）"""
+    cards = []
+    sig_map = {
+        '风险': ('🔴 利空承压', 'red'), '收紧': ('🟡 高位回落', 'yellow'),
+        '预付机会': ('🔴 涨价紧缺', 'red'), '应收机会': ('🔥 涨价放量', 'red'),
+        '观望': ('➡️ 横盘整理', 'gray'),
+    }
+    for it in metrics.get('items', []):
+        cfg = STATIC_STOCK_MAP.get(it['group'])
+        if not cfg:
+            continue
+        # 每组取一个代表品种（优先无 trust_note、涨跌绝对值最大）
+        same_group = [x for x in metrics['items'] if x['group'] == it['group'] and not x.get('trust_note')] or [it]
+        if it is not max(same_group, key=lambda x: abs(x['windows']['d30']['pct'] or 0)):
+            continue
+        w = it['windows']['d30']
+        pct = w['pct']
+        if pct is None:
+            price_line = f"{it['currency']}{it['price']} · 基线重建中"
+        else:
+            price_line = f"{it['currency']}{it['price']} · 30天{pct:+.1f}%"
+            if not w.get('exact', True):
+                price_line += f"（跨度{w['span_days']}天）"
+        sig_txt, sig_color = sig_map.get(it['factoring']['label'], ('➡️ 横盘整理', 'gray'))
+        cards.append({
+            'category': cfg['cat'],
+            'signal': sig_txt,
+            'signal_color': sig_color,
+            'title': cfg['title'],
+            'price_line': price_line,
+            'stocks': [{'name': s, 'tag': '🟢 受益' if pct and pct > 3 else ('🔴 承压' if pct and pct < -3 else '🟡 观望')} for s in cfg['stocks']],
+            'note': f"💡 {it['factoring']['text']}",
+        })
+    return cards
 
 
 def load_json(path):
@@ -91,34 +198,28 @@ def compute_passive_changes(passive_data):
 
 
 def build_prompt(storage_changes, passive_changes):
-    """构建LLM提示词"""
+    """构建LLM提示词（数字全部来自 metrics.json 统一口径，禁止编造）"""
     today = datetime.now().strftime('%Y-%m-%d')
 
-    storage_lines = []
-    for cat, products in storage_changes.get('changes', {}).items():
-        for prod, info in products.items():
-            week = info.get('week_pct', 0)
-            month = info.get('month_pct', 0)
-            storage_lines.append(f"  {cat}/{prod}: ${info['price']} (周{week:+.1f}%, 月{month:+.1f}%)")
-    storage_text = '\n'.join(storage_lines)
+    metrics = load_json(METRICS_FILE) or {}
+    lines = []
+    for it in metrics.get('items', []):
+        w = it['windows']['d30']
+        pct = w['pct']
+        pct_txt = f"月{pct:+.1f}%" if pct is not None else "月—(基线重建中)"
+        if pct is not None and not w.get('exact', True):
+            pct_txt += f"(实际跨度{w['span_days']}天)"
+        brand = f"/{it['brand']}" if it.get('brand') else ''
+        lines.append(
+            f"  {it['group_label']}/{it['name']}{brand}: "
+            f"{it['currency']}{it['price']} ({pct_txt}, 保理含义:{it['factoring']['label']})")
+    data_text = '\n'.join(lines) or '  （暂无数据）'
 
-    passive_lines = []
-    for cat, items in passive_changes.items():
-        for item, brands in items.items():
-            for brand, info in brands.items():
-                week = info.get('week_pct', 0)
-                month = info.get('month_pct', 0)
-                passive_lines.append(f"  {cat}/{item}/{brand}: ¥{info['price']} (周{week:+.1f}%, 月{month:+.1f}%)")
-    passive_text = '\n'.join(passive_lines)
-
-    prompt = f"""你是半导体行业分析师。基于以下最新价格数据，生成今日情报站的分析内容。
+    prompt = f"""你是半导体行业分析师。基于以下全站统一口径价格数据，生成今日情报站的分析内容。
 日期：{today}
 
-## 存储芯片最新价格及变化
-{storage_text}
-
-## 阻容感最新价格及变化
-{passive_text}
+## 统一价格数据（唯一口径，引用数字必须逐字来自这里）
+{data_text}
 
 请严格按照以下JSON格式输出，不要添加任何其他文字：
 
@@ -133,7 +234,7 @@ def build_prompt(storage_changes, passive_changes):
       "signal": "emoji+信号文字",
       "signal_color": "red|yellow|gray",
       "title": "产品名",
-      "price_line": "价格范围+变化描述",
+      "price_line": "仅使用统一数据中的价格与月度涨跌，带窗口标注",
       "stocks": [
         {{"name": "公司名", "tag": "🟢利好描述|🟡承压描述|🔴利空描述"}},
         ...
@@ -155,10 +256,10 @@ def build_prompt(storage_changes, passive_changes):
 }}
 
 分析要求：
-1. highlights优先选择涨幅/跌幅最大的产品，包含具体数字
+1. highlights优先选择涨幅/跌幅最大的产品
 2. stock_mapping中每个产品关联2-4家上市公司
 3. 涨幅>10%标🔴暴涨，5-10%标🔥涨价，<5%标➡️企稳
-4. 所有数据必须来自上面提供的真实价格数据，不要编造
+4. 所有价格与涨跌数字必须逐字来自统一数据（含窗口标注），禁止编造任何数字
 """
 
     return prompt
@@ -304,6 +405,7 @@ def main():
 
     result['date'] = today
     result['generated_by'] = result.get('generated_by', 'llm')
+    result = unify_with_metrics(result)  # 全站数字口径统一
 
     with open(OUTPUT_FILE, 'w', encoding='utf-8') as f:
         json.dump(result, f, ensure_ascii=False, indent=2)

@@ -1,0 +1,2491 @@
+{
+  "generated_at": "2026-12-11 19:36",
+  "window_labels": {
+    "d1": "日",
+    "d7": "周",
+    "d30": "月",
+    "d90": "季"
+  },
+  "items": [
+    {
+      "id": "dram:DDR4 16Gb 3200",
+      "name": "DDR4 16Gb 3200",
+      "group": "dram",
+      "group_label": "DRAM 现货",
+      "brand": null,
+      "price": 50.0,
+      "currency": "$",
+      "as_of": "2026-12-11",
+      "windows": {
+        "d1": {
+          "pct": 0.0,
+          "base": "2026-09-28",
+          "span_days": 74,
+          "exact": false
+        },
+        "d7": {
+          "pct": 0.0,
+          "base": "2026-09-28",
+          "span_days": 74,
+          "exact": false
+        },
+        "d30": {
+          "pct": 0.0,
+          "base": "2026-09-28",
+          "span_days": 74,
+          "exact": false
+        },
+        "d90": {
+          "pct": 0.0,
+          "base": "2026-09-10",
+          "span_days": 92,
+          "exact": true
+        }
+      },
+      "amplitude_30d": 0.0,
+      "percentile": 100.0,
+      "factoring": {
+        "label": "观望",
+        "text": "横盘整理，按需推进，不新增敞口",
+        "state": "flat"
+      },
+      "alert": {
+        "level": "none",
+        "reason": ""
+      },
+      "volatility": {
+        "level": "normal",
+        "text": "30天振幅 0%，波动正常",
+        "ltv_cap": 100
+      },
+      "trust_note": ""
+    },
+    {
+      "id": "dram:DDR4 8Gb 3200",
+      "name": "DDR4 8Gb 3200",
+      "group": "dram",
+      "group_label": "DRAM 现货",
+      "brand": null,
+      "price": 22.4,
+      "currency": "$",
+      "as_of": "2026-12-11",
+      "windows": {
+        "d1": {
+          "pct": 1.8,
+          "base": "2026-09-28",
+          "span_days": 74,
+          "exact": false
+        },
+        "d7": {
+          "pct": 1.8,
+          "base": "2026-09-28",
+          "span_days": 74,
+          "exact": false
+        },
+        "d30": {
+          "pct": 1.8,
+          "base": "2026-09-28",
+          "span_days": 74,
+          "exact": false
+        },
+        "d90": {
+          "pct": 1.8,
+          "base": "2026-09-10",
+          "span_days": 92,
+          "exact": true
+        }
+      },
+      "amplitude_30d": 24.4,
+      "percentile": 100.0,
+      "factoring": {
+        "label": "观望",
+        "text": "横盘整理，按需推进，不新增敞口",
+        "state": "flat"
+      },
+      "alert": {
+        "level": "none",
+        "reason": ""
+      },
+      "volatility": {
+        "level": "caution",
+        "text": "30天振幅 24%，建议质押率上限 ≤60%",
+        "ltv_cap": 60
+      },
+      "trust_note": ""
+    },
+    {
+      "id": "dram:DDR4 8Gb eTT",
+      "name": "DDR4 8Gb eTT",
+      "group": "dram",
+      "group_label": "DRAM 现货",
+      "brand": null,
+      "price": 7.8,
+      "currency": "$",
+      "as_of": "2026-07-20",
+      "windows": {
+        "d1": {
+          "pct": 0.0,
+          "base": "2026-07-13",
+          "span_days": 7,
+          "exact": false
+        },
+        "d7": {
+          "pct": 0.0,
+          "base": "2026-07-13",
+          "span_days": 7,
+          "exact": true
+        },
+        "d30": {
+          "pct": 0.0,
+          "base": "2026-07-07",
+          "span_days": 13,
+          "exact": true
+        },
+        "d90": {
+          "pct": 0.0,
+          "base": "2026-07-07",
+          "span_days": 13,
+          "exact": true
+        }
+      },
+      "amplitude_30d": 0.0,
+      "percentile": 100.0,
+      "factoring": {
+        "label": "观望",
+        "text": "横盘整理，按需推进，不新增敞口",
+        "state": "flat"
+      },
+      "alert": {
+        "level": "none",
+        "reason": ""
+      },
+      "volatility": {
+        "level": "normal",
+        "text": "30天振幅 0%，波动正常",
+        "ltv_cap": 100
+      },
+      "trust_note": ""
+    },
+    {
+      "id": "dram:DDR5 24Gb Major",
+      "name": "DDR5 24Gb Major",
+      "group": "dram",
+      "group_label": "DRAM 现货",
+      "brand": null,
+      "price": 58.0,
+      "currency": "$",
+      "as_of": "2026-12-11",
+      "windows": {
+        "d1": {
+          "pct": 5.5,
+          "base": "2026-09-28",
+          "span_days": 74,
+          "exact": false
+        },
+        "d7": {
+          "pct": 5.5,
+          "base": "2026-09-28",
+          "span_days": 74,
+          "exact": false
+        },
+        "d30": {
+          "pct": 5.5,
+          "base": "2026-09-28",
+          "span_days": 74,
+          "exact": false
+        },
+        "d90": {
+          "pct": 5.5,
+          "base": "2026-09-10",
+          "span_days": 92,
+          "exact": true
+        }
+      },
+      "amplitude_30d": 45.0,
+      "percentile": 100.0,
+      "factoring": {
+        "label": "应收机会",
+        "text": "涨价+放量，上游订单旺、应收增长，保理标的充足",
+        "state": "up_volume"
+      },
+      "alert": {
+        "level": "none",
+        "reason": ""
+      },
+      "volatility": {
+        "level": "avoid",
+        "text": "30天振幅 45%，高波动，不建议做存货保理",
+        "ltv_cap": 0
+      },
+      "trust_note": ""
+    },
+    {
+      "id": "dram:DDR5 16Gb Major",
+      "name": "DDR5 16Gb Major",
+      "group": "dram",
+      "group_label": "DRAM 现货",
+      "brand": null,
+      "price": 46.0,
+      "currency": "$",
+      "as_of": "2026-12-11",
+      "windows": {
+        "d1": {
+          "pct": 2.2,
+          "base": "2026-09-28",
+          "span_days": 74,
+          "exact": false
+        },
+        "d7": {
+          "pct": 2.2,
+          "base": "2026-09-28",
+          "span_days": 74,
+          "exact": false
+        },
+        "d30": {
+          "pct": 2.2,
+          "base": "2026-09-28",
+          "span_days": 74,
+          "exact": false
+        },
+        "d90": {
+          "pct": 4.5,
+          "base": "2026-09-10",
+          "span_days": 92,
+          "exact": true
+        }
+      },
+      "amplitude_30d": 31.4,
+      "percentile": 100.0,
+      "factoring": {
+        "label": "观望",
+        "text": "横盘整理，按需推进，不新增敞口",
+        "state": "flat"
+      },
+      "alert": {
+        "level": "none",
+        "reason": ""
+      },
+      "volatility": {
+        "level": "avoid",
+        "text": "30天振幅 31%，高波动，不建议做存货保理",
+        "ltv_cap": 0
+      },
+      "trust_note": ""
+    },
+    {
+      "id": "dram:DDR5 16Gb eTT",
+      "name": "DDR5 16Gb eTT",
+      "group": "dram",
+      "group_label": "DRAM 现货",
+      "brand": null,
+      "price": 27.0,
+      "currency": "$",
+      "as_of": "2026-12-11",
+      "windows": {
+        "d1": {
+          "pct": 3.8,
+          "base": "2026-09-28",
+          "span_days": 74,
+          "exact": false
+        },
+        "d7": {
+          "pct": 3.8,
+          "base": "2026-09-28",
+          "span_days": 74,
+          "exact": false
+        },
+        "d30": {
+          "pct": 3.8,
+          "base": "2026-09-28",
+          "span_days": 74,
+          "exact": false
+        },
+        "d90": {
+          "pct": 8.9,
+          "base": "2026-09-10",
+          "span_days": 92,
+          "exact": true
+        }
+      },
+      "amplitude_30d": 20.0,
+      "percentile": 100.0,
+      "factoring": {
+        "label": "应收机会",
+        "text": "涨价+放量，上游订单旺、应收增长，保理标的充足",
+        "state": "up_volume"
+      },
+      "alert": {
+        "level": "none",
+        "reason": ""
+      },
+      "volatility": {
+        "level": "caution",
+        "text": "30天振幅 20%，建议质押率上限 ≤60%",
+        "ltv_cap": 60
+      },
+      "trust_note": ""
+    },
+    {
+      "id": "rdimm:DDR5 RDIMM 32GB",
+      "name": "DDR5 RDIMM 32GB",
+      "group": "rdimm",
+      "group_label": "DDR5 服务器",
+      "brand": null,
+      "price": 1100.0,
+      "currency": "$",
+      "as_of": "2026-12-11",
+      "windows": {
+        "d1": {
+          "pct": 18.3,
+          "base": "2026-09-28",
+          "span_days": 74,
+          "exact": false
+        },
+        "d7": {
+          "pct": 18.3,
+          "base": "2026-09-28",
+          "span_days": 74,
+          "exact": false
+        },
+        "d30": {
+          "pct": 18.3,
+          "base": "2026-09-28",
+          "span_days": 74,
+          "exact": false
+        },
+        "d90": {
+          "pct": 18.3,
+          "base": "2026-09-10",
+          "span_days": 92,
+          "exact": true
+        }
+      },
+      "amplitude_30d": 50.7,
+      "percentile": 100.0,
+      "factoring": {
+        "label": "应收机会",
+        "text": "涨价+放量，上游订单旺、应收增长，保理标的充足",
+        "state": "up_volume"
+      },
+      "alert": {
+        "level": "none",
+        "reason": ""
+      },
+      "volatility": {
+        "level": "avoid",
+        "text": "30天振幅 51%，高波动，不建议做存货保理",
+        "ltv_cap": 0
+      },
+      "trust_note": ""
+    },
+    {
+      "id": "rdimm:DDR5 RDIMM 64GB",
+      "name": "DDR5 RDIMM 64GB",
+      "group": "rdimm",
+      "group_label": "DDR5 服务器",
+      "brand": null,
+      "price": 1900.0,
+      "currency": "$",
+      "as_of": "2026-12-11",
+      "windows": {
+        "d1": {
+          "pct": 16.6,
+          "base": "2026-09-28",
+          "span_days": 74,
+          "exact": false
+        },
+        "d7": {
+          "pct": 16.6,
+          "base": "2026-09-28",
+          "span_days": 74,
+          "exact": false
+        },
+        "d30": {
+          "pct": 16.6,
+          "base": "2026-09-28",
+          "span_days": 74,
+          "exact": false
+        },
+        "d90": {
+          "pct": 16.6,
+          "base": "2026-09-10",
+          "span_days": 92,
+          "exact": true
+        }
+      },
+      "amplitude_30d": 37.7,
+      "percentile": 100.0,
+      "factoring": {
+        "label": "应收机会",
+        "text": "涨价+放量，上游订单旺、应收增长，保理标的充足",
+        "state": "up_volume"
+      },
+      "alert": {
+        "level": "none",
+        "reason": ""
+      },
+      "volatility": {
+        "level": "avoid",
+        "text": "30天振幅 38%，高波动，不建议做存货保理",
+        "ltv_cap": 0
+      },
+      "trust_note": ""
+    },
+    {
+      "id": "rdimm:DDR5 RDIMM 96GB",
+      "name": "DDR5 RDIMM 96GB",
+      "group": "rdimm",
+      "group_label": "DDR5 服务器",
+      "brand": null,
+      "price": 3025.0,
+      "currency": "$",
+      "as_of": "2026-12-11",
+      "windows": {
+        "d1": {
+          "pct": 14.2,
+          "base": "2026-09-28",
+          "span_days": 74,
+          "exact": false
+        },
+        "d7": {
+          "pct": 14.2,
+          "base": "2026-09-28",
+          "span_days": 74,
+          "exact": false
+        },
+        "d30": {
+          "pct": 14.2,
+          "base": "2026-09-28",
+          "span_days": 74,
+          "exact": false
+        },
+        "d90": {
+          "pct": 14.2,
+          "base": "2026-09-10",
+          "span_days": 92,
+          "exact": true
+        }
+      },
+      "amplitude_30d": 31.0,
+      "percentile": 100.0,
+      "factoring": {
+        "label": "应收机会",
+        "text": "涨价+放量，上游订单旺、应收增长，保理标的充足",
+        "state": "up_volume"
+      },
+      "alert": {
+        "level": "none",
+        "reason": ""
+      },
+      "volatility": {
+        "level": "avoid",
+        "text": "30天振幅 31%，高波动，不建议做存货保理",
+        "ltv_cap": 0
+      },
+      "trust_note": ""
+    },
+    {
+      "id": "lpddr:LPDDR5X 128Gb",
+      "name": "LPDDR5X 128Gb",
+      "group": "lpddr",
+      "group_label": "LPDDR5X",
+      "brand": null,
+      "price": 235.0,
+      "currency": "$",
+      "as_of": "2026-12-11",
+      "windows": {
+        "d1": {
+          "pct": 0.0,
+          "base": "2026-09-28",
+          "span_days": 74,
+          "exact": false
+        },
+        "d7": {
+          "pct": 0.0,
+          "base": "2026-09-28",
+          "span_days": 74,
+          "exact": false
+        },
+        "d30": {
+          "pct": 0.0,
+          "base": "2026-09-28",
+          "span_days": 74,
+          "exact": false
+        },
+        "d90": {
+          "pct": 0.0,
+          "base": "2026-09-10",
+          "span_days": 92,
+          "exact": true
+        }
+      },
+      "amplitude_30d": 0.0,
+      "percentile": 100.0,
+      "factoring": {
+        "label": "观望",
+        "text": "横盘整理，按需推进，不新增敞口",
+        "state": "flat"
+      },
+      "alert": {
+        "level": "none",
+        "reason": ""
+      },
+      "volatility": {
+        "level": "normal",
+        "text": "30天振幅 0%，波动正常",
+        "ltv_cap": 100
+      },
+      "trust_note": ""
+    },
+    {
+      "id": "lpddr:LPDDR5X 96Gb",
+      "name": "LPDDR5X 96Gb",
+      "group": "lpddr",
+      "group_label": "LPDDR5X",
+      "brand": null,
+      "price": 175.0,
+      "currency": "$",
+      "as_of": "2026-12-11",
+      "windows": {
+        "d1": {
+          "pct": 0.0,
+          "base": "2026-09-28",
+          "span_days": 74,
+          "exact": false
+        },
+        "d7": {
+          "pct": 0.0,
+          "base": "2026-09-28",
+          "span_days": 74,
+          "exact": false
+        },
+        "d30": {
+          "pct": 0.0,
+          "base": "2026-09-28",
+          "span_days": 74,
+          "exact": false
+        },
+        "d90": {
+          "pct": 0.0,
+          "base": "2026-09-10",
+          "span_days": 92,
+          "exact": true
+        }
+      },
+      "amplitude_30d": 0.0,
+      "percentile": 100.0,
+      "factoring": {
+        "label": "观望",
+        "text": "横盘整理，按需推进，不新增敞口",
+        "state": "flat"
+      },
+      "alert": {
+        "level": "none",
+        "reason": ""
+      },
+      "volatility": {
+        "level": "normal",
+        "text": "30天振幅 0%，波动正常",
+        "ltv_cap": 100
+      },
+      "trust_note": ""
+    },
+    {
+      "id": "lpddr:LPDDR5X 64Gb",
+      "name": "LPDDR5X 64Gb",
+      "group": "lpddr",
+      "group_label": "LPDDR5X",
+      "brand": null,
+      "price": 114.0,
+      "currency": "$",
+      "as_of": "2026-12-11",
+      "windows": {
+        "d1": {
+          "pct": 0.0,
+          "base": "2026-09-28",
+          "span_days": 74,
+          "exact": false
+        },
+        "d7": {
+          "pct": 0.0,
+          "base": "2026-09-28",
+          "span_days": 74,
+          "exact": false
+        },
+        "d30": {
+          "pct": 0.0,
+          "base": "2026-09-28",
+          "span_days": 74,
+          "exact": false
+        },
+        "d90": {
+          "pct": 0.0,
+          "base": "2026-09-10",
+          "span_days": 92,
+          "exact": true
+        }
+      },
+      "amplitude_30d": 0.0,
+      "percentile": 100.0,
+      "factoring": {
+        "label": "观望",
+        "text": "横盘整理，按需推进，不新增敞口",
+        "state": "flat"
+      },
+      "alert": {
+        "level": "none",
+        "reason": ""
+      },
+      "volatility": {
+        "level": "normal",
+        "text": "30天振幅 0%，波动正常",
+        "ltv_cap": 100
+      },
+      "trust_note": ""
+    },
+    {
+      "id": "lpddr:LPDDR5X 48Gb",
+      "name": "LPDDR5X 48Gb",
+      "group": "lpddr",
+      "group_label": "LPDDR5X",
+      "brand": null,
+      "price": 88.0,
+      "currency": "$",
+      "as_of": "2026-07-20",
+      "windows": {
+        "d1": {
+          "pct": 0.0,
+          "base": "2026-07-13",
+          "span_days": 7,
+          "exact": false
+        },
+        "d7": {
+          "pct": 0.0,
+          "base": "2026-07-13",
+          "span_days": 7,
+          "exact": true
+        },
+        "d30": {
+          "pct": 0.0,
+          "base": "2026-07-07",
+          "span_days": 13,
+          "exact": true
+        },
+        "d90": {
+          "pct": 0.0,
+          "base": "2026-07-07",
+          "span_days": 13,
+          "exact": true
+        }
+      },
+      "amplitude_30d": 0.0,
+      "percentile": 100.0,
+      "factoring": {
+        "label": "观望",
+        "text": "横盘整理，按需推进，不新增敞口",
+        "state": "flat"
+      },
+      "alert": {
+        "level": "none",
+        "reason": ""
+      },
+      "volatility": {
+        "level": "normal",
+        "text": "30天振幅 0%，波动正常",
+        "ltv_cap": 100
+      },
+      "trust_note": ""
+    },
+    {
+      "id": "lpddr:LPDDR5X 32Gb",
+      "name": "LPDDR5X 32Gb",
+      "group": "lpddr",
+      "group_label": "LPDDR5X",
+      "brand": null,
+      "price": 61.0,
+      "currency": "$",
+      "as_of": "2026-07-20",
+      "windows": {
+        "d1": {
+          "pct": 0.0,
+          "base": "2026-07-13",
+          "span_days": 7,
+          "exact": false
+        },
+        "d7": {
+          "pct": 0.0,
+          "base": "2026-07-13",
+          "span_days": 7,
+          "exact": true
+        },
+        "d30": {
+          "pct": 0.0,
+          "base": "2026-07-07",
+          "span_days": 13,
+          "exact": true
+        },
+        "d90": {
+          "pct": 0.0,
+          "base": "2026-07-07",
+          "span_days": 13,
+          "exact": true
+        }
+      },
+      "amplitude_30d": 0.0,
+      "percentile": 100.0,
+      "factoring": {
+        "label": "观望",
+        "text": "横盘整理，按需推进，不新增敞口",
+        "state": "flat"
+      },
+      "alert": {
+        "level": "none",
+        "reason": ""
+      },
+      "volatility": {
+        "level": "normal",
+        "text": "30天振幅 0%，波动正常",
+        "ltv_cap": 100
+      },
+      "trust_note": ""
+    },
+    {
+      "id": "enterprise_ssd:PCIe3.0 256GB",
+      "name": "PCIe3.0 256GB",
+      "group": "enterprise_ssd",
+      "group_label": "企业级SSD",
+      "brand": null,
+      "price": 75.0,
+      "currency": "$",
+      "as_of": "2026-08-31",
+      "windows": {
+        "d1": {
+          "pct": 0.0,
+          "base": "2026-07-20",
+          "span_days": 42,
+          "exact": false
+        },
+        "d7": {
+          "pct": 0.0,
+          "base": "2026-07-20",
+          "span_days": 42,
+          "exact": false
+        },
+        "d30": {
+          "pct": 0.0,
+          "base": "2026-07-20",
+          "span_days": 42,
+          "exact": true
+        },
+        "d90": {
+          "pct": 0.0,
+          "base": "2026-07-07",
+          "span_days": 55,
+          "exact": true
+        }
+      },
+      "amplitude_30d": 0.0,
+      "percentile": 100.0,
+      "factoring": {
+        "label": "观望",
+        "text": "横盘整理，按需推进，不新增敞口",
+        "state": "flat"
+      },
+      "alert": {
+        "level": "none",
+        "reason": ""
+      },
+      "volatility": {
+        "level": "normal",
+        "text": "30天振幅 0%，波动正常",
+        "ltv_cap": 100
+      },
+      "trust_note": ""
+    },
+    {
+      "id": "enterprise_ssd:PCIe3.0 512GB",
+      "name": "PCIe3.0 512GB",
+      "group": "enterprise_ssd",
+      "group_label": "企业级SSD",
+      "brand": null,
+      "price": 128.0,
+      "currency": "$",
+      "as_of": "2026-08-31",
+      "windows": {
+        "d1": {
+          "pct": 0.0,
+          "base": "2026-07-20",
+          "span_days": 42,
+          "exact": false
+        },
+        "d7": {
+          "pct": 0.0,
+          "base": "2026-07-20",
+          "span_days": 42,
+          "exact": false
+        },
+        "d30": {
+          "pct": 0.0,
+          "base": "2026-07-20",
+          "span_days": 42,
+          "exact": true
+        },
+        "d90": {
+          "pct": 0.0,
+          "base": "2026-07-07",
+          "span_days": 55,
+          "exact": true
+        }
+      },
+      "amplitude_30d": 0.0,
+      "percentile": 100.0,
+      "factoring": {
+        "label": "观望",
+        "text": "横盘整理，按需推进，不新增敞口",
+        "state": "flat"
+      },
+      "alert": {
+        "level": "none",
+        "reason": ""
+      },
+      "volatility": {
+        "level": "normal",
+        "text": "30天振幅 0%，波动正常",
+        "ltv_cap": 100
+      },
+      "trust_note": ""
+    },
+    {
+      "id": "enterprise_ssd:PCIe3.0 1TB",
+      "name": "PCIe3.0 1TB",
+      "group": "enterprise_ssd",
+      "group_label": "企业级SSD",
+      "brand": null,
+      "price": 200.0,
+      "currency": "$",
+      "as_of": "2026-08-31",
+      "windows": {
+        "d1": {
+          "pct": 0.0,
+          "base": "2026-07-20",
+          "span_days": 42,
+          "exact": false
+        },
+        "d7": {
+          "pct": 0.0,
+          "base": "2026-07-20",
+          "span_days": 42,
+          "exact": false
+        },
+        "d30": {
+          "pct": 0.0,
+          "base": "2026-07-20",
+          "span_days": 42,
+          "exact": true
+        },
+        "d90": {
+          "pct": 0.0,
+          "base": "2026-07-07",
+          "span_days": 55,
+          "exact": true
+        }
+      },
+      "amplitude_30d": 0.0,
+      "percentile": 100.0,
+      "factoring": {
+        "label": "观望",
+        "text": "横盘整理，按需推进，不新增敞口",
+        "state": "flat"
+      },
+      "alert": {
+        "level": "none",
+        "reason": ""
+      },
+      "volatility": {
+        "level": "normal",
+        "text": "30天振幅 0%，波动正常",
+        "ltv_cap": 100
+      },
+      "trust_note": ""
+    },
+    {
+      "id": "enterprise_ssd:PCIe4.0 512GB",
+      "name": "PCIe4.0 512GB",
+      "group": "enterprise_ssd",
+      "group_label": "企业级SSD",
+      "brand": null,
+      "price": 142.0,
+      "currency": "$",
+      "as_of": "2026-08-31",
+      "windows": {
+        "d1": {
+          "pct": 0.0,
+          "base": "2026-07-20",
+          "span_days": 42,
+          "exact": false
+        },
+        "d7": {
+          "pct": 0.0,
+          "base": "2026-07-20",
+          "span_days": 42,
+          "exact": false
+        },
+        "d30": {
+          "pct": 0.0,
+          "base": "2026-07-20",
+          "span_days": 42,
+          "exact": true
+        },
+        "d90": {
+          "pct": 0.0,
+          "base": "2026-07-07",
+          "span_days": 55,
+          "exact": true
+        }
+      },
+      "amplitude_30d": 0.0,
+      "percentile": 100.0,
+      "factoring": {
+        "label": "观望",
+        "text": "横盘整理，按需推进，不新增敞口",
+        "state": "flat"
+      },
+      "alert": {
+        "level": "none",
+        "reason": ""
+      },
+      "volatility": {
+        "level": "normal",
+        "text": "30天振幅 0%，波动正常",
+        "ltv_cap": 100
+      },
+      "trust_note": ""
+    },
+    {
+      "id": "enterprise_ssd:PCIe4.0 1TB",
+      "name": "PCIe4.0 1TB",
+      "group": "enterprise_ssd",
+      "group_label": "企业级SSD",
+      "brand": null,
+      "price": 230.0,
+      "currency": "$",
+      "as_of": "2026-08-31",
+      "windows": {
+        "d1": {
+          "pct": 0.0,
+          "base": "2026-07-20",
+          "span_days": 42,
+          "exact": false
+        },
+        "d7": {
+          "pct": 0.0,
+          "base": "2026-07-20",
+          "span_days": 42,
+          "exact": false
+        },
+        "d30": {
+          "pct": 0.0,
+          "base": "2026-07-20",
+          "span_days": 42,
+          "exact": true
+        },
+        "d90": {
+          "pct": 0.0,
+          "base": "2026-07-07",
+          "span_days": 55,
+          "exact": true
+        }
+      },
+      "amplitude_30d": 0.0,
+      "percentile": 100.0,
+      "factoring": {
+        "label": "观望",
+        "text": "横盘整理，按需推进，不新增敞口",
+        "state": "flat"
+      },
+      "alert": {
+        "level": "none",
+        "reason": ""
+      },
+      "volatility": {
+        "level": "normal",
+        "text": "30天振幅 0%，波动正常",
+        "ltv_cap": 100
+      },
+      "trust_note": ""
+    },
+    {
+      "id": "enterprise_ssd:PCIe4.0 2TB",
+      "name": "PCIe4.0 2TB",
+      "group": "enterprise_ssd",
+      "group_label": "企业级SSD",
+      "brand": null,
+      "price": 400.0,
+      "currency": "$",
+      "as_of": "2026-08-31",
+      "windows": {
+        "d1": {
+          "pct": 0.0,
+          "base": "2026-07-20",
+          "span_days": 42,
+          "exact": false
+        },
+        "d7": {
+          "pct": 0.0,
+          "base": "2026-07-20",
+          "span_days": 42,
+          "exact": false
+        },
+        "d30": {
+          "pct": 0.0,
+          "base": "2026-07-20",
+          "span_days": 42,
+          "exact": true
+        },
+        "d90": {
+          "pct": 0.0,
+          "base": "2026-07-07",
+          "span_days": 55,
+          "exact": true
+        }
+      },
+      "amplitude_30d": 0.0,
+      "percentile": 100.0,
+      "factoring": {
+        "label": "观望",
+        "text": "横盘整理，按需推进，不新增敞口",
+        "state": "flat"
+      },
+      "alert": {
+        "level": "none",
+        "reason": ""
+      },
+      "volatility": {
+        "level": "normal",
+        "text": "30天振幅 0%，波动正常",
+        "ltv_cap": 100
+      },
+      "trust_note": ""
+    },
+    {
+      "id": "consumer_ssd:PCIe3.0 256GB",
+      "name": "PCIe3.0 256GB",
+      "group": "consumer_ssd",
+      "group_label": "消费级SSD",
+      "brand": null,
+      "price": 60.0,
+      "currency": "$",
+      "as_of": "2026-12-11",
+      "windows": {
+        "d1": {
+          "pct": 57.9,
+          "base": "2026-09-28",
+          "span_days": 74,
+          "exact": false
+        },
+        "d7": {
+          "pct": 57.9,
+          "base": "2026-09-28",
+          "span_days": 74,
+          "exact": false
+        },
+        "d30": {
+          "pct": 57.9,
+          "base": "2026-09-28",
+          "span_days": 74,
+          "exact": false
+        },
+        "d90": {
+          "pct": -17.8,
+          "base": "2026-09-10",
+          "span_days": 92,
+          "exact": true
+        }
+      },
+      "amplitude_30d": 97.4,
+      "percentile": 33.3,
+      "factoring": {
+        "label": "应收机会",
+        "text": "涨价+放量，上游订单旺、应收增长，保理标的充足",
+        "state": "up_volume"
+      },
+      "alert": {
+        "level": "none",
+        "reason": ""
+      },
+      "volatility": {
+        "level": "avoid",
+        "text": "30天振幅 97%，高波动，不建议做存货保理",
+        "ltv_cap": 0
+      },
+      "trust_note": ""
+    },
+    {
+      "id": "consumer_ssd:PCIe3.0 512GB",
+      "name": "PCIe3.0 512GB",
+      "group": "consumer_ssd",
+      "group_label": "消费级SSD",
+      "brand": null,
+      "price": 105.0,
+      "currency": "$",
+      "as_of": "2026-12-11",
+      "windows": {
+        "d1": {
+          "pct": 40.0,
+          "base": "2026-09-28",
+          "span_days": 74,
+          "exact": false
+        },
+        "d7": {
+          "pct": 40.0,
+          "base": "2026-09-28",
+          "span_days": 74,
+          "exact": false
+        },
+        "d30": {
+          "pct": 40.0,
+          "base": "2026-09-28",
+          "span_days": 74,
+          "exact": false
+        },
+        "d90": {
+          "pct": -16.0,
+          "base": "2026-09-10",
+          "span_days": 92,
+          "exact": true
+        }
+      },
+      "amplitude_30d": 70.7,
+      "percentile": 33.3,
+      "factoring": {
+        "label": "应收机会",
+        "text": "涨价+放量，上游订单旺、应收增长，保理标的充足",
+        "state": "up_volume"
+      },
+      "alert": {
+        "level": "none",
+        "reason": ""
+      },
+      "volatility": {
+        "level": "avoid",
+        "text": "30天振幅 71%，高波动，不建议做存货保理",
+        "ltv_cap": 0
+      },
+      "trust_note": ""
+    },
+    {
+      "id": "consumer_ssd:PCIe3.0 1TB",
+      "name": "PCIe3.0 1TB",
+      "group": "consumer_ssd",
+      "group_label": "消费级SSD",
+      "brand": null,
+      "price": 185.0,
+      "currency": "$",
+      "as_of": "2026-12-11",
+      "windows": {
+        "d1": {
+          "pct": 59.5,
+          "base": "2026-09-28",
+          "span_days": 74,
+          "exact": false
+        },
+        "d7": {
+          "pct": 59.5,
+          "base": "2026-09-28",
+          "span_days": 74,
+          "exact": false
+        },
+        "d30": {
+          "pct": 59.5,
+          "base": "2026-09-28",
+          "span_days": 74,
+          "exact": false
+        },
+        "d90": {
+          "pct": -7.5,
+          "base": "2026-09-10",
+          "span_days": 92,
+          "exact": true
+        }
+      },
+      "amplitude_30d": 72.4,
+      "percentile": 33.3,
+      "factoring": {
+        "label": "应收机会",
+        "text": "涨价+放量，上游订单旺、应收增长，保理标的充足",
+        "state": "up_volume"
+      },
+      "alert": {
+        "level": "none",
+        "reason": ""
+      },
+      "volatility": {
+        "level": "avoid",
+        "text": "30天振幅 72%，高波动，不建议做存货保理",
+        "ltv_cap": 0
+      },
+      "trust_note": ""
+    },
+    {
+      "id": "consumer_ssd:PCIe4.0 512GB",
+      "name": "PCIe4.0 512GB",
+      "group": "consumer_ssd",
+      "group_label": "消费级SSD",
+      "brand": null,
+      "price": 132.0,
+      "currency": "$",
+      "as_of": "2026-12-11",
+      "windows": {
+        "d1": {
+          "pct": 65.0,
+          "base": "2026-09-28",
+          "span_days": 74,
+          "exact": false
+        },
+        "d7": {
+          "pct": 65.0,
+          "base": "2026-09-28",
+          "span_days": 74,
+          "exact": false
+        },
+        "d30": {
+          "pct": 65.0,
+          "base": "2026-09-28",
+          "span_days": 74,
+          "exact": false
+        },
+        "d90": {
+          "pct": -7.0,
+          "base": "2026-09-10",
+          "span_days": 92,
+          "exact": true
+        }
+      },
+      "amplitude_30d": 77.5,
+      "percentile": 33.3,
+      "factoring": {
+        "label": "应收机会",
+        "text": "涨价+放量，上游订单旺、应收增长，保理标的充足",
+        "state": "up_volume"
+      },
+      "alert": {
+        "level": "none",
+        "reason": ""
+      },
+      "volatility": {
+        "level": "avoid",
+        "text": "30天振幅 78%，高波动，不建议做存货保理",
+        "ltv_cap": 0
+      },
+      "trust_note": ""
+    },
+    {
+      "id": "consumer_ssd:PCIe4.0 1TB",
+      "name": "PCIe4.0 1TB",
+      "group": "consumer_ssd",
+      "group_label": "消费级SSD",
+      "brand": null,
+      "price": 220.0,
+      "currency": "$",
+      "as_of": "2026-12-11",
+      "windows": {
+        "d1": {
+          "pct": 69.2,
+          "base": "2026-09-28",
+          "span_days": 74,
+          "exact": false
+        },
+        "d7": {
+          "pct": 69.2,
+          "base": "2026-09-28",
+          "span_days": 74,
+          "exact": false
+        },
+        "d30": {
+          "pct": 69.2,
+          "base": "2026-09-28",
+          "span_days": 74,
+          "exact": false
+        },
+        "d90": {
+          "pct": -4.3,
+          "base": "2026-09-10",
+          "span_days": 92,
+          "exact": true
+        }
+      },
+      "amplitude_30d": 76.9,
+      "percentile": 33.3,
+      "factoring": {
+        "label": "应收机会",
+        "text": "涨价+放量，上游订单旺、应收增长，保理标的充足",
+        "state": "up_volume"
+      },
+      "alert": {
+        "level": "none",
+        "reason": ""
+      },
+      "volatility": {
+        "level": "avoid",
+        "text": "30天振幅 77%，高波动，不建议做存货保理",
+        "ltv_cap": 0
+      },
+      "trust_note": ""
+    },
+    {
+      "id": "consumer_ssd:PCIe4.0 2TB",
+      "name": "PCIe4.0 2TB",
+      "group": "consumer_ssd",
+      "group_label": "消费级SSD",
+      "brand": null,
+      "price": 385.0,
+      "currency": "$",
+      "as_of": "2026-12-11",
+      "windows": {
+        "d1": {
+          "pct": 54.0,
+          "base": "2026-09-28",
+          "span_days": 74,
+          "exact": false
+        },
+        "d7": {
+          "pct": 54.0,
+          "base": "2026-09-28",
+          "span_days": 74,
+          "exact": false
+        },
+        "d30": {
+          "pct": 54.0,
+          "base": "2026-09-28",
+          "span_days": 74,
+          "exact": false
+        },
+        "d90": {
+          "pct": -3.8,
+          "base": "2026-09-10",
+          "span_days": 92,
+          "exact": true
+        }
+      },
+      "amplitude_30d": 60.0,
+      "percentile": 33.3,
+      "factoring": {
+        "label": "应收机会",
+        "text": "涨价+放量，上游订单旺、应收增长，保理标的充足",
+        "state": "up_volume"
+      },
+      "alert": {
+        "level": "none",
+        "reason": ""
+      },
+      "volatility": {
+        "level": "avoid",
+        "text": "30天振幅 60%，高波动，不建议做存货保理",
+        "ltv_cap": 0
+      },
+      "trust_note": ""
+    },
+    {
+      "id": "nand_wafer:1Tb QLC",
+      "name": "1Tb QLC",
+      "group": "nand_wafer",
+      "group_label": "NAND Wafer",
+      "brand": null,
+      "price": 18.0,
+      "currency": "$",
+      "as_of": "2026-12-11",
+      "windows": {
+        "d1": {
+          "pct": -30.8,
+          "base": "2026-09-28",
+          "span_days": 74,
+          "exact": false
+        },
+        "d7": {
+          "pct": -30.8,
+          "base": "2026-09-28",
+          "span_days": 74,
+          "exact": false
+        },
+        "d30": {
+          "pct": -30.8,
+          "base": "2026-09-28",
+          "span_days": 74,
+          "exact": false
+        },
+        "d90": {
+          "pct": -30.8,
+          "base": "2026-09-10",
+          "span_days": 92,
+          "exact": true
+        }
+      },
+      "amplitude_30d": 47.2,
+      "percentile": 11.1,
+      "factoring": {
+        "label": "风险",
+        "text": "持货方存货减值、现金流吃紧，盯存量、调降质押率",
+        "state": "falling"
+      },
+      "alert": {
+        "level": "red",
+        "reason": "30天累计跌幅 -30.8%（红色预警线 -25.0%）"
+      },
+      "volatility": {
+        "level": "avoid",
+        "text": "30天振幅 47%，高波动，不建议做存货保理",
+        "ltv_cap": 0
+      },
+      "trust_note": ""
+    },
+    {
+      "id": "nand_wafer:1Tb TLC",
+      "name": "1Tb TLC",
+      "group": "nand_wafer",
+      "group_label": "NAND Wafer",
+      "brand": null,
+      "price": 29.0,
+      "currency": "$",
+      "as_of": "2026-12-11",
+      "windows": {
+        "d1": {
+          "pct": 0.0,
+          "base": "2026-09-28",
+          "span_days": 74,
+          "exact": false
+        },
+        "d7": {
+          "pct": 0.0,
+          "base": "2026-09-28",
+          "span_days": 74,
+          "exact": false
+        },
+        "d30": {
+          "pct": 0.0,
+          "base": "2026-09-28",
+          "span_days": 74,
+          "exact": false
+        },
+        "d90": {
+          "pct": 0.0,
+          "base": "2026-09-10",
+          "span_days": 92,
+          "exact": true
+        }
+      },
+      "amplitude_30d": 0.0,
+      "percentile": 100.0,
+      "factoring": {
+        "label": "观望",
+        "text": "横盘整理，按需推进，不新增敞口",
+        "state": "flat"
+      },
+      "alert": {
+        "level": "none",
+        "reason": ""
+      },
+      "volatility": {
+        "level": "normal",
+        "text": "30天振幅 0%，波动正常",
+        "ltv_cap": 100
+      },
+      "trust_note": ""
+    },
+    {
+      "id": "nand_wafer:512Gb TLC",
+      "name": "512Gb TLC",
+      "group": "nand_wafer",
+      "group_label": "NAND Wafer",
+      "brand": null,
+      "price": 14.0,
+      "currency": "$",
+      "as_of": "2026-12-11",
+      "windows": {
+        "d1": {
+          "pct": -36.4,
+          "base": "2026-09-28",
+          "span_days": 74,
+          "exact": false
+        },
+        "d7": {
+          "pct": -36.4,
+          "base": "2026-09-28",
+          "span_days": 74,
+          "exact": false
+        },
+        "d30": {
+          "pct": -36.4,
+          "base": "2026-09-28",
+          "span_days": 74,
+          "exact": false
+        },
+        "d90": {
+          "pct": -36.4,
+          "base": "2026-09-10",
+          "span_days": 92,
+          "exact": true
+        }
+      },
+      "amplitude_30d": 60.7,
+      "percentile": 11.1,
+      "factoring": {
+        "label": "风险",
+        "text": "持货方存货减值、现金流吃紧，盯存量、调降质押率",
+        "state": "falling"
+      },
+      "alert": {
+        "level": "red",
+        "reason": "30天累计跌幅 -36.4%（红色预警线 -25.0%）"
+      },
+      "volatility": {
+        "level": "avoid",
+        "text": "30天振幅 61%，高波动，不建议做存货保理",
+        "ltv_cap": 0
+      },
+      "trust_note": ""
+    },
+    {
+      "id": "nand_wafer:256Gb TLC",
+      "name": "256Gb TLC",
+      "group": "nand_wafer",
+      "group_label": "NAND Wafer",
+      "brand": null,
+      "price": 9.0,
+      "currency": "$",
+      "as_of": "2026-12-11",
+      "windows": {
+        "d1": {
+          "pct": -18.2,
+          "base": "2026-09-28",
+          "span_days": 74,
+          "exact": false
+        },
+        "d7": {
+          "pct": -18.2,
+          "base": "2026-09-28",
+          "span_days": 74,
+          "exact": false
+        },
+        "d30": {
+          "pct": -18.2,
+          "base": "2026-09-28",
+          "span_days": 74,
+          "exact": false
+        },
+        "d90": {
+          "pct": -18.2,
+          "base": "2026-09-10",
+          "span_days": 92,
+          "exact": true
+        }
+      },
+      "amplitude_30d": 22.2,
+      "percentile": 11.1,
+      "factoring": {
+        "label": "风险",
+        "text": "持货方存货减值、现金流吃紧，盯存量、调降质押率",
+        "state": "falling"
+      },
+      "alert": {
+        "level": "yellow",
+        "reason": "30天累计跌幅 -18.2%（黄色预警线 -15.0%）"
+      },
+      "volatility": {
+        "level": "caution",
+        "text": "30天振幅 22%，建议质押率上限 ≤60%",
+        "ltv_cap": 60
+      },
+      "trust_note": ""
+    },
+    {
+      "id": "MLCC:0402 1uF X5R 10V",
+      "name": "0402 1uF X5R 10V",
+      "group": "MLCC",
+      "group_label": "MLCC 贴片电容",
+      "brand": "Samsung",
+      "price": 0.0158,
+      "currency": "¥",
+      "as_of": "2026-12-11",
+      "windows": {
+        "d1": {
+          "pct": null,
+          "base": null,
+          "span_days": null,
+          "exact": false
+        },
+        "d7": {
+          "pct": null,
+          "base": null,
+          "span_days": null,
+          "exact": false
+        },
+        "d30": {
+          "pct": null,
+          "base": null,
+          "span_days": null,
+          "exact": false
+        },
+        "d90": {
+          "pct": null,
+          "base": null,
+          "span_days": null,
+          "exact": false
+        }
+      },
+      "amplitude_30d": 0.0,
+      "percentile": null,
+      "factoring": {
+        "label": "观望",
+        "text": "数据积累中，暂按需推进",
+        "state": "flat"
+      },
+      "alert": {
+        "level": "none",
+        "reason": ""
+      },
+      "volatility": {
+        "level": "normal",
+        "text": "30天振幅 0%，波动正常",
+        "ltv_cap": 100
+      },
+      "trust_note": "12-11 起口径修正（SKU 校验），历史点不可比，基线重建中"
+    },
+    {
+      "id": "MLCC:0201 100nF X5R 16V",
+      "name": "0201 100nF X5R 16V",
+      "group": "MLCC",
+      "group_label": "MLCC 贴片电容",
+      "brand": "Samsung",
+      "price": 0.0189,
+      "currency": "¥",
+      "as_of": "2026-12-11",
+      "windows": {
+        "d1": {
+          "pct": -1.6,
+          "base": "2026-09-14",
+          "span_days": 88,
+          "exact": false
+        },
+        "d7": {
+          "pct": -1.6,
+          "base": "2026-09-14",
+          "span_days": 88,
+          "exact": false
+        },
+        "d30": {
+          "pct": -1.6,
+          "base": "2026-09-14",
+          "span_days": 88,
+          "exact": false
+        },
+        "d90": {
+          "pct": 2.2,
+          "base": "2026-08-31",
+          "span_days": 102,
+          "exact": true
+        }
+      },
+      "amplitude_30d": 3.8,
+      "percentile": 66.7,
+      "factoring": {
+        "label": "观望",
+        "text": "横盘整理，按需推进，不新增敞口",
+        "state": "flat"
+      },
+      "alert": {
+        "level": "none",
+        "reason": ""
+      },
+      "volatility": {
+        "level": "normal",
+        "text": "30天振幅 4%，波动正常",
+        "ltv_cap": 100
+      },
+      "trust_note": ""
+    },
+    {
+      "id": "MLCC:0603 10uF X5R 10V",
+      "name": "0603 10uF X5R 10V",
+      "group": "MLCC",
+      "group_label": "MLCC 贴片电容",
+      "brand": "Samsung",
+      "price": 0.0348,
+      "currency": "¥",
+      "as_of": "2026-12-11",
+      "windows": {
+        "d1": {
+          "pct": null,
+          "base": null,
+          "span_days": null,
+          "exact": false
+        },
+        "d7": {
+          "pct": null,
+          "base": null,
+          "span_days": null,
+          "exact": false
+        },
+        "d30": {
+          "pct": null,
+          "base": null,
+          "span_days": null,
+          "exact": false
+        },
+        "d90": {
+          "pct": null,
+          "base": null,
+          "span_days": null,
+          "exact": false
+        }
+      },
+      "amplitude_30d": 0.0,
+      "percentile": null,
+      "factoring": {
+        "label": "观望",
+        "text": "数据积累中，暂按需推进",
+        "state": "flat"
+      },
+      "alert": {
+        "level": "none",
+        "reason": ""
+      },
+      "volatility": {
+        "level": "normal",
+        "text": "30天振幅 0%，波动正常",
+        "ltv_cap": 100
+      },
+      "trust_note": "12-11 起口径修正（SKU 校验），历史点不可比，基线重建中"
+    },
+    {
+      "id": "MLCC:0805 22uF X5R 6.3V",
+      "name": "0805 22uF X5R 6.3V",
+      "group": "MLCC",
+      "group_label": "MLCC 贴片电容",
+      "brand": "Samsung",
+      "price": 0.2524,
+      "currency": "¥",
+      "as_of": "2026-12-11",
+      "windows": {
+        "d1": {
+          "pct": null,
+          "base": null,
+          "span_days": null,
+          "exact": false
+        },
+        "d7": {
+          "pct": null,
+          "base": null,
+          "span_days": null,
+          "exact": false
+        },
+        "d30": {
+          "pct": null,
+          "base": null,
+          "span_days": null,
+          "exact": false
+        },
+        "d90": {
+          "pct": null,
+          "base": null,
+          "span_days": null,
+          "exact": false
+        }
+      },
+      "amplitude_30d": 0.0,
+      "percentile": null,
+      "factoring": {
+        "label": "观望",
+        "text": "数据积累中，暂按需推进",
+        "state": "flat"
+      },
+      "alert": {
+        "level": "none",
+        "reason": ""
+      },
+      "volatility": {
+        "level": "normal",
+        "text": "30天振幅 0%，波动正常",
+        "ltv_cap": 100
+      },
+      "trust_note": "12-11 起口径修正（SKU 校验），历史点不可比，基线重建中"
+    },
+    {
+      "id": "电阻:0402 10KΩ ±1%",
+      "name": "0402 10KΩ ±1%",
+      "group": "电阻",
+      "group_label": "贴片电阻",
+      "brand": "Samsung",
+      "price": 0.0087,
+      "currency": "¥",
+      "as_of": "2026-12-11",
+      "windows": {
+        "d1": {
+          "pct": -3.3,
+          "base": "2026-09-14",
+          "span_days": 88,
+          "exact": false
+        },
+        "d7": {
+          "pct": -3.3,
+          "base": "2026-09-14",
+          "span_days": 88,
+          "exact": false
+        },
+        "d30": {
+          "pct": -3.3,
+          "base": "2026-09-14",
+          "span_days": 88,
+          "exact": false
+        },
+        "d90": {
+          "pct": 0.0,
+          "base": "2026-08-31",
+          "span_days": 102,
+          "exact": true
+        }
+      },
+      "amplitude_30d": 3.4,
+      "percentile": 66.7,
+      "factoring": {
+        "label": "观望",
+        "text": "小幅波动，按需推进，不新增敞口",
+        "state": "flat"
+      },
+      "alert": {
+        "level": "none",
+        "reason": ""
+      },
+      "volatility": {
+        "level": "normal",
+        "text": "30天振幅 3%，波动正常",
+        "ltv_cap": 100
+      },
+      "trust_note": ""
+    },
+    {
+      "id": "电阻:0603 100Ω ±1%",
+      "name": "0603 100Ω ±1%",
+      "group": "电阻",
+      "group_label": "贴片电阻",
+      "brand": "富捷",
+      "price": 0.0037,
+      "currency": "¥",
+      "as_of": "2026-12-11",
+      "windows": {
+        "d1": {
+          "pct": null,
+          "base": null,
+          "span_days": null,
+          "exact": false
+        },
+        "d7": {
+          "pct": null,
+          "base": null,
+          "span_days": null,
+          "exact": false
+        },
+        "d30": {
+          "pct": null,
+          "base": null,
+          "span_days": null,
+          "exact": false
+        },
+        "d90": {
+          "pct": null,
+          "base": null,
+          "span_days": null,
+          "exact": false
+        }
+      },
+      "amplitude_30d": 0.0,
+      "percentile": null,
+      "factoring": {
+        "label": "观望",
+        "text": "数据积累中，暂按需推进",
+        "state": "flat"
+      },
+      "alert": {
+        "level": "none",
+        "reason": ""
+      },
+      "volatility": {
+        "level": "normal",
+        "text": "30天振幅 0%，波动正常",
+        "ltv_cap": 100
+      },
+      "trust_note": "12-11 起口径修正（SKU 校验），历史点不可比，基线重建中"
+    },
+    {
+      "id": "电阻:0805 4.7KΩ ±1%",
+      "name": "0805 4.7KΩ ±1%",
+      "group": "电阻",
+      "group_label": "贴片电阻",
+      "brand": "厚声",
+      "price": 0.0064,
+      "currency": "¥",
+      "as_of": "2026-12-11",
+      "windows": {
+        "d1": {
+          "pct": null,
+          "base": null,
+          "span_days": null,
+          "exact": false
+        },
+        "d7": {
+          "pct": null,
+          "base": null,
+          "span_days": null,
+          "exact": false
+        },
+        "d30": {
+          "pct": null,
+          "base": null,
+          "span_days": null,
+          "exact": false
+        },
+        "d90": {
+          "pct": null,
+          "base": null,
+          "span_days": null,
+          "exact": false
+        }
+      },
+      "amplitude_30d": 0.0,
+      "percentile": null,
+      "factoring": {
+        "label": "观望",
+        "text": "数据积累中，暂按需推进",
+        "state": "flat"
+      },
+      "alert": {
+        "level": "none",
+        "reason": ""
+      },
+      "volatility": {
+        "level": "normal",
+        "text": "30天振幅 0%，波动正常",
+        "ltv_cap": 100
+      },
+      "trust_note": "12-11 起口径修正（SKU 校验），历史点不可比，基线重建中"
+    },
+    {
+      "id": "电感:0402 1uH ±5%",
+      "name": "0402 1uH ±5%",
+      "group": "电感",
+      "group_label": "贴片电感",
+      "brand": "TDK",
+      "price": 0.2692,
+      "currency": "¥",
+      "as_of": "2026-12-11",
+      "windows": {
+        "d1": {
+          "pct": 4.7,
+          "base": "2026-09-14",
+          "span_days": 88,
+          "exact": false
+        },
+        "d7": {
+          "pct": 4.7,
+          "base": "2026-09-14",
+          "span_days": 88,
+          "exact": false
+        },
+        "d30": {
+          "pct": 4.7,
+          "base": "2026-09-14",
+          "span_days": 88,
+          "exact": false
+        },
+        "d90": {
+          "pct": 8.2,
+          "base": "2026-08-31",
+          "span_days": 102,
+          "exact": true
+        }
+      },
+      "amplitude_30d": 8.2,
+      "percentile": 100.0,
+      "factoring": {
+        "label": "应收机会",
+        "text": "涨价+放量，上游订单旺、应收增长，保理标的充足",
+        "state": "up_volume"
+      },
+      "alert": {
+        "level": "none",
+        "reason": ""
+      },
+      "volatility": {
+        "level": "normal",
+        "text": "30天振幅 8%，波动正常",
+        "ltv_cap": 100
+      },
+      "trust_note": ""
+    },
+    {
+      "id": "电感:0603 4.7uH ±5%",
+      "name": "0603 4.7uH ±5%",
+      "group": "电感",
+      "group_label": "贴片电感",
+      "brand": "Murata",
+      "price": 0.0902,
+      "currency": "¥",
+      "as_of": "2026-12-11",
+      "windows": {
+        "d1": {
+          "pct": null,
+          "base": null,
+          "span_days": null,
+          "exact": false
+        },
+        "d7": {
+          "pct": null,
+          "base": null,
+          "span_days": null,
+          "exact": false
+        },
+        "d30": {
+          "pct": null,
+          "base": null,
+          "span_days": null,
+          "exact": false
+        },
+        "d90": {
+          "pct": null,
+          "base": null,
+          "span_days": null,
+          "exact": false
+        }
+      },
+      "amplitude_30d": 0.0,
+      "percentile": null,
+      "factoring": {
+        "label": "观望",
+        "text": "数据积累中，暂按需推进",
+        "state": "flat"
+      },
+      "alert": {
+        "level": "none",
+        "reason": ""
+      },
+      "volatility": {
+        "level": "normal",
+        "text": "30天振幅 0%，波动正常",
+        "ltv_cap": 100
+      },
+      "trust_note": "12-11 起口径修正（SKU 校验），历史点不可比，基线重建中"
+    },
+    {
+      "id": "电感:功率电感 10uH 3A",
+      "name": "功率电感 10uH 3A",
+      "group": "电感",
+      "group_label": "贴片电感",
+      "brand": "Sumida",
+      "price": 3.5,
+      "currency": "¥",
+      "as_of": "2026-12-11",
+      "windows": {
+        "d1": {
+          "pct": 0.0,
+          "base": "2026-09-14",
+          "span_days": 88,
+          "exact": false
+        },
+        "d7": {
+          "pct": 0.0,
+          "base": "2026-09-14",
+          "span_days": 88,
+          "exact": false
+        },
+        "d30": {
+          "pct": 0.0,
+          "base": "2026-09-14",
+          "span_days": 88,
+          "exact": false
+        },
+        "d90": {
+          "pct": 0.0,
+          "base": "2026-08-31",
+          "span_days": 102,
+          "exact": true
+        }
+      },
+      "amplitude_30d": 0.0,
+      "percentile": 100.0,
+      "factoring": {
+        "label": "观望",
+        "text": "横盘整理，按需推进，不新增敞口",
+        "state": "flat"
+      },
+      "alert": {
+        "level": "none",
+        "reason": ""
+      },
+      "volatility": {
+        "level": "normal",
+        "text": "30天振幅 0%，波动正常",
+        "ltv_cap": 100
+      },
+      "trust_note": ""
+    },
+    {
+      "id": "PCB:FR-4 双面板 (1.6mm)",
+      "name": "FR-4 双面板 (1.6mm)",
+      "group": "PCB",
+      "group_label": "PCB 板材",
+      "brand": "行业参考",
+      "price": 180,
+      "currency": "¥",
+      "as_of": "2026-09-14",
+      "windows": {
+        "d1": {
+          "pct": 0.0,
+          "base": "2026-08-31",
+          "span_days": 14,
+          "exact": false
+        },
+        "d7": {
+          "pct": 0.0,
+          "base": "2026-08-31",
+          "span_days": 14,
+          "exact": false
+        },
+        "d30": {
+          "pct": 0.0,
+          "base": "2026-08-31",
+          "span_days": 14,
+          "exact": true
+        },
+        "d90": {
+          "pct": 0.0,
+          "base": "2026-08-31",
+          "span_days": 14,
+          "exact": true
+        }
+      },
+      "amplitude_30d": 0.0,
+      "percentile": 100.0,
+      "factoring": {
+        "label": "观望",
+        "text": "横盘整理，按需推进，不新增敞口",
+        "state": "flat"
+      },
+      "alert": {
+        "level": "none",
+        "reason": ""
+      },
+      "volatility": {
+        "level": "normal",
+        "text": "30天振幅 0%，波动正常",
+        "ltv_cap": 100
+      },
+      "trust_note": ""
+    },
+    {
+      "id": "PCB:FR-4 四层板",
+      "name": "FR-4 四层板",
+      "group": "PCB",
+      "group_label": "PCB 板材",
+      "brand": "行业参考",
+      "price": 350,
+      "currency": "¥",
+      "as_of": "2026-09-14",
+      "windows": {
+        "d1": {
+          "pct": 0.0,
+          "base": "2026-08-31",
+          "span_days": 14,
+          "exact": false
+        },
+        "d7": {
+          "pct": 0.0,
+          "base": "2026-08-31",
+          "span_days": 14,
+          "exact": false
+        },
+        "d30": {
+          "pct": 0.0,
+          "base": "2026-08-31",
+          "span_days": 14,
+          "exact": true
+        },
+        "d90": {
+          "pct": 0.0,
+          "base": "2026-08-31",
+          "span_days": 14,
+          "exact": true
+        }
+      },
+      "amplitude_30d": 0.0,
+      "percentile": 100.0,
+      "factoring": {
+        "label": "观望",
+        "text": "横盘整理，按需推进，不新增敞口",
+        "state": "flat"
+      },
+      "alert": {
+        "level": "none",
+        "reason": ""
+      },
+      "volatility": {
+        "level": "normal",
+        "text": "30天振幅 0%，波动正常",
+        "ltv_cap": 100
+      },
+      "trust_note": ""
+    },
+    {
+      "id": "PCB:HDI板",
+      "name": "HDI板",
+      "group": "PCB",
+      "group_label": "PCB 板材",
+      "brand": "行业参考",
+      "price": 900,
+      "currency": "¥",
+      "as_of": "2026-09-14",
+      "windows": {
+        "d1": {
+          "pct": 0.0,
+          "base": "2026-08-31",
+          "span_days": 14,
+          "exact": false
+        },
+        "d7": {
+          "pct": 0.0,
+          "base": "2026-08-31",
+          "span_days": 14,
+          "exact": false
+        },
+        "d30": {
+          "pct": 0.0,
+          "base": "2026-08-31",
+          "span_days": 14,
+          "exact": true
+        },
+        "d90": {
+          "pct": 0.0,
+          "base": "2026-08-31",
+          "span_days": 14,
+          "exact": true
+        }
+      },
+      "amplitude_30d": 0.0,
+      "percentile": 100.0,
+      "factoring": {
+        "label": "观望",
+        "text": "横盘整理，按需推进，不新增敞口",
+        "state": "flat"
+      },
+      "alert": {
+        "level": "none",
+        "reason": ""
+      },
+      "volatility": {
+        "level": "normal",
+        "text": "30天振幅 0%，波动正常",
+        "ltv_cap": 100
+      },
+      "trust_note": ""
+    },
+    {
+      "id": "PCB:高频板 (Rogers)",
+      "name": "高频板 (Rogers)",
+      "group": "PCB",
+      "group_label": "PCB 板材",
+      "brand": "行业参考",
+      "price": 1500,
+      "currency": "¥",
+      "as_of": "2026-09-14",
+      "windows": {
+        "d1": {
+          "pct": 0.0,
+          "base": "2026-08-31",
+          "span_days": 14,
+          "exact": false
+        },
+        "d7": {
+          "pct": 0.0,
+          "base": "2026-08-31",
+          "span_days": 14,
+          "exact": false
+        },
+        "d30": {
+          "pct": 0.0,
+          "base": "2026-08-31",
+          "span_days": 14,
+          "exact": true
+        },
+        "d90": {
+          "pct": 0.0,
+          "base": "2026-08-31",
+          "span_days": 14,
+          "exact": true
+        }
+      },
+      "amplitude_30d": 0.0,
+      "percentile": 100.0,
+      "factoring": {
+        "label": "观望",
+        "text": "横盘整理，按需推进，不新增敞口",
+        "state": "flat"
+      },
+      "alert": {
+        "level": "none",
+        "reason": ""
+      },
+      "volatility": {
+        "level": "normal",
+        "text": "30天振幅 0%，波动正常",
+        "ltv_cap": 100
+      },
+      "trust_note": ""
+    }
+  ],
+  "alerts": [
+    {
+      "group": "nand_wafer",
+      "group_label": "NAND Wafer",
+      "level": "red",
+      "chg30": -30.8,
+      "example_item": "1Tb QLC",
+      "reason": "30天累计跌幅 -30.8%（红色预警线 -25.0%）",
+      "action": "红色预警：只收不放、催缴保证金、重估押品货值"
+    }
+  ],
+  "highlights": [
+    {
+      "title": "PCIe4.0 1TB 月涨69.2%（实际跨度 74 天）",
+      "desc": "PCIe4.0 1TB 现价 $220.0（2026-12-11），30 天窗口 +69.2%（实际跨度 74 天）；应收机会：涨价+放量，上游订单旺、应收增长，保理标的充足",
+      "tag": "应收机会"
+    },
+    {
+      "title": "PCIe4.0 512GB 月涨65.0%（实际跨度 74 天）",
+      "desc": "PCIe4.0 512GB 现价 $132.0（2026-12-11），30 天窗口 +65.0%（实际跨度 74 天）；应收机会：涨价+放量，上游订单旺、应收增长，保理标的充足",
+      "tag": "应收机会"
+    },
+    {
+      "title": "PCIe3.0 1TB 月涨59.5%（实际跨度 74 天）",
+      "desc": "PCIe3.0 1TB 现价 $185.0（2026-12-11），30 天窗口 +59.5%（实际跨度 74 天）；应收机会：涨价+放量，上游订单旺、应收增长，保理标的充足",
+      "tag": "应收机会"
+    },
+    {
+      "title": "PCIe3.0 256GB 月涨57.9%（实际跨度 74 天）",
+      "desc": "PCIe3.0 256GB 现价 $60.0（2026-12-11），30 天窗口 +57.9%（实际跨度 74 天）；应收机会：涨价+放量，上游订单旺、应收增长，保理标的充足",
+      "tag": "应收机会"
+    },
+    {
+      "title": "PCIe4.0 2TB 月涨54.0%（实际跨度 74 天）",
+      "desc": "PCIe4.0 2TB 现价 $385.0（2026-12-11），30 天窗口 +54.0%（实际跨度 74 天）；应收机会：涨价+放量，上游订单旺、应收增长，保理标的充足",
+      "tag": "应收机会"
+    }
+  ],
+  "spreads": [
+    {
+      "name": "DDR5 32GB 合约价 vs 现货折算",
+      "detail": "合约 $1100 vs 现货折算 $736（16Gb×16）",
+      "spread_pct": 49.5,
+      "signal": "合约溢价正常"
+    },
+    {
+      "name": "0402 1uF X5R 10V 品牌价差",
+      "detail": "各品牌 ¥0.0153 ~ ¥0.0251",
+      "spread_pct": 64.1,
+      "signal": "渠道抛压预警"
+    },
+    {
+      "name": "0201 100nF X5R 16V 品牌价差",
+      "detail": "各品牌 ¥0.007 ~ ¥0.0189",
+      "spread_pct": 170.0,
+      "signal": "渠道抛压预警"
+    },
+    {
+      "name": "0603 10uF X5R 10V 品牌价差",
+      "detail": "各品牌 ¥0.0348 ~ ¥0.5805",
+      "spread_pct": 1568.1,
+      "signal": "渠道抛压预警"
+    },
+    {
+      "name": "0805 22uF X5R 6.3V 品牌价差",
+      "detail": "各品牌 ¥0.2468 ~ ¥0.8848",
+      "spread_pct": 258.6,
+      "signal": "渠道抛压预警"
+    },
+    {
+      "name": "0402 10KΩ ±1% 品牌价差",
+      "detail": "各品牌 ¥0.0053 ~ ¥0.0087",
+      "spread_pct": 64.2,
+      "signal": "渠道抛压预警"
+    },
+    {
+      "name": "0603 100Ω ±1% 品牌价差",
+      "detail": "各品牌 ¥0.0037 ~ ¥0.0121",
+      "spread_pct": 227.0,
+      "signal": "渠道抛压预警"
+    },
+    {
+      "name": "0805 4.7KΩ ±1% 品牌价差",
+      "detail": "各品牌 ¥0.0064 ~ ¥0.104",
+      "spread_pct": 1525.0,
+      "signal": "渠道抛压预警"
+    },
+    {
+      "name": "0402 1uH ±5% 品牌价差",
+      "detail": "各品牌 ¥0.2692 ~ ¥2.5",
+      "spread_pct": 828.7,
+      "signal": "渠道抛压预警"
+    },
+    {
+      "name": "0603 4.7uH ±5% 品牌价差",
+      "detail": "各品牌 ¥0.0902 ~ ¥0.2307",
+      "spread_pct": 155.8,
+      "signal": "渠道抛压预警"
+    },
+    {
+      "name": "功率电感 10uH 3A 品牌价差",
+      "detail": "各品牌 ¥0.4605 ~ ¥3.5",
+      "spread_pct": 660.0,
+      "signal": "渠道抛压预警"
+    }
+  ],
+  "signals": {
+    "dram": {
+      "shortage": [],
+      "volume": []
+    },
+    "rdimm": {
+      "shortage": [],
+      "volume": []
+    },
+    "lpddr": {
+      "shortage": [],
+      "volume": []
+    },
+    "enterprise_ssd": {
+      "shortage": [],
+      "volume": []
+    },
+    "consumer_ssd": {
+      "shortage": [],
+      "volume": []
+    },
+    "nand_wafer": {
+      "shortage": [],
+      "volume": []
+    },
+    "MLCC": {
+      "shortage": [],
+      "volume": []
+    },
+    "电阻": {
+      "shortage": [],
+      "volume": []
+    },
+    "电感": {
+      "shortage": [],
+      "volume": []
+    },
+    "PCB": {
+      "shortage": [],
+      "volume": []
+    }
+  }
+}

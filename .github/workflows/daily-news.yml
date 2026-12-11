@@ -37,9 +37,18 @@ jobs:
           LLM_MODEL: ${{ secrets.LLM_MODEL }}
         run: python update_news.py
 
+      - name: 重算统一指标层
+        run: python build_metrics.py
+
+      - name: 飞书推送（预警+要点）
+        if: always()
+        env:
+          FEISHU_WEBHOOK_URL: ${{ secrets.FEISHU_WEBHOOK_URL }}
+        run: python push_feishu.py
+
       - name: 提交并推送
         run: |
-          git add news_history.json
+          git add news_history.json opportunities.json metrics.json
           if git diff --cached --quiet; then
             echo "无新新闻"
           else

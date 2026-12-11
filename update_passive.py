@@ -24,6 +24,9 @@ if __name__ == '__main__':
 import time
 import random
 
+# 复用统一指标层的可信过滤与窗口计算（口径一致）
+from build_metrics import trust_series, pct_change
+
 try:
     from selenium import webdriver
     from selenium.webdriver.chrome.options import Options
@@ -353,10 +356,11 @@ def update_html(history, data_date):
             brands = item_data.get('brands', {})
             unit = item_data.get('unit', '')
 
-            # 取第一个有数据的品牌价格
+            # 取第一个有数据的品牌价格（与 build_metrics 基准品牌规则一致）
             display_brand = None
             display_price = None
             display_trend = None
+            trend_sign = 0
             for brand_name, brand_data in brands.items():
                 hist = brand_data.get('history', [])
                 if hist:
@@ -364,7 +368,21 @@ def update_html(history, data_date):
                     if display_price is None:
                         display_brand = brand_name
                         display_price = latest['price']
-                        display_trend = latest.get('trend', '平稳')
+                        # 统一 30 天窗口涨跌（跨度感知），与 metrics.json 同口径
+                        pts, note = trust_series([(h['date'], h['price']) for h in hist])
+                        if note or len(pts) < 2:
+                            display_trend = '基线重建中'
+                            trend_sign = 0
+                        else:
+                            pct, base, span = pct_change(pts, 30)
+                            if pct is None or abs(pct) < 1:
+                                display_trend = '月 平稳'
+                                trend_sign = 0
+                            else:
+                                display_trend = f"月 {pct:+.1f}%"
+                                if span and span > 45:
+                                    display_trend += f"·跨度{span}天"
+                                trend_sign = 1 if pct > 0 else -1
 
             if display_price is None:
                 continue
@@ -380,10 +398,10 @@ def update_html(history, data_date):
             if suffix:
                 price_str += f"/{suffix}"
 
-            # 趋势样式
-            if display_trend and ('涨' in display_trend or '紧' in display_trend):
+            # 趋势样式（按涨跌方向，不再按文字包含判断）
+            if trend_sign > 0:
                 td_class = 'price-up'
-            elif display_trend and '跌' in display_trend:
+            elif trend_sign < 0:
                 td_class = 'price-down'
             else:
                 td_class = 'price-flat'

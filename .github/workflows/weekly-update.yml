@@ -61,6 +61,13 @@ jobs:
           python update_passive.py
           echo "passive_ok=true" >> $GITHUB_OUTPUT
 
+      - name: 统一指标层（口径/预警/保理标签）
+        id: metrics
+        timeout-minutes: 3
+        run: |
+          python build_metrics.py
+          echo "metrics_ok=true" >> $GITHUB_OUTPUT
+
       - name: LLM 智能分析生成
         id: analysis
         continue-on-error: true
@@ -97,6 +104,13 @@ jobs:
           fi
           echo "" >> $GITHUB_STEP_SUMMARY
           echo "📅 执行时间: $(date '+%Y-%m-%d %H:%M:%S %Z')" >> $GITHUB_STEP_SUMMARY
+
+      - name: 飞书内容推送（预警+要点）
+        if: always()
+        continue-on-error: true
+        env:
+          FEISHU_WEBHOOK_URL: ${{ secrets.FEISHU_WEBHOOK_URL }}
+        run: python push_feishu.py
 
       - name: 检查是否有变更
         id: changes
@@ -208,6 +222,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add index.html _storage_history.json passive_history.json _analysis_data.json
+          git add index.html _storage_history.json passive_history.json _analysis_data.json metrics.json opportunities.json news_history.json
           git commit -m "chore: 每周自动更新价格数据 $(date +%Y-%m-%d)"
           git push

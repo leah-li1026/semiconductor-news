@@ -1,0 +1,105 @@
+{
+  "updated_at": "2026-12-11 19:42",
+  "companies": [
+    {
+      "id": "天河星",
+      "name": "天河星",
+      "pool": "存储模组",
+      "profile": {
+        "主营": "存储/连接器代理",
+        "适配场景": "应收保理"
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [],
+      "notes": "",
+      "source": "seed",
+      "score": 0,
+      "priority": false
+    },
+    {
+      "id": "威健实业",
+      "name": "威健实业",
+      "pool": "连接器",
+      "profile": {
+        "主营": "元器件代理",
+        "适配场景": "跨境结算+应收融资"
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [],
+      "notes": "",
+      "source": "seed",
+      "score": 0,
+      "priority": false
+    },
+    {
+      "id": "思诺信",
+      "name": "思诺信",
+      "pool": "存储模组",
+      "profile": {
+        "主营": "存储/元器件分销",
+        "适配场景": "预付款+库存融资"
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [],
+      "notes": "",
+      "source": "seed",
+      "score": 0,
+      "priority": false
+    },
+    {
+      "id": "深圳天午",
+      "name": "深圳天午",
+      "pool": "MLCC代理",
+      "profile": {
+        "主营": "被动元器件代理",
+        "适配场景": "应收保理"
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [],
+      "notes": "",
+      "source": "seed",
+      "score": 0,
+      "priority": false
+    },
+    {
+      "id": "香港振华",
+      "name": "香港振华",
+      "pool": "存储模组",
+      "profile": {
+        "主营": "芯片代理",
+        "适配场景": "跨境应收"
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [],
+      "notes": "",
+      "source": "seed",
+      "score": 0,
+      "priority": false
+    }
+  ]
+}

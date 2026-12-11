@@ -552,6 +552,143 @@
             padding: 2px 8px; border-radius: 6px; text-align: center;
         }
 
+        /* ========== 三栏工作台 ========== */
+        .workbench {
+            display: grid; grid-template-columns: 1.2fr 1fr 1fr; gap: 14px;
+        }
+        @media (max-width: 1100px) { .workbench { grid-template-columns: 1fr; } }
+        .wb-col {
+            background: #111827; border: 1px solid #1e293b; border-radius: 14px;
+            padding: 16px;
+        }
+        .wb-title {
+            font-size: 14px; font-weight: 700; color: #f1f5f9;
+            display: flex; align-items: center; gap: 8px; margin-bottom: 12px;
+        }
+        .wb-block { margin-bottom: 16px; }
+        .wb-block:last-child { margin-bottom: 0; }
+        .wb-sub {
+            font-size: 11px; color: #64748b; margin-bottom: 8px;
+            text-transform: uppercase; letter-spacing: 0.5px;
+        }
+        .radar-row {
+            display: grid; grid-template-columns: 1fr 78px 86px;
+            gap: 8px; align-items: center;
+            padding: 7px 8px; border-radius: 8px; cursor: pointer;
+            font-size: 12px;
+        }
+        .radar-row:hover { background: rgba(255,255,255,0.03); }
+        .radar-name { color: #cbd5e1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+        .radar-price { color: #94a3b8; text-align: right; font-variant-numeric: tabular-nums; }
+        .radar-chg { text-align: right; font-weight: 700; font-variant-numeric: tabular-nums; }
+
+        .alert-card {
+            border-radius: 10px; padding: 10px 12px; margin-bottom: 8px;
+            border: 1px solid; font-size: 12px; line-height: 1.55;
+        }
+        .alert-card.red { background: rgba(239,68,68,0.08); border-color: rgba(239,68,68,0.35); }
+        .alert-card.yellow { background: rgba(245,158,11,0.08); border-color: rgba(245,158,11,0.35); }
+        .alert-head { font-weight: 700; color: #f1f5f9; margin-bottom: 3px; }
+        .alert-action { color: #94a3b8; }
+
+        .temp-row { display: flex; align-items: center; gap: 8px; padding: 5px 0; font-size: 12px; }
+        .temp-name { flex: 1; color: #cbd5e1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+        .temp-track {
+            flex: 1.2; height: 6px; background: #1e293b; border-radius: 3px; overflow: hidden;
+        }
+        .temp-fill { height: 100%; border-radius: 3px; }
+        .temp-fill.low { background: #3987e5; }
+        .temp-fill.mid { background: #c98500; }
+        .temp-fill.high { background: #d03b3b; }
+        .temp-val { width: 88px; text-align: right; color: #94a3b8; font-size: 11px; }
+
+        .spread-row {
+            display: flex; justify-content: space-between; gap: 8px;
+            padding: 6px 8px; font-size: 12px; border-radius: 8px;
+        }
+        .spread-row:hover { background: rgba(255,255,255,0.03); }
+        .spread-name { color: #cbd5e1; }
+        .spread-sig { flex-shrink: 0; font-size: 11px; }
+        .spread-sig.warn { color: #f87171; }
+        .spread-sig.ok { color: #64748b; }
+
+        .action-row {
+            display: flex; gap: 10px; align-items: flex-start;
+            padding: 10px 10px; border-radius: 10px; margin-bottom: 8px;
+            background: rgba(255,255,255,0.02); border: 1px solid #1e293b;
+            cursor: pointer; font-size: 12px;
+        }
+        .action-row:hover { border-color: #334155; }
+        .act-badge {
+            flex-shrink: 0; width: 34px; height: 34px; border-radius: 9px;
+            display: flex; align-items: center; justify-content: center;
+            font-size: 15px; font-weight: 700;
+        }
+        .act-盯 { background: rgba(239,68,68,0.15); color: #f87171; }
+        .act-查 { background: rgba(245,158,11,0.15); color: #fbbf24; }
+        .act-跟 { background: rgba(59,130,246,0.15); color: #60a5fa; }
+        .act-放 { background: rgba(100,116,139,0.15); color: #94a3b8; }
+        .act-main { flex: 1; }
+        .act-title { color: #e2e8f0; font-weight: 600; }
+        .act-desc { color: #94a3b8; margin-top: 3px; line-height: 1.5; }
+
+        /* ========== 保理含义标签 ========== */
+        .factoring-foot {
+            display: flex; align-items: center; gap: 8px; flex-wrap: wrap;
+            margin-top: 12px; padding: 8px 10px; border-radius: 9px;
+            background: rgba(255,255,255,0.025); border: 1px dashed #1e293b;
+            font-size: 11px; color: #94a3b8; cursor: pointer;
+        }
+        .factoring-foot:hover { border-color: #334155; }
+        .fact-chip {
+            flex-shrink: 0; font-size: 11px; font-weight: 700;
+            padding: 2px 9px; border-radius: 6px;
+        }
+        .fact-预付机会 { background: rgba(239,68,68,0.15); color: #f87171; }
+        .fact-应收机会 { background: rgba(59,130,246,0.15); color: #60a5fa; }
+        .fact-观望 { background: rgba(100,116,139,0.15); color: #94a3b8; }
+        .fact-风险 { background: rgba(239,68,68,0.22); color: #fca5a5; }
+        .fact-收紧 { background: rgba(245,158,11,0.15); color: #fbbf24; }
+
+        .metric-table { width: 100%; border-collapse: collapse; margin: 10px 0; }
+        .metric-table th, .metric-table td {
+            padding: 7px 10px; font-size: 12px; text-align: left;
+            border-bottom: 1px solid rgba(255,255,255,0.05); color: #cbd5e1;
+        }
+        .metric-table th { color: #64748b; font-weight: 500; }
+        .metric-note {
+            font-size: 11px; color: #fbbf24; background: rgba(245,158,11,0.08);
+            padding: 8px 10px; border-radius: 8px; margin: 8px 0; line-height: 1.5;
+        }
+
+        /* ========== 机会池 ========== */
+        .pool-grid {
+            display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 12px;
+        }
+        .company-card {
+            background: #111827; border: 1px solid #1e293b; border-radius: 12px;
+            padding: 14px 16px; cursor: pointer; transition: border-color 0.2s;
+        }
+        .company-card:hover { border-color: #3b82f6; }
+        .company-head { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; }
+        .company-name { font-size: 14px; font-weight: 700; color: #f1f5f9; flex: 1; }
+        .company-pool {
+            font-size: 10px; color: #60a5fa; background: rgba(59,130,246,0.1);
+            padding: 2px 8px; border-radius: 6px;
+        }
+        .priority-tag {
+            font-size: 10px; font-weight: 700; color: #fbbf24;
+            background: rgba(245,158,11,0.12); padding: 2px 8px; border-radius: 6px;
+        }
+        .company-meta { font-size: 11px; color: #94a3b8; line-height: 1.7; }
+        .company-signals { display: flex; gap: 4px; flex-wrap: wrap; margin-top: 8px; }
+        .sig-chip {
+            font-size: 10px; padding: 2px 7px; border-radius: 5px;
+            background: #1e293b; color: #94a3b8;
+        }
+        .sig-chip.on { background: rgba(59,130,246,0.15); color: #60a5fa; }
+
     </style>
 </head>
 <body>
@@ -576,6 +713,7 @@
     <a class="nav-btn active" href="#/" data-route="/">🏠 总览</a>
     <a class="nav-btn" href="#/news" data-route="/news">📰 新闻</a>
     <a class="nav-btn" href="#/prices" data-route="/prices">📈 价格走势</a>
+    <a class="nav-btn" href="#/pools" data-route="/pools">🎯 机会池</a>
 </div>
 
 <div class="container" id="mainContainer">
@@ -638,6 +776,44 @@
         </div>
         <div class="quick-grid" id="priceQuickView">
             <div class="loading">加载中...</div>
+        </div>
+    </div>
+
+    <!-- ===== 三栏工作台 ===== -->
+    <div class="section page-section" data-page="home">
+        <div class="section-header">
+            <span class="section-icon">🖥️</span>
+            <span class="section-title">保理工作台</span>
+            <span class="section-badge">每条信息落到一个动作：盯 / 查 / 跟 / 放</span>
+        </div>
+        <div class="workbench">
+            <div class="wb-col">
+                <div class="wb-title">📡 行情雷达与预警</div>
+                <div class="wb-block">
+                    <div class="wb-sub">涨跌雷达（月窗口）</div>
+                    <div id="radarList"><div class="loading">加载中...</div></div>
+                </div>
+                <div class="wb-block">
+                    <div class="wb-sub">🚨 跌价预警</div>
+                    <div id="alertPanel"></div>
+                </div>
+                <div class="wb-block">
+                    <div class="wb-sub">🌡️ 周期温度计（自跟踪分位）</div>
+                    <div id="tempPanel"></div>
+                </div>
+                <div class="wb-block">
+                    <div class="wb-sub">💱 价差监控</div>
+                    <div id="spreadPanel"></div>
+                </div>
+            </div>
+            <div class="wb-col">
+                <div class="wb-title">🎯 机会池速览 <a href="#/pools" class="section-link" style="margin-left:auto">全部 →</a></div>
+                <div id="poolPreview"><div class="loading">加载中...</div></div>
+            </div>
+            <div class="wb-col">
+                <div class="wb-title">✅ 动作清单</div>
+                <div id="actionList"><div class="loading">加载中...</div></div>
+            </div>
         </div>
     </div>
 
@@ -1309,6 +1485,26 @@
     </div>
 
 
+    <!-- ===== 机会池 ===== -->
+    <div class="section page-section" data-page="pools">
+        <div class="section-header">
+            <span class="section-icon">🎯</span>
+            <span class="section-title">供应商机会池</span>
+            <span class="section-badge" id="poolCount">加载中</span>
+        </div>
+        <div class="news-tabs" id="poolTabs">
+            <button class="news-tab active" data-pool="all">全部</button>
+            <button class="news-tab" data-pool="优先跟进">⭐ 优先跟进</button>
+            <button class="news-tab" data-pool="存储模组">存储模组</button>
+            <button class="news-tab" data-pool="MLCC代理">MLCC代理</button>
+            <button class="news-tab" data-pool="连接器">连接器</button>
+            <button class="news-tab" data-pool="PCB">PCB</button>
+            <button class="news-tab" data-pool="电源IC">电源IC</button>
+            <button class="news-tab" data-pool="液冷散热">液冷散热</button>
+        </div>
+        <div class="pool-grid" id="poolGrid"><div class="loading">加载中...</div></div>
+    </div>
+
 <script src="app.js"></script>
 
 <!-- 阻容感详情弹窗 -->
@@ -1330,6 +1526,27 @@
             <button class="product-info-close" onclick="closeProductInfo()">✕</button>
         </div>
         <div id="prodInfoBody"></div>
+    </div>
+</div>
+<!-- 行情明细弹窗（保理含义/窗口/温度计） -->
+<div class="detail-modal-overlay" id="metricModal" onclick="if(event.target===this)closeMetricDetail()">
+    <div class="detail-modal">
+        <div class="detail-modal-title">
+            <span id="metricModalTitle">行情明细</span>
+            <button class="detail-modal-close" onclick="closeMetricDetail()">✕</button>
+        </div>
+        <div id="metricModalBody"></div>
+    </div>
+</div>
+
+<!-- 企业画像弹窗 -->
+<div class="detail-modal-overlay" id="companyModal" onclick="if(event.target===this)closeCompanyDetail()">
+    <div class="detail-modal">
+        <div class="detail-modal-title">
+            <span id="companyModalTitle">企业画像</span>
+            <button class="detail-modal-close" onclick="closeCompanyDetail()">✕</button>
+        </div>
+        <div id="companyModalBody"></div>
     </div>
 </div>
 </body>

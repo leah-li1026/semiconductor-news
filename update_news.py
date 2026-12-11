@@ -125,6 +125,20 @@ def item_id(link, title):
     return hashlib.md5(raw.encode('utf-8')).hexdigest()[:12]
 
 
+def norm_title(t):
+    return re.sub(r'[^\w一-龥]', '', (t or '').lower())
+
+
+def title_sim(a, b):
+    """标题二元字组相似度（事件级去重：同一事件多源转载只留一条）"""
+    a, b = norm_title(a), norm_title(b)
+    if not a or not b:
+        return 0.0
+    ga = {a[i:i + 2] for i in range(len(a) - 1)} or {a}
+    gb = {b[i:i + 2] for i in range(len(b) - 1)} or {b}
+    return len(ga & gb) / len(ga | gb)
+
+
 def parse_feed(xml_text):
     """兼容 RSS 2.0 / Atom，返回 [{title, link, desc, pub_date}]"""
     items = []
@@ -207,7 +221,11 @@ def clean_desc(html_text, limit=160):
 
 def scrape_all():
     """抓取所有源，返回新条目列表与源健康状态"""
-    existing_ids = {it.get('id') for it in load_history().get('items', [])}
+    hist = load_history().get('items', [])
+    existing_ids = {it.get('id') for it in hist}
+    # 近 14 天的标题池，用于事件级去重（同一事件多源转载只留一条）
+    cutoff14 = (datetime.now() - timedelta(days=14)).strftime('%Y-%m-%d')
+    recent_titles = [it.get('title', '') for it in hist if (it.get('fetched_at') or '')[:10] >= cutoff14]
     new_items = []
     health = {}
     for src in SOURCES:
@@ -224,6 +242,13 @@ def scrape_all():
             if (src['name'] in GENERAL_SOURCES and domain == 'industry'
                     and not SEMI_KEYWORDS.search(f"{it['title']} {it['desc']}")):
                 continue
+            # 金融源里的社会/杂讯：既非金融也非半导体的丢弃
+            if (src['domain'] == 'finance' and domain == 'industry'
+                    and not SEMI_KEYWORDS.search(f"{it['title']} {it['desc']}")):
+                continue
+            # 事件级去重：与近期任一条标题相似度 >0.55 视为同一事件转载
+            if any(title_sim(it['title'], t) > 0.55 for t in recent_titles):
+                continue
             new_items.append({
                 'id': iid,
                 'title': it['title'][:120],
@@ -238,6 +263,7 @@ def scrape_all():
                 'fetched_at': datetime.now().strftime('%Y-%m-%d %H:%M'),
             })
             existing_ids.add(iid)
+            recent_titles.append(it['title'])
             count += 1
         print(f"{'✅' if items else '❌'} 新增 {count} 条")
     return new_items, health
@@ -356,6 +382,13 @@ def main():
     print("🧠 生成每日要点 ...")
     data['daily_summary'] = build_summary(data)
     save_history(data)
+    # 机会池：新闻命中「进供应链/通过认证/扩产/投产」自动入库
+    try:
+        from opportunities import intake_news
+        added, total = intake_news()
+        print(f"🎯 机会池新闻命中入库 {added} 家（池内共 {total} 家）")
+    except Exception as e:
+        print(f"  ⚠️ 机会池入库失败: {e}")
     print(f"✅ 完成，新增 {len(new_items)} 条")
 
 

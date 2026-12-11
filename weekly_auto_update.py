@@ -36,9 +36,11 @@ def main() -> int:
     run([sys.executable, "update_prices.py"])
     log("运行 update_passive.py ...")
     run([sys.executable, "update_passive.py"])
+    log("运行 build_metrics.py ...")
+    run([sys.executable, "build_metrics.py"])
 
     run(["git", "add", "index.html", "passive_history.json",
-         "_storage_history.json", "_analysis_data.json"])
+         "_storage_history.json", "_analysis_data.json", "metrics.json"])
     diff = run(["git", "diff", "--cached", "--quiet"])
     if diff.returncode == 0:
         log("抓取完成但无数据变更，结束")

@@ -11,6 +11,8 @@ let storageHistoryData = null;
 let passiveHistoryData = null;
 let newsHistoryData = null;
 let analysisData = null;
+let metricsData = null;        // 统一指标层（全站数字唯一口径）
+let opportunitiesData = null;  // 机会池
 let chartInstances = [];
 let RANGE_DAYS = 0;          // 0 = 全部
 let currentNewsQuad = 'all'; // 新闻四象限筛选
@@ -34,6 +36,7 @@ function route() {
     let page = 'home';
     if (path.startsWith('/news')) page = 'news';
     else if (path.startsWith('/prices')) page = 'prices';
+    else if (path.startsWith('/pools')) page = 'pools';
 
     document.querySelectorAll('.page-section').forEach(s => {
         s.style.display = s.dataset.page === page ? 'block' : 'none';
@@ -554,7 +557,7 @@ function wireControls() {
             destroyCharts();
             renderStorageCharts();
             renderPassiveCharts();
-            renderRank();
+            renderRankM();
         });
     });
     // 价格品类子导航
@@ -570,6 +573,14 @@ function wireControls() {
             renderNewsTimeline();
         });
     });
+    // 机会池分池
+    document.querySelectorAll('#poolTabs .news-tab').forEach(btn => {
+        btn.addEventListener('click', () => {
+            document.querySelectorAll('#poolTabs .news-tab').forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+            renderPools();
+        });
+    });
     // 导航链接由 hash 驱动
     window.addEventListener('hashchange', route);
 }
@@ -582,13 +593,19 @@ async function init() {
     Chart.defaults.font.family = '-apple-system, PingFang SC, Microsoft YaHei, sans-serif';
 
     destroyCharts();
+    await loadMetrics();
+    await loadOpportunities();
     await loadStorageHistory();
     renderStorageCharts();
     await loadPassiveHistory();   // 内部会调 renderPassiveCharts / updatePassiveDates
-    renderRank();
-    renderQuickView();
+    renderRankM();
+    renderQuickViewM();
     await loadAnalysisData();
+    renderHighlightsM();          // 指标层要点覆盖分析要点（数字同口径）
     await loadNewsHistory();
+    renderWorkbench();
+    injectFactoringFooters();
+    renderPools();
     makeStorageProductsClickable();
     route();
 }
@@ -987,3 +1004,465 @@ function makeStorageProductsClickable() {
     });
 }
 
+
+// ============================================================
+// ===== 统一指标层渲染（全站数字唯一口径 metrics.json）=====
+// ============================================================
+async function loadMetrics() {
+    try {
+        const resp = await fetch('metrics.json?' + Date.now());
+        if (resp.ok) metricsData = await resp.json();
+    } catch (e) { console.log('metrics load failed:', e); }
+}
+
+async function loadOpportunities() {
+    try {
+        const resp = await fetch('opportunities.json?' + Date.now());
+        if (resp.ok) opportunitiesData = await resp.json();
+    } catch (e) { console.log('opportunities load failed:', e); }
+}
+
+const FACT_ORDER = { '风险': 0, '收紧': 1, '预付机会': 2, '应收机会': 3, '观望': 4 };
+
+function fmtPrice(it) {
+    const v = it.price;
+    const dec = it.currency === '$' ? (v >= 100 ? 0 : 2) : (v >= 100 ? 0 : v >= 1 ? 2 : 4);
+    return it.currency + v.toFixed(dec);
+}
+
+function chgText(win) {
+    if (!win || win.pct == null) return { txt: '基线重建中', cls: 'rank-flat', arrow: '—' };
+    const arrow = win.pct > 0.5 ? '▲' : win.pct < -0.5 ? '▼' : '—';
+    const cls = win.pct > 0.5 ? 'rank-up' : win.pct < -0.5 ? 'rank-down' : 'rank-flat';
+    let txt = arrow + ' ' + (win.pct >= 0 ? '+' : '') + win.pct.toFixed(1) + '%';
+    if (!win.exact) txt += '·' + win.span_days + '天';
+    return { txt, cls, arrow };
+}
+
+function groupFactoringLabel(group) {
+    const items = (metricsData?.items || []).filter(it => it.group === group && !it.trust_note);
+    if (!items.length) return null;
+    let best = items[0];
+    for (const it of items) {
+        if ((FACT_ORDER[it.factoring.label] ?? 9) < (FACT_ORDER[best.factoring.label] ?? 9)) best = it;
+    }
+    return best.factoring;
+}
+
+// ---- 五大要点（来自指标层）----
+function renderHighlightsM() {
+    const list = document.getElementById('highlightList');
+    if (!list || !metricsData) return;
+    const hs = metricsData.highlights || [];
+    if (!hs.length) return;
+    const numClass = ['n1', 'n2', 'n3', 'n4', 'n5'];
+    const colorMap = { '暴涨': 'htag-up', '涨价': 'htag-up', '降价': 'htag-down', '待传导': 'htag-alert', '企稳': 'htag-info', '紧缺': 'htag-up', '放量': 'htag-up', '风险': 'htag-down', '收紧': 'htag-alert', '预付机会': 'htag-up', '应收机会': 'htag-up', '观望': 'htag-info' };
+    list.innerHTML = hs.slice(0, 5).map((h, i) => `
+        <li class="highlight-item">
+            <div class="highlight-num ${numClass[i] || 'n5'}">${i + 1}</div>
+            <div class="highlight-text">
+                <strong>${h.title || ''}</strong>
+                <p>${h.desc || ''}</p>
+            </div>
+            <span class="highlight-tag ${colorMap[h.tag] || 'htag-info'}">${h.tag || ''}</span>
+        </li>
+    `).join('');
+}
+
+// ---- 价格速览（来自指标层）----
+function renderQuickViewM() {
+    const box = document.getElementById('priceQuickView');
+    if (!box || !metricsData) return;
+    const picks = [
+        ['dram', 'DRAM'], ['rdimm', 'DDR5 服务器'], ['enterprise_ssd', '企业级SSD'],
+        ['consumer_ssd', '消费级SSD'], ['lpddr', 'LPDDR5X'], ['nand_wafer', 'NAND Wafer'],
+    ];
+    box.innerHTML = '';
+    for (const [g, label] of picks) {
+        // 与映射卡同口径：取该品类涨跌绝对值最大的代表品种
+        const cands = (metricsData.items || []).filter(x => x.group === g && !x.trust_note && x.windows.d30.pct != null);
+        const it = (cands.length ? cands.reduce((a, b) =>
+                Math.abs(b.windows.d30.pct) > Math.abs(a.windows.d30.pct) ? b : a)
+            : (metricsData.items || []).find(x => x.group === g));
+        if (!it) continue;
+        const w = it.windows.d30;
+        const chg = chgText(w);
+        const card = document.createElement('a');
+        card.className = 'quick-card';
+        card.href = '#/prices/storage';
+        card.onclick = (e) => { e.preventDefault(); showMetricDetail(it.id); };
+        const t = document.createElement('div'); t.className = 'quick-label'; t.textContent = label;
+        const v = document.createElement('div'); v.className = 'quick-value'; v.textContent = fmtPrice(it);
+        const c = document.createElement('div'); c.className = 'quick-change ' + chg.cls.replace('rank-', 'q-');
+        c.textContent = '月 ' + chg.txt;
+        const d = document.createElement('div'); d.className = 'quick-date'; d.textContent = '截至 ' + it.as_of;
+        const f = document.createElement('div'); f.className = 'quick-date';
+        f.textContent = '保理含义：' + it.factoring.label;
+        card.append(t, v, c, d, f);
+        box.appendChild(card);
+    }
+}
+
+// ---- 涨跌排行（周/月双窗口，来自指标层）----
+function renderRankM() {
+    const box = document.getElementById('rankList');
+    if (!box || !metricsData) return;
+    const rows = (metricsData.items || [])
+        .filter(it => !it.trust_note && it.windows.d30.pct != null)
+        .sort((a, b) => b.windows.d30.pct - a.windows.d30.pct);
+    box.innerHTML = '';
+    if (!rows.length) { box.innerHTML = '<div class="loading">暂无数据</div>'; return; }
+    rows.slice(0, 20).forEach((it, i) => {
+        const row = document.createElement('div');
+        row.className = 'rank-row';
+        row.style.cursor = 'pointer';
+        row.onclick = () => showMetricDetail(it.id);
+        const idx = document.createElement('span'); idx.className = 'rank-idx'; idx.textContent = String(i + 1);
+        const name = document.createElement('span'); name.className = 'rank-name';
+        name.textContent = it.name + (it.brand ? ' · ' + it.brand : '');
+        const group = document.createElement('span'); group.className = 'rank-group';
+        group.textContent = it.group_label;
+        const prices = document.createElement('span'); prices.className = 'rank-prices';
+        prices.textContent = fmtPrice(it) + ' · 周 ' + chgText(it.windows.d7).txt.replace(/·\d+天/, '');
+        const change = document.createElement('span'); change.className = 'rank-change ' + chgText(it.windows.d30).cls;
+        change.textContent = '月 ' + chgText(it.windows.d30).txt;
+        row.append(idx, name, group, prices, change);
+        box.appendChild(row);
+    });
+}
+
+// ---- 三栏工作台 ----
+function renderWorkbench() {
+    if (!metricsData) return;
+
+    // 左：涨跌雷达
+    const radar = document.getElementById('radarList');
+    if (radar) {
+        const rows = (metricsData.items || [])
+            .filter(it => !it.trust_note && it.windows.d30.pct != null)
+            .sort((a, b) => Math.abs(b.windows.d30.pct) - Math.abs(a.windows.d30.pct))
+            .slice(0, 10);
+        radar.innerHTML = '';
+        rows.forEach(it => {
+            const chg = chgText(it.windows.d30);
+            const el = document.createElement('div');
+            el.className = 'radar-row';
+            el.onclick = () => showMetricDetail(it.id);
+            const n = document.createElement('span'); n.className = 'radar-name'; n.textContent = it.name;
+            const p = document.createElement('span'); p.className = 'radar-price'; p.textContent = fmtPrice(it);
+            const c = document.createElement('span'); c.className = 'radar-chg ' + chg.cls; c.textContent = chg.txt;
+            el.append(n, p, c);
+            radar.appendChild(el);
+        });
+    }
+
+    // 左：跌价预警
+    const alertPanel = document.getElementById('alertPanel');
+    if (alertPanel) {
+        const alerts = metricsData.alerts || [];
+        alertPanel.innerHTML = '';
+        if (!alerts.length) {
+            alertPanel.innerHTML = '<div style="font-size:12px;color:#64748b">当前无品类触发跌价预警（阈值：30 天 -15% 黄 / -25% 红）</div>';
+        }
+        alerts.forEach(a => {
+            const el = document.createElement('div');
+            el.className = 'alert-card ' + a.level;
+            const head = document.createElement('div');
+            head.className = 'alert-head';
+            head.textContent = (a.level === 'red' ? '🔴 ' : '🟡 ') + a.group_label + ' 月' + a.chg30 + '% · ' + a.example_item;
+            const act = document.createElement('div');
+            act.className = 'alert-action';
+            act.textContent = a.reason + '｜建议：' + a.action;
+            el.append(head, act);
+            alertPanel.appendChild(el);
+        });
+    }
+
+    // 左：周期温度计（自跟踪分位）
+    const tempPanel = document.getElementById('tempPanel');
+    if (tempPanel) {
+        const hot = (metricsData.items || [])
+            .filter(it => it.percentile != null)
+            .sort((a, b) => b.percentile - a.percentile)
+            .slice(0, 6);
+        tempPanel.innerHTML = '';
+        hot.forEach(it => {
+            const lv = it.percentile >= 80 ? 'high' : it.percentile >= 50 ? 'mid' : 'low';
+            const note = it.percentile >= 80 ? '周期高位慎押' : it.percentile >= 50 ? '中位' : '低位';
+            const el = document.createElement('div');
+            el.className = 'temp-row';
+            el.style.cursor = 'pointer';
+            el.onclick = () => showMetricDetail(it.id);
+            const name = document.createElement('span'); name.className = 'temp-name'; name.textContent = it.name;
+            const track = document.createElement('span'); track.className = 'temp-track';
+            const fill = document.createElement('span'); fill.className = 'temp-fill ' + lv;
+            fill.style.width = Math.min(it.percentile, 100) + '%';
+            track.appendChild(fill);
+            const val = document.createElement('span'); val.className = 'temp-val';
+            val.textContent = it.percentile + '% · ' + note;
+            el.append(name, track, val);
+            tempPanel.appendChild(el);
+        });
+    }
+
+    // 左：价差监控
+    const spreadPanel = document.getElementById('spreadPanel');
+    if (spreadPanel) {
+        spreadPanel.innerHTML = '';
+        (metricsData.spreads || []).slice(0, 5).forEach(s => {
+            const warn = s.signal.indexOf('预警') >= 0;
+            const el = document.createElement('div');
+            el.className = 'spread-row';
+            const name = document.createElement('span'); name.className = 'spread-name';
+            name.textContent = s.name + ' (' + s.spread_pct + '%)';
+            const sig = document.createElement('span'); sig.className = 'spread-sig ' + (warn ? 'warn' : 'ok');
+            sig.textContent = s.signal;
+            el.append(name, sig);
+            spreadPanel.appendChild(el);
+        });
+    }
+
+    // 中：机会池速览
+    const poolPreview = document.getElementById('poolPreview');
+    if (poolPreview && opportunitiesData) {
+        poolPreview.innerHTML = '';
+        const list = (opportunitiesData.companies || []).slice(0, 6);
+        if (!list.length) {
+            poolPreview.innerHTML = '<div style="font-size:12px;color:#64748b">暂无企业，新闻命中「进供应链/认证/扩产」会自动入库</div>';
+        }
+        list.forEach(c => {
+            const el = document.createElement('div');
+            el.className = 'action-row';
+            el.onclick = () => showCompanyDetail(c.name);
+            const sigs = Object.entries(c.signals || {}).filter(([, v]) => v).map(([k]) => k);
+            const badge = document.createElement('div');
+            badge.className = 'act-badge act-跟';
+            badge.textContent = '🎯';
+            const main = document.createElement('div');
+            main.className = 'act-main';
+            const t = document.createElement('div'); t.className = 'act-title';
+            t.textContent = c.name + '　';
+            if (c.priority) {
+                const tag = document.createElement('span');
+                tag.className = 'priority-tag';
+                tag.textContent = '⭐ 优先跟进';
+                t.appendChild(tag);
+            }
+            const d = document.createElement('div'); d.className = 'act-desc';
+            d.textContent = c.pool + '｜信号：' + (sigs.join('、') || '待补充') + '｜' + ((c.profile && c.profile['适配场景']) || '');
+            main.append(t, d);
+            el.append(badge, main);
+            poolPreview.appendChild(el);
+        });
+    }
+
+    // 右：动作清单（盯 / 查 / 跟 / 放）
+    const actionList = document.getElementById('actionList');
+    if (actionList && metricsData) {
+        const actions = [];
+        (metricsData.alerts || []).forEach(a => {
+            actions.push({ act: a.level === 'red' ? '盯' : '查', title: a.group_label + ' 月' + a.chg30 + '%', desc: a.action, key: 'group:' + a.group });
+        });
+        (metricsData.items || []).filter(it => !it.trust_note).forEach(it => {
+            const f = it.factoring.label;
+            if (f === '风险' || f === '收紧') {
+                actions.push({ act: '查', title: it.name + ' ' + f, desc: it.factoring.text, key: it.id });
+            } else if (f === '预付机会' || f === '应收机会') {
+                actions.push({ act: '跟', title: it.name + '【' + f + '】', desc: it.factoring.text, key: it.id });
+            }
+        });
+        // 「跟」按月涨跌幅取前 5，避免清单被机会刷屏
+        const followIdx = actions.map((a, i) => a.act === '跟' ? i : -1).filter(i => i >= 0);
+        if (followIdx.length > 5) {
+            followIdx.slice(5).reverse().forEach(i => actions.splice(i, 1));
+        }
+        (metricsData.spreads || []).filter(s => s.signal.indexOf('预警') >= 0).forEach(s => {
+            actions.push({ act: '查', title: s.name, desc: s.detail + ' — ' + s.signal, key: '' });
+        });
+        (metricsData.items || []).filter(it => !it.trust_note && it.factoring.label === '观望'
+            && it.volatility && it.volatility.level === 'normal' && it.windows.d30.pct != null)
+            .slice(0, 3).forEach(it => {
+                actions.push({ act: '放', title: it.name + ' 可正常推进', desc: it.factoring.text, key: it.id });
+            });
+
+        actionList.innerHTML = '';
+        actions.slice(0, 14).forEach(a => {
+            const el = document.createElement('div');
+            el.className = 'action-row';
+            if (a.key) {
+                el.style.cursor = 'pointer';
+                el.onclick = () => a.key.startsWith('group:') ? (location.hash = '#/prices/rank') : showMetricDetail(a.key);
+            }
+            const badge = document.createElement('div');
+            badge.className = 'act-badge act-' + a.act;
+            badge.textContent = a.act;
+            const main = document.createElement('div');
+            main.className = 'act-main';
+            const t = document.createElement('div'); t.className = 'act-title'; t.textContent = a.title;
+            const d = document.createElement('div'); d.className = 'act-desc'; d.textContent = a.desc;
+            main.append(t, d);
+            el.append(badge, main);
+            actionList.appendChild(el);
+        });
+    }
+}
+
+// ---- 保理含义标签注入（每张价格卡底部固定一行）----
+const CARD_METRIC_MAP = [
+    ['DRAM 现货价格', 'dram'], ['DDR5 服务器合约价', 'rdimm'], ['企业级SSD价格', 'enterprise_ssd'],
+    ['消费级SSD价格', 'consumer_ssd'], ['LPDDR5X 移动端价格', 'lpddr'], ['NAND Flash Wafer 价格', 'nand_wafer'],
+    ['MLCC 贴片电容', 'MLCC'], ['贴片电阻', '电阻'], ['贴片电感', '电感'], ['PCB 板材', 'PCB'],
+];
+
+function injectFactoringFooters() {
+    if (!metricsData) return;
+    document.querySelectorAll('.price-card').forEach(card => {
+        const titleEl = card.querySelector('.price-card-title');
+        if (!titleEl) return;
+        const title = titleEl.textContent;
+        const hit = CARD_METRIC_MAP.find(([k]) => title.indexOf(k) >= 0);
+        if (!hit) return;
+        const fact = groupFactoringLabel(hit[1]);
+        if (!fact) return;
+        if (card.querySelector('.factoring-foot')) return;
+        const foot = document.createElement('div');
+        foot.className = 'factoring-foot';
+        const chip = document.createElement('span');
+        chip.className = 'fact-chip fact-' + fact.label;
+        chip.textContent = '保理含义 · ' + fact.label;
+        const text = document.createElement('span');
+        text.textContent = fact.text + '（点击查看明细）';
+        foot.append(chip, text);
+        foot.onclick = () => showMetricDetail('group:' + hit[1]);
+        card.appendChild(foot);
+    });
+}
+
+// ---- 行情明细弹窗 ----
+function showMetricDetail(key) {
+    let items = [];
+    let title = '';
+    if (key.startsWith('group:')) {
+        const g = key.slice(6);
+        items = (metricsData?.items || []).filter(it => it.group === g);
+        title = (items[0] && items[0].group_label) || g;
+    } else {
+        items = (metricsData?.items || []).filter(it => it.id === key);
+        title = items.length ? items[0].name : key;
+    }
+    if (!items.length) return;
+
+    let html = '';
+    for (const it of items) {
+        const w = it.windows;
+        const pctCls = v => v == null ? 'rank-flat' : v > 0.5 ? 'rank-up' : v < -0.5 ? 'rank-down' : 'rank-flat';
+        const winRow = k => {
+            const x = w[k];
+            const lbl = metricsData.window_labels[k];
+            const span = x.exact ? '' : '（实际跨度 ' + x.span_days + ' 天）';
+            const pctTxt = x.pct == null ? '—' : (x.pct >= 0 ? '+' : '') + x.pct.toFixed(1) + '%';
+            return '<tr><td>' + lbl + '窗口</td>' +
+                '<td class="' + pctCls(x.pct) + '">' + pctTxt + '</td>' +
+                '<td style="color:#64748b">' + (x.base ? '基准 ' + x.base : '基线重建中') + ' ' + span + '</td></tr>';
+        };
+        html += '<div style="margin-bottom:18px">' +
+            '<div style="font-size:15px;font-weight:700;color:#e2e8f0;margin-bottom:6px">' +
+            it.name + (it.brand ? ' · ' + it.brand : '') +
+            ' <span class="fact-chip fact-' + it.factoring.label + '" style="margin-left:8px">' + it.factoring.label + '</span></div>' +
+            '<div style="font-size:12px;color:#94a3b8;margin-bottom:8px">现价 <strong style="color:#f1f5f9;font-size:14px">' +
+            fmtPrice(it) + '</strong>（截至 ' + it.as_of + '） · ' + it.group_label + '</div>' +
+            '<table class="metric-table"><tr><th>窗口</th><th>涨跌</th><th>基准</th></tr>' +
+            winRow('d1') + winRow('d7') + winRow('d30') + winRow('d90') + '</table>' +
+            '<div style="display:flex;gap:16px;flex-wrap:wrap;font-size:12px;color:#94a3b8;margin:8px 0">' +
+            '<span>🌡️ 自跟踪分位 <strong style="color:#e2e8f0">' + (it.percentile == null ? '—' : it.percentile + '%') + '</strong>' +
+            (it.percentile >= 80 ? ' · <span style="color:#f87171">周期高位慎押</span>' : '') + '</span>' +
+            '<span>📊 30天振幅 <strong style="color:#e2e8f0">' + (it.amplitude_30d == null ? '—' : it.amplitude_30d + '%') + '</strong></span>' +
+            '<span>' + it.volatility.text + '</span></div>' +
+            '<div class="factoring-foot" style="cursor:default">' +
+            '<span class="fact-chip fact-' + it.factoring.label + '">保理含义 · ' + it.factoring.label + '</span>' +
+            '<span>' + it.factoring.text + '</span></div>' +
+            (it.trust_note ? '<div class="metric-note">⚠️ ' + it.trust_note + '</div>' : '') +
+            (it.alert.level !== 'none' ? '<div class="metric-note">🚨 ' + it.alert.reason + '｜建议：' +
+                (it.alert.level === 'red' ? '只收不放、催缴保证金、重估押品货值' : '关注备货节奏、控制新增敞口') + '</div>' : '') +
+            '</div>';
+    }
+    document.getElementById('metricModalTitle').textContent = title + ' · 行情明细（统一口径）';
+    document.getElementById('metricModalBody').innerHTML = html;
+    document.getElementById('metricModal').classList.add('show');
+}
+
+function closeMetricDetail() {
+    document.getElementById('metricModal').classList.remove('show');
+}
+
+// ---- 机会池 ----
+function renderPools() {
+    const grid = document.getElementById('poolGrid');
+    const countEl = document.getElementById('poolCount');
+    if (!grid || !opportunitiesData) return;
+    const all = opportunitiesData.companies || [];
+    const active = document.querySelector('#poolTabs .news-tab.active');
+    const filter = active ? active.dataset.pool : 'all';
+    const list = all.filter(c => filter === 'all' ? true
+        : filter === '优先跟进' ? c.priority : c.pool === filter);
+    if (countEl) countEl.textContent = list.length + ' 家';
+    grid.innerHTML = '';
+    if (!list.length) {
+        grid.innerHTML = '<div class="loading">该池暂无企业（新闻命中「进供应链/认证/扩产」自动入库）</div>';
+        return;
+    }
+    list.forEach(c => {
+        const el = document.createElement('div');
+        el.className = 'company-card';
+        el.onclick = () => showCompanyDetail(c.name);
+        const sigs = Object.entries(c.signals || {}).map(([k, v]) =>
+            '<span class="sig-chip ' + (v ? 'on' : '') + '">' + k + '</span>').join('');
+        const p = c.profile || {};
+        el.innerHTML =
+            '<div class="company-head">' +
+            '<span class="company-name">' + c.name + '</span>' +
+            '<span class="company-pool">' + c.pool + '</span>' +
+            (c.priority ? '<span class="priority-tag">⭐ 优先跟进</span>' : '') +
+            '</div>' +
+            '<div class="company-meta">主营：' + (p['主营'] || '待补充') + '<br>' +
+            '适配场景：' + (p['适配场景'] || '待评估') + '｜评分信号 ' + (c.score || 0) + ' 项</div>' +
+            '<div class="company-signals">' + sigs + '</div>';
+        grid.appendChild(el);
+    });
+}
+
+function showCompanyDetail(name) {
+    const c = (opportunitiesData?.companies || []).find(x => x.name === name);
+    if (!c) return;
+    const p = c.profile || {};
+    const rows = [
+        ['主营', p['主营']], ['下游大客户', p['下游']], ['年营收区间', p['营收区间']],
+        ['典型账期', p['账期']], ['适配场景', p['适配场景']],
+        ['涉诉/被执行', p['涉诉']], ['近期招聘量', p['招聘']],
+    ].filter(([, v]) => v);
+    let html = '<div style="margin-bottom:12px">' +
+        '<span class="company-pool">' + c.pool + '</span> ' +
+        (c.priority ? '<span class="priority-tag">⭐ 优先跟进</span>' : '') +
+        '<div style="font-size:12px;color:#94a3b8;margin-top:8px">评分信号 ' + (c.score || 0) + ' 项（命中 ≥2 标优先跟进）</div></div>';
+    if (rows.length) {
+        html += '<table class="metric-table"><tr><th>画像字段</th><th>内容</th></tr>' +
+            rows.map(([k, v]) => '<tr><td style="color:#64748b">' + k + '</td><td>' + v + '</td></tr>').join('') + '</table>';
+    }
+    const sigs = Object.entries(c.signals || {}).filter(([, v]) => v).map(([k]) => k);
+    html += '<div class="company-signals" style="margin:10px 0">' +
+        (sigs.map(s => '<span class="sig-chip on">' + s + '</span>').join('') || '<span class="sig-chip">暂无命中信号</span>') + '</div>';
+    if (c.news_hits && c.news_hits.length) {
+        html += '<div class="wb-sub" style="margin-top:12px">新闻命中</div>' +
+            c.news_hits.map(h => '<div style="font-size:12px;padding:6px 0;border-bottom:1px solid rgba(255,255,255,0.05)">' +
+                '<a href="' + h.link + '" target="_blank" style="color:#60a5fa;text-decoration:none">' + h.title + '</a>' +
+                '<div style="color:#64748b;font-size:11px;margin-top:2px">' + h.date + ' · ' + h.source + '</div></div>').join('');
+    }
+    if (c.notes) html += '<div class="metric-note">📝 ' + c.notes + '</div>';
+    document.getElementById('companyModalTitle').textContent = c.name + ' · 企业画像';
+    document.getElementById('companyModalBody').innerHTML = html;
+    document.getElementById('companyModal').classList.add('show');
+}
+
+function closeCompanyDetail() {
+    document.getElementById('companyModal').classList.remove('show');
+}
