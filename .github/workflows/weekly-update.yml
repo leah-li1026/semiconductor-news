@@ -108,7 +108,7 @@ jobs:
           fi
 
       - name: 飞书通知
-        if: always() && secrets.FEISHU_WEBHOOK_URL != ''
+        if: always()
         env:
           FEISHU_WEBHOOK: ${{ secrets.FEISHU_WEBHOOK_URL }}
           STORAGE_OK: ${{ steps.storage.outputs.storage_ok }}
@@ -116,6 +116,12 @@ jobs:
           ANALYSIS_OK: ${{ steps.analysis.outputs.analysis_ok }}
           HAS_CHANGES: ${{ steps.changes.outputs.changed }}
         run: |
+          # 未配置飞书 webhook 则跳过（注意：secrets 不能写在 if 条件里）
+          if [ -z "$FEISHU_WEBHOOK" ]; then
+            echo "未配置 FEISHU_WEBHOOK_URL，跳过飞书通知"
+            exit 0
+          fi
+
           # 构建状态文本
           STATUS_LIST=""
           FAIL_COUNT=0
