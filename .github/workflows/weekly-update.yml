@@ -26,7 +26,7 @@ concurrency:
 jobs:
   update-prices:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 25
 
     steps:
       - name: 检出代码
@@ -48,6 +48,7 @@ jobs:
 
       - name: 更新存储芯片价格
         id: storage
+        timeout-minutes: 8
         run: |
           python update_prices.py
           echo "storage_ok=true" >> $GITHUB_OUTPUT
@@ -55,6 +56,7 @@ jobs:
       - name: 更新阻容感/PCB 价格
         id: passive
         continue-on-error: true
+        timeout-minutes: 10
         run: |
           python update_passive.py
           echo "passive_ok=true" >> $GITHUB_OUTPUT
@@ -62,6 +64,7 @@ jobs:
       - name: LLM 智能分析生成
         id: analysis
         continue-on-error: true
+        timeout-minutes: 5
         env:
           LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
           LLM_BASE_URL: ${{ secrets.LLM_BASE_URL }}
