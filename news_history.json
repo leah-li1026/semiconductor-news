@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-12",
+  "last_update": "2026-12-13",
   "items": [
     {
       "id": "95706e5c58d6",
@@ -462,6 +462,317 @@
       "tags": [],
       "pub_date": "Thu, 10 Dec 2026 08:01:25 +0000",
       "fetched_at": "2026-12-11 18:59"
+    },
+    {
+      "id": "5bf64fd235c1",
+      "title": "魅族将于 2027 年起停止海外地区的 Flyme 云服务",
+      "desc": "IT之家 12 月 13 日消息，11 月 30 日，魅族在其海外官网宣布，因业务调整，自 2027 年 1 月 1 日 00:00（UTC+8）起， Flyme 云服务将在相关地区停止运营，届时云端数据将被删除。 即日起，云同步功能将停止服务，不再支持任何内容的同步或上传。 Flyme 云服务停运后，存储在云端的所有",
+      "link": "https://www.ithome.com/1/041/212.htm",
+      "source": "IT之家",
+      "icon": "📡",
+      "region": "domestic",
+      "domain": "industry",
+      "tags": [],
+      "pub_date": "Sun, 13 Dec 2026 09:42:54 GMT",
+      "fetched_at": "2026-12-13 10:04"
+    },
+    {
+      "id": "cb3cd62db17a",
+      "title": "三星 Galaxy Watch 9、Galaxy Watch Ultra 2 高尔夫特别版手表曝光，有望近期发布",
+      "desc": "IT之家 12 月 13 日消息，科技媒体 Sammobile 今日发文，报道称三星正开发 Galaxy Watch 9 Golf Edition 和 Galaxy Watch Ultra 2 Golf Edition，这两款高尔夫特别版手表有望近期发布。 IT之家从原报道获悉，这两款手表的全新表盘已经曝光，并且 Ga",
+      "link": "https://www.ithome.com/1/041/196.htm",
+      "source": "IT之家",
+      "icon": "📡",
+      "region": "domestic",
+      "domain": "industry",
+      "tags": [],
+      "pub_date": "Sun, 13 Dec 2026 09:14:19 GMT",
+      "fetched_at": "2026-12-13 10:04"
+    },
+    {
+      "id": "530e1414004f",
+      "title": "补贴到手价约 1439.1 元：铁威马 F2-213 两盘位 NAS 开售，RK3576 八核处理器",
+      "desc": "IT之家 12 月 13 日消息，铁威马 F2-213 两盘位 NAS 现已在京东开售， 补贴到手价约 1439.1 元 。该产品采用八核处理器，最高可扩容至 64TB。 据介绍，该产品具备两个 SATA 盘位，总容量可达 64TB，可存储 1500 万张高清照片或 2 万部电影。搭载 RK3576 八核心 SoC，拥",
+      "link": "https://www.ithome.com/1/041/191.htm",
+      "source": "IT之家",
+      "icon": "📡",
+      "region": "domestic",
+      "domain": "finance",
+      "tags": [
+        "政策"
+      ],
+      "pub_date": "Sun, 13 Dec 2026 08:52:37 GMT",
+      "fetched_at": "2026-12-13 10:04"
+    },
+    {
+      "id": "d93cb20260d2",
+      "title": "倍思飓风 8 号 200W 桌面充电站开售：自带 4 根伸缩线共 5C+1A、风冷散热，699 元",
+      "desc": "IT之家 12 月 13 日消息，倍思飓风 8 号 200W 桌面充电站现已开售， 售价 699 元 。 倍思飓风 8 号总功率最高 200W，单口最高 140W 输出，支持 90W 小米澎湃有线秒充；搭载直流离心高速涡扇，实现 140W 满载输出 72 小时不降速，风扇开启 10 分钟可让温度直降 12℃。 倍思飓风",
+      "link": "https://www.ithome.com/1/041/185.htm",
+      "source": "IT之家",
+      "icon": "📡",
+      "region": "domestic",
+      "domain": "finance",
+      "tags": [],
+      "pub_date": "Sun, 13 Dec 2026 08:10:57 GMT",
+      "fetched_at": "2026-12-13 10:04"
+    },
+    {
+      "id": "abae7c41cdfd",
+      "title": "王兴减持理想超1866万股，黄峥减持拼多多380万股",
+      "desc": "根据美国证券交易委员会（SEC）披露的公开文件，近期美团创始人王兴与拼多多创始人黄峥均出现了减持旗下相关股份的动作。根据12月4日至11日披露的多份SEC Form 4文件汇总，王兴通过其控制的持股平台Zijin Global Inc.，在2026年12月1日至10日期间，连续8个交易日卖出了理想汽车A类普通股。在此期",
+      "link": "https://www.36kr.com/newsflashes/4110235911276296",
+      "source": "36氪快讯",
+      "icon": "🚀",
+      "region": "domestic",
+      "domain": "finance",
+      "tags": [],
+      "pub_date": "Sun, 13 Dec 2026 08:00:03 GMT",
+      "fetched_at": "2026-12-13 10:04"
+    },
+    {
+      "id": "98d7b93b7735",
+      "title": "SK 集团会长崔泰源驳斥 AI 泡沫论，预测存储芯片需求将保持强劲",
+      "desc": "IT之家 12 月 13 日消息，据 Businesskorea 报道，12 月 11 日，SK 集团会长崔泰源在首尔出席韩国银行与大韩商工会议所联合研讨会并与韩国央行行长申铉松对话，期间驳斥了 AI 泡沫担忧，预测 AI 与存储半导体需求均将保持强劲。 崔泰源认为，AI 智能体和人形机器人的兴起正从根本上使 IT 需",
+      "link": "https://www.ithome.com/1/041/182.htm",
+      "source": "IT之家",
+      "icon": "📡",
+      "region": "domestic",
+      "domain": "finance",
+      "tags": [
+        "AI",
+        "存储"
+      ],
+      "pub_date": "Sun, 13 Dec 2026 07:56:52 GMT",
+      "fetched_at": "2026-12-13 10:04"
+    },
+    {
+      "id": "08a028873316",
+      "title": "传音推出 itel VistaTab 32 平板：11 英寸 2.5K 屏幕、联发科 Helio G200 芯片",
+      "desc": "IT之家 12 月 13 日消息，传音现已在印尼市场推出 itel VistaTab 32 平板电脑。新机采用联发科 Helio G200 芯片，配备 6GB 内存， 起售价为 329.9 万印尼盾（IT之家注：现汇率合人民币 1197.00 元） 。 据介绍，该平板配备一块 11 英寸屏幕，分辨率为 2560 × 1",
+      "link": "https://www.ithome.com/1/041/179.htm",
+      "source": "IT之家",
+      "icon": "📡",
+      "region": "domestic",
+      "domain": "finance",
+      "tags": [],
+      "pub_date": "Sun, 13 Dec 2026 07:47:01 GMT",
+      "fetched_at": "2026-12-13 10:04"
+    },
+    {
+      "id": "4d21a202b89d",
+      "title": "神牛发布 3 款钥匙扣迷你相机：重约 19g，139 元起",
+      "desc": "IT之家 12 月 13 日消息，神牛发布 3 款钥匙扣迷你相机， 售价 139 元起 ： C210 猫咪款：149 元 C220 胶卷款：139 元 C230 收音机款：139 元 三款钥匙扣迷你相机采用超轻量设计，机身净重约 19g 至 21g，可搭配附赠的金属钥匙扣挂在钥匙、背包、裤袋上；具备拍照、录像（拍摄参数",
+      "link": "https://www.ithome.com/1/041/177.htm",
+      "source": "IT之家",
+      "icon": "📡",
+      "region": "domestic",
+      "domain": "finance",
+      "tags": [],
+      "pub_date": "Sun, 13 Dec 2026 07:42:28 GMT",
+      "fetched_at": "2026-12-13 10:04"
+    },
+    {
+      "id": "d1ed1d93fd90",
+      "title": "《飞屋环游记》照进现实：美国南加州一房屋借 609 个氦气球腾空而起，成功飞行约 8 小时",
+      "desc": "IT之家 12 月 13 日消息，皮克斯经典作《飞屋环游记》上映于 2009 年，全片时长 96 分钟。影片讲述了老人卡尔 · 弗雷德里克森将数千个氦气球绑在自己的房子上，驾驶房屋飞往南美洲，以实现对妻子的承诺的故事。 如今，《飞屋环游记》成功照进现实。当地时间 12 月 11 日，美国南加州一栋房屋借助 609 个氦",
+      "link": "https://www.ithome.com/1/041/176.htm",
+      "source": "IT之家",
+      "icon": "📡",
+      "region": "domestic",
+      "domain": "finance",
+      "tags": [],
+      "pub_date": "Sun, 13 Dec 2026 07:42:14 GMT",
+      "fetched_at": "2026-12-13 10:04"
+    },
+    {
+      "id": "5559bc292390",
+      "title": "三星电子李在镕之女入职谷歌担任数据科学家",
+      "desc": "据报道，三星电子会长李在镕之女李沅珠于本周初入职，在加州山景城的谷歌总部担任数据科学家。 报道称，她今年夏天从芝加哥大学数据科学专业毕业，此前曾在美国芯片企业高通实习。 谷歌既是三星电子重要的商业伙伴，同时也是竞争对手。三星Galaxy手机搭载谷歌安卓系统，而两家企业分别凭借Galaxy和Pixel系列，在全球智能手机",
+      "link": "https://www.36kr.com/newsflashes/4110233595627012",
+      "source": "36氪快讯",
+      "icon": "🚀",
+      "region": "domestic",
+      "domain": "industry",
+      "tags": [],
+      "pub_date": "Sun, 13 Dec 2026 07:30:41 GMT",
+      "fetched_at": "2026-12-13 10:04"
+    },
+    {
+      "id": "4d566fb86adf",
+      "title": "欧英日央行，下周或集体加息",
+      "desc": "据彭博社12月13日报道，下周，英国央行、欧洲央行和日本央行预计都将加息，推动通胀重新回到可控水平。报道称，英国央行预计将实施中东冲突爆发以来的第二次加息，欧洲央行则是冲突以来的第三次加息，二者都将在周四（当地时间12月17日）采取行动。市场预计，日本央行将在周五（当地时间12月18日）跟进加息，经济学家预计，该行将把",
+      "link": "https://www.36kr.com/newsflashes/4110234161317385",
+      "source": "36氪快讯",
+      "icon": "🚀",
+      "region": "domestic",
+      "domain": "finance",
+      "tags": [
+        "美联储"
+      ],
+      "pub_date": "Sun, 13 Dec 2026 07:15:14 GMT",
+      "fetched_at": "2026-12-13 10:04"
+    },
+    {
+      "id": "2eb1d32c17db",
+      "title": "A股多只重要指数样本股迎来调整 将于12月14日实施",
+      "desc": "根据深交所此前发布的公告，深交所和深圳证券信息有限公司决定于12月14日对深证成指、创业板指、深证100、创业板50等指数实施样本股定期调整。其中，创业板指更换7只样本，调入太辰光、宏景科技、德福科技、南网数字、联合动力、大普微、三瑞智能；调出神州泰岳、宋城演艺、卫宁健康、长盛轴承、稳健医疗、川宁生物、乖宝宠物。",
+      "link": "https://www.36kr.com/newsflashes/4110231904749058",
+      "source": "36氪快讯",
+      "icon": "🚀",
+      "region": "domestic",
+      "domain": "finance",
+      "tags": [],
+      "pub_date": "Sun, 13 Dec 2026 07:00:57 GMT",
+      "fetched_at": "2026-12-13 10:04"
+    },
+    {
+      "id": "2de79eb739b9",
+      "title": "三星与SK海力士的全球HBM市场份额差距进一步缩小",
+      "desc": "数据于周日公布，按营收统计，三星电子在全球高带宽内存（HBM）市场上与 SK 海力士的差距在第三季度有所缩小。市场调研机构 Counterpoint Research 的数据显示，7 至 9 月，三星电子在全球 HBM 市场份额升至 35%，同比提升 12 个百分点。同期市场龙头 SK 海力士份额由 56% 降至 44",
+      "link": "https://www.36kr.com/newsflashes/4110231212082695",
+      "source": "36氪快讯",
+      "icon": "🚀",
+      "region": "domestic",
+      "domain": "industry",
+      "tags": [
+        "AI",
+        "存储"
+      ],
+      "pub_date": "Sun, 13 Dec 2026 06:30:10 GMT",
+      "fetched_at": "2026-12-13 10:04"
+    },
+    {
+      "id": "915a83dea621",
+      "title": "加拿大与印度宣布完成贸易协定谈判",
+      "desc": "加拿大总理卡尼与到访的印度总理莫迪12日宣布，两国已完成《全面经济伙伴关系协定》谈判。加总理办公室当天发布新闻公报称，协定全面实施后，双方将取消或削减超过95%贸易商品的关税及非关税壁垒，预计到2030年将使双边贸易额翻一番以上，达到700亿加元（约合486亿美元）。莫迪此次对加拿大多伦多和渥太华的访问是2015年以来",
+      "link": "https://www.36kr.com/newsflashes/4110170102580744",
+      "source": "36氪快讯",
+      "icon": "🚀",
+      "region": "domestic",
+      "domain": "finance",
+      "tags": [],
+      "pub_date": "Sun, 13 Dec 2026 06:15:04 GMT",
+      "fetched_at": "2026-12-13 10:04"
+    },
+    {
+      "id": "2924de4e56ad",
+      "title": "中国—印尼人工智能应用合作中心启动",
+      "desc": "12月9日，中国—印尼人工智能应用合作中心启动仪式暨生态伙伴会在印度尼西亚雅加达举行。该中心将重点发挥项目合作、产品展示、需求对接、人才培养等功能，推动中国人工智能技术、产品和解决方案与印度尼西亚本地应用场景深度结合。现场还举行了合作签约仪式。中国—东盟信息港股份有限公司、智元创新（上海）科技股份有限公司、印度尼西亚登",
+      "link": "https://www.36kr.com/newsflashes/4110168638293761",
+      "source": "36氪快讯",
+      "icon": "🚀",
+      "region": "domestic",
+      "domain": "finance",
+      "tags": [
+        "AI"
+      ],
+      "pub_date": "Sun, 13 Dec 2026 05:45:33 GMT",
+      "fetched_at": "2026-12-13 10:04"
+    },
+    {
+      "id": "6c6d126870a9",
+      "title": "湖北：前11个月进出口值超8000亿元",
+      "desc": "从武汉海关获悉，今年前11个月，湖北省进出口总值8021.2亿元，同比增长6.5%。高技术产品出口保持快速增长，“含新量”攀升。据海关统计，前11个月，全省出口高技术产品2099.9亿元，增长107.3%，占同期全省出口总值近四成。其中，集成电路、光纤光缆、印刷电路分别出口899.3亿元、135.2亿元、119.3亿元",
+      "link": "https://www.36kr.com/newsflashes/4110144276039175",
+      "source": "36氪快讯",
+      "icon": "🚀",
+      "region": "domestic",
+      "domain": "industry",
+      "tags": [],
+      "pub_date": "Sun, 13 Dec 2026 05:15:48 GMT",
+      "fetched_at": "2026-12-13 10:04"
+    },
+    {
+      "id": "b07733770e42",
+      "title": "严重干旱叠加持续高温 突尼斯橄榄油预期产量大跌",
+      "desc": "受严重干旱和异常高温天气冲击，全球第二大橄榄油生产国突尼斯的橄榄油产量预计大幅下滑。当地农户生计承压，这项支柱出口产业的外汇创收也面临考验。橄榄油是突尼斯最重要的农产品出口创汇品类。突尼斯国家统计局数据显示，今年前十个月，橄榄油占该国食品出口总额的55%以上。上一产季，突尼斯橄榄油产量约50万吨，出口量超41万吨，出口",
+      "link": "https://www.36kr.com/newsflashes/4110143626725129",
+      "source": "36氪快讯",
+      "icon": "🚀",
+      "region": "domestic",
+      "domain": "finance",
+      "tags": [],
+      "pub_date": "Sun, 13 Dec 2026 05:00:08 GMT",
+      "fetched_at": "2026-12-13 10:04"
+    },
+    {
+      "id": "42bd6d6dbd73",
+      "title": "“木头姐”再卖英伟达",
+      "desc": "在英伟达股价较10月高点几近“腰斩”之际，“木头姐”凯茜·伍德并未选择抄底，而是连续减持。最新数据显示，其旗下方舟投资在12月8日和12月9日两天合计卖出5.25万股英伟达股票，合计套现近700万美元。尽管英伟达股价连续走低，散户投资者却对其大举抄底。据统计，今年11月，英伟达获得散户投资者买入超40亿美元。",
+      "link": "https://www.36kr.com/newsflashes/4110143133746690",
+      "source": "36氪快讯",
+      "icon": "🚀",
+      "region": "domestic",
+      "domain": "finance",
+      "tags": [],
+      "pub_date": "Sun, 13 Dec 2026 04:45:36 GMT",
+      "fetched_at": "2026-12-13 10:04"
+    },
+    {
+      "id": "e583800cb57d",
+      "title": "Microsoft admits Task Manager might misreport CPU clocks after the November Windows update",
+      "desc": "Microsoft has admitted that the Windows preview update KB5132057 has distorted Task Manager's CPU speed reporting.",
+      "link": "https://www.tomshardware.com/software/windows/microsoft-admits-task-manager-might-misreport-cpu-clocks-after-the-november-windows-update-bug-affecting-those-who-install-kb5132057-is-merely-a-reporting-error-and-doesnt-mean-your-processor-is-being-throttled",
+      "source": "Tom's Hardware",
+      "icon": "🔧",
+      "region": "international",
+      "domain": "industry",
+      "tags": [],
+      "pub_date": "Sat, 12 Dec 2026 16:20:00 +0000",
+      "fetched_at": "2026-12-13 10:04"
+    },
+    {
+      "id": "f304f3232fec",
+      "title": "Read Tom's Hardware ad-free and dive into this week's Premium exclusives",
+      "desc": "We run through everything you might have missed on our Premium subscription service, including extensive tests around the best memory speeds for AM5 CPUs, an ex",
+      "link": "https://www.tomshardware.com/pc-components/ram/read-toms-hardware-ad-free-and-dive-into-this-weeks-premium-exclusives-flash-prices-drop-testing-memory-speeds-on-zen-5-ai-memory-offloading-and-qwen4-goes-local",
+      "source": "Tom's Hardware",
+      "icon": "🔧",
+      "region": "international",
+      "domain": "industry",
+      "tags": [],
+      "pub_date": "Sat, 12 Dec 2026 16:05:00 +0000",
+      "fetched_at": "2026-12-13 10:04"
+    },
+    {
+      "id": "5a146f05e52d",
+      "title": "Intel's first gaming-optimized chip with massive L3 cache breaks cover in early Geekbench results., challenges AMD's X3D",
+      "desc": "The launch of Intel's next-gen processors looms large as an unreleased Core Ultra 9 4970K BFC breaks cover in the Geekbench public benchmark database, going hea",
+      "link": "https://www.tomshardware.com/pc-components/cpus/intels-next-gen-core-ultra-9-4970k-bfc-cpu-breaks-cover-in-early-geekbench-results-unreleased-bllc-chip-leads-9950x3d2-in-single-threaded-perf-but-trails-in-multi-threaded-work",
+      "source": "Tom's Hardware",
+      "icon": "🔧",
+      "region": "international",
+      "domain": "industry",
+      "tags": [],
+      "pub_date": "Sat, 12 Dec 2026 15:40:00 +0000",
+      "fetched_at": "2026-12-13 10:04"
+    },
+    {
+      "id": "76caf0dd869a",
+      "title": "Corsair packs $1,000 64GB memory kit in crumpled paper and leaves it in mailbox",
+      "desc": "A Redditor says a Corsair Vengeance DDR5-6000 64GB memory kit ordered directly was left in their mailbox inside a cardboard box with crumpled paper for padding.",
+      "link": "https://www.tomshardware.com/pc-components/ram/corsair-packs-usd1-000-64gb-memory-kit-in-crumpled-paper-and-leaves-it-in-mailbox-carrier-drops-ddr5-in-mailbox-despite-absolutely-required-mandatory-in-person-signature",
+      "source": "Tom's Hardware",
+      "icon": "🔧",
+      "region": "international",
+      "domain": "industry",
+      "tags": [],
+      "pub_date": "Sat, 12 Dec 2026 14:05:00 +0000",
+      "fetched_at": "2026-12-13 10:04"
+    },
+    {
+      "id": "7c984c0c1850",
+      "title": "Grab a new pre-built gaming PC before the holidays, starting from $1,099",
+      "desc": "These are some of the best deals on pre-built gaming PCs with current-gen AMD and Nvidia graphics cards available for you to buy right now before the holidays.",
+      "link": "https://www.tomshardware.com/desktops/gaming-pcs/grab-a-new-pre-built-gaming-pc-before-the-holidays-starting-from-usd1-099-save-up-to-usd1-800-on-new-rigs-with-nvidia-and-amd-gpus-while-you-can-from-rtx-5060s-to-rtx-5090s",
+      "source": "Tom's Hardware",
+      "icon": "🔧",
+      "region": "international",
+      "domain": "industry",
+      "tags": [],
+      "pub_date": "Sat, 12 Dec 2026 13:35:00 +0000",
+      "fetched_at": "2026-12-13 10:04"
     },
     {
       "id": "3933602bfe3e",
@@ -2476,27 +2787,27 @@
   ],
   "daily_summary": {
     "generated_by": "rules",
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "domestic_industry": [
-      "惠普发布 Z2 Mini G3a 迷你工作站：最高搭载 AMD 锐龙 AI Max+ PRO 495、192GB 内存（IT之家）",
-      "消息称有厂商考虑推出四曲面阔直板手机，兼顾曲面手感 + 阔屏视野（IT之家）",
-      "消费者需求疲软，闪迪下调 2027 年消费级 NAND 需求预期（IT之家）",
-      "微软 Win11 获本月第二次带外更新：修复蓝牙免提通话故障，版本号升至 26x00.10253 等（IT之家）",
-      "Meta 与英伟达把 Muse Spark Open 模型预训练提速 4 倍，其中一半来自软件优化（IT之家）"
+      "魅族将于 2027 年起停止海外地区的 Flyme 云服务（IT之家）",
+      "三星 Galaxy Watch 9、Galaxy Watch Ultra 2 高尔夫特别版手表曝光，有望近期发布（IT之家）",
+      "三星电子李在镕之女入职谷歌担任数据科学家（36氪快讯）",
+      "三星与SK海力士的全球HBM市场份额差距进一步缩小（36氪快讯）",
+      "湖北：前11个月进出口值超8000亿元（36氪快讯）"
     ],
     "international_industry": [
-      "Elon Musk's TeraFab and TSMC move to poach chip engineers from Samsung's Texas operations（Tom's Hardware）",
-      "Nvidia to tackle chip smuggling by leasing advanced AI chips to regional cloud providers, rather than selling them（Tom's Hardware）",
-      "Lawmakers say Jensen Huang should not be Nvidia CEO after another closed-door hearing（Tom's Hardware）",
-      "Testing memory speeds on the Ryzen 9 9900X and Ryzen 7 9800X3D – from JEDEC to 8000 MT/s, is buying faster RAM worth it?（Tom's Hardware）",
-      "Global retail SSD shipments fell 19% in 2025 amid sky-high NAND prices（Tom's Hardware）"
+      "Microsoft admits Task Manager might misreport CPU clocks after the November Windows update（Tom's Hardware）",
+      "Read Tom's Hardware ad-free and dive into this week's Premium exclusives（Tom's Hardware）",
+      "Intel's first gaming-optimized chip with massive L3 cache breaks cover in early Geekbench results., challenges AMD's X3D（Tom's Hardware）",
+      "Corsair packs $1,000 64GB memory kit in crumpled paper and leaves it in mailbox（Tom's Hardware）",
+      "Grab a new pre-built gaming PC before the holidays, starting from $1,099（Tom's Hardware）"
     ],
     "domestic_finance": [
+      "补贴到手价约 1439.1 元：铁威马 F2-213 两盘位 NAS 开售，RK3576 八核处理器（IT之家）",
+      "欧英日央行，下周或集体加息（36氪快讯）",
       "中信证券首席经济学家明明：未来或通过多种货币政策工具配合 降低社会融资成本（36氪快讯）",
       "【市场洞察】彭博：2027年美股AI抛售或加剧 美联储下半年或重启降息（财新）",
-      "日本央行据悉认为12月加息后仍有进一步加息空间，部分官员认为利率或升至2%（36氪快讯）",
-      "前10月光伏出口额增16.9% 连续三年下滑后首次转正（财新）",
-      "广东省委常委会：要加强民生保障和促进共同富裕，强化就业优先政策（金十数据）"
+      "日本央行据悉认为12月加息后仍有进一步加息空间，部分官员认为利率或升至2%（36氪快讯）"
     ],
     "international_finance": [
       "鹰派信号叠加AI隐忧，美联储或正在酿成“政策失误”（金十数据）",
@@ -2511,8 +2822,8 @@
     "IT之家": "ok",
     "Semiconductor Engineering": "ok",
     "Tom's Hardware": "ok",
-    "财新": "ok",
-    "金十数据": "ok",
+    "财新": "HTTPSConnectionPool(host='rsshub.rssforever.com', port=443): Read timed out. (re",
+    "金十数据": "HTTPSConnectionPool(host='rsshub.rssforever.com', port=443): Read timed out. (re",
     "美联储": "ok"
   }
 }
