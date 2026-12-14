@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14 11:30",
+  "generated_at": "2026-12-14 10:52",
   "window_labels": {
     "d1": "较昨日",
     "d7": "较上周",
@@ -2353,6 +2353,14 @@
   ],
   "highlights": [
     {
+      "title": "消息称台积电下季度成熟制程涨价约一成，部分下游 IC 设计公司也将涨价",
+      "desc": "IT之家 12 月 14 日消息，据台媒《经济日报》援引供应链消息， 台积电下季度成熟制程价格涨幅约一成 ，部分 IC 设计公司为转移成本，也将对客户调价，瑞昱即为代表厂商之一。 ",
+      "tag": "涨价",
+      "kind": "news",
+      "link": "https://www.ithome.com/1/041/729.htm",
+      "source": "IT之家"
+    },
+    {
       "title": "英伟达警告称，可能因向台湾客户发货而面临出口管制罚款",
       "desc": "虽然有关英伟达在人工智能芯片转移中所扮演角色的调查仍在进行中，但该公司似乎正在为各种意外情况做好准备。",
       "tag": "政策",
@@ -2367,14 +2375,6 @@
       "kind": "news",
       "link": "https://www.tomshardware.com/tech-industry/policy/nvidia-smuggling-whistleblower-claims-they-were-fired-by-supermicro-a-month-after-raising-export-control-concerns-former-sales-director-was-fired-because-of-subpar-performance-company-claims",
       "source": "Tom's Hardware"
-    },
-    {
-      "title": "大众官宣与合作伙伴联合开发下一代汽车定制芯片，命名 Lambda 51°",
-      "desc": "IT之家 12 月 11 日消息，大众汽车集团今日发布公告，计划与技术合作伙伴共同开发面向下一代汽车的定制化芯片。 该芯片系列命名为 Lambda 51° ，将经过设计以满足集团的",
-      "tag": "合作",
-      "kind": "news",
-      "link": "https://www.ithome.com/1/040/689.htm",
-      "source": "IT之家"
     },
     {
       "title": "PCIe4.0 1TB 较上月涨69.2%（对比 09-28）",

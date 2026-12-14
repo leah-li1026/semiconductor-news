@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 11:03",
+  "updated_at": "2026-12-14 10:51",
   "companies": [
     {
       "id": "英伟达",
@@ -40,18 +40,18 @@
           "source": "36氪快讯"
         },
         {
+          "date": "2026-12-14",
+          "title": "开源项目在没有 Nvidia vGPU 许可的情况下将一台 GeForce RTX 3090 分配给四台虚拟机",
+          "desc": "Open-IOV-RS 是 Open-IOV 的 Rust 分支，可让四个虚拟机共享一个配备 Nvidia 驱动程序且无需 vGPU 许可证的 GeForce RTX 3090。",
+          "link": "https://www.tomshardware.com/pc-components/gpus/open-source-project-splits-one-geforce-rtx-3090-between-four-virtual-machines-without-nvidias-vgpu-license-developers-tests-show-near-passthrough-cuda-speed-but-a-third-less-opengl-performance",
+          "source": "Tom's Hardware"
+        },
+        {
           "date": "2026-12-13",
           "title": "“木头姐”再卖英伟达",
           "desc": "在英伟达股价较10月高点几近“腰斩”之际，“木头姐”凯茜·伍德并未选择抄底，而是连续减持。最新数据显示，其旗下方舟投资在12月8日和12月9日两天合计卖出5.25万股英伟达股票，合计套现近700万美元",
           "link": "https://www.36kr.com/newsflashes/4110143133746690",
           "source": "36氪快讯"
-        },
-        {
-          "date": "2026-12-13",
-          "title": "Grab a new pre-built gaming PC before the holidays, starting from $1,099",
-          "desc": "These are some of the best deals on pre-built gaming PCs with current-gen AMD and Nvidia graphics ca",
-          "link": "https://www.tomshardware.com/desktops/gaming-pcs/grab-a-new-pre-built-gaming-pc-before-the-holidays-starting-from-usd1-099-save-up-to-usd1-800-on-new-rigs-with-nvidia-and-amd-gpus-while-you-can-from-rtx-5060s-to-rtx-5090s",
-          "source": "Tom's Hardware"
         }
       ],
       "notes": "",
@@ -116,6 +116,66 @@
       "priority": false,
       "last_news": "2026-12-14",
       "news_digest": "近期动态：2026-12-14 MINIX 推出 ER949-AI Ultra 迷你工作站：192GB 内存，集成 3.8\" 屏显——IT之家 12 月 14 日消息，MINIX 近日推出了工作站迷你主机 ER949-AI Ultra。其基于 AMD 锐；2026-12-12 惠普发布 Z2 Mini G3a 迷你工作站：最高搭载 AMD 锐龙 AI Max+ PRO 495、192GB 内存——IT之家 12 月 12 日消息，惠普本周新推出了一款 Z2 Mini G3a 迷你工作站，采用 AMD 锐龙 AI M；2026-12-11 惠普确认下一代 AMD Zen 6 移动处理器将于明年夏季上市——惠普确认其 EliteBook G3a 将在夏季推出，搭载下一代 AMD CPU，最终为 AMD 备受期待的 Zen 6。综合信号：合作签约"
+    },
+    {
+      "id": "台积电",
+      "name": "台积电",
+      "pool": "PCB",
+      "profile": {
+        "主营": "晶圆代工龙头",
+        "适配场景": "观察：产能与需求风向"
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "合作签约": true,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [
+        {
+          "date": "2026-12-14",
+          "title": "Co-founder of China's leading chipmaker says the country is now five or six year",
+          "desc": "SMIC co-founder Xie Zhifeng says China has fallen five or six years behind TSMC in chipmaking, up fr",
+          "link": "https://www.tomshardware.com/tech-industry/semiconductors/co-founder-of-chinas-leading-chipmaker-says-country-is-now-five-or-six-years-behind-tsmc-collapsing-from-one-year-at-its-best-smic-blames-us-restrictions-on-chipmaking-equipment",
+          "source": "Tom's Hardware"
+        },
+        {
+          "date": "2026-12-14",
+          "title": "TSMC's employee-only shop lists five chip fab and HQ Lego sets until Christmas E",
+          "desc": "Five TSMC Lego sets are up for pre-order on the official employee store.",
+          "link": "https://www.tomshardware.com/tech-industry/semiconductors/tsmcs-employee-only-shop-lists-five-chip-fab-and-hq-lego-sets-until-christmas-eve-resellers-already-ask-a-steep-premium-despite-no-profiteering-warnings-desirable-brick-building-kits-join-recent-additions-like-rice-cookers-sneakers-handbags-and-more",
+          "source": "Tom's Hardware"
+        },
+        {
+          "date": "2026-12-14",
+          "title": "消息称台积电下季度成熟制程涨价约一成，部分下游 IC 设计公司也将涨价",
+          "desc": "IT之家 12 月 14 日消息，据台媒《经济日报》援引供应链消息， 台积电下季度成熟制程价格涨幅约一成 ，部分 IC 设计公司为转移成本，也将对客户调价，瑞昱即为代表厂商之一。 报道称台积电向来不评",
+          "link": "https://www.ithome.com/1/041/729.htm",
+          "source": "IT之家"
+        },
+        {
+          "date": "2026-12-12",
+          "title": "Elon Musk's TeraFab and TSMC move to poach chip engineers from Samsung's Texas o",
+          "desc": "Both TSMC and Elon Musk's TeraFab are reportedly trying to poach Samsung's Texas-based engineers ami",
+          "link": "https://www.tomshardware.com/tech-industry/manufacturing/elon-musks-terafab-and-tsmc-move-to-poach-chip-engineers-from-samsungs-texas-operations-usd200-000-pay-offers-and-stock-options-threaten-taylor-fabs-2027-2nm-ramp",
+          "source": "Tom's Hardware"
+        },
+        {
+          "date": "2026-12-11",
+          "title": "Rapidus 与 Nvidia 联手挑战台积电——日本支持的初创公司专注于速度而不是数量",
+          "desc": "该铸造厂希望使用数字孪生来缩短将芯片推向市场所需的时间。",
+          "link": "https://www.tomshardware.com/tech-industry/semiconductors/rapidus-teams-up-with-nvidia-to-challenge-tsmc-japan-backed-startup-to-focus-on-speed-instead-of-volume",
+          "source": "Tom's Hardware"
+        }
+      ],
+      "notes": "",
+      "source": "seed",
+      "score": 1,
+      "priority": false,
+      "last_news": "2026-12-14",
+      "news_digest": "近期动态：2026-12-14 Co-founder of China's leading chipmaker says the country is now five or six year——SMIC co-founder Xie Zhifeng says China has fallen five or si；2026-12-14 TSMC's employee-only shop lists five chip fab and HQ Lego sets until Christmas E——Five TSMC Lego sets are up for pre-order on the official emp；2026-12-14 消息称台积电下季度成熟制程涨价约一成，部分下游 IC 设计公司也将涨价——IT之家 12 月 14 日消息，据台媒《经济日报》援引供应链消息， 台积电下季度成熟制程价格涨幅约一成 ，部分 IC 。综合信号：合作签约"
     },
     {
       "id": "澜起科技",
@@ -192,59 +252,6 @@
       "news_digest": "近期动态：2026-12-14 SK海力士20万亿韩元股票回购计划预计本周提前完成——12月14日，据报道，SK海力士追加实施的20万亿韩元（约合150亿美元）股票回购计划预计将于本周提前完成。三星证券预计；2026-12-13 三星与SK海力士的全球HBM市场份额差距进一步缩小——数据于周日公布，按营收统计，三星电子在全球高带宽内存（HBM）市场上与 SK 海力士的差距在第三季度有所缩小。市场调研机"
     },
     {
-      "id": "台积电",
-      "name": "台积电",
-      "pool": "PCB",
-      "profile": {
-        "主营": "晶圆代工龙头",
-        "适配场景": "观察：产能与需求风向"
-      },
-      "signals": {
-        "扩产": false,
-        "新进供应链": false,
-        "合作签约": false,
-        "备货囤货": false,
-        "账期拉长": false,
-        "订单爆发小资本": false
-      },
-      "news_hits": [
-        {
-          "date": "2026-12-14",
-          "title": "Co-founder of China's leading chipmaker says the country is now five or six year",
-          "desc": "SMIC co-founder Xie Zhifeng says China has fallen five or six years behind TSMC in chipmaking, up fr",
-          "link": "https://www.tomshardware.com/tech-industry/semiconductors/co-founder-of-chinas-leading-chipmaker-says-country-is-now-five-or-six-years-behind-tsmc-collapsing-from-one-year-at-its-best-smic-blames-us-restrictions-on-chipmaking-equipment",
-          "source": "Tom's Hardware"
-        },
-        {
-          "date": "2026-12-14",
-          "title": "TSMC's employee-only shop lists five chip fab and HQ Lego sets until Christmas E",
-          "desc": "Five TSMC Lego sets are up for pre-order on the official employee store.",
-          "link": "https://www.tomshardware.com/tech-industry/semiconductors/tsmcs-employee-only-shop-lists-five-chip-fab-and-hq-lego-sets-until-christmas-eve-resellers-already-ask-a-steep-premium-despite-no-profiteering-warnings-desirable-brick-building-kits-join-recent-additions-like-rice-cookers-sneakers-handbags-and-more",
-          "source": "Tom's Hardware"
-        },
-        {
-          "date": "2026-12-12",
-          "title": "Elon Musk's TeraFab and TSMC move to poach chip engineers from Samsung's Texas o",
-          "desc": "Both TSMC and Elon Musk's TeraFab are reportedly trying to poach Samsung's Texas-based engineers ami",
-          "link": "https://www.tomshardware.com/tech-industry/manufacturing/elon-musks-terafab-and-tsmc-move-to-poach-chip-engineers-from-samsungs-texas-operations-usd200-000-pay-offers-and-stock-options-threaten-taylor-fabs-2027-2nm-ramp",
-          "source": "Tom's Hardware"
-        },
-        {
-          "date": "2026-12-11",
-          "title": "Rapidus 与 Nvidia 联手挑战台积电——日本支持的初创公司专注于速度而不是数量",
-          "desc": "该铸造厂希望使用数字孪生来缩短将芯片推向市场所需的时间。",
-          "link": "https://www.tomshardware.com/tech-industry/semiconductors/rapidus-teams-up-with-nvidia-to-challenge-tsmc-japan-backed-startup-to-focus-on-speed-instead-of-volume",
-          "source": "Tom's Hardware"
-        }
-      ],
-      "notes": "",
-      "source": "seed",
-      "score": 0,
-      "priority": false,
-      "last_news": "2026-12-14",
-      "news_digest": "近期动态：2026-12-14 Co-founder of China's leading chipmaker says the country is now five or six year——SMIC co-founder Xie Zhifeng says China has fallen five or si；2026-12-14 TSMC's employee-only shop lists five chip fab and HQ Lego sets until Christmas E——Five TSMC Lego sets are up for pre-order on the official emp；2026-12-12 Elon Musk's TeraFab and TSMC move to poach chip engineers from Samsung's Texas o——Both TSMC and Elon Musk's TeraFab are reportedly trying to p"
-    },
-    {
       "id": "高通",
       "name": "高通",
       "pool": "连接器",
@@ -270,6 +277,13 @@
           "desc": "36氪获悉，12月14日，“百曜科技”宣布完成连续两轮融资，股东方包括华控基金、康君资本、零一创投、凯泰资本、齐济投资。公司在半年内已相继完成四轮融资交割。资金将重点用于虚拟细胞底层算法创新、两条独家",
           "link": "https://www.36kr.com/newsflashes/4111380998997509",
           "source": "36氪快讯"
+        },
+        {
+          "date": "2026-12-14",
+          "title": "海光信息：新一代 DCU 深算四号发布，满足大规模参数的模型训练及高并发云端推理场景",
+          "desc": "IT之家 12 月 14 日消息，海光信息今日公告，海光发布自主研发的新一代深度计算处理器（DCU）产品“深算四号（DCU-4G）”，目前处于客户送样及生态适配阶段。 深算四号延续了海光 DCU 系列",
+          "link": "https://www.ithome.com/1/041/745.htm",
+          "source": "IT之家"
         }
       ],
       "notes": "",
@@ -277,7 +291,7 @@
       "score": 0,
       "priority": false,
       "last_news": "2026-12-14",
-      "news_digest": "近期动态：2026-12-14 “百曜科技”完成连续两轮融资——36氪获悉，12月14日，“百曜科技”宣布完成连续两轮融资，股东方包括华控基金、康君资本、零一创投、凯泰资本、齐济投资。"
+      "news_digest": "近期动态：2026-12-14 “百曜科技”完成连续两轮融资——36氪获悉，12月14日，“百曜科技”宣布完成连续两轮融资，股东方包括华控基金、康君资本、零一创投、凯泰资本、齐济投资。；2026-12-14 海光信息：新一代 DCU 深算四号发布，满足大规模参数的模型训练及高并发云端推理场景——IT之家 12 月 14 日消息，海光信息今日公告，海光发布自主研发的新一代深度计算处理器（DCU）产品“深算四号（DC"
     },
     {
       "id": "苹果",
@@ -367,6 +381,13 @@
           "source": "Tom's Hardware"
         },
         {
+          "date": "2026-12-14",
+          "title": "华为2026年营收将首次突破万亿元 昇腾芯片发货量超过百万",
+          "desc": "财新了解到，华为计算业务今年营收已突破1000亿元，研发投入也首次超过无线业务 【财新网】 “华为经受住了最严峻的考验，今年公司经营稳健，规模有望突破历史最高值，超过万亿人民币，整体好于预期。”近日，",
+          "link": "https://www.caixin.com/2026-12-14/102515234.html",
+          "source": "财新"
+        },
+        {
           "date": "2026-12-12",
           "title": "消息称有厂商考虑推出四曲面阔直板手机，兼顾曲面手感 + 阔屏视野",
           "desc": "IT之家 12 月 12 日消息，博主 @数码闲聊站 今日爆料，有手机厂商在考虑推出四曲面阔直板手机，兼顾曲面手感 + 阔屏视野，缺点是不好贴膜。 IT之家注意到，此前爆料显示京东方 / 华星 / 天",
@@ -386,13 +407,6 @@
           "desc": "12月12日消息，华为“心声社区”日前发布华为轮值董事长徐直军在“2026全球核心供应伙伴大会”上的致辞。徐直军表示，将与各方共同推进中国人工智能战略落地。但面对未来技术发展和地缘政治的不确定性，若要",
           "link": "https://www.36kr.com/newsflashes/4108755651151366",
           "source": "36氪快讯"
-        },
-        {
-          "date": "2026-12-12",
-          "title": "华为徐直军：未来几年AIDC将迎来全面发展，华为将全面推进800V直流供电解决方案的成熟与应用",
-          "desc": "36氪获悉，华为“心声社区”日前发布华为轮值董事长徐直军在“2026全球核心供应伙伴大会”上的致辞。徐直军表示，网络互联与交换是AI的血脉，没有联接的数据中心是信息孤岛，AI将带动整个数据中心网络建设",
-          "link": "https://www.36kr.com/newsflashes/4108645218158083",
-          "source": "36氪快讯"
         }
       ],
       "notes": "",
@@ -400,7 +414,7 @@
       "score": 0,
       "priority": false,
       "last_news": "2026-12-14",
-      "news_digest": "近期动态：2026-12-14 Huawei to detail new 64-channel, 4,096-bit custom HBM at trade show——Huawei set to detail its custom high-bandwidth memory with a；2026-12-12 消息称有厂商考虑推出四曲面阔直板手机，兼顾曲面手感 + 阔屏视野——IT之家 12 月 12 日消息，博主 @数码闲聊站 今日爆料，有手机厂商在考虑推出四曲面阔直板手机，兼顾曲面手感 + ；2026-12-12 为徐直军：明后年华为终端可能遇到暂时困难——华为轮值董事长徐直军日前表示，由于存储大幅涨价及全球消费低迷，华为终端明后年可能遇到暂时困难，华为的应对策略是把AI与终"
+      "news_digest": "近期动态：2026-12-14 Huawei to detail new 64-channel, 4,096-bit custom HBM at trade show——Huawei set to detail its custom high-bandwidth memory with a；2026-12-14 华为2026年营收将首次突破万亿元 昇腾芯片发货量超过百万——财新了解到，华为计算业务今年营收已突破1000亿元，研发投入也首次超过无线业务 【财新网】 “华为经受住了最严峻的考验，；2026-12-12 消息称有厂商考虑推出四曲面阔直板手机，兼顾曲面手感 + 阔屏视野——IT之家 12 月 12 日消息，博主 @数码闲聊站 今日爆料，有手机厂商在考虑推出四曲面阔直板手机，兼顾曲面手感 + "
     },
     {
       "id": "小米集团",
