@@ -35,7 +35,7 @@ SYNTHETIC_DATES = {'2026-07-27', '2026-08-03', '2026-08-10', '2026-08-17', '2026
 # 尾点偏离此前真实点中位数超过该比例 → 判定 SKU 切换，旧点不可比
 SKU_SWITCH_TH = 0.25
 
-WINDOW_LABELS = {'d1': '日', 'd7': '周', 'd30': '月', 'd90': '季'}
+WINDOW_LABELS = {'d1': '较昨日', 'd7': '较上周', 'd30': '较上月', 'd90': '较上季'}
 WINDOW_DAYS = {'d1': 1, 'd7': 7, 'd30': 30, 'd90': 90}
 
 GROUPS = {
@@ -327,12 +327,12 @@ def build():
     for it in ranked[:5]:
         chg = it['windows']['d30']['pct']
         w = it['windows']['d30']
-        span_txt = '' if w['exact'] else f"（实际跨度 {w['span_days']} 天）"
+        cmp_txt = '' if w['exact'] else f"（对比 {w['base'][5:]}）"
         brand_txt = f'（{it["brand"]}）' if it['brand'] else ''
         highlights.append({
-            'title': f"{it['name']}{brand_txt} 月{('涨' if chg > 0 else '跌')}{abs(chg):.1f}%{span_txt}",
+            'title': f"{it['name']}{brand_txt} 较上月{('涨' if chg > 0 else '跌')}{abs(chg):.1f}%{cmp_txt}",
             'desc': (f"{it['name']} 现价 {it['currency']}{it['price']}（{it['as_of']}），"
-                     f"30 天窗口 {chg:+.1f}%{span_txt}；"
+                     f"较上月 {chg:+.1f}%{cmp_txt}；"
                      f"{it['factoring']['label']}：{it['factoring']['text']}"),
             'tag': it['factoring']['label'] if it['factoring']['label'] != '观望' else ('涨价' if chg > 0 else '降价'),
         })

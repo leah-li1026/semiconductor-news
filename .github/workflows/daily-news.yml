@@ -37,6 +37,10 @@ jobs:
           LLM_MODEL: ${{ secrets.LLM_MODEL }}
         run: python update_news.py
 
+      - name: 更新国际金融要点数据
+        continue-on-error: true
+        run: python update_macro.py
+
       - name: 重算统一指标层
         run: python build_metrics.py
 
@@ -48,7 +52,7 @@ jobs:
 
       - name: 提交并推送
         run: |
-          git add news_history.json opportunities.json metrics.json
+          git add news_history.json opportunities.json metrics.json macro.json
           if git diff --cached --quiet; then
             echo "无新新闻"
           else

@@ -501,10 +501,20 @@ function renderNewsTimeline() {
         main.className = 'news-item-main';
         const title = document.createElement('div');
         title.className = 'news-item-title';
-        title.textContent = n.title || '';
+        title.textContent = n.title_zh || n.title || '';
         const desc = document.createElement('div');
         desc.className = 'news-item-desc';
-        desc.textContent = n.desc || '';
+        desc.textContent = n.desc_zh || n.desc || '';
+        // 英文原文标题在中文标题下小字保留
+        if (n.title_zh && n.title && n.title_zh !== n.title) {
+            const orig = document.createElement('div');
+            orig.className = 'news-item-desc';
+            orig.style.cssText = 'font-size:10px;color:#475569;margin-top:2px;-webkit-line-clamp:1';
+            orig.textContent = n.title;
+            main.append(title, desc, orig);
+        } else {
+            main.append(title, desc);
+        }
         const meta = document.createElement('div');
         meta.className = 'news-item-meta';
         const src = document.createElement('span');
@@ -512,7 +522,7 @@ function renderNewsTimeline() {
         const time = document.createElement('span');
         time.textContent = fmtTime(n.pub_date) || n.pub_date || '';
         meta.append(src, time);
-        main.append(title, desc, meta);
+        main.appendChild(meta);
 
         if (n.tags && n.tags.length) {
             const tags = document.createElement('div');
@@ -595,6 +605,7 @@ async function init() {
     destroyCharts();
     await loadMetrics();
     await loadOpportunities();
+    await loadMacro();
     await loadStorageHistory();
     renderStorageCharts();
     await loadPassiveHistory();   // 内部会调 renderPassiveCharts / updatePassiveDates
@@ -603,6 +614,7 @@ async function init() {
     await loadAnalysisData();
     renderHighlightsM();          // 指标层要点覆盖分析要点（数字同口径）
     await loadNewsHistory();
+    renderMacroStrip();
     renderWorkbench();
     injectFactoringFooters();
     renderPools();
@@ -1030,12 +1042,14 @@ function fmtPrice(it) {
     return it.currency + v.toFixed(dec);
 }
 
-function chgText(win) {
+function chgText(win, label) {
     if (!win || win.pct == null) return { txt: '基线重建中', cls: 'rank-flat', arrow: '—' };
     const arrow = win.pct > 0.5 ? '▲' : win.pct < -0.5 ? '▼' : '—';
     const cls = win.pct > 0.5 ? 'rank-up' : win.pct < -0.5 ? 'rank-down' : 'rank-flat';
-    let txt = arrow + ' ' + (win.pct >= 0 ? '+' : '') + win.pct.toFixed(1) + '%';
-    if (!win.exact) txt += '·' + win.span_days + '天';
+    const pct = (win.pct >= 0 ? '+' : '') + win.pct.toFixed(1) + '%';
+    // 数据足够新时标「较上月/较上周」；数据稀疏时直接标实际对比日期
+    const txt = (win.exact ? (label || '较上月') : '对比' + (win.base || '').slice(5))
+        + ' ' + arrow + ' ' + pct;
     return { txt, cls, arrow };
 }
 
@@ -1086,7 +1100,7 @@ function renderQuickViewM() {
             : (metricsData.items || []).find(x => x.group === g));
         if (!it) continue;
         const w = it.windows.d30;
-        const chg = chgText(w);
+        const chg = chgText(w, '较上月');
         const card = document.createElement('a');
         card.className = 'quick-card';
         card.href = '#/prices/storage';
@@ -1094,7 +1108,7 @@ function renderQuickViewM() {
         const t = document.createElement('div'); t.className = 'quick-label'; t.textContent = label;
         const v = document.createElement('div'); v.className = 'quick-value'; v.textContent = fmtPrice(it);
         const c = document.createElement('div'); c.className = 'quick-change ' + chg.cls.replace('rank-', 'q-');
-        c.textContent = '月 ' + chg.txt;
+        c.textContent = chg.txt;
         const d = document.createElement('div'); d.className = 'quick-date'; d.textContent = '截至 ' + it.as_of;
         const f = document.createElement('div'); f.className = 'quick-date';
         f.textContent = '保理含义：' + it.factoring.label;
@@ -1123,9 +1137,9 @@ function renderRankM() {
         const group = document.createElement('span'); group.className = 'rank-group';
         group.textContent = it.group_label;
         const prices = document.createElement('span'); prices.className = 'rank-prices';
-        prices.textContent = fmtPrice(it) + ' · 周 ' + chgText(it.windows.d7).txt.replace(/·\d+天/, '');
-        const change = document.createElement('span'); change.className = 'rank-change ' + chgText(it.windows.d30).cls;
-        change.textContent = '月 ' + chgText(it.windows.d30).txt;
+        prices.textContent = fmtPrice(it) + ' · ' + chgText(it.windows.d7, '较上周').txt;
+        const change = document.createElement('span'); change.className = 'rank-change ' + chgText(it.windows.d30, '较上月').cls;
+        change.textContent = chgText(it.windows.d30, '较上月').txt;
         row.append(idx, name, group, prices, change);
         box.appendChild(row);
     });
@@ -1144,7 +1158,7 @@ function renderWorkbench() {
             .slice(0, 10);
         radar.innerHTML = '';
         rows.forEach(it => {
-            const chg = chgText(it.windows.d30);
+            const chg = chgText(it.windows.d30, '较上月');
             const el = document.createElement('div');
             el.className = 'radar-row';
             el.onclick = () => showMetricDetail(it.id);
@@ -1169,7 +1183,7 @@ function renderWorkbench() {
             el.className = 'alert-card ' + a.level;
             const head = document.createElement('div');
             head.className = 'alert-head';
-            head.textContent = (a.level === 'red' ? '🔴 ' : '🟡 ') + a.group_label + ' 月' + a.chg30 + '% · ' + a.example_item;
+            head.textContent = (a.level === 'red' ? '🔴 ' : '🟡 ') + a.group_label + ' 较上月' + a.chg30 + '% · ' + a.example_item;
             const act = document.createElement('div');
             act.className = 'alert-action';
             act.textContent = a.reason + '｜建议：' + a.action;
@@ -1261,7 +1275,7 @@ function renderWorkbench() {
     if (actionList && metricsData) {
         const actions = [];
         (metricsData.alerts || []).forEach(a => {
-            actions.push({ act: a.level === 'red' ? '盯' : '查', title: a.group_label + ' 月' + a.chg30 + '%', desc: a.action, key: 'group:' + a.group });
+            actions.push({ act: a.level === 'red' ? '盯' : '查', title: a.group_label + ' 较上月' + a.chg30 + '%', desc: a.action, key: 'group:' + a.group });
         });
         (metricsData.items || []).filter(it => !it.trust_note).forEach(it => {
             const f = it.factoring.label;
@@ -1359,11 +1373,11 @@ function showMetricDetail(key) {
         const winRow = k => {
             const x = w[k];
             const lbl = metricsData.window_labels[k];
-            const span = x.exact ? '' : '（实际跨度 ' + x.span_days + ' 天）';
+            const cmpTxt = x.base ? (x.exact ? lbl : '对比 ' + x.base) : '基线重建中';
             const pctTxt = x.pct == null ? '—' : (x.pct >= 0 ? '+' : '') + x.pct.toFixed(1) + '%';
-            return '<tr><td>' + lbl + '窗口</td>' +
+            return '<tr><td>' + lbl + '</td>' +
                 '<td class="' + pctCls(x.pct) + '">' + pctTxt + '</td>' +
-                '<td style="color:#64748b">' + (x.base ? '基准 ' + x.base : '基线重建中') + ' ' + span + '</td></tr>';
+                '<td style="color:#64748b">' + cmpTxt + '</td></tr>';
         };
         html += '<div style="margin-bottom:18px">' +
             '<div style="font-size:15px;font-weight:700;color:#e2e8f0;margin-bottom:6px">' +
@@ -1371,7 +1385,7 @@ function showMetricDetail(key) {
             ' <span class="fact-chip fact-' + it.factoring.label + '" style="margin-left:8px">' + it.factoring.label + '</span></div>' +
             '<div style="font-size:12px;color:#94a3b8;margin-bottom:8px">现价 <strong style="color:#f1f5f9;font-size:14px">' +
             fmtPrice(it) + '</strong>（截至 ' + it.as_of + '） · ' + it.group_label + '</div>' +
-            '<table class="metric-table"><tr><th>窗口</th><th>涨跌</th><th>基准</th></tr>' +
+            '<table class="metric-table"><tr><th>对比口径</th><th>涨跌</th><th>说明</th></tr>' +
             winRow('d1') + winRow('d7') + winRow('d30') + winRow('d90') + '</table>' +
             '<div style="display:flex;gap:16px;flex-wrap:wrap;font-size:12px;color:#94a3b8;margin:8px 0">' +
             '<span>🌡️ 自跟踪分位 <strong style="color:#e2e8f0">' + (it.percentile == null ? '—' : it.percentile + '%') + '</strong>' +
@@ -1418,6 +1432,8 @@ function renderPools() {
         const sigs = Object.entries(c.signals || {}).map(([k, v]) =>
             '<span class="sig-chip ' + (v ? 'on' : '') + '">' + k + '</span>').join('');
         const p = c.profile || {};
+        const latestNews = (c.news_hits && c.news_hits.length)
+            ? '<br>最新动态：' + c.news_hits[0].title.slice(0, 26) + '（' + c.news_hits[0].date + '）' : '';
         el.innerHTML =
             '<div class="company-head">' +
             '<span class="company-name">' + c.name + '</span>' +
@@ -1425,7 +1441,7 @@ function renderPools() {
             (c.priority ? '<span class="priority-tag">⭐ 优先跟进</span>' : '') +
             '</div>' +
             '<div class="company-meta">主营：' + (p['主营'] || '待补充') + '<br>' +
-            '适配场景：' + (p['适配场景'] || '待评估') + '｜评分信号 ' + (c.score || 0) + ' 项</div>' +
+            '适配场景：' + (p['适配场景'] || '待评估') + '｜评分信号 ' + (c.score || 0) + ' 项' + latestNews + '</div>' +
             '<div class="company-signals">' + sigs + '</div>';
         grid.appendChild(el);
     });
@@ -1465,4 +1481,48 @@ function showCompanyDetail(name) {
 
 function closeCompanyDetail() {
     document.getElementById('companyModal').classList.remove('show');
+}
+
+// ===== 国际金融要点数据条（macro.json）=====
+let macroData = null;
+
+async function loadMacro() {
+    try {
+        const resp = await fetch('macro.json?' + Date.now());
+        if (resp.ok) macroData = await resp.json();
+    } catch (e) { console.log('macro load failed:', e); }
+}
+
+function renderMacroStrip() {
+    const box = document.getElementById('macroStrip');
+    if (!box || !macroData) return;
+    box.innerHTML = '';
+    for (const m of (macroData.items || [])) {
+        const card = document.createElement('div');
+        card.className = 'macro-card';
+        const name = document.createElement('div');
+        name.className = 'macro-name';
+        name.textContent = m.name;
+        const val = document.createElement('div');
+        val.className = 'macro-value';
+        val.textContent = (m.unit === '%' ? m.value + '%' : String(m.value));
+        card.append(name, val);
+        if (m.change_pct != null) {
+            const chg = document.createElement('div');
+            chg.className = 'macro-chg ' + (m.change_pct > 0.05 ? 'up' : m.change_pct < -0.05 ? 'down' : 'flat');
+            chg.textContent = (m.change_pct >= 0 ? '▲ +' : '▼ ') + m.change_pct.toFixed(2) + '%';
+            card.appendChild(chg);
+        } else if (m.chg_abs != null) {
+            const chg = document.createElement('div');
+            chg.className = 'macro-chg ' + (m.chg_abs > 0 ? 'up' : m.chg_abs < 0 ? 'down' : 'flat');
+            chg.textContent = '日变动 ' + (m.chg_abs >= 0 ? '+' : '') + m.chg_abs.toFixed(2);
+            card.appendChild(chg);
+        }
+        box.appendChild(card);
+    }
+    const note = document.createElement('div');
+    note.className = 'macro-card';
+    note.style.cssText = 'display:flex;align-items:center;font-size:10px;color:#475569;line-height:1.5';
+    note.textContent = '数据：东方财富 / FRED / ECB 参考汇率 · ' + (macroData.updated_at || '');
+    box.appendChild(note);
 }

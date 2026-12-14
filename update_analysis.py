@@ -74,9 +74,8 @@ def unify_with_metrics(result):
         if pct is None:
             txt = f"{it['currency']}{it['price']} · 基线重建中"
         else:
-            txt = f"{it['currency']}{it['price']} · 30天{pct:+.1f}%"
-            if not w.get('exact', True):
-                txt += f"（跨度{w['span_days']}天）"
+            cmp_txt = '较上月' if w.get('exact', True) else f"对比{w['base'][5:]}"
+            txt = f"{it['currency']}{it['price']} · {cmp_txt} {pct:+.1f}%"
         card['price_line'] = txt
     return result
 
@@ -117,9 +116,8 @@ def generate_mapping_from_metrics(metrics):
         if pct is None:
             price_line = f"{it['currency']}{it['price']} · 基线重建中"
         else:
-            price_line = f"{it['currency']}{it['price']} · 30天{pct:+.1f}%"
-            if not w.get('exact', True):
-                price_line += f"（跨度{w['span_days']}天）"
+            cmp_txt = '较上月' if w.get('exact', True) else f"对比{w['base'][5:]}"
+            price_line = f"{it['currency']}{it['price']} · {cmp_txt} {pct:+.1f}%"
         sig_txt, sig_color = sig_map.get(it['factoring']['label'], ('➡️ 横盘整理', 'gray'))
         cards.append({
             'category': cfg['cat'],

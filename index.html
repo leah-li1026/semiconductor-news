@@ -689,6 +689,28 @@
         }
         .sig-chip.on { background: rgba(59,130,246,0.15); color: #60a5fa; }
 
+        /* ========== 口径说明 / 宏观数据条 ========== */
+        .caliber-note {
+            font-size: 11px; color: #64748b; margin: -6px 0 14px;
+            padding: 8px 12px; background: rgba(255,255,255,0.02);
+            border-radius: 8px; line-height: 1.6;
+        }
+        .macro-strip {
+            display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 10px; margin-bottom: 16px;
+        }
+        .macro-card {
+            background: #111827; border: 1px solid #1e293b; border-radius: 10px;
+            padding: 10px 12px;
+        }
+        .macro-name { font-size: 10px; color: #64748b; margin-bottom: 4px; }
+        .macro-value {
+            font-size: 17px; font-weight: 700; color: #f1f5f9;
+            font-variant-numeric: tabular-nums;
+        }
+        .macro-chg { font-size: 11px; font-weight: 600; margin-top: 2px; }
+        .macro-chg.up { color: #f87171; } .macro-chg.down { color: #4ade80; } .macro-chg.flat { color: #64748b; }
+
     </style>
 </head>
 <body>
@@ -828,13 +850,14 @@
                 <button class="subnav-btn" data-pane="rank">📊 涨跌排行</button>
             </div>
             <div class="range-pills" id="rangePills">
-                <span class="range-label">时间范围</span>
-                <button class="pill" data-days="30">1月</button>
-                <button class="pill" data-days="90">3月</button>
-                <button class="pill" data-days="180">半年</button>
+                <span class="range-label">曲线范围</span>
+                <button class="pill" data-days="30">近1月</button>
+                <button class="pill" data-days="90">近3月</button>
+                <button class="pill" data-days="180">近半年</button>
                 <button class="pill active" data-days="0">全部</button>
             </div>
         </div>
+        <div class="caliber-note">📐 涨跌口径：较昨日 / 较上周 / 较上月 / 较上季；数据稀疏时直接标注实际对比日期（如「对比 9-28」）。曲线范围只影响下方图表。</div>
 
         <div class="section-header" data-pane="storage">
             <span class="section-icon">📈</span>
@@ -1467,6 +1490,9 @@
             <span class="section-title">新闻 · 国内外产业与金融</span>
             <span class="section-badge" id="newsCount">加载中</span>
         </div>
+
+        <!-- 国际金融要点数据 -->
+        <div class="macro-strip" id="macroStrip"></div>
 
         <!-- AI 每日要点（四象限） -->
         <div class="news-summary" id="newsSummary"></div>

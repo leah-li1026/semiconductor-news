@@ -1,17 +1,20 @@
 {
-  "updated_at": "2026-12-14 01:36",
+  "updated_at": "2026-12-14 10:39",
   "companies": [
     {
-      "id": "天河星",
-      "name": "天河星",
+      "id": "大联大控股",
+      "name": "大联大控股",
       "pool": "存储模组",
       "profile": {
-        "主营": "存储/连接器代理",
-        "适配场景": "应收保理"
+        "主营": "全球第一大元器件分销（综合线）",
+        "营收区间": "年营收2000亿新台币级",
+        "适配场景": "应收保理·跨境结算"
       },
       "signals": {
         "扩产": false,
         "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
         "账期拉长": false,
         "订单爆发小资本": false
       },
@@ -19,79 +22,47 @@
       "notes": "",
       "source": "seed",
       "score": 0,
-      "priority": false
+      "priority": false,
+      "last_news": ""
     },
     {
-      "id": "威健实业",
-      "name": "威健实业",
+      "id": "文晔科技",
+      "name": "文晔科技",
+      "pool": "存储模组",
+      "profile": {
+        "主营": "全球前四元器件分销（综合线）",
+        "营收区间": "年营收2000亿新台币级",
+        "适配场景": "应收保理"
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [],
+      "notes": "",
+      "source": "seed",
+      "score": 0,
+      "priority": false,
+      "last_news": ""
+    },
+    {
+      "id": "艾睿电子",
+      "name": "艾睿电子",
       "pool": "连接器",
       "profile": {
-        "主营": "元器件代理",
-        "适配场景": "跨境结算+应收融资"
-      },
-      "signals": {
-        "扩产": false,
-        "新进供应链": false,
-        "账期拉长": false,
-        "订单爆发小资本": false
-      },
-      "news_hits": [],
-      "notes": "",
-      "source": "seed",
-      "score": 0,
-      "priority": false
-    },
-    {
-      "id": "思诺信",
-      "name": "思诺信",
-      "pool": "存储模组",
-      "profile": {
-        "主营": "存储/元器件分销",
-        "适配场景": "预付款+库存融资"
-      },
-      "signals": {
-        "扩产": false,
-        "新进供应链": false,
-        "账期拉长": false,
-        "订单爆发小资本": false
-      },
-      "news_hits": [],
-      "notes": "",
-      "source": "seed",
-      "score": 0,
-      "priority": false
-    },
-    {
-      "id": "深圳天午",
-      "name": "深圳天午",
-      "pool": "MLCC代理",
-      "profile": {
-        "主营": "被动元器件代理",
-        "适配场景": "应收保理"
-      },
-      "signals": {
-        "扩产": false,
-        "新进供应链": false,
-        "账期拉长": false,
-        "订单爆发小资本": false
-      },
-      "news_hits": [],
-      "notes": "",
-      "source": "seed",
-      "score": 0,
-      "priority": false
-    },
-    {
-      "id": "香港振华",
-      "name": "香港振华",
-      "pool": "存储模组",
-      "profile": {
-        "主营": "芯片代理",
+        "主营": "全球前二元器件分销（综合线）",
+        "营收区间": "年营收$250亿+",
         "适配场景": "跨境应收"
       },
       "signals": {
         "扩产": false,
         "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
         "账期拉长": false,
         "订单爆发小资本": false
       },
@@ -99,7 +70,1230 @@
       "notes": "",
       "source": "seed",
       "score": 0,
-      "priority": false
+      "priority": false,
+      "last_news": ""
+    },
+    {
+      "id": "安富利",
+      "name": "安富利",
+      "pool": "连接器",
+      "profile": {
+        "主营": "全球前三元器件分销（综合线）",
+        "营收区间": "年营收$200亿+",
+        "适配场景": "跨境应收"
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [],
+      "notes": "",
+      "source": "seed",
+      "score": 0,
+      "priority": false,
+      "last_news": ""
+    },
+    {
+      "id": "富昌电子",
+      "name": "富昌电子",
+      "pool": "存储模组",
+      "profile": {
+        "主营": "全球前五元器件分销（综合线）",
+        "营收区间": "年营收百亿加元级",
+        "适配场景": "应收保理"
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [],
+      "notes": "",
+      "source": "seed",
+      "score": 0,
+      "priority": false,
+      "last_news": ""
+    },
+    {
+      "id": "贸泽电子",
+      "name": "贸泽电子",
+      "pool": "MLCC代理",
+      "profile": {
+        "主营": "",
+        "下游": "",
+        "营收区间": "",
+        "账期": "",
+        "适配场景": ""
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [],
+      "notes": "",
+      "source": "watchlist",
+      "score": 0,
+      "priority": false,
+      "last_news": ""
+    },
+    {
+      "id": "Digi-Key",
+      "name": "Digi-Key",
+      "pool": "MLCC代理",
+      "profile": {
+        "主营": "",
+        "下游": "",
+        "营收区间": "",
+        "账期": "",
+        "适配场景": ""
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [],
+      "notes": "",
+      "source": "watchlist",
+      "score": 0,
+      "priority": false,
+      "last_news": ""
+    },
+    {
+      "id": "世平集团",
+      "name": "世平集团",
+      "pool": "电源IC",
+      "profile": {
+        "主营": "",
+        "下游": "",
+        "营收区间": "",
+        "账期": "",
+        "适配场景": ""
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [],
+      "notes": "",
+      "source": "watchlist",
+      "score": 0,
+      "priority": false,
+      "last_news": ""
+    },
+    {
+      "id": "中电港",
+      "name": "中电港",
+      "pool": "存储模组",
+      "profile": {
+        "主营": "国内最大本土元器件分销平台",
+        "营收区间": "年营收百亿人民币级",
+        "适配场景": "应收保理·库存融资"
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [],
+      "notes": "",
+      "source": "seed",
+      "score": 0,
+      "priority": false,
+      "last_news": ""
+    },
+    {
+      "id": "深圳华强",
+      "name": "深圳华强",
+      "pool": "MLCC代理",
+      "profile": {
+        "主营": "国内头部元器件分销+电子市场",
+        "营收区间": "年营收百亿人民币级",
+        "适配场景": "应收保理"
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [],
+      "notes": "",
+      "source": "seed",
+      "score": 0,
+      "priority": false,
+      "last_news": ""
+    },
+    {
+      "id": "力源信息",
+      "name": "力源信息",
+      "pool": "电源IC",
+      "profile": {
+        "主营": "电子元器件代理（电源/信号链）",
+        "营收区间": "年营收50亿级",
+        "适配场景": "应收保理"
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [],
+      "notes": "",
+      "source": "seed",
+      "score": 0,
+      "priority": false,
+      "last_news": ""
+    },
+    {
+      "id": "英唐智控",
+      "name": "英唐智控",
+      "pool": "存储模组",
+      "profile": {
+        "主营": "电子元器件分销+半导体设计",
+        "营收区间": "年营收50亿级",
+        "适配场景": "应收保理"
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [],
+      "notes": "",
+      "source": "seed",
+      "score": 0,
+      "priority": false,
+      "last_news": ""
+    },
+    {
+      "id": "香农芯创",
+      "name": "香农芯创",
+      "pool": "存储模组",
+      "profile": {
+        "主营": "存储芯片分销（SK海力士核心代理）",
+        "营收区间": "年营收百亿人民币级",
+        "适配场景": "预付款+库存融资"
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [],
+      "notes": "",
+      "source": "seed",
+      "score": 0,
+      "priority": false,
+      "last_news": ""
+    },
+    {
+      "id": "泰科源",
+      "name": "泰科源",
+      "pool": "MLCC代理",
+      "profile": {
+        "主营": "被动元件/连接器代理",
+        "营收区间": "年营收十亿级",
+        "适配场景": "应收保理"
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [],
+      "notes": "",
+      "source": "seed",
+      "score": 0,
+      "priority": false,
+      "last_news": ""
+    },
+    {
+      "id": "好上好",
+      "name": "好上好",
+      "pool": "连接器",
+      "profile": {
+        "主营": "电子元器件分销（连接器/被动）",
+        "营收区间": "年营收十亿级",
+        "适配场景": "应收保理"
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [],
+      "notes": "",
+      "source": "seed",
+      "score": 0,
+      "priority": false,
+      "last_news": ""
+    },
+    {
+      "id": "雅创电子",
+      "name": "雅创电子",
+      "pool": "电源IC",
+      "profile": {
+        "主营": "车规/工业元器件代理",
+        "营收区间": "年营收十亿级",
+        "适配场景": "应收保理"
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [],
+      "notes": "",
+      "source": "seed",
+      "score": 0,
+      "priority": false,
+      "last_news": ""
+    },
+    {
+      "id": "江波龙",
+      "name": "江波龙",
+      "pool": "存储模组",
+      "profile": {
+        "主营": "存储模组品牌（FORELEXAR）",
+        "营收区间": "年营收百亿人民币级",
+        "适配场景": "库存融资·应收保理"
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [],
+      "notes": "",
+      "source": "seed",
+      "score": 0,
+      "priority": false,
+      "last_news": ""
+    },
+    {
+      "id": "佰维存储",
+      "name": "佰维存储",
+      "pool": "存储模组",
+      "profile": {
+        "主营": "存储模组/嵌入式存储",
+        "营收区间": "年营收50亿级",
+        "适配场景": "库存融资"
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [],
+      "notes": "",
+      "source": "seed",
+      "score": 0,
+      "priority": false,
+      "last_news": ""
+    },
+    {
+      "id": "德明利",
+      "name": "德明利",
+      "pool": "存储模组",
+      "profile": {
+        "主营": "存储主控+模组",
+        "营收区间": "年营收30亿级",
+        "适配场景": "库存融资"
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [],
+      "notes": "",
+      "source": "seed",
+      "score": 0,
+      "priority": false,
+      "last_news": ""
+    },
+    {
+      "id": "朗科科技",
+      "name": "朗科科技",
+      "pool": "存储模组",
+      "profile": {
+        "主营": "",
+        "下游": "",
+        "营收区间": "",
+        "账期": "",
+        "适配场景": ""
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [],
+      "notes": "",
+      "source": "watchlist",
+      "score": 0,
+      "priority": false,
+      "last_news": ""
+    },
+    {
+      "id": "兆易创新",
+      "name": "兆易创新",
+      "pool": "存储模组",
+      "profile": {
+        "主营": "",
+        "下游": "",
+        "营收区间": "",
+        "账期": "",
+        "适配场景": ""
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [],
+      "notes": "",
+      "source": "watchlist",
+      "score": 0,
+      "priority": false,
+      "last_news": ""
+    },
+    {
+      "id": "澜起科技",
+      "name": "澜起科技",
+      "pool": "存储模组",
+      "profile": {
+        "主营": "",
+        "下游": "",
+        "营收区间": "",
+        "账期": "",
+        "适配场景": ""
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [],
+      "notes": "",
+      "source": "watchlist",
+      "score": 0,
+      "priority": false,
+      "last_news": ""
+    },
+    {
+      "id": "三环集团",
+      "name": "三环集团",
+      "pool": "MLCC代理",
+      "profile": {
+        "主营": "",
+        "下游": "",
+        "营收区间": "",
+        "账期": "",
+        "适配场景": ""
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [],
+      "notes": "",
+      "source": "watchlist",
+      "score": 0,
+      "priority": false,
+      "last_news": ""
+    },
+    {
+      "id": "风华高科",
+      "name": "风华高科",
+      "pool": "MLCC代理",
+      "profile": {
+        "主营": "",
+        "下游": "",
+        "营收区间": "",
+        "账期": "",
+        "适配场景": ""
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [],
+      "notes": "",
+      "source": "watchlist",
+      "score": 0,
+      "priority": false,
+      "last_news": ""
+    },
+    {
+      "id": "洁美科技",
+      "name": "洁美科技",
+      "pool": "MLCC代理",
+      "profile": {
+        "主营": "",
+        "下游": "",
+        "营收区间": "",
+        "账期": "",
+        "适配场景": ""
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [],
+      "notes": "",
+      "source": "watchlist",
+      "score": 0,
+      "priority": false,
+      "last_news": ""
+    },
+    {
+      "id": "微容科技",
+      "name": "微容科技",
+      "pool": "MLCC代理",
+      "profile": {
+        "主营": "",
+        "下游": "",
+        "营收区间": "",
+        "账期": "",
+        "适配场景": ""
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [],
+      "notes": "",
+      "source": "watchlist",
+      "score": 0,
+      "priority": false,
+      "last_news": ""
+    },
+    {
+      "id": "村田",
+      "name": "村田",
+      "pool": "MLCC代理",
+      "profile": {
+        "主营": "",
+        "下游": "",
+        "营收区间": "",
+        "账期": "",
+        "适配场景": ""
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [],
+      "notes": "",
+      "source": "watchlist",
+      "score": 0,
+      "priority": false,
+      "last_news": ""
+    },
+    {
+      "id": "三星电机",
+      "name": "三星电机",
+      "pool": "MLCC代理",
+      "profile": {
+        "主营": "",
+        "下游": "",
+        "营收区间": "",
+        "账期": "",
+        "适配场景": ""
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [],
+      "notes": "",
+      "source": "watchlist",
+      "score": 0,
+      "priority": false,
+      "last_news": ""
+    },
+    {
+      "id": "国巨",
+      "name": "国巨",
+      "pool": "MLCC代理",
+      "profile": {
+        "主营": "",
+        "下游": "",
+        "营收区间": "",
+        "账期": "",
+        "适配场景": ""
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [],
+      "notes": "",
+      "source": "watchlist",
+      "score": 0,
+      "priority": false,
+      "last_news": ""
+    },
+    {
+      "id": "太阳诱电",
+      "name": "太阳诱电",
+      "pool": "MLCC代理",
+      "profile": {
+        "主营": "",
+        "下游": "",
+        "营收区间": "",
+        "账期": "",
+        "适配场景": ""
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [],
+      "notes": "",
+      "source": "watchlist",
+      "score": 0,
+      "priority": false,
+      "last_news": ""
+    },
+    {
+      "id": "立讯精密",
+      "name": "立讯精密",
+      "pool": "连接器",
+      "profile": {
+        "主营": "",
+        "下游": "",
+        "营收区间": "",
+        "账期": "",
+        "适配场景": ""
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [],
+      "notes": "",
+      "source": "watchlist",
+      "score": 0,
+      "priority": false,
+      "last_news": ""
+    },
+    {
+      "id": "中航光电",
+      "name": "中航光电",
+      "pool": "连接器",
+      "profile": {
+        "主营": "",
+        "下游": "",
+        "营收区间": "",
+        "账期": "",
+        "适配场景": ""
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [],
+      "notes": "",
+      "source": "watchlist",
+      "score": 0,
+      "priority": false,
+      "last_news": ""
+    },
+    {
+      "id": "意华股份",
+      "name": "意华股份",
+      "pool": "连接器",
+      "profile": {
+        "主营": "",
+        "下游": "",
+        "营收区间": "",
+        "账期": "",
+        "适配场景": ""
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [],
+      "notes": "",
+      "source": "watchlist",
+      "score": 0,
+      "priority": false,
+      "last_news": ""
+    },
+    {
+      "id": "电连技术",
+      "name": "电连技术",
+      "pool": "连接器",
+      "profile": {
+        "主营": "",
+        "下游": "",
+        "营收区间": "",
+        "账期": "",
+        "适配场景": ""
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [],
+      "notes": "",
+      "source": "watchlist",
+      "score": 0,
+      "priority": false,
+      "last_news": ""
+    },
+    {
+      "id": "瑞可达",
+      "name": "瑞可达",
+      "pool": "连接器",
+      "profile": {
+        "主营": "",
+        "下游": "",
+        "营收区间": "",
+        "账期": "",
+        "适配场景": ""
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [],
+      "notes": "",
+      "source": "watchlist",
+      "score": 0,
+      "priority": false,
+      "last_news": ""
+    },
+    {
+      "id": "沪电股份",
+      "name": "沪电股份",
+      "pool": "PCB",
+      "profile": {
+        "主营": "",
+        "下游": "",
+        "营收区间": "",
+        "账期": "",
+        "适配场景": ""
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [],
+      "notes": "",
+      "source": "watchlist",
+      "score": 0,
+      "priority": false,
+      "last_news": ""
+    },
+    {
+      "id": "深南电路",
+      "name": "深南电路",
+      "pool": "PCB",
+      "profile": {
+        "主营": "",
+        "下游": "",
+        "营收区间": "",
+        "账期": "",
+        "适配场景": ""
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [],
+      "notes": "",
+      "source": "watchlist",
+      "score": 0,
+      "priority": false,
+      "last_news": ""
+    },
+    {
+      "id": "生益科技",
+      "name": "生益科技",
+      "pool": "PCB",
+      "profile": {
+        "主营": "",
+        "下游": "",
+        "营收区间": "",
+        "账期": "",
+        "适配场景": ""
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [],
+      "notes": "",
+      "source": "watchlist",
+      "score": 0,
+      "priority": false,
+      "last_news": ""
+    },
+    {
+      "id": "景旺电子",
+      "name": "景旺电子",
+      "pool": "PCB",
+      "profile": {
+        "主营": "",
+        "下游": "",
+        "营收区间": "",
+        "账期": "",
+        "适配场景": ""
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [],
+      "notes": "",
+      "source": "watchlist",
+      "score": 0,
+      "priority": false,
+      "last_news": ""
+    },
+    {
+      "id": "胜宏科技",
+      "name": "胜宏科技",
+      "pool": "PCB",
+      "profile": {
+        "主营": "",
+        "下游": "",
+        "营收区间": "",
+        "账期": "",
+        "适配场景": ""
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [],
+      "notes": "",
+      "source": "watchlist",
+      "score": 0,
+      "priority": false,
+      "last_news": ""
+    },
+    {
+      "id": "鹏鼎控股",
+      "name": "鹏鼎控股",
+      "pool": "PCB",
+      "profile": {
+        "主营": "",
+        "下游": "",
+        "营收区间": "",
+        "账期": "",
+        "适配场景": ""
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [],
+      "notes": "",
+      "source": "watchlist",
+      "score": 0,
+      "priority": false,
+      "last_news": ""
+    },
+    {
+      "id": "杰华特",
+      "name": "杰华特",
+      "pool": "电源IC",
+      "profile": {
+        "主营": "",
+        "下游": "",
+        "营收区间": "",
+        "账期": "",
+        "适配场景": ""
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [],
+      "notes": "",
+      "source": "watchlist",
+      "score": 0,
+      "priority": false,
+      "last_news": ""
+    },
+    {
+      "id": "芯朋微",
+      "name": "芯朋微",
+      "pool": "电源IC",
+      "profile": {
+        "主营": "",
+        "下游": "",
+        "营收区间": "",
+        "账期": "",
+        "适配场景": ""
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [],
+      "notes": "",
+      "source": "watchlist",
+      "score": 0,
+      "priority": false,
+      "last_news": ""
+    },
+    {
+      "id": "南芯科技",
+      "name": "南芯科技",
+      "pool": "电源IC",
+      "profile": {
+        "主营": "",
+        "下游": "",
+        "营收区间": "",
+        "账期": "",
+        "适配场景": ""
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [],
+      "notes": "",
+      "source": "watchlist",
+      "score": 0,
+      "priority": false,
+      "last_news": ""
+    },
+    {
+      "id": "晶丰明源",
+      "name": "晶丰明源",
+      "pool": "电源IC",
+      "profile": {
+        "主营": "",
+        "下游": "",
+        "营收区间": "",
+        "账期": "",
+        "适配场景": ""
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [],
+      "notes": "",
+      "source": "watchlist",
+      "score": 0,
+      "priority": false,
+      "last_news": ""
+    },
+    {
+      "id": "英维克",
+      "name": "英维克",
+      "pool": "液冷散热",
+      "profile": {
+        "主营": "",
+        "下游": "",
+        "营收区间": "",
+        "账期": "",
+        "适配场景": ""
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [],
+      "notes": "",
+      "source": "watchlist",
+      "score": 0,
+      "priority": false,
+      "last_news": ""
+    },
+    {
+      "id": "高澜股份",
+      "name": "高澜股份",
+      "pool": "液冷散热",
+      "profile": {
+        "主营": "",
+        "下游": "",
+        "营收区间": "",
+        "账期": "",
+        "适配场景": ""
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [],
+      "notes": "",
+      "source": "watchlist",
+      "score": 0,
+      "priority": false,
+      "last_news": ""
+    },
+    {
+      "id": "申菱环境",
+      "name": "申菱环境",
+      "pool": "液冷散热",
+      "profile": {
+        "主营": "",
+        "下游": "",
+        "营收区间": "",
+        "账期": "",
+        "适配场景": ""
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [],
+      "notes": "",
+      "source": "watchlist",
+      "score": 0,
+      "priority": false,
+      "last_news": ""
+    },
+    {
+      "id": "飞荣达",
+      "name": "飞荣达",
+      "pool": "液冷散热",
+      "profile": {
+        "主营": "",
+        "下游": "",
+        "营收区间": "",
+        "账期": "",
+        "适配场景": ""
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [],
+      "notes": "",
+      "source": "watchlist",
+      "score": 0,
+      "priority": false,
+      "last_news": ""
+    },
+    {
+      "id": "双鸿科技",
+      "name": "双鸿科技",
+      "pool": "液冷散热",
+      "profile": {
+        "主营": "",
+        "下游": "",
+        "营收区间": "",
+        "账期": "",
+        "适配场景": ""
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [],
+      "notes": "",
+      "source": "watchlist",
+      "score": 0,
+      "priority": false,
+      "last_news": ""
+    },
+    {
+      "id": "奇鋐科技",
+      "name": "奇鋐科技",
+      "pool": "液冷散热",
+      "profile": {
+        "主营": "",
+        "下游": "",
+        "营收区间": "",
+        "账期": "",
+        "适配场景": ""
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [],
+      "notes": "",
+      "source": "watchlist",
+      "score": 0,
+      "priority": false,
+      "last_news": ""
     }
   ]
 }

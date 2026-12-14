@@ -219,6 +219,30 @@ def clean_desc(html_text, limit=160):
     return text[:limit]
 
 
+CJK_RE = re.compile(r'[一-龥]')
+
+
+def has_cjk(text):
+    return bool(CJK_RE.search(text or ''))
+
+
+def translate_text(text):
+    """英译中（谷歌翻译接口，失败返回原文）。"""
+    if not text or has_cjk(text):
+        return text
+    try:
+        import urllib.parse
+        q = urllib.parse.quote(text[:500])
+        url = ('https://translate.googleapis.com/translate_a/single'
+               f'?client=gtx&sl=auto&tl=zh-CN&dt=t&q={q}')
+        r = requests.get(url, headers={'User-Agent': USER_AGENT}, timeout=15)
+        data = r.json()
+        out = ''.join(seg[0] for seg in data[0] if seg and seg[0])
+        return out or text
+    except Exception:
+        return text
+
+
 def scrape_all():
     """抓取所有源，返回新条目列表与源健康状态"""
     hist = load_history().get('items', [])
@@ -264,9 +288,28 @@ def scrape_all():
             })
             existing_ids.add(iid)
             recent_titles.append(it['title'])
+            # 英文条目翻成中文（展示用，原文保留）
+            title_zh = translate_text(it['title'])
+            desc_zh = translate_text(clean_desc(it['desc'])) if title_zh != it['title'] else clean_desc(it['desc'])
+            new_items[-1]['title_zh'] = title_zh
+            new_items[-1]['desc_zh'] = desc_zh
             count += 1
         print(f"{'✅' if items else '❌'} 新增 {count} 条")
     return new_items, health
+
+
+def backfill_translations(data, limit=30):
+    """补译近期未翻译的历史条目（每次限量，逐步自愈）"""
+    done = 0
+    for it in data.get('items', []):
+        if done >= limit:
+            break
+        if it.get('title_zh') or has_cjk(it.get('title', '')):
+            continue
+        it['title_zh'] = translate_text(it['title'])
+        it['desc_zh'] = translate_text(it.get('desc', '')) if it.get('desc') else ''
+        done += 1
+    return done
 
 
 def merge_history(new_items, health):
@@ -318,7 +361,7 @@ def rule_summary(items, region, domain, limit=5):
     subset = [it for it in items if it.get('region') == region and it.get('domain') == domain]
     hot = {'涨价', '缺货', '降价', '美联储', '政策'}
     subset.sort(key=lambda it: (bool(hot & set(it.get('tags', []))), it.get('fetched_at', '')), reverse=True)
-    return [f"{it['title']}（{it['source']}）" for it in subset[:limit]]
+    return [f"{it.get('title_zh') or it['title']}（{it['source']}）" for it in subset[:limit]]
 
 
 def build_summary(data):
@@ -335,7 +378,7 @@ def build_summary(data):
     # 尝试 LLM
     sample = []
     for it in items[:40]:
-        sample.append(f"[{it.get('region')}/{it.get('domain')}] {it['title']} — {it.get('source')}")
+        sample.append(f"[{it.get('region')}/{it.get('domain')}] {it.get('title_zh') or it['title']} — {it.get('source')}")
     prompt = (
         '以下是今日抓取的半导体产业与金融新闻（格式 [地区/领域] 标题 — 来源）。'
         '请分别输出四组要点，每组最多5条、每条一句话：\n'
@@ -379,6 +422,9 @@ def main():
     print(f"  时间: {datetime.now():%Y-%m-%d %H:%M:%S}")
     new_items, health = scrape_all()
     data = merge_history(new_items, health)
+    bf = backfill_translations(data)
+    if bf:
+        print(f"  🈶 补译历史条目 {bf} 条")
     print("🧠 生成每日要点 ...")
     data['daily_summary'] = build_summary(data)
     save_history(data)

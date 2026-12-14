@@ -376,12 +376,12 @@ def update_html(history, data_date):
                         else:
                             pct, base, span = pct_change(pts, 30)
                             if pct is None or abs(pct) < 1:
-                                display_trend = '月 平稳'
+                                display_trend = '较上月 平稳'
                                 trend_sign = 0
                             else:
-                                display_trend = f"月 {pct:+.1f}%"
-                                if span and span > 45:
-                                    display_trend += f"·跨度{span}天"
+                                exact = span is not None and span <= 45
+                                prefix = '较上月' if exact else f'对比{base[5:]}'
+                                display_trend = f"{prefix} {pct:+.1f}%"
                                 trend_sign = 1 if pct > 0 else -1
 
             if display_price is None:
