@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14 10:39",
+  "generated_at": "2026-12-14 11:30",
   "window_labels": {
     "d1": "较昨日",
     "d7": "较上周",
@@ -2353,29 +2353,40 @@
   ],
   "highlights": [
     {
+      "title": "英伟达警告称，可能因向台湾客户发货而面临出口管制罚款",
+      "desc": "虽然有关英伟达在人工智能芯片转移中所扮演角色的调查仍在进行中，但该公司似乎正在为各种意外情况做好准备。",
+      "tag": "政策",
+      "kind": "news",
+      "link": "https://www.tomshardware.com/tech-industry/policy/nvidia-warns-it-may-face-export-control-fines-over-shipments-to-taiwan-customer-company-vows-to-self-report-any-violations-says-penalties-reasonably-possible-and-could-be-material",
+      "source": "Tom's Hardware"
+    },
+    {
+      "title": "英伟达走私举报人声称，他们在提出出口管制担忧一个月后被超微解雇",
+      "desc": "约书亚·布朗 (Joshua Brown) 声称，在庆祝与科技大学达成协议后，已向公司高管发送了可能违反出口管制行为的电子邮件",
+      "tag": "政策",
+      "kind": "news",
+      "link": "https://www.tomshardware.com/tech-industry/policy/nvidia-smuggling-whistleblower-claims-they-were-fired-by-supermicro-a-month-after-raising-export-control-concerns-former-sales-director-was-fired-because-of-subpar-performance-company-claims",
+      "source": "Tom's Hardware"
+    },
+    {
+      "title": "大众官宣与合作伙伴联合开发下一代汽车定制芯片，命名 Lambda 51°",
+      "desc": "IT之家 12 月 11 日消息，大众汽车集团今日发布公告，计划与技术合作伙伴共同开发面向下一代汽车的定制化芯片。 该芯片系列命名为 Lambda 51° ，将经过设计以满足集团的",
+      "tag": "合作",
+      "kind": "news",
+      "link": "https://www.ithome.com/1/040/689.htm",
+      "source": "IT之家"
+    },
+    {
       "title": "PCIe4.0 1TB 较上月涨69.2%（对比 09-28）",
       "desc": "PCIe4.0 1TB 现价 $220.0（2026-12-14），较上月 +69.2%（对比 09-28）；应收机会：涨价+放量，上游订单旺、应收增长，保理标的充足",
-      "tag": "应收机会"
+      "tag": "应收机会",
+      "kind": "price"
     },
     {
       "title": "PCIe4.0 512GB 较上月涨65.0%（对比 09-28）",
       "desc": "PCIe4.0 512GB 现价 $132.0（2026-12-14），较上月 +65.0%（对比 09-28）；应收机会：涨价+放量，上游订单旺、应收增长，保理标的充足",
-      "tag": "应收机会"
-    },
-    {
-      "title": "PCIe3.0 1TB 较上月涨59.5%（对比 09-28）",
-      "desc": "PCIe3.0 1TB 现价 $185.0（2026-12-14），较上月 +59.5%（对比 09-28）；应收机会：涨价+放量，上游订单旺、应收增长，保理标的充足",
-      "tag": "应收机会"
-    },
-    {
-      "title": "PCIe3.0 256GB 较上月涨57.9%（对比 09-28）",
-      "desc": "PCIe3.0 256GB 现价 $60.0（2026-12-14），较上月 +57.9%（对比 09-28）；应收机会：涨价+放量，上游订单旺、应收增长，保理标的充足",
-      "tag": "应收机会"
-    },
-    {
-      "title": "PCIe4.0 2TB 较上月涨54.0%（对比 09-28）",
-      "desc": "PCIe4.0 2TB 现价 $385.0（2026-12-14），较上月 +54.0%（对比 09-28）；应收机会：涨价+放量，上游订单旺、应收增长，保理标的充足",
-      "tag": "应收机会"
+      "tag": "应收机会",
+      "kind": "price"
     }
   ],
   "spreads": [

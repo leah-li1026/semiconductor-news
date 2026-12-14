@@ -197,6 +197,63 @@ def alert_level(chg30):
     return 'none', ''
 
 
+# 新闻要点优先级模式（合作/囤货/扩产/政策等事件型新闻优先上要点）
+NEWS_HIGHLIGHT_PATTERNS = [
+    ('缺货', re.compile(r'缺货|紧缺|供不应求|断货|抢货')),
+    ('涨价', re.compile(r'涨价|提价|调涨|价格上调')),
+    ('合作', re.compile(r'签约|战略合作|合作伙伴|框架协议|携手|partnership|合作(?!社)')),
+    ('囤货', re.compile(r'备货|囤货|锁货|加单|急单|stockpil|order surge')),
+    ('扩产', re.compile(r'扩产|投产|量产|新建|expansion|ramp')),
+    ('政策', re.compile(r'管制|制裁|关税|法案|出口管制|产业政策|补贴政策')),
+    ('收购', re.compile(r'收购|并购|合并|acquisition')),
+]
+
+# 相关性门槛：只留半导体/电子产业链或宏观金融相关的新闻
+NEWS_RELEVANCE = re.compile(
+    r'半导体|芯片|存储|内存|闪存|DRAM|NAND|SSD|HBM|DDR|MLCC|电容|电阻|电感|PCB|'
+    r'晶圆|封测|光刻|台积电|三星|海力士|美光|英伟达|AMD|Intel|高通|ASML|'
+    r'服务器|数据中心|手机|消费电子|汽车电子|被动元件|元器件|分销|代理|'
+    r'美联储|加息|降息|利率|汇率|关税|央行|GDP|CPI|通胀|国债|出口管制', re.I)
+
+
+def build_news_highlights(news_data, limit=3):
+    """新闻事件要点：近 4 天内、相关性达标、命中事件模式的新闻（命中数+新鲜度排序）"""
+    items = news_data.get('items', [])
+    cutoff = (datetime.now() - timedelta(days=4)).strftime('%Y-%m-%d')
+    scored = []
+    for it in items:
+        fa = (it.get('fetched_at') or '')[:10]
+        if fa < cutoff:
+            continue
+        title_text = f"{it.get('title', '')} {it.get('title_zh', '')}"
+        text = f"{title_text} {it.get('desc', '')}{it.get('desc_zh', '')}"
+        if not NEWS_RELEVANCE.search(title_text):
+            continue
+        tags = [name for name, pat in NEWS_HIGHLIGHT_PATTERNS if pat.search(it.get('title', '') + it.get('title_zh', ''))]
+        if not tags:
+            continue
+        scored.append((len(tags), fa, it, tags))
+    scored.sort(key=lambda x: (x[0], x[1]), reverse=True)
+    out, seen = [], set()
+    for _, _, it, tags in scored:
+        title = (it.get('title_zh') or it.get('title') or '')[:60]
+        key = title[:16]
+        if key in seen:
+            continue
+        seen.add(key)
+        out.append({
+            'title': title,
+            'desc': (it.get('desc_zh') or it.get('desc') or '')[:90],
+            'tag': tags[0],
+            'kind': 'news',
+            'link': it.get('link', ''),
+            'source': it.get('source', ''),
+        })
+        if len(out) >= limit:
+            break
+    return out
+
+
 def make_item(item_id, name, group, brand, series, note, signals):
     price, as_of = series[-1][1], series[-1][0]
     w = window_metrics(series)
@@ -318,13 +375,16 @@ def build():
             }
     alerts = sorted(group_alerts.values(), key=lambda a: (a['level'] != 'red', a['chg30'] or 0))
 
-    # 今日要点（数字全部来自本表，带窗口标签）
+    # 今日要点：新闻事件优先（最多 3 条）+ 价格异动补充（凑满 5 条）
     def usable(it):
         return it['windows']['d30']['pct'] is not None and not it.get('trust_note')
     ranked = sorted((it for it in items if usable(it)),
                     key=lambda it: abs(it['windows']['d30']['pct']), reverse=True)
-    highlights = []
+    news_hl = build_news_highlights(load_json(NEWS_FILE, {}), limit=3)
+    highlights = list(news_hl)
     for it in ranked[:5]:
+        if len(highlights) >= 5:
+            break
         chg = it['windows']['d30']['pct']
         w = it['windows']['d30']
         cmp_txt = '' if w['exact'] else f"（对比 {w['base'][5:]}）"
@@ -335,6 +395,7 @@ def build():
                      f"较上月 {chg:+.1f}%{cmp_txt}；"
                      f"{it['factoring']['label']}：{it['factoring']['text']}"),
             'tag': it['factoring']['label'] if it['factoring']['label'] != '观望' else ('涨价' if chg > 0 else '降价'),
+            'kind': 'price',
         })
 
     result = {

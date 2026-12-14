@@ -1070,17 +1070,25 @@ function renderHighlightsM() {
     const hs = metricsData.highlights || [];
     if (!hs.length) return;
     const numClass = ['n1', 'n2', 'n3', 'n4', 'n5'];
-    const colorMap = { '暴涨': 'htag-up', '涨价': 'htag-up', '降价': 'htag-down', '待传导': 'htag-alert', '企稳': 'htag-info', '紧缺': 'htag-up', '放量': 'htag-up', '风险': 'htag-down', '收紧': 'htag-alert', '预付机会': 'htag-up', '应收机会': 'htag-up', '观望': 'htag-info' };
-    list.innerHTML = hs.slice(0, 5).map((h, i) => `
+    const colorMap = { '暴涨': 'htag-up', '涨价': 'htag-up', '降价': 'htag-down', '待传导': 'htag-alert', '企稳': 'htag-info', '紧缺': 'htag-up', '放量': 'htag-up', '风险': 'htag-down', '收紧': 'htag-alert', '预付机会': 'htag-up', '应收机会': 'htag-up', '观望': 'htag-info', '缺货': 'htag-up', '合作': 'htag-info', '囤货': 'htag-alert', '扩产': 'htag-info', '收购': 'htag-info', '政策': 'htag-alert' };
+    list.innerHTML = hs.slice(0, 5).map((h, i) => {
+        const isNews = h.kind === 'news';
+        const chipText = (isNews ? '📰 ' : '📈 ') + (h.tag || '');
+        const titleHtml = h.link
+            ? `<a href="${h.link}" target="_blank" style="color:#f1f5f9;text-decoration:none">${h.title || ''}</a>`
+            : (h.title || '');
+        const srcLine = isNews && h.source ? `<p style="margin-top:2px;font-size:11px;color:#475569">来源：${h.source}${h.link ? ' · 点击标题看原文' : ''}</p>` : '';
+        return `
         <li class="highlight-item">
             <div class="highlight-num ${numClass[i] || 'n5'}">${i + 1}</div>
             <div class="highlight-text">
-                <strong>${h.title || ''}</strong>
+                <strong>${titleHtml}</strong>
                 <p>${h.desc || ''}</p>
+                ${srcLine}
             </div>
-            <span class="highlight-tag ${colorMap[h.tag] || 'htag-info'}">${h.tag || ''}</span>
-        </li>
-    `).join('');
+            <span class="highlight-tag ${colorMap[h.tag] || 'htag-info'}">${chipText}</span>
+        </li>`;
+    }).join('');
 }
 
 // ---- 价格速览（来自指标层）----
