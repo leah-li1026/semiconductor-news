@@ -1460,6 +1460,12 @@ function showCompanyDetail(name) {
         '<span class="company-pool">' + c.pool + '</span> ' +
         (c.priority ? '<span class="priority-tag">⭐ 优先跟进</span>' : '') +
         '<div style="font-size:12px;color:#94a3b8;margin-top:8px">评分信号 ' + (c.score || 0) + ' 项（命中 ≥2 标优先跟进）</div></div>';
+    // 最新新闻摘要（置顶）
+    if (c.news_digest) {
+        html += '<div style="font-size:12px;color:#cbd5e1;line-height:1.75;' +
+            'background:rgba(59,130,246,0.06);border:1px solid rgba(59,130,246,0.18);' +
+            'border-radius:10px;padding:10px 12px;margin:10px 0">📰 ' + c.news_digest + '</div>';
+    }
     if (rows.length) {
         html += '<table class="metric-table"><tr><th>画像字段</th><th>内容</th></tr>' +
             rows.map(([k, v]) => '<tr><td style="color:#64748b">' + k + '</td><td>' + v + '</td></tr>').join('') + '</table>';

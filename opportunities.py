@@ -118,6 +118,28 @@ WATCH_COMPANIES = {
     '飞荣达': ('液冷散热', ['FRD']),
     '双鸿科技': ('液冷散热', ['Auras']),
     '奇鋐科技': ('液冷散热', ['AVC']),
+    # ---- 产业链龙头（动向观察：合作/囤货/价格信号源）----
+    'SK海力士': ('存储模组', ['SK hynix', 'Hynix']),
+    '三星电子': ('存储模组', ['Samsung Electronics']),
+    '美光科技': ('存储模组', ['Micron']),
+    '台积电': ('PCB', ['TSMC']),
+    '英伟达': ('存储模组', ['Nvidia', 'NVDA']),
+    '英特尔': ('电源IC', ['Intel']),
+    '超威半导体': ('电源IC', ['AMD']),
+    '高通': ('连接器', ['Qualcomm']),
+    '联发科': ('连接器', ['MediaTek']),
+    '意法半导体': ('电源IC', ['STMicroelectronics', 'STMicro']),
+    '英飞凌': ('电源IC', ['Infineon']),
+    '德州仪器': ('电源IC', ['Texas Instruments', 'TI']),
+    '恩智浦': ('连接器', ['NXP']),
+    '安世半导体': ('连接器', ['Nexperia']),
+    '索尼半导体': ('存储模组', ['Sony Semiconductor']),
+    '铠侠': ('存储模组', ['Kioxia']),
+    '西部数据': ('存储模组', ['Western Digital', 'WD']),
+    '闪迪': ('存储模组', ['SanDisk']),
+    '苹果': ('MLCC代理', ['Apple']),
+    '华为': ('MLCC代理', ['Huawei']),
+    '小米集团': ('MLCC代理', ['Xiaomi']),
 }
 
 # 种子画像（营收区间/适配场景为业务经验判断，可手动维护修正）
@@ -138,6 +160,16 @@ SEED_PROFILES = {
     '江波龙': {'主营': '存储模组品牌（FORELEXAR）', '营收区间': '年营收百亿人民币级', '适配场景': '库存融资·应收保理'},
     '佰维存储': {'主营': '存储模组/嵌入式存储', '营收区间': '年营收50亿级', '适配场景': '库存融资'},
     '德明利': {'主营': '存储主控+模组', '营收区间': '年营收30亿级', '适配场景': '库存融资'},
+    # 产业链龙头：观察合作/囤货/价格动向（非直接保理对象）
+    'SK海力士': {'主营': 'DRAM/NAND/HBM 原厂', '适配场景': '观察：原厂价格与产能动向'},
+    '三星电子': {'主营': '存储/终端 原厂', '适配场景': '观察：原厂价格与产能动向'},
+    '美光科技': {'主营': 'DRAM/NAND 原厂', '适配场景': '观察：原厂价格与产能动向'},
+    '台积电': {'主营': '晶圆代工龙头', '适配场景': '观察：产能与需求风向'},
+    '英伟达': {'主营': 'AI GPU 龙头', '适配场景': '观察：AI 需求与供应链动向'},
+    '铠侠': {'主营': 'NAND 原厂', '适配场景': '观察：原厂价格与产能动向'},
+    '西部数据': {'主营': 'HDD/存储原厂', '适配场景': '观察：原厂价格与产能动向'},
+    '华为': {'主营': '终端/ICT 龙头', '适配场景': '观察：终端需求与国产供应链'},
+    '小米集团': {'主营': '终端龙头', '适配场景': '观察：终端需求与备货信号'},
 }
 
 
@@ -177,15 +209,18 @@ def guess_pool(text):
     return None
 
 
-def extract_company(title, title_zh=''):
-    text = f"{title} {title_zh}"
+def extract_company(title, title_zh='', full_text=''):
+    """名单优先（全称/英文别名，标题+正文全文匹配）；兜底正则只看标题且收紧"""
+    text = f"{title} {title_zh} {full_text}"
     for name, (_, aliases) in WATCH_COMPANIES.items():
         if name in text:
             return name
         for a in aliases:
             if re.search(r'\b' + re.escape(a) + r'\b', text, re.I):
                 return name
-    m = re.search(r'([一-龥A-Za-z]{2,12}(?:科技|电子|半导体|微|精密|实业|股份|集团|材料|光学|通信|智能))', title_zh or title)
+    # 兜底：只从标题提取形如「XX科技/电子/半导体/集团…」的公司名（非贪婪、后缀收紧）
+    m = re.search(r'([一-龥]{2,6}?(?:科技|电子|半导体|集团|股份|实业|精密|材料|光学|通信))',
+                  title_zh or title)
     return m.group(1) if m else None
 
 
@@ -206,6 +241,23 @@ def ensure_entry(data, by_name, name, hint_text=''):
     data['companies'].append(entry)
     by_name[name] = entry
     return entry
+
+
+def build_digest(entry):
+    """企业动态摘要：近几条新闻标题+要点串成一段，附信号结论"""
+    hits = entry.get('news_hits', [])[:3]
+    if not hits:
+        return ''
+    parts = []
+    for h in hits:
+        seg = f"{h.get('date', '')} {h.get('title', '')}"
+        desc = (h.get('desc') or '').strip()
+        if desc:
+            seg += f"——{desc[:60]}"
+        parts.append(seg)
+    sigs = [k for k, v in (entry.get('signals') or {}).items() if v]
+    sig_txt = f"。综合信号：{'、'.join(sigs)}" if sigs else ''
+    return '近期动态：' + '；'.join(parts) + sig_txt
 
 
 def intake_news():
@@ -230,7 +282,7 @@ def intake_news():
         title_zh = it.get('title_zh', '')
         text = f"{title} {title_zh} {it.get('desc', '')}"
         hit_pattern = bool(INTAKE_PATTERNS.search(text))
-        name = extract_company(title, title_zh)
+        name = extract_company(title, title_zh, full_text=text)
         if not name:
             continue
         known = name in WATCH_COMPANIES or name in SEED_PROFILES
@@ -254,6 +306,7 @@ def intake_news():
             entry['news_hits'].append({
                 'date': (it.get('fetched_at') or '')[:10],
                 'title': title_zh or title[:80],
+                'desc': (it.get('desc_zh') or it.get('desc') or '')[:100],
                 'link': it.get('link', ''),
                 'source': it.get('source', ''),
             })
@@ -264,6 +317,7 @@ def intake_news():
     for c in data['companies']:
         c.pop('_sealed', None)
         score(c)
+        c['news_digest'] = build_digest(c)
     # 排序：优先跟进置顶 → 最近有新闻在前 → 评分高在前
     data['companies'].sort(key=lambda c: (c.get('last_news') or '', c.get('score', 0)), reverse=True)
     data['companies'].sort(key=lambda c: not c.get('priority'))

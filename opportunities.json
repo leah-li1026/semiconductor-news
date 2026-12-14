@@ -1,6 +1,597 @@
 {
-  "updated_at": "2026-12-14 10:39",
+  "updated_at": "2026-12-14 11:03",
   "companies": [
+    {
+      "id": "英伟达",
+      "name": "英伟达",
+      "pool": "存储模组",
+      "profile": {
+        "主营": "AI GPU 龙头",
+        "适配场景": "观察：AI 需求与供应链动向"
+      },
+      "signals": {
+        "扩产": true,
+        "新进供应链": false,
+        "合作签约": true,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [
+        {
+          "date": "2026-12-14",
+          "title": "财经早知道｜财政部：将适当提高养老金",
+          "desc": "推荐：近1.2万亿元房企纳入化债安排 信用修复仍待破局；英伟达拟调整区域性云厂商供货模式 AI服务器“只租不售”？ 早上好，今天是12月14日星期一。过去24小时，哪些财经新闻对普通人影响更大，未来又",
+          "link": "https://finance.caixin.com/2026-12-14/102514996.html",
+          "source": "财新"
+        },
+        {
+          "date": "2026-12-14",
+          "title": "Deleted GitHub bug report posts suggest Baidu trained AI models on 6,144 banned ",
+          "desc": "Deleted lines in GitHub posts say Baidu trained ERNIE-5.5-Omni-Flash on 768 nodes of Nvidia B300-cla",
+          "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/deleted-github-bug-report-posts-suggest-baidu-trained-ai-models-on-6-144-banned-nvidia-b300-gpus-disguised-b30z-cluster-packs-3x-the-chips-deepseek-used-for-v3",
+          "source": "Tom's Hardware"
+        },
+        {
+          "date": "2026-12-14",
+          "title": "AI芯片担保融资规模达2320亿美元，小摩预计到2031年需求将达数据中心融资的四倍",
+          "desc": "依托AI算力浪潮，以芯片资产为担保的债务融资规模已经突破2000亿美元。众多AI企业与新兴云厂商纷纷举债，采购英伟达、谷歌的AI处理器。据测算，截至12月，这类芯片担保融资交易总规模达到2320亿美元",
+          "link": "https://www.36kr.com/newsflashes/4111332023682818",
+          "source": "36氪快讯"
+        },
+        {
+          "date": "2026-12-13",
+          "title": "“木头姐”再卖英伟达",
+          "desc": "在英伟达股价较10月高点几近“腰斩”之际，“木头姐”凯茜·伍德并未选择抄底，而是连续减持。最新数据显示，其旗下方舟投资在12月8日和12月9日两天合计卖出5.25万股英伟达股票，合计套现近700万美元",
+          "link": "https://www.36kr.com/newsflashes/4110143133746690",
+          "source": "36氪快讯"
+        },
+        {
+          "date": "2026-12-13",
+          "title": "Grab a new pre-built gaming PC before the holidays, starting from $1,099",
+          "desc": "These are some of the best deals on pre-built gaming PCs with current-gen AMD and Nvidia graphics ca",
+          "link": "https://www.tomshardware.com/desktops/gaming-pcs/grab-a-new-pre-built-gaming-pc-before-the-holidays-starting-from-usd1-099-save-up-to-usd1-800-on-new-rigs-with-nvidia-and-amd-gpus-while-you-can-from-rtx-5060s-to-rtx-5090s",
+          "source": "Tom's Hardware"
+        }
+      ],
+      "notes": "",
+      "source": "seed",
+      "score": 2,
+      "priority": true,
+      "last_news": "2026-12-14",
+      "news_digest": "近期动态：2026-12-14 财经早知道｜财政部：将适当提高养老金——推荐：近1.2万亿元房企纳入化债安排 信用修复仍待破局；英伟达拟调整区域性云厂商供货模式 AI服务器“只租不售”？ 早上；2026-12-14 Deleted GitHub bug report posts suggest Baidu trained AI models on 6,144 banned ——Deleted lines in GitHub posts say Baidu trained ERNIE-5.5-Om；2026-12-14 AI芯片担保融资规模达2320亿美元，小摩预计到2031年需求将达数据中心融资的四倍——依托AI算力浪潮，以芯片资产为担保的债务融资规模已经突破2000亿美元。众多AI企业与新兴云厂商纷纷举债，采购英伟达、谷。综合信号：扩产、合作签约"
+    },
+    {
+      "id": "超威半导体",
+      "name": "超威半导体",
+      "pool": "电源IC",
+      "profile": {
+        "主营": "",
+        "下游": "",
+        "营收区间": "",
+        "账期": "",
+        "适配场景": ""
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "合作签约": true,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [
+        {
+          "date": "2026-12-14",
+          "title": "MINIX 推出 ER949-AI Ultra 迷你工作站：192GB 内存，集成 3.8\" 屏显",
+          "desc": "IT之家 12 月 14 日消息，MINIX 近日推出了工作站迷你主机 ER949-AI Ultra。其基于 AMD 锐龙 AI Max+ PRO 495 处理器，配备 192GB LPDDR5X-8",
+          "link": "https://www.ithome.com/1/041/292.htm",
+          "source": "IT之家"
+        },
+        {
+          "date": "2026-12-12",
+          "title": "惠普发布 Z2 Mini G3a 迷你工作站：最高搭载 AMD 锐龙 AI Max+ PRO 495、192GB 内存",
+          "desc": "IT之家 12 月 12 日消息，惠普本周新推出了一款 Z2 Mini G3a 迷你工作站，采用 AMD 锐龙 AI Max PRO 400 系列处理器平台，最高可选锐龙 AI Max+ PRO 49",
+          "link": "https://www.ithome.com/1/041/033.htm",
+          "source": "IT之家"
+        },
+        {
+          "date": "2026-12-11",
+          "title": "惠普确认下一代 AMD Zen 6 移动处理器将于明年夏季上市",
+          "desc": "惠普确认其 EliteBook G3a 将在夏季推出，搭载下一代 AMD CPU，最终为 AMD 备受期待的 Zen 6 推出制定了时间表。",
+          "link": "https://www.tomshardware.com/pc-components/cpus/hp-confirms-next-gen-amd-zen-6-mobile-processors-will-arrive-by-summer-next-year-elitebook-x-g3-launches-with-amd-and-intel-nova-lake-in-2027",
+          "source": "Tom's Hardware"
+        },
+        {
+          "date": "2026-12-11",
+          "title": "AMD 与 ComfyUI 合作，Radeon AI PRO R9700 视频生成提速多达 84%",
+          "desc": "IT之家 12 月 11 日消息，AMD 在其当地时间本月 9 日发布的博客中展示了该企业与开源人工智能引擎 ComfyUI 的合作成果：通过双方以及开源社区的共同努力， Radeon AI PRO ",
+          "link": "https://www.ithome.com/1/040/622.htm",
+          "source": "IT之家"
+        }
+      ],
+      "notes": "",
+      "source": "watchlist",
+      "score": 1,
+      "priority": false,
+      "last_news": "2026-12-14",
+      "news_digest": "近期动态：2026-12-14 MINIX 推出 ER949-AI Ultra 迷你工作站：192GB 内存，集成 3.8\" 屏显——IT之家 12 月 14 日消息，MINIX 近日推出了工作站迷你主机 ER949-AI Ultra。其基于 AMD 锐；2026-12-12 惠普发布 Z2 Mini G3a 迷你工作站：最高搭载 AMD 锐龙 AI Max+ PRO 495、192GB 内存——IT之家 12 月 12 日消息，惠普本周新推出了一款 Z2 Mini G3a 迷你工作站，采用 AMD 锐龙 AI M；2026-12-11 惠普确认下一代 AMD Zen 6 移动处理器将于明年夏季上市——惠普确认其 EliteBook G3a 将在夏季推出，搭载下一代 AMD CPU，最终为 AMD 备受期待的 Zen 6。综合信号：合作签约"
+    },
+    {
+      "id": "澜起科技",
+      "name": "澜起科技",
+      "pool": "存储模组",
+      "profile": {
+        "主营": "",
+        "下游": "",
+        "营收区间": "",
+        "账期": "",
+        "适配场景": ""
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [
+        {
+          "date": "2026-12-14",
+          "title": "恒指开盘涨0.72%，恒生科技指数涨1.38%",
+          "desc": "36氪获悉，恒指开盘涨0.72%，恒生科技指数涨1.38%；半导体、科技板块领涨，骏码半导体涨近14%，澜起科技涨超3%，阿里巴巴、百度集团涨超2%；医疗设备、石油石化板块，中国海洋石油跌超1%。",
+          "link": "https://www.36kr.com/newsflashes/4111390349493769",
+          "source": "36氪快讯"
+        }
+      ],
+      "notes": "",
+      "source": "watchlist",
+      "score": 0,
+      "priority": false,
+      "last_news": "2026-12-14",
+      "news_digest": "近期动态：2026-12-14 恒指开盘涨0.72%，恒生科技指数涨1.38%——36氪获悉，恒指开盘涨0.72%，恒生科技指数涨1.38%；半导体、科技板块领涨，骏码半导体涨近14%，澜起科技涨超3%"
+    },
+    {
+      "id": "SK海力士",
+      "name": "SK海力士",
+      "pool": "存储模组",
+      "profile": {
+        "主营": "DRAM/NAND/HBM 原厂",
+        "适配场景": "观察：原厂价格与产能动向"
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [
+        {
+          "date": "2026-12-14",
+          "title": "SK海力士20万亿韩元股票回购计划预计本周提前完成",
+          "desc": "12月14日，据报道，SK海力士追加实施的20万亿韩元（约合150亿美元）股票回购计划预计将于本周提前完成。三星证券预计，按照当前回购速度，该计划可能于12月15日完成，NH投资证券则预计完成时间为1",
+          "link": "https://www.36kr.com/newsflashes/4111359208867589",
+          "source": "36氪快讯"
+        },
+        {
+          "date": "2026-12-13",
+          "title": "三星与SK海力士的全球HBM市场份额差距进一步缩小",
+          "desc": "数据于周日公布，按营收统计，三星电子在全球高带宽内存（HBM）市场上与 SK 海力士的差距在第三季度有所缩小。市场调研机构 Counterpoint Research 的数据显示，7 至 9 月，三星",
+          "link": "https://www.36kr.com/newsflashes/4110231212082695",
+          "source": "36氪快讯"
+        }
+      ],
+      "notes": "",
+      "source": "seed",
+      "score": 0,
+      "priority": false,
+      "last_news": "2026-12-14",
+      "news_digest": "近期动态：2026-12-14 SK海力士20万亿韩元股票回购计划预计本周提前完成——12月14日，据报道，SK海力士追加实施的20万亿韩元（约合150亿美元）股票回购计划预计将于本周提前完成。三星证券预计；2026-12-13 三星与SK海力士的全球HBM市场份额差距进一步缩小——数据于周日公布，按营收统计，三星电子在全球高带宽内存（HBM）市场上与 SK 海力士的差距在第三季度有所缩小。市场调研机"
+    },
+    {
+      "id": "台积电",
+      "name": "台积电",
+      "pool": "PCB",
+      "profile": {
+        "主营": "晶圆代工龙头",
+        "适配场景": "观察：产能与需求风向"
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [
+        {
+          "date": "2026-12-14",
+          "title": "Co-founder of China's leading chipmaker says the country is now five or six year",
+          "desc": "SMIC co-founder Xie Zhifeng says China has fallen five or six years behind TSMC in chipmaking, up fr",
+          "link": "https://www.tomshardware.com/tech-industry/semiconductors/co-founder-of-chinas-leading-chipmaker-says-country-is-now-five-or-six-years-behind-tsmc-collapsing-from-one-year-at-its-best-smic-blames-us-restrictions-on-chipmaking-equipment",
+          "source": "Tom's Hardware"
+        },
+        {
+          "date": "2026-12-14",
+          "title": "TSMC's employee-only shop lists five chip fab and HQ Lego sets until Christmas E",
+          "desc": "Five TSMC Lego sets are up for pre-order on the official employee store.",
+          "link": "https://www.tomshardware.com/tech-industry/semiconductors/tsmcs-employee-only-shop-lists-five-chip-fab-and-hq-lego-sets-until-christmas-eve-resellers-already-ask-a-steep-premium-despite-no-profiteering-warnings-desirable-brick-building-kits-join-recent-additions-like-rice-cookers-sneakers-handbags-and-more",
+          "source": "Tom's Hardware"
+        },
+        {
+          "date": "2026-12-12",
+          "title": "Elon Musk's TeraFab and TSMC move to poach chip engineers from Samsung's Texas o",
+          "desc": "Both TSMC and Elon Musk's TeraFab are reportedly trying to poach Samsung's Texas-based engineers ami",
+          "link": "https://www.tomshardware.com/tech-industry/manufacturing/elon-musks-terafab-and-tsmc-move-to-poach-chip-engineers-from-samsungs-texas-operations-usd200-000-pay-offers-and-stock-options-threaten-taylor-fabs-2027-2nm-ramp",
+          "source": "Tom's Hardware"
+        },
+        {
+          "date": "2026-12-11",
+          "title": "Rapidus 与 Nvidia 联手挑战台积电——日本支持的初创公司专注于速度而不是数量",
+          "desc": "该铸造厂希望使用数字孪生来缩短将芯片推向市场所需的时间。",
+          "link": "https://www.tomshardware.com/tech-industry/semiconductors/rapidus-teams-up-with-nvidia-to-challenge-tsmc-japan-backed-startup-to-focus-on-speed-instead-of-volume",
+          "source": "Tom's Hardware"
+        }
+      ],
+      "notes": "",
+      "source": "seed",
+      "score": 0,
+      "priority": false,
+      "last_news": "2026-12-14",
+      "news_digest": "近期动态：2026-12-14 Co-founder of China's leading chipmaker says the country is now five or six year——SMIC co-founder Xie Zhifeng says China has fallen five or si；2026-12-14 TSMC's employee-only shop lists five chip fab and HQ Lego sets until Christmas E——Five TSMC Lego sets are up for pre-order on the official emp；2026-12-12 Elon Musk's TeraFab and TSMC move to poach chip engineers from Samsung's Texas o——Both TSMC and Elon Musk's TeraFab are reportedly trying to p"
+    },
+    {
+      "id": "高通",
+      "name": "高通",
+      "pool": "连接器",
+      "profile": {
+        "主营": "",
+        "下游": "",
+        "营收区间": "",
+        "账期": "",
+        "适配场景": ""
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [
+        {
+          "date": "2026-12-14",
+          "title": "“百曜科技”完成连续两轮融资",
+          "desc": "36氪获悉，12月14日，“百曜科技”宣布完成连续两轮融资，股东方包括华控基金、康君资本、零一创投、凯泰资本、齐济投资。公司在半年内已相继完成四轮融资交割。资金将重点用于虚拟细胞底层算法创新、两条独家",
+          "link": "https://www.36kr.com/newsflashes/4111380998997509",
+          "source": "36氪快讯"
+        }
+      ],
+      "notes": "",
+      "source": "watchlist",
+      "score": 0,
+      "priority": false,
+      "last_news": "2026-12-14",
+      "news_digest": "近期动态：2026-12-14 “百曜科技”完成连续两轮融资——36氪获悉，12月14日，“百曜科技”宣布完成连续两轮融资，股东方包括华控基金、康君资本、零一创投、凯泰资本、齐济投资。"
+    },
+    {
+      "id": "苹果",
+      "name": "苹果",
+      "pool": "MLCC代理",
+      "profile": {
+        "主营": "",
+        "下游": "",
+        "营收区间": "",
+        "账期": "",
+        "适配场景": ""
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [
+        {
+          "date": "2026-12-14",
+          "title": "消息称苹果 2027 年升级私有云计算服务器：基于 M5 Ultra 强化云端 AI 算力",
+          "desc": "IT之家 12 月 14 日消息，近期不断有传闻表明，苹果正在推进其“私有云计算”（Private Cloud Compute）基础设施的升级计划。目前的服务器芯片基于 M2 Ultra 打造，但这一",
+          "link": "https://www.ithome.com/1/041/354.htm",
+          "source": "IT之家"
+        },
+        {
+          "date": "2026-12-14",
+          "title": "小米 SU7 / Ultra 车型获 OTA 1.20 版本更新：新增苹果 iPhone 数字钥匙、组队出行等功能",
+          "desc": "IT之家 12 月 14 日消息，小米现已为旗下 SU7 / Ultra 车型发布 OTA 1.20 版本（Xiaomi HyperOS 1.20）更新，带来多项新增功能与体验优化，更新内容分为辅助驾",
+          "link": "https://www.ithome.com/1/041/349.htm",
+          "source": "IT之家"
+        },
+        {
+          "date": "2026-12-14",
+          "title": "古尔曼：苹果 2027 上半年将推两款新 Apple Pencil 及多款 iPad / Air / Pro",
+          "desc": "IT之家 12 月 14 日消息，据彭博社记者马克 · 古尔曼（Mark Gurman）当地时间 12 月 13 日透露，2027 年上半年，苹果将推出两款全新的 Apple Pencil，同时发布新",
+          "link": "https://www.ithome.com/1/041/343.htm",
+          "source": "IT之家"
+        },
+        {
+          "date": "2026-12-14",
+          "title": "苹果生态下的游戏体验如何炼成？IT之家现场体验",
+          "desc": "IT之家 12 月 14 日消息，近日，苹果面向IT之家等国内媒体介绍了目前苹果生态中的游戏体验是“如何炼成的”，即他们是怎样通过硬件、软件、开发者工具与服务的深度整合，为玩家带来更加精彩的游戏体验？",
+          "link": "https://www.ithome.com/1/041/297.htm",
+          "source": "IT之家"
+        },
+        {
+          "date": "2026-12-11",
+          "title": "华为智慧屏支持苹果 iOS 一键投屏，新增光影画框和艺术廊边框编辑、嵌入式专项调音等功能",
+          "desc": "IT之家 12 月 11 日消息，华为官方今日发文，宣布近期针对多款智慧屏机型推送了包含 iOS 设备快捷投屏、光影画框和嵌入式专项调音等在内的多项新功能及体验优化。 在投屏方面，本次更新新增了对 i",
+          "link": "https://www.ithome.com/1/040/682.htm",
+          "source": "IT之家"
+        }
+      ],
+      "notes": "",
+      "source": "watchlist",
+      "score": 0,
+      "priority": false,
+      "last_news": "2026-12-14",
+      "news_digest": "近期动态：2026-12-14 消息称苹果 2027 年升级私有云计算服务器：基于 M5 Ultra 强化云端 AI 算力——IT之家 12 月 14 日消息，近期不断有传闻表明，苹果正在推进其“私有云计算”（Private Cloud Comp；2026-12-14 小米 SU7 / Ultra 车型获 OTA 1.20 版本更新：新增苹果 iPhone 数字钥匙、组队出行等功能——IT之家 12 月 14 日消息，小米现已为旗下 SU7 / Ultra 车型发布 OTA 1.20 版本（Xiaomi；2026-12-14 古尔曼：苹果 2027 上半年将推两款新 Apple Pencil 及多款 iPad / Air / Pro——IT之家 12 月 14 日消息，据彭博社记者马克 · 古尔曼（Mark Gurman）当地时间 12 月 13 日透露"
+    },
+    {
+      "id": "华为",
+      "name": "华为",
+      "pool": "MLCC代理",
+      "profile": {
+        "主营": "终端/ICT 龙头",
+        "适配场景": "观察：终端需求与国产供应链"
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [
+        {
+          "date": "2026-12-14",
+          "title": "Huawei to detail new 64-channel, 4,096-bit custom HBM at trade show",
+          "desc": "Huawei set to detail its custom high-bandwidth memory with a 4,096 interface at the ISSCC 2027.",
+          "link": "https://www.tomshardware.com/pc-components/dram/huawei-to-detail-new-64-channel-4-096-bit-custom-hbm-at-trade-show-5-layer-hybrid-bonded-design-doubles-hbm4-width-to-bypass-chinas-process-limits",
+          "source": "Tom's Hardware"
+        },
+        {
+          "date": "2026-12-12",
+          "title": "消息称有厂商考虑推出四曲面阔直板手机，兼顾曲面手感 + 阔屏视野",
+          "desc": "IT之家 12 月 12 日消息，博主 @数码闲聊站 今日爆料，有手机厂商在考虑推出四曲面阔直板手机，兼顾曲面手感 + 阔屏视野，缺点是不好贴膜。 IT之家注意到，此前爆料显示京东方 / 华星 / 天",
+          "link": "https://www.ithome.com/1/041/029.htm",
+          "source": "IT之家"
+        },
+        {
+          "date": "2026-12-12",
+          "title": "为徐直军：明后年华为终端可能遇到暂时困难",
+          "desc": "华为轮值董事长徐直军日前表示，由于存储大幅涨价及全球消费低迷，华为终端明后年可能遇到暂时困难，华为的应对策略是把AI与终端结合起来，打造精品，让鸿蒙终端的智能化竞争力、智能化体验领先。（财联社）",
+          "link": "https://www.36kr.com/newsflashes/4108905168914185",
+          "source": "36氪快讯"
+        },
+        {
+          "date": "2026-12-12",
+          "title": "华为徐直军：要有底线思维，提前做好AI关键供应产能准备和国产化替代",
+          "desc": "12月12日消息，华为“心声社区”日前发布华为轮值董事长徐直军在“2026全球核心供应伙伴大会”上的致辞。徐直军表示，将与各方共同推进中国人工智能战略落地。但面对未来技术发展和地缘政治的不确定性，若要",
+          "link": "https://www.36kr.com/newsflashes/4108755651151366",
+          "source": "36氪快讯"
+        },
+        {
+          "date": "2026-12-12",
+          "title": "华为徐直军：未来几年AIDC将迎来全面发展，华为将全面推进800V直流供电解决方案的成熟与应用",
+          "desc": "36氪获悉，华为“心声社区”日前发布华为轮值董事长徐直军在“2026全球核心供应伙伴大会”上的致辞。徐直军表示，网络互联与交换是AI的血脉，没有联接的数据中心是信息孤岛，AI将带动整个数据中心网络建设",
+          "link": "https://www.36kr.com/newsflashes/4108645218158083",
+          "source": "36氪快讯"
+        }
+      ],
+      "notes": "",
+      "source": "seed",
+      "score": 0,
+      "priority": false,
+      "last_news": "2026-12-14",
+      "news_digest": "近期动态：2026-12-14 Huawei to detail new 64-channel, 4,096-bit custom HBM at trade show——Huawei set to detail its custom high-bandwidth memory with a；2026-12-12 消息称有厂商考虑推出四曲面阔直板手机，兼顾曲面手感 + 阔屏视野——IT之家 12 月 12 日消息，博主 @数码闲聊站 今日爆料，有手机厂商在考虑推出四曲面阔直板手机，兼顾曲面手感 + ；2026-12-12 为徐直军：明后年华为终端可能遇到暂时困难——华为轮值董事长徐直军日前表示，由于存储大幅涨价及全球消费低迷，华为终端明后年可能遇到暂时困难，华为的应对策略是把AI与终"
+    },
+    {
+      "id": "小米集团",
+      "name": "小米集团",
+      "pool": "MLCC代理",
+      "profile": {
+        "主营": "终端龙头",
+        "适配场景": "观察：终端需求与备货信号"
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [
+        {
+          "date": "2026-12-14",
+          "title": "港股科网股持续走强，哔哩哔哩(09626.HK)涨超5%，小米集团(01810.HK)涨超4%，网易-S(09999.HK)、百度(09888.HK)等跟涨。",
+          "desc": "港股科网股持续走强，哔哩哔哩(09626.HK)涨超5%，小米集团(01810.HK)涨超4%，网易-S(09999.HK)、百度(09888.HK)等跟涨。",
+          "link": "#",
+          "source": "金十数据"
+        }
+      ],
+      "notes": "",
+      "source": "seed",
+      "score": 0,
+      "priority": false,
+      "last_news": "2026-12-14",
+      "news_digest": "近期动态：2026-12-14 港股科网股持续走强，哔哩哔哩(09626.HK)涨超5%，小米集团(01810.HK)涨超4%，网易-S(09999.HK)、百度(09888.HK)等跟涨。——港股科网股持续走强，哔哩哔哩(09626.HK)涨超5%，小米集团(01810.HK)涨超4%，网易-S(09999.H"
+    },
+    {
+      "id": "英特尔",
+      "name": "英特尔",
+      "pool": "电源IC",
+      "profile": {
+        "主营": "",
+        "下游": "",
+        "营收区间": "",
+        "账期": "",
+        "适配场景": ""
+      },
+      "signals": {
+        "扩产": true,
+        "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [
+        {
+          "date": "2026-12-13",
+          "title": "Intel's first gaming-optimized chip with massive L3 cache breaks cover in early ",
+          "desc": "The launch of Intel's next-gen processors looms large as an unreleased Core Ultra 9 4970K BFC breaks",
+          "link": "https://www.tomshardware.com/pc-components/cpus/intels-next-gen-core-ultra-9-4970k-bfc-cpu-breaks-cover-in-early-geekbench-results-unreleased-bllc-chip-leads-9950x3d2-in-single-threaded-perf-but-trails-in-multi-threaded-work",
+          "source": "Tom's Hardware"
+        },
+        {
+          "date": "2026-12-12",
+          "title": "英特尔马来西亚槟城先进封装厂 PG18 计划 2027 年 1 月开业：计划投资 27 亿美元，EMIB-T 量产同步启动",
+          "desc": "IT之家 12 月 12 日消息，英特尔在 12 月初的一场线上先进封装圆桌会议上披露了多项进展：其新一代 EMIB-T 封装已完成首个客户流片，计划 2027 年进入量产爬坡；位于马来西亚槟城的先进",
+          "link": "https://www.ithome.com/1/041/027.htm",
+          "source": "IT之家"
+        },
+        {
+          "date": "2026-12-11",
+          "title": "仅 887.5g：七彩虹发布 Epoch Air 14 SE 轻薄本，搭载酷睿 5 处理器 315",
+          "desc": "IT之家 12 月 11 日消息，七彩虹 (Colorful) 今日面向海外市场发布了 Epoch Air 14 SE 轻薄笔记本电脑。其搭载英特尔酷睿 5 处理器 315， 质量仅 887.5g ，",
+          "link": "https://www.ithome.com/1/040/691.htm",
+          "source": "IT之家"
+        },
+        {
+          "date": "2026-12-11",
+          "title": "消息称英特尔计划于 \"Razor Lake\" 世代导入 Wi-Fi 8 支持，\"AX\" 变体首发",
+          "desc": "IT之家 12 月 11 日消息，X 平台消息人士 @jaykihn0 北京时间本月 9 日表示，Intel（英特尔） 计划于 \"Razor Lake\" 世代将 Wi-Fi 8 (802.11bn) ",
+          "link": "https://www.ithome.com/1/040/655.htm",
+          "source": "IT之家"
+        }
+      ],
+      "notes": "",
+      "source": "watchlist",
+      "score": 1,
+      "priority": false,
+      "last_news": "2026-12-13",
+      "news_digest": "近期动态：2026-12-13 Intel's first gaming-optimized chip with massive L3 cache breaks cover in early ——The launch of Intel's next-gen processors looms large as an ；2026-12-12 英特尔马来西亚槟城先进封装厂 PG18 计划 2027 年 1 月开业：计划投资 27 亿美元，EMIB-T 量产同步启动——IT之家 12 月 12 日消息，英特尔在 12 月初的一场线上先进封装圆桌会议上披露了多项进展：其新一代 EMIB-T；2026-12-11 仅 887.5g：七彩虹发布 Epoch Air 14 SE 轻薄本，搭载酷睿 5 处理器 315——IT之家 12 月 11 日消息，七彩虹 (Colorful) 今日面向海外市场发布了 Epoch Air 14 SE 。综合信号：扩产"
+    },
+    {
+      "id": "三星电子",
+      "name": "三星电子",
+      "pool": "存储模组",
+      "profile": {
+        "主营": "存储/终端 原厂",
+        "适配场景": "观察：原厂价格与产能动向"
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [
+        {
+          "date": "2026-12-13",
+          "title": "三星电子李在镕之女入职谷歌担任数据科学家",
+          "desc": "据报道，三星电子会长李在镕之女李沅珠于本周初入职，在加州山景城的谷歌总部担任数据科学家。 报道称，她今年夏天从芝加哥大学数据科学专业毕业，此前曾在美国芯片企业高通实习。 谷歌既是三星电子重要的商业伙伴",
+          "link": "https://www.36kr.com/newsflashes/4110233595627012",
+          "source": "36氪快讯"
+        }
+      ],
+      "notes": "",
+      "source": "seed",
+      "score": 0,
+      "priority": false,
+      "last_news": "2026-12-13",
+      "news_digest": "近期动态：2026-12-13 三星电子李在镕之女入职谷歌担任数据科学家——据报道，三星电子会长李在镕之女李沅珠于本周初入职，在加州山景城的谷歌总部担任数据科学家。 报道称，她今年夏天从芝加哥大学"
+    },
+    {
+      "id": "联发科",
+      "name": "联发科",
+      "pool": "连接器",
+      "profile": {
+        "主营": "",
+        "下游": "",
+        "营收区间": "",
+        "账期": "",
+        "适配场景": ""
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [
+        {
+          "date": "2026-12-13",
+          "title": "传音推出 itel VistaTab 32 平板：11 英寸 2.5K 屏幕、联发科 Helio G200 芯片",
+          "desc": "IT之家 12 月 13 日消息，传音现已在印尼市场推出 itel VistaTab 32 平板电脑。新机采用联发科 Helio G200 芯片，配备 6GB 内存， 起售价为 329.9 万印尼盾（",
+          "link": "https://www.ithome.com/1/041/179.htm",
+          "source": "IT之家"
+        }
+      ],
+      "notes": "",
+      "source": "watchlist",
+      "score": 0,
+      "priority": false,
+      "last_news": "2026-12-13",
+      "news_digest": "近期动态：2026-12-13 传音推出 itel VistaTab 32 平板：11 英寸 2.5K 屏幕、联发科 Helio G200 芯片——IT之家 12 月 13 日消息，传音现已在印尼市场推出 itel VistaTab 32 平板电脑。新机采用联发科 H"
+    },
+    {
+      "id": "闪迪",
+      "name": "闪迪",
+      "pool": "存储模组",
+      "profile": {
+        "主营": "",
+        "下游": "",
+        "营收区间": "",
+        "账期": "",
+        "适配场景": ""
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [
+        {
+          "date": "2026-12-12",
+          "title": "消费者需求疲软，闪迪下调 2027 年消费级 NAND 需求预期",
+          "desc": "IT之家 12 月 12 日消息，当地时间 12 月 10 日，闪迪 CEO 戴维 · 戈克勒（David Goeckeler）在巴克莱银行第 24 届年度全球科技大会上表达了他对于市场走势的看法。 ",
+          "link": "https://www.ithome.com/1/041/020.htm",
+          "source": "IT之家"
+        }
+      ],
+      "notes": "",
+      "source": "watchlist",
+      "score": 0,
+      "priority": false,
+      "last_news": "2026-12-12",
+      "news_digest": "近期动态：2026-12-12 消费者需求疲软，闪迪下调 2027 年消费级 NAND 需求预期——IT之家 12 月 12 日消息，当地时间 12 月 10 日，闪迪 CEO 戴维 · 戈克勒（David Goecke"
+    },
     {
       "id": "大联大控股",
       "name": "大联大控股",
@@ -23,7 +614,8 @@
       "source": "seed",
       "score": 0,
       "priority": false,
-      "last_news": ""
+      "last_news": "",
+      "news_digest": ""
     },
     {
       "id": "文晔科技",
@@ -47,7 +639,8 @@
       "source": "seed",
       "score": 0,
       "priority": false,
-      "last_news": ""
+      "last_news": "",
+      "news_digest": ""
     },
     {
       "id": "艾睿电子",
@@ -71,7 +664,8 @@
       "source": "seed",
       "score": 0,
       "priority": false,
-      "last_news": ""
+      "last_news": "",
+      "news_digest": ""
     },
     {
       "id": "安富利",
@@ -95,7 +689,8 @@
       "source": "seed",
       "score": 0,
       "priority": false,
-      "last_news": ""
+      "last_news": "",
+      "news_digest": ""
     },
     {
       "id": "富昌电子",
@@ -119,7 +714,8 @@
       "source": "seed",
       "score": 0,
       "priority": false,
-      "last_news": ""
+      "last_news": "",
+      "news_digest": ""
     },
     {
       "id": "贸泽电子",
@@ -145,7 +741,8 @@
       "source": "watchlist",
       "score": 0,
       "priority": false,
-      "last_news": ""
+      "last_news": "",
+      "news_digest": ""
     },
     {
       "id": "Digi-Key",
@@ -171,7 +768,8 @@
       "source": "watchlist",
       "score": 0,
       "priority": false,
-      "last_news": ""
+      "last_news": "",
+      "news_digest": ""
     },
     {
       "id": "世平集团",
@@ -197,7 +795,8 @@
       "source": "watchlist",
       "score": 0,
       "priority": false,
-      "last_news": ""
+      "last_news": "",
+      "news_digest": ""
     },
     {
       "id": "中电港",
@@ -221,7 +820,8 @@
       "source": "seed",
       "score": 0,
       "priority": false,
-      "last_news": ""
+      "last_news": "",
+      "news_digest": ""
     },
     {
       "id": "深圳华强",
@@ -245,7 +845,8 @@
       "source": "seed",
       "score": 0,
       "priority": false,
-      "last_news": ""
+      "last_news": "",
+      "news_digest": ""
     },
     {
       "id": "力源信息",
@@ -269,7 +870,8 @@
       "source": "seed",
       "score": 0,
       "priority": false,
-      "last_news": ""
+      "last_news": "",
+      "news_digest": ""
     },
     {
       "id": "英唐智控",
@@ -293,7 +895,8 @@
       "source": "seed",
       "score": 0,
       "priority": false,
-      "last_news": ""
+      "last_news": "",
+      "news_digest": ""
     },
     {
       "id": "香农芯创",
@@ -317,7 +920,8 @@
       "source": "seed",
       "score": 0,
       "priority": false,
-      "last_news": ""
+      "last_news": "",
+      "news_digest": ""
     },
     {
       "id": "泰科源",
@@ -341,7 +945,8 @@
       "source": "seed",
       "score": 0,
       "priority": false,
-      "last_news": ""
+      "last_news": "",
+      "news_digest": ""
     },
     {
       "id": "好上好",
@@ -365,7 +970,8 @@
       "source": "seed",
       "score": 0,
       "priority": false,
-      "last_news": ""
+      "last_news": "",
+      "news_digest": ""
     },
     {
       "id": "雅创电子",
@@ -389,7 +995,8 @@
       "source": "seed",
       "score": 0,
       "priority": false,
-      "last_news": ""
+      "last_news": "",
+      "news_digest": ""
     },
     {
       "id": "江波龙",
@@ -413,7 +1020,8 @@
       "source": "seed",
       "score": 0,
       "priority": false,
-      "last_news": ""
+      "last_news": "",
+      "news_digest": ""
     },
     {
       "id": "佰维存储",
@@ -437,7 +1045,8 @@
       "source": "seed",
       "score": 0,
       "priority": false,
-      "last_news": ""
+      "last_news": "",
+      "news_digest": ""
     },
     {
       "id": "德明利",
@@ -461,7 +1070,8 @@
       "source": "seed",
       "score": 0,
       "priority": false,
-      "last_news": ""
+      "last_news": "",
+      "news_digest": ""
     },
     {
       "id": "朗科科技",
@@ -487,7 +1097,8 @@
       "source": "watchlist",
       "score": 0,
       "priority": false,
-      "last_news": ""
+      "last_news": "",
+      "news_digest": ""
     },
     {
       "id": "兆易创新",
@@ -513,33 +1124,8 @@
       "source": "watchlist",
       "score": 0,
       "priority": false,
-      "last_news": ""
-    },
-    {
-      "id": "澜起科技",
-      "name": "澜起科技",
-      "pool": "存储模组",
-      "profile": {
-        "主营": "",
-        "下游": "",
-        "营收区间": "",
-        "账期": "",
-        "适配场景": ""
-      },
-      "signals": {
-        "扩产": false,
-        "新进供应链": false,
-        "合作签约": false,
-        "备货囤货": false,
-        "账期拉长": false,
-        "订单爆发小资本": false
-      },
-      "news_hits": [],
-      "notes": "",
-      "source": "watchlist",
-      "score": 0,
-      "priority": false,
-      "last_news": ""
+      "last_news": "",
+      "news_digest": ""
     },
     {
       "id": "三环集团",
@@ -565,7 +1151,8 @@
       "source": "watchlist",
       "score": 0,
       "priority": false,
-      "last_news": ""
+      "last_news": "",
+      "news_digest": ""
     },
     {
       "id": "风华高科",
@@ -591,7 +1178,8 @@
       "source": "watchlist",
       "score": 0,
       "priority": false,
-      "last_news": ""
+      "last_news": "",
+      "news_digest": ""
     },
     {
       "id": "洁美科技",
@@ -617,7 +1205,8 @@
       "source": "watchlist",
       "score": 0,
       "priority": false,
-      "last_news": ""
+      "last_news": "",
+      "news_digest": ""
     },
     {
       "id": "微容科技",
@@ -643,7 +1232,8 @@
       "source": "watchlist",
       "score": 0,
       "priority": false,
-      "last_news": ""
+      "last_news": "",
+      "news_digest": ""
     },
     {
       "id": "村田",
@@ -669,7 +1259,8 @@
       "source": "watchlist",
       "score": 0,
       "priority": false,
-      "last_news": ""
+      "last_news": "",
+      "news_digest": ""
     },
     {
       "id": "三星电机",
@@ -695,7 +1286,8 @@
       "source": "watchlist",
       "score": 0,
       "priority": false,
-      "last_news": ""
+      "last_news": "",
+      "news_digest": ""
     },
     {
       "id": "国巨",
@@ -721,7 +1313,8 @@
       "source": "watchlist",
       "score": 0,
       "priority": false,
-      "last_news": ""
+      "last_news": "",
+      "news_digest": ""
     },
     {
       "id": "太阳诱电",
@@ -747,7 +1340,8 @@
       "source": "watchlist",
       "score": 0,
       "priority": false,
-      "last_news": ""
+      "last_news": "",
+      "news_digest": ""
     },
     {
       "id": "立讯精密",
@@ -773,7 +1367,8 @@
       "source": "watchlist",
       "score": 0,
       "priority": false,
-      "last_news": ""
+      "last_news": "",
+      "news_digest": ""
     },
     {
       "id": "中航光电",
@@ -799,7 +1394,8 @@
       "source": "watchlist",
       "score": 0,
       "priority": false,
-      "last_news": ""
+      "last_news": "",
+      "news_digest": ""
     },
     {
       "id": "意华股份",
@@ -825,7 +1421,8 @@
       "source": "watchlist",
       "score": 0,
       "priority": false,
-      "last_news": ""
+      "last_news": "",
+      "news_digest": ""
     },
     {
       "id": "电连技术",
@@ -851,7 +1448,8 @@
       "source": "watchlist",
       "score": 0,
       "priority": false,
-      "last_news": ""
+      "last_news": "",
+      "news_digest": ""
     },
     {
       "id": "瑞可达",
@@ -877,7 +1475,8 @@
       "source": "watchlist",
       "score": 0,
       "priority": false,
-      "last_news": ""
+      "last_news": "",
+      "news_digest": ""
     },
     {
       "id": "沪电股份",
@@ -903,7 +1502,8 @@
       "source": "watchlist",
       "score": 0,
       "priority": false,
-      "last_news": ""
+      "last_news": "",
+      "news_digest": ""
     },
     {
       "id": "深南电路",
@@ -929,7 +1529,8 @@
       "source": "watchlist",
       "score": 0,
       "priority": false,
-      "last_news": ""
+      "last_news": "",
+      "news_digest": ""
     },
     {
       "id": "生益科技",
@@ -955,7 +1556,8 @@
       "source": "watchlist",
       "score": 0,
       "priority": false,
-      "last_news": ""
+      "last_news": "",
+      "news_digest": ""
     },
     {
       "id": "景旺电子",
@@ -981,7 +1583,8 @@
       "source": "watchlist",
       "score": 0,
       "priority": false,
-      "last_news": ""
+      "last_news": "",
+      "news_digest": ""
     },
     {
       "id": "胜宏科技",
@@ -1007,7 +1610,8 @@
       "source": "watchlist",
       "score": 0,
       "priority": false,
-      "last_news": ""
+      "last_news": "",
+      "news_digest": ""
     },
     {
       "id": "鹏鼎控股",
@@ -1033,7 +1637,8 @@
       "source": "watchlist",
       "score": 0,
       "priority": false,
-      "last_news": ""
+      "last_news": "",
+      "news_digest": ""
     },
     {
       "id": "杰华特",
@@ -1059,7 +1664,8 @@
       "source": "watchlist",
       "score": 0,
       "priority": false,
-      "last_news": ""
+      "last_news": "",
+      "news_digest": ""
     },
     {
       "id": "芯朋微",
@@ -1085,7 +1691,8 @@
       "source": "watchlist",
       "score": 0,
       "priority": false,
-      "last_news": ""
+      "last_news": "",
+      "news_digest": ""
     },
     {
       "id": "南芯科技",
@@ -1111,7 +1718,8 @@
       "source": "watchlist",
       "score": 0,
       "priority": false,
-      "last_news": ""
+      "last_news": "",
+      "news_digest": ""
     },
     {
       "id": "晶丰明源",
@@ -1137,7 +1745,8 @@
       "source": "watchlist",
       "score": 0,
       "priority": false,
-      "last_news": ""
+      "last_news": "",
+      "news_digest": ""
     },
     {
       "id": "英维克",
@@ -1163,7 +1772,8 @@
       "source": "watchlist",
       "score": 0,
       "priority": false,
-      "last_news": ""
+      "last_news": "",
+      "news_digest": ""
     },
     {
       "id": "高澜股份",
@@ -1189,7 +1799,8 @@
       "source": "watchlist",
       "score": 0,
       "priority": false,
-      "last_news": ""
+      "last_news": "",
+      "news_digest": ""
     },
     {
       "id": "申菱环境",
@@ -1215,7 +1826,8 @@
       "source": "watchlist",
       "score": 0,
       "priority": false,
-      "last_news": ""
+      "last_news": "",
+      "news_digest": ""
     },
     {
       "id": "飞荣达",
@@ -1241,7 +1853,8 @@
       "source": "watchlist",
       "score": 0,
       "priority": false,
-      "last_news": ""
+      "last_news": "",
+      "news_digest": ""
     },
     {
       "id": "双鸿科技",
@@ -1267,7 +1880,8 @@
       "source": "watchlist",
       "score": 0,
       "priority": false,
-      "last_news": ""
+      "last_news": "",
+      "news_digest": ""
     },
     {
       "id": "奇鋐科技",
@@ -1293,7 +1907,242 @@
       "source": "watchlist",
       "score": 0,
       "priority": false,
-      "last_news": ""
+      "last_news": "",
+      "news_digest": ""
+    },
+    {
+      "id": "美光科技",
+      "name": "美光科技",
+      "pool": "存储模组",
+      "profile": {
+        "主营": "DRAM/NAND 原厂",
+        "适配场景": "观察：原厂价格与产能动向"
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [],
+      "notes": "",
+      "source": "seed",
+      "score": 0,
+      "priority": false,
+      "last_news": "",
+      "news_digest": ""
+    },
+    {
+      "id": "意法半导体",
+      "name": "意法半导体",
+      "pool": "电源IC",
+      "profile": {
+        "主营": "",
+        "下游": "",
+        "营收区间": "",
+        "账期": "",
+        "适配场景": ""
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [],
+      "notes": "",
+      "source": "watchlist",
+      "score": 0,
+      "priority": false,
+      "last_news": "",
+      "news_digest": ""
+    },
+    {
+      "id": "英飞凌",
+      "name": "英飞凌",
+      "pool": "电源IC",
+      "profile": {
+        "主营": "",
+        "下游": "",
+        "营收区间": "",
+        "账期": "",
+        "适配场景": ""
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [],
+      "notes": "",
+      "source": "watchlist",
+      "score": 0,
+      "priority": false,
+      "last_news": "",
+      "news_digest": ""
+    },
+    {
+      "id": "德州仪器",
+      "name": "德州仪器",
+      "pool": "电源IC",
+      "profile": {
+        "主营": "",
+        "下游": "",
+        "营收区间": "",
+        "账期": "",
+        "适配场景": ""
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [],
+      "notes": "",
+      "source": "watchlist",
+      "score": 0,
+      "priority": false,
+      "last_news": "",
+      "news_digest": ""
+    },
+    {
+      "id": "恩智浦",
+      "name": "恩智浦",
+      "pool": "连接器",
+      "profile": {
+        "主营": "",
+        "下游": "",
+        "营收区间": "",
+        "账期": "",
+        "适配场景": ""
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [],
+      "notes": "",
+      "source": "watchlist",
+      "score": 0,
+      "priority": false,
+      "last_news": "",
+      "news_digest": ""
+    },
+    {
+      "id": "安世半导体",
+      "name": "安世半导体",
+      "pool": "连接器",
+      "profile": {
+        "主营": "",
+        "下游": "",
+        "营收区间": "",
+        "账期": "",
+        "适配场景": ""
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [],
+      "notes": "",
+      "source": "watchlist",
+      "score": 0,
+      "priority": false,
+      "last_news": "",
+      "news_digest": ""
+    },
+    {
+      "id": "索尼半导体",
+      "name": "索尼半导体",
+      "pool": "存储模组",
+      "profile": {
+        "主营": "",
+        "下游": "",
+        "营收区间": "",
+        "账期": "",
+        "适配场景": ""
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [],
+      "notes": "",
+      "source": "watchlist",
+      "score": 0,
+      "priority": false,
+      "last_news": "",
+      "news_digest": ""
+    },
+    {
+      "id": "铠侠",
+      "name": "铠侠",
+      "pool": "存储模组",
+      "profile": {
+        "主营": "NAND 原厂",
+        "适配场景": "观察：原厂价格与产能动向"
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [],
+      "notes": "",
+      "source": "seed",
+      "score": 0,
+      "priority": false,
+      "last_news": "",
+      "news_digest": ""
+    },
+    {
+      "id": "西部数据",
+      "name": "西部数据",
+      "pool": "存储模组",
+      "profile": {
+        "主营": "HDD/存储原厂",
+        "适配场景": "观察：原厂价格与产能动向"
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [],
+      "notes": "",
+      "source": "seed",
+      "score": 0,
+      "priority": false,
+      "last_news": "",
+      "news_digest": ""
     }
   ]
 }
