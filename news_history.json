@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-13",
+  "last_update": "2026-12-14",
   "items": [
     {
       "id": "95706e5c58d6",
@@ -464,6 +464,266 @@
       "fetched_at": "2026-12-11 18:59"
     },
     {
+      "id": "7a44aa58b11b",
+      "title": "Accelerating Parallel RTL Simulation With Wafer-Scale Spatial Architectures (U. of Toronto, Cerebras Systems)",
+      "desc": "Researchers at the University of Toronto and Cerebras Systems published “WaferSim: Exploiting Wafer-Scale Spatial Architectures for Massively Parallel RTL Simul",
+      "link": "https://semiengineering.com/accelerating-parallel-rtl-simulation-with-wafer-scale-spatial-architectures-u-of-toronto-cerebras-systems/",
+      "source": "Semiconductor Engineering",
+      "icon": "⚙️",
+      "region": "international",
+      "domain": "industry",
+      "tags": [],
+      "pub_date": "Sun, 13 Dec 2026 23:54:54 +0000",
+      "fetched_at": "2026-12-14 09:33"
+    },
+    {
+      "id": "822c77c5024e",
+      "title": "重力星球推出 K1 海枫糖三模机械键盘：搭静音星闪轴，599 元",
+      "desc": "IT之家 12 月 14 日消息，重力星球现已在京东上架 K1 海枫糖三模机械键盘，该版本键盘采用了静音星闪轴， 定价为 599 元 。 京东 重力星球 K1 海枫糖机械键盘 599 元 直达链接 该键盘采用仿生骨骼架构设计，使用铝合金材质镂空机身，整机尺寸为 343.3mm×156.3mm×32.7mm，前高约 19",
+      "link": "https://www.ithome.com/1/041/284.htm",
+      "source": "IT之家",
+      "icon": "📡",
+      "region": "domestic",
+      "domain": "finance",
+      "tags": [],
+      "pub_date": "Sun, 13 Dec 2026 23:52:09 GMT",
+      "fetched_at": "2026-12-14 09:33"
+    },
+    {
+      "id": "b69b7ad7e355",
+      "title": "消息称 Sweet Baby“多元化文化咨询”DEI 顾问公司转向游戏开发",
+      "desc": "IT之家 12 月 14 日消息，知名游戏 DEI（多元化、公平与包容）顾问公司 Sweet Baby Inc 今年 10 月被外界发现官网内容已全部清空 ，一度传出公司可能濒临倒闭。 ▲ 新版官网 不过，近日有消息显示该公司获得了加拿大媒体基金会（CMF）约 13.35 万加元 （IT之家注：现汇率约合 62.2 万",
+      "link": "https://www.ithome.com/1/041/283.htm",
+      "source": "IT之家",
+      "icon": "📡",
+      "region": "domestic",
+      "domain": "finance",
+      "tags": [],
+      "pub_date": "Sun, 13 Dec 2026 23:45:22 GMT",
+      "fetched_at": "2026-12-14 09:33"
+    },
+    {
+      "id": "32a673e91ef7",
+      "title": "The Integration Of HBF Into GPU Memory Systems For MoE inference (Oxford)",
+      "desc": "Researchers at the University of Oxford published “Latency Tolerant Integration of High-Bandwidth Flash for Capacity-Intensive LLM Inference on a Single GPU.” A",
+      "link": "https://semiengineering.com/the-integration-of-hbf-into-gpu-memory-systems-for-moe-inference-oxford/",
+      "source": "Semiconductor Engineering",
+      "icon": "⚙️",
+      "region": "international",
+      "domain": "industry",
+      "tags": [
+        "AI"
+      ],
+      "pub_date": "Sun, 13 Dec 2026 23:45:18 +0000",
+      "fetched_at": "2026-12-14 09:33"
+    },
+    {
+      "id": "6e0703b71e74",
+      "title": "反腐记｜卢小青落马 王晓东被移送司法",
+      "desc": "今年已有64名中管干部被查，62名落马中管干部被处分并移送司法，61名落马中管干部被公诉 【财新网】 上周（12月7日至13日），江西省委原常委、宣传部原部长 卢小青 落马；重庆市委原常委、两江新区区委原书记 罗蔺 ，安徽省委原常委、省委政法委书记 姚玉舟 ，国家国防科技工业局副局长 卞志刚 ，湖北原省长 王晓东 ，新",
+      "link": "https://china.caixin.com/2026-12-14/102515000.html",
+      "source": "财新",
+      "icon": "💰",
+      "region": "domestic",
+      "domain": "finance",
+      "tags": [],
+      "pub_date": "Sun, 13 Dec 2026 23:37:38 GMT",
+      "fetched_at": "2026-12-14 09:33"
+    },
+    {
+      "id": "e082122eb8c1",
+      "title": "报告料未来五年全球岗位净增，但转岗很难",
+      "desc": "AI是创造和替代就业岗位的最大单项因素，但带来的净增岗位仅约40万个；从绝对数量看，增量主要来自实体经济和照护经济领域的一线岗位，人口老龄化是推动照护类岗位增长的重要因素之一 医疗健康养老服务中心的工作人员正在照护老人。未来五年，人口老龄化是推动照护类岗位增长的重要因素之一。图：视觉中国 【财新网】 雇主预计未来五年新",
+      "link": "https://www.caixin.com/2026-12-14/102514983.html",
+      "source": "财新",
+      "icon": "💰",
+      "region": "domestic",
+      "domain": "finance",
+      "tags": [],
+      "pub_date": "Sun, 13 Dec 2026 23:00:00 GMT",
+      "fetched_at": "2026-12-14 09:33"
+    },
+    {
+      "id": "e37efdf01794",
+      "title": "AI加剧作弊风险 全球考场上演攻防战｜教育观察",
+      "desc": "从教学到评价，全球传统教育体系正承受巨大的变革压力 当地时间2026年12月7日，韩国大邱，庆北女子高中一年级教室内，教师在期末考试开始前，监考老师使用金属探测器检查作弊物品。图：视觉中国 【财新网】 当地时间12月10日，英国资格与考试监管办公室（Ofqual，Office of Qualifications and",
+      "link": "https://www.caixin.com/2026-12-14/102514878.html",
+      "source": "财新",
+      "icon": "💰",
+      "region": "domestic",
+      "domain": "finance",
+      "tags": [],
+      "pub_date": "Sun, 13 Dec 2026 23:00:00 GMT",
+      "fetched_at": "2026-12-14 09:33"
+    },
+    {
+      "id": "ece9949ac3a1",
+      "title": "财经早知道｜财政部：将适当提高养老金",
+      "desc": "推荐：近1.2万亿元房企纳入化债安排 信用修复仍待破局；英伟达拟调整区域性云厂商供货模式 AI服务器“只租不售”？ 早上好，今天是12月14日星期一。过去24小时，哪些财经新闻对普通人影响更大，未来又有什么焦点事件被市场密切关注，早知道栏目从新闻汇总到快速解读，为你一网打尽。 24小时热点 12月13日上午， 国家主席",
+      "link": "https://finance.caixin.com/2026-12-14/102514996.html",
+      "source": "财新",
+      "icon": "💰",
+      "region": "domestic",
+      "domain": "finance",
+      "tags": [],
+      "pub_date": "Sun, 13 Dec 2026 22:56:16 GMT",
+      "fetched_at": "2026-12-14 09:33"
+    },
+    {
+      "id": "c6809576ebe6",
+      "title": "F1 racing ends its CPU-only era with the introduction of GPUs and machine learning in 2028",
+      "desc": "In 2028, F1 teams can finally use GPUs and machine learning to speed up aerodynamics simulations.",
+      "link": "https://www.tomshardware.com/tech-industry/f1-racing-ends-its-cpu-only-era-with-the-introduction-of-gpus-and-machine-learning-in-2028-new-125-kw-tdp-limit-for-cfd-makes-cpu-gpu-optimization-a-new-competition",
+      "source": "Tom's Hardware",
+      "icon": "🔧",
+      "region": "international",
+      "domain": "industry",
+      "tags": [
+        "AI"
+      ],
+      "pub_date": "Sun, 13 Dec 2026 19:22:59 +0000",
+      "fetched_at": "2026-12-14 09:33"
+    },
+    {
+      "id": "406872adfd6a",
+      "title": "Electronics whiz stranded by proprietary Sony SSD, so they built their own",
+      "desc": "Electronics wizard Dosdude1 gave a retrolicious Sony Vaio P-Series UMPC a new lease of life after its SSD failed and has shared the custom replacement drive des",
+      "link": "https://www.tomshardware.com/pc-components/ssds/electronics-whiz-stranded-by-proprietary-sony-ssd-built-their-own-open-source-replacement-drive-design-shared-on-github-sony-vaio-p-series-umpc-lives-again",
+      "source": "Tom's Hardware",
+      "icon": "🔧",
+      "region": "international",
+      "domain": "industry",
+      "tags": [
+        "存储"
+      ],
+      "pub_date": "Sun, 13 Dec 2026 14:55:00 +0000",
+      "fetched_at": "2026-12-14 09:33"
+    },
+    {
+      "id": "51516421c45c",
+      "title": "摩托罗拉追索侵权赔偿 中国对讲机龙头被判限期赔付逾9000万美元",
+      "desc": "海能达与摩托罗拉之间的诉讼已持续近十年，核心侵权争议基本落定，诉讼重心转向赔偿追索 【财新网】 中国对讲机头部企业海能达与竞争对手摩托罗拉之间的诉讼已延续近十年，这场纠纷近期出现新进展。海能达（002583.SZ）于12月9日披露称，美国伊利诺伊州北区联邦地区法院判令该公司于2027年1月27日前，向摩托罗拉支付905",
+      "link": "https://www.caixin.com/2026-12-13/102514990.html",
+      "source": "财新",
+      "icon": "💰",
+      "region": "domestic",
+      "domain": "finance",
+      "tags": [],
+      "pub_date": "Sun, 13 Dec 2026 14:25:23 GMT",
+      "fetched_at": "2026-12-14 09:33"
+    },
+    {
+      "id": "f4ae48793f9b",
+      "title": "特稿｜榆林家族杀人案疑云",
+      "desc": "20余年前一桩杀人案仅凭言词证据定罪，一个家族的命运就此转向。该案被四次发回榆林中院重审，最终又下放到榆阳区法院审理。各被告人申诉多年，近期获检方受理 【财新网】 现年62岁的朱继峰是陕西省榆林市横山区（原横山县）人。自2001年4月起，他和岳父家的几名亲属陆续卷入一桩杀人案。刑满出狱至今，他们仍坚称自己从未杀过人，不",
+      "link": "https://china.caixin.com/2026-12-13/102514980.html",
+      "source": "财新",
+      "icon": "💰",
+      "region": "domestic",
+      "domain": "finance",
+      "tags": [],
+      "pub_date": "Sun, 13 Dec 2026 13:46:15 GMT",
+      "fetched_at": "2026-12-14 09:33"
+    },
+    {
+      "id": "2fd5c91aeba4",
+      "title": "Co-founder of China's leading chipmaker says the country is now five or six years behind TSMC",
+      "desc": "SMIC co-founder Xie Zhifeng says China has fallen five or six years behind TSMC in chipmaking, up from one year at its best.",
+      "link": "https://www.tomshardware.com/tech-industry/semiconductors/co-founder-of-chinas-leading-chipmaker-says-country-is-now-five-or-six-years-behind-tsmc-collapsing-from-one-year-at-its-best-smic-blames-us-restrictions-on-chipmaking-equipment",
+      "source": "Tom's Hardware",
+      "icon": "🔧",
+      "region": "international",
+      "domain": "industry",
+      "tags": [],
+      "pub_date": "Sun, 13 Dec 2026 13:30:00 +0000",
+      "fetched_at": "2026-12-14 09:33"
+    },
+    {
+      "id": "d6ffc5fa4e85",
+      "title": "Huawei to detail new 64-channel, 4,096-bit custom HBM at trade show",
+      "desc": "Huawei set to detail its custom high-bandwidth memory with a 4,096 interface at the ISSCC 2027.",
+      "link": "https://www.tomshardware.com/pc-components/dram/huawei-to-detail-new-64-channel-4-096-bit-custom-hbm-at-trade-show-5-layer-hybrid-bonded-design-doubles-hbm4-width-to-bypass-chinas-process-limits",
+      "source": "Tom's Hardware",
+      "icon": "🔧",
+      "region": "international",
+      "domain": "industry",
+      "tags": [
+        "AI",
+        "存储"
+      ],
+      "pub_date": "Sun, 13 Dec 2026 13:05:00 +0000",
+      "fetched_at": "2026-12-14 09:33"
+    },
+    {
+      "id": "683d25ae4e56",
+      "title": "TSMC's employee-only shop lists five chip fab and HQ Lego sets until Christmas Eve",
+      "desc": "Five TSMC Lego sets are up for pre-order on the official employee store.",
+      "link": "https://www.tomshardware.com/tech-industry/semiconductors/tsmcs-employee-only-shop-lists-five-chip-fab-and-hq-lego-sets-until-christmas-eve-resellers-already-ask-a-steep-premium-despite-no-profiteering-warnings-desirable-brick-building-kits-join-recent-additions-like-rice-cookers-sneakers-handbags-and-more",
+      "source": "Tom's Hardware",
+      "icon": "🔧",
+      "region": "international",
+      "domain": "industry",
+      "tags": [],
+      "pub_date": "Sun, 13 Dec 2026 12:35:00 +0000",
+      "fetched_at": "2026-12-14 09:33"
+    },
+    {
+      "id": "695e13d5739b",
+      "title": "Deleted GitHub bug report posts suggest Baidu trained AI models on 6,144 banned Nvidia B300 GPUs",
+      "desc": "Deleted lines in GitHub posts say Baidu trained ERNIE-5.5-Omni-Flash on 768 nodes of Nvidia B300-class B30Z GPUs.",
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/deleted-github-bug-report-posts-suggest-baidu-trained-ai-models-on-6-144-banned-nvidia-b300-gpus-disguised-b30z-cluster-packs-3x-the-chips-deepseek-used-for-v3",
+      "source": "Tom's Hardware",
+      "icon": "🔧",
+      "region": "international",
+      "domain": "industry",
+      "tags": [
+        "AI"
+      ],
+      "pub_date": "Sun, 13 Dec 2026 12:05:00 +0000",
+      "fetched_at": "2026-12-14 09:33"
+    },
+    {
+      "id": "5331b336e69c",
+      "title": "Intrepid developer releases version of Microsoft Word 1.0 running entirely on a GPU shader",
+      "desc": "An intrepid developer has released a version of Microsoft Word for Windows 1.0 that runs 'entirely inside WebGPU WGSL shaders.'",
+      "link": "https://www.tomshardware.com/software/microsoft-office/intrepid-developer-releases-version-of-microsoft-word-1-0-running-entirely-on-a-gpu-shader-late-1980s-word-processor-for-windows-runs-in-any-webgpu-capable-browser",
+      "source": "Tom's Hardware",
+      "icon": "🔧",
+      "region": "international",
+      "domain": "industry",
+      "tags": [
+        "AI"
+      ],
+      "pub_date": "Sun, 13 Dec 2026 11:35:00 +0000",
+      "fetched_at": "2026-12-14 09:33"
+    },
+    {
+      "id": "f2abc08ed57a",
+      "title": "原研集采药将定额报销 五年左右全国推广",
+      "desc": "各地医保基金、医院水平、用药结构不同，给全国落地带来难度；患者自付费用、原研药市场价格和准入销售策略都将发生变化 【财新网】 2027年，实行新上市药品首发价格形成机制，稳妥推进省级统筹，逐步规范统一省内累计缴费年限以及门诊慢特病保障范围和保障水平，加快制定首批医疗服务项目医保目录，支持职工用医保个人账户资金购买符合条",
+      "link": "https://www.caixin.com/2026-12-13/102514975.html",
+      "source": "财新",
+      "icon": "💰",
+      "region": "domestic",
+      "domain": "finance",
+      "tags": [],
+      "pub_date": "Sun, 13 Dec 2026 10:57:59 GMT",
+      "fetched_at": "2026-12-14 09:33"
+    },
+    {
+      "id": "693cc9c99eb7",
+      "title": "创新药临床数据受关注，聚焦年末学术会议｜医药股周报",
+      "desc": "12月7日—11日当周，A股医药板块累计上涨2.40%，个股表现分化 【财新网】 医药板块周线继续收涨，内部分化。12月7日—11日当周，A股医药生物板块累计上涨2.40%，在31个申万一级行业板块中，涨幅排名第14位。同期，上证指数累计上涨0.29%，沪深300指数累计下跌0.40%，医药板块跑赢大盘指数。 细分来看",
+      "link": "https://www.caixin.com/2026-12-13/102514972.html",
+      "source": "财新",
+      "icon": "💰",
+      "region": "domestic",
+      "domain": "finance",
+      "tags": [],
+      "pub_date": "Sun, 13 Dec 2026 10:07:05 GMT",
+      "fetched_at": "2026-12-14 09:33"
+    },
+    {
       "id": "5bf64fd235c1",
       "title": "魅族将于 2027 年起停止海外地区的 Flyme 云服务",
       "desc": "IT之家 12 月 13 日消息，11 月 30 日，魅族在其海外官网宣布，因业务调整，自 2027 年 1 月 1 日 00:00（UTC+8）起， Flyme 云服务将在相关地区停止运营，届时云端数据将被删除。 即日起，云同步功能将停止服务，不再支持任何内容的同步或上传。 Flyme 云服务停运后，存储在云端的所有",
@@ -475,6 +735,19 @@
       "tags": [],
       "pub_date": "Sun, 13 Dec 2026 09:42:54 GMT",
       "fetched_at": "2026-12-13 10:04"
+    },
+    {
+      "id": "31be9ad611fe",
+      "title": "陈东升：未来五年泰康养老社区在住居民将达5万人",
+      "desc": "泰康或已成为国内在住居民规模最大的养老社区运营商；在大型养老社区全国布局基本完成后，其正从重资产扩张转向轻重资产结合、覆盖机构、社区和居家的综合养老服务模式 【财新网】 作为保险业重资产投资养老社区的先行者，泰康保险经过近20年的布局，已成为国内在住居民规模最大的养老社区运营商之一，且入住人数还在加速（polish）。",
+      "link": "https://finance.caixin.com/2026-12-13/102514967.html",
+      "source": "财新",
+      "icon": "💰",
+      "region": "domestic",
+      "domain": "finance",
+      "tags": [],
+      "pub_date": "Sun, 13 Dec 2026 09:14:52 GMT",
+      "fetched_at": "2026-12-14 09:33"
     },
     {
       "id": "cb3cd62db17a",
@@ -503,6 +776,19 @@
       ],
       "pub_date": "Sun, 13 Dec 2026 08:52:37 GMT",
       "fetched_at": "2026-12-13 10:04"
+    },
+    {
+      "id": "ff58eb73f740",
+      "title": "在美国民权运动发源地，人们纪念梁杰财｜亲历",
+      "desc": "Lin先生希望，亚裔的政治参与不只是在悲剧发生后的一次集体发声，而能成为日常生活的一部分 12月12日，美国佐治亚州首府亚特兰大的气温只有10摄氏度。周末的市区格外冷清，天阴沉沉的，州议会大厦的金色穹顶泛着淡淡的光。与大厦隔街相望的自由广场（Liberty Plaza）上，传来几声哨音，打破了街道的寂静。一场悼念遇害中",
+      "link": "https://mini.caixin.com/2026-12-13/102514945.html",
+      "source": "财新",
+      "icon": "💰",
+      "region": "domestic",
+      "domain": "finance",
+      "tags": [],
+      "pub_date": "Sun, 13 Dec 2026 08:47:02 GMT",
+      "fetched_at": "2026-12-14 09:33"
     },
     {
       "id": "d93cb20260d2",
@@ -708,6 +994,58 @@
       "tags": [],
       "pub_date": "Sun, 13 Dec 2026 04:45:36 GMT",
       "fetched_at": "2026-12-13 10:04"
+    },
+    {
+      "id": "f2365cc548ea",
+      "title": "直面陌生彼岸，重新学习如何生存｜带着问题去读书",
+      "desc": "所谓“直面陌生彼岸”，从来不是一句浪漫的口号，而是要真刀真枪地在法律的刀尖上，重新学习如何生存 【 前记：《远行》是一部人文经济纪实作品，以作者从央视主持人到内容创业者、再到海外重新出发的经历为主线，记录他在职业转型、创业探索与跨文化生活中的真实见闻。书中不只写个人选择，也写时代变化：全球商业秩序的调整、跨境从业者的处",
+      "link": "https://mini.caixin.com/2026-12-13/102514935.html",
+      "source": "财新",
+      "icon": "💰",
+      "region": "domestic",
+      "domain": "finance",
+      "tags": [],
+      "pub_date": "Sun, 13 Dec 2026 03:30:08 GMT",
+      "fetched_at": "2026-12-14 09:33"
+    },
+    {
+      "id": "f06f849fedf0",
+      "title": "34家出险房企近1.2万亿元纳入化债安排 信用修复仍待破局",
+      "desc": "多家房企完成重组后再度违约，发债新规对仍处持续违约状态的房企作用有限 【财新网】 自2021年下半年房地产行业爆发债务危机以来，大型出险房企累计纳入化债安排的债务规模已接近1.2万亿元。上海易居房地产研究院在12月11日晚间发布的报告显示，34家大型出险房企已公开明确的化债金额合计为11945亿元，其中包括境内2950",
+      "link": "https://www.caixin.com/2026-12-13/102514931.html",
+      "source": "财新",
+      "icon": "💰",
+      "region": "domestic",
+      "domain": "finance",
+      "tags": [],
+      "pub_date": "Sun, 13 Dec 2026 02:05:45 GMT",
+      "fetched_at": "2026-12-14 09:33"
+    },
+    {
+      "id": "3432c52ad90e",
+      "title": "从凯撒到奥古斯都｜日耳曼人早年那些事⑦",
+      "desc": "公元前44年3月15日，凯撒出席元老院会议，刚踏进会场，就被元老布鲁图斯拔剑相向，其他同谋的十多位元老也一拥而上。凯撒身中23剑，当场身亡。年仅18岁的养子屋大维从希腊返回罗马，正式成为凯撒的继承人 凯撒遇刺（法国画家热罗姆，1867年油画）。图片来源：Jean-Léon Gérôme, Walters Art Mus",
+      "link": "https://mini.caixin.com/2026-12-13/102514927.html",
+      "source": "财新",
+      "icon": "💰",
+      "region": "domestic",
+      "domain": "finance",
+      "tags": [],
+      "pub_date": "Sun, 13 Dec 2026 01:42:07 GMT",
+      "fetched_at": "2026-12-14 09:33"
+    },
+    {
+      "id": "5317745021d8",
+      "title": "财新闻｜特朗普：必须尽快修改有关未成年人犯罪的法律规定",
+      "desc": "特朗普：必须尽快修改有关未成年人犯罪的法律规定 当地时间12月12日，美国总统特朗普在社交媒体“真实社交”上发文，就中国公民梁杰财遇袭身亡案再次表态。",
+      "link": "https://mini.caixin.com/2026-12-13/102514924.html",
+      "source": "财新",
+      "icon": "💰",
+      "region": "domestic",
+      "domain": "finance",
+      "tags": [],
+      "pub_date": "Sun, 13 Dec 2026 01:14:17 GMT",
+      "fetched_at": "2026-12-14 09:33"
     },
     {
       "id": "e583800cb57d",
@@ -1566,6 +1904,710 @@
       ],
       "pub_date": "Mon, 9 Nov 2026 21:00:00 GMT",
       "fetched_at": "2026-12-11 18:59"
+    },
+    {
+      "id": "08bbae6a9a40",
+      "title": "中证500股指期货（IC）主力合约日内涨幅扩大至1.00%，现报6557.8点。",
+      "desc": "中证500股指期货（IC）主力合约日内涨幅扩大至1.00%，现报6557.8点。",
+      "link": "#",
+      "source": "金十数据",
+      "icon": "⚡",
+      "region": "domestic",
+      "domain": "finance",
+      "tags": [
+        "涨价"
+      ],
+      "pub_date": "Mon, 14 Dec 2026 01:32:53 GMT",
+      "fetched_at": "2026-12-14 09:34"
+    },
+    {
+      "id": "9bd76024f075",
+      "title": "深证成指、创业板指盘初均涨超1%。",
+      "desc": "深证成指、创业板指盘初均涨超1%。",
+      "link": "#",
+      "source": "金十数据",
+      "icon": "⚡",
+      "region": "domestic",
+      "domain": "finance",
+      "tags": [
+        "涨价"
+      ],
+      "pub_date": "Mon, 14 Dec 2026 01:32:44 GMT",
+      "fetched_at": "2026-12-14 09:34"
+    },
+    {
+      "id": "7d2472cf4cc2",
+      "title": "受全球微软服务中断引发的持续技术问题影响，印度IndiGo航空公司取消了约269个航班。",
+      "desc": "受全球微软服务中断引发的持续技术问题影响，印度IndiGo航空公司取消了约269个航班。",
+      "link": "#",
+      "source": "金十数据",
+      "icon": "⚡",
+      "region": "international",
+      "domain": "finance",
+      "tags": [],
+      "pub_date": "Mon, 14 Dec 2026 01:32:41 GMT",
+      "fetched_at": "2026-12-14 09:34"
+    },
+    {
+      "id": "5840a5c976d2",
+      "title": "A股电机板块走高，华新精科涨停，华阳智能、华瑞股份、鸣志电器、江苏雷利、科力尔等纷纷走高。",
+      "desc": "A股电机板块走高，华新精科涨停，华阳智能、华瑞股份、鸣志电器、江苏雷利、科力尔等纷纷走高。",
+      "link": "#",
+      "source": "金十数据",
+      "icon": "⚡",
+      "region": "domestic",
+      "domain": "finance",
+      "tags": [
+        "涨价"
+      ],
+      "pub_date": "Mon, 14 Dec 2026 01:32:27 GMT",
+      "fetched_at": "2026-12-14 09:34"
+    },
+    {
+      "id": "0ba0df3d9823",
+      "title": "日本5年期国债收益率上升4.5个基点，至2.050%。",
+      "desc": "日本5年期国债收益率上升4.5个基点，至2.050%。",
+      "link": "#",
+      "source": "金十数据",
+      "icon": "⚡",
+      "region": "international",
+      "domain": "finance",
+      "tags": [],
+      "pub_date": "Mon, 14 Dec 2026 01:31:56 GMT",
+      "fetched_at": "2026-12-14 09:34"
+    },
+    {
+      "id": "c84340f5eb76",
+      "title": "日本2年期国债收益率上升3.0个基点至1.820%。",
+      "desc": "日本2年期国债收益率上升3.0个基点至1.820%。",
+      "link": "#",
+      "source": "金十数据",
+      "icon": "⚡",
+      "region": "international",
+      "domain": "finance",
+      "tags": [],
+      "pub_date": "Mon, 14 Dec 2026 01:31:44 GMT",
+      "fetched_at": "2026-12-14 09:34"
+    },
+    {
+      "id": "7dc53febfd96",
+      "title": "港股机器人概念盘初活跃，图达通(02665.HK)涨超10%，兆威机电(02692.HK)涨超7%，优必选(09880.HK)、禾赛-W(02525.HK)等跟涨。",
+      "desc": "港股机器人概念盘初活跃，图达通(02665.HK)涨超10%，兆威机电(02692.HK)涨超7%，优必选(09880.HK)、禾赛-W(02525.HK)等跟涨。",
+      "link": "#",
+      "source": "金十数据",
+      "icon": "⚡",
+      "region": "domestic",
+      "domain": "finance",
+      "tags": [
+        "涨价"
+      ],
+      "pub_date": "Mon, 14 Dec 2026 01:31:43 GMT",
+      "fetched_at": "2026-12-14 09:34"
+    },
+    {
+      "id": "c97f5aebfe40",
+      "title": "股指期货早盘开盘",
+      "desc": "金十期货12月14日讯，沪深300股指期货（IF）主力合约涨0.32%，上证50股指期货（IH）主力合约涨0.03%，中证500股指期货（IC）主力合约涨0.86%，中证1000股指期货（IM）主力合约涨1.13%。",
+      "link": "#",
+      "source": "金十数据",
+      "icon": "⚡",
+      "region": "domestic",
+      "domain": "finance",
+      "tags": [],
+      "pub_date": "Mon, 14 Dec 2026 01:31:28 GMT",
+      "fetched_at": "2026-12-14 09:34"
+    },
+    {
+      "id": "2afc32e9aea6",
+      "title": "日本30年期国债收益率上升4.0个基点，至3.865%。",
+      "desc": "日本30年期国债收益率上升4.0个基点，至3.865%。",
+      "link": "#",
+      "source": "金十数据",
+      "icon": "⚡",
+      "region": "international",
+      "domain": "finance",
+      "tags": [],
+      "pub_date": "Mon, 14 Dec 2026 01:31:25 GMT",
+      "fetched_at": "2026-12-14 09:34"
+    },
+    {
+      "id": "dd836ea720ab",
+      "title": "中证转债指数开盘上涨0.34%。N圣晖转、福新转债、欧通转债、奥普转债、精测转2涨幅居前，分别涨30.00%、4.04%、3.87%、3.50%、2.88%。丰茂转债、中科转债、山河...",
+      "desc": "中证转债指数开盘上涨0.34%。N圣晖转、福新转债、欧通转债、奥普转债、精测转2涨幅居前，分别涨30.00%、4.04%、3.87%、3.50%、2.88%。丰茂转债、中科转债、山河转债、海天转债、锡振转债跌幅居前，分别跌0.45%、0.38%、0.31%、0.30%、0.26%。",
+      "link": "#",
+      "source": "金十数据",
+      "icon": "⚡",
+      "region": "domestic",
+      "domain": "finance",
+      "tags": [
+        "涨价"
+      ],
+      "pub_date": "Mon, 14 Dec 2026 01:31:11 GMT",
+      "fetched_at": "2026-12-14 09:34"
+    },
+    {
+      "id": "5d43d1227104",
+      "title": "牛津经济研究院：日本大型非制造业企业信心略有改善 但行业表现分化",
+      "desc": "金十数据12月14日讯，牛津经济研究院经济学家Norihiro Yamaguchi表示，日本大型非制造业企业信心在第四季度略有改善，但整体表现较制造业更为分化。日本央行短观调查显示，大型非制造业企业景气判断指数从9月的+35小幅升至+36。Yamaguchi指出，住宿、餐饮和个人服务等消费相关行业的信心有所下降，这可能",
+      "link": "#",
+      "source": "金十数据",
+      "icon": "⚡",
+      "region": "domestic",
+      "domain": "finance",
+      "tags": [],
+      "pub_date": "Mon, 14 Dec 2026 01:31:05 GMT",
+      "fetched_at": "2026-12-14 09:34"
+    },
+    {
+      "id": "29abf8edb509",
+      "title": "A股算力租赁板块延续活跃，浙大网新3连板，杭钢股份、航锦科技2连板，并行科技、浙数文化、梦网科技、奥雅股份、宇信科技纷纷高开。",
+      "desc": "A股算力租赁板块延续活跃，浙大网新3连板，杭钢股份、航锦科技2连板，并行科技、浙数文化、梦网科技、奥雅股份、宇信科技纷纷高开。",
+      "link": "#",
+      "source": "金十数据",
+      "icon": "⚡",
+      "region": "domestic",
+      "domain": "finance",
+      "tags": [
+        "AI"
+      ],
+      "pub_date": "Mon, 14 Dec 2026 01:30:03 GMT",
+      "fetched_at": "2026-12-14 09:34"
+    },
+    {
+      "id": "99e8d7be0f26",
+      "title": "央行今日进行3190亿元人民币隔夜逆回购操作",
+      "desc": "36氪获悉，央行今日进行3190亿元人民币隔夜逆回购操作，操作利率为1.25%。",
+      "link": "https://www.36kr.com/newsflashes/4111397014406657",
+      "source": "36氪快讯",
+      "icon": "🚀",
+      "region": "domestic",
+      "domain": "finance",
+      "tags": [],
+      "pub_date": "Mon, 14 Dec 2026 01:29:19 GMT",
+      "fetched_at": "2026-12-14 09:33"
+    },
+    {
+      "id": "fce6353ce792",
+      "title": "存量基金扎堆调整费率",
+      "desc": "金十数据12月14日讯，公募基金第三阶段费率改革存量整改进入最后倒计时。按照今年1月1日起施行的《公开募集证券投资基金销售费用管理规定》，未达标的存量产品须在2026年年底前完成调整。近期，多家基金公司集中下调部分产品的申购费与销售服务费，另有基金公司下调产品的管理费和托管费。比如，12月7日，新华基金公告，旗下新华活",
+      "link": "#",
+      "source": "金十数据",
+      "icon": "⚡",
+      "region": "domestic",
+      "domain": "finance",
+      "tags": [],
+      "pub_date": "Mon, 14 Dec 2026 01:27:55 GMT",
+      "fetched_at": "2026-12-14 09:34"
+    },
+    {
+      "id": "3633a15827b1",
+      "title": "A股人形机器人板块高开，征和工业涨停，同星科技涨超10%，德尔股份、五洲新春、国茂股份、传智教育、亿嘉和跟涨。",
+      "desc": "A股人形机器人板块高开，征和工业涨停，同星科技涨超10%，德尔股份、五洲新春、国茂股份、传智教育、亿嘉和跟涨。",
+      "link": "#",
+      "source": "金十数据",
+      "icon": "⚡",
+      "region": "domestic",
+      "domain": "finance",
+      "tags": [
+        "涨价"
+      ],
+      "pub_date": "Mon, 14 Dec 2026 01:27:30 GMT",
+      "fetched_at": "2026-12-14 09:34"
+    },
+    {
+      "id": "3ef0ab1cdbf4",
+      "title": "A股游戏板块多股高开，冰川网络、浙数文化开涨超8%，盛天网络开涨超7%，富春股份、电魂网络等跟涨。",
+      "desc": "A股游戏板块多股高开，冰川网络、浙数文化开涨超8%，盛天网络开涨超7%，富春股份、电魂网络等跟涨。",
+      "link": "#",
+      "source": "金十数据",
+      "icon": "⚡",
+      "region": "domestic",
+      "domain": "finance",
+      "tags": [
+        "涨价"
+      ],
+      "pub_date": "Mon, 14 Dec 2026 01:27:22 GMT",
+      "fetched_at": "2026-12-14 09:34"
+    },
+    {
+      "id": "7eb33e33328f",
+      "title": "中国上证综指12月14日（周一）开盘上涨0.97点，涨幅：0.03%，报3630.06点；<br/>中国深证成指12月14日（周一）开盘上涨69.05点，涨幅：0.65%，报10753.41点；<br...",
+      "desc": "中国上证综指12月14日（周一）开盘上涨0.97点，涨幅：0.03%，报3630.06点； 中国深证成指12月14日（周一）开盘上涨69.05点，涨幅：0.65%，报10753.41点； 中国沪深300指数12月14日（周一）开盘上涨3.35点，涨幅：0.08%，报3993.1点； 中国创业板指数12月14日（周一）开",
+      "link": "#",
+      "source": "金十数据",
+      "icon": "⚡",
+      "region": "domestic",
+      "domain": "finance",
+      "tags": [
+        "涨价"
+      ],
+      "pub_date": "Mon, 14 Dec 2026 01:27:18 GMT",
+      "fetched_at": "2026-12-14 09:34"
+    },
+    {
+      "id": "acc19d403041",
+      "title": "A股三大指数集体高开，机器人板块领涨",
+      "desc": "36氪获悉，A股三大指数集体高开，沪指高开0.03%，深成指高开0.65%，创业板指高开0.7%；网络游戏、机器人板块领涨，冰川网络、浙数文化、亿嘉和涨超8%，宇树科技涨超3%；油气、海运板块跌幅居前，中远海能、招商轮船跌超3%，中国石油、中国海油跌超1%。",
+      "link": "https://www.36kr.com/newsflashes/4111394736375302",
+      "source": "36氪快讯",
+      "icon": "🚀",
+      "region": "domestic",
+      "domain": "finance",
+      "tags": [
+        "涨价"
+      ],
+      "pub_date": "Mon, 14 Dec 2026 01:27:00 GMT",
+      "fetched_at": "2026-12-14 09:33"
+    },
+    {
+      "id": "93cfbf20758c",
+      "title": "印度一煤矿发生爆炸，约40名工人被困井下",
+      "desc": "金十数据12月14日讯，印度一座煤矿发生爆炸，导致约40名工人被困井下，目前救援工作正在进行中。印度煤炭部发布新闻稿称，爆炸发生于周日傍晚，地点位于西孟加拉邦阿桑索尔（Asansol）附近的奇纳库里（Chinakuri）3号煤矿。该矿由印度煤炭公司（Coal India Ltd.）旗下的“东部煤田公司”（Eastern",
+      "link": "#",
+      "source": "金十数据",
+      "icon": "⚡",
+      "region": "domestic",
+      "domain": "finance",
+      "tags": [],
+      "pub_date": "Mon, 14 Dec 2026 01:25:45 GMT",
+      "fetched_at": "2026-12-14 09:34"
+    },
+    {
+      "id": "ed9551417c5f",
+      "title": "A股开盘，上证指数涨0.03%，深证成指涨0.65%，创业板指涨0.7%。",
+      "desc": "A股开盘，上证指数涨0.03%，深证成指涨0.65%，创业板指涨0.7%。",
+      "link": "#",
+      "source": "金十数据",
+      "icon": "⚡",
+      "region": "domestic",
+      "domain": "finance",
+      "tags": [
+        "涨价"
+      ],
+      "pub_date": "Mon, 14 Dec 2026 01:25:24 GMT",
+      "fetched_at": "2026-12-14 09:34"
+    },
+    {
+      "id": "3d37770ccbb2",
+      "title": "Anthropic CEO 阿莫迪：研发 AI 模型时，我们并不清楚它们的运行机理",
+      "desc": "IT之家 12 月 14 日消息，Anthropic 首席执行官达里奥 · 阿莫迪（Dario Amodei）是全球最受关注的人工智能风险议题发声人之一。这家以 Claude 大模型闻名的企业，同时也在持续研发更强的 AI 系统，并在上个月跻身美国大型公开上市企业行列。 IT之家注意到，在当地时间 12 月 13 日播",
+      "link": "https://www.ithome.com/1/041/338.htm",
+      "source": "IT之家",
+      "icon": "📡",
+      "region": "domestic",
+      "domain": "finance",
+      "tags": [
+        "AI"
+      ],
+      "pub_date": "Mon, 14 Dec 2026 01:23:01 GMT",
+      "fetched_at": "2026-12-14 09:33"
+    },
+    {
+      "id": "503303bec234",
+      "title": "暴力熊推出 12+4Pin 被动均流线、有线版猫头鹰联名 WireView Pro II 显卡监控器",
+      "desc": "IT之家 12 月 14 日消息，Thermal Grizzly（暴力熊）当地时间昨日宣布推出 2 款新品，分别为 WireBalance 被动均流线，WireView Pro II 显卡监控器 Noctua（猫头鹰）联名款的有线版本。 这两款产品 均聚焦饱受诟病、事故不断的 12+4Pin (12VHPWR / 12",
+      "link": "https://www.ithome.com/1/041/337.htm",
+      "source": "IT之家",
+      "icon": "📡",
+      "region": "domestic",
+      "domain": "finance",
+      "tags": [],
+      "pub_date": "Mon, 14 Dec 2026 01:22:55 GMT",
+      "fetched_at": "2026-12-14 09:33"
+    },
+    {
+      "id": "a9e739ce551d",
+      "title": "恒指开盘涨0.72%，恒生科技指数涨1.38%",
+      "desc": "36氪获悉，恒指开盘涨0.72%，恒生科技指数涨1.38%；半导体、科技板块领涨，骏码半导体涨近14%，澜起科技涨超3%，阿里巴巴、百度集团涨超2%；医疗设备、石油石化板块，中国海洋石油跌超1%。",
+      "link": "https://www.36kr.com/newsflashes/4111390349493769",
+      "source": "36氪快讯",
+      "icon": "🚀",
+      "region": "domestic",
+      "domain": "industry",
+      "tags": [
+        "涨价"
+      ],
+      "pub_date": "Mon, 14 Dec 2026 01:22:32 GMT",
+      "fetched_at": "2026-12-14 09:33"
+    },
+    {
+      "id": "371f0e0f570d",
+      "title": "法拉第未来宣布退出整车制造业务！贾跃亭：辜负投资人信任，AI 递归时代重新出发",
+      "desc": "IT之家 12 月 14 日消息，法拉第未来（FaradayFuture，简称 FF）今日发文， 称计划整体出售整车业务及相关资产，正式退出 AI 整车制造业务 ，进一步聚焦机器人产业链 AI 技术和 AI 视舱平台应用及 Physical AI 投资控股业务。公司已正式签约某投行，面向全球发出公开竞争性出售邀请函，目",
+      "link": "https://www.ithome.com/1/041/334.htm",
+      "source": "IT之家",
+      "icon": "📡",
+      "region": "domestic",
+      "domain": "finance",
+      "tags": [
+        "AI"
+      ],
+      "pub_date": "Mon, 14 Dec 2026 01:17:39 GMT",
+      "fetched_at": "2026-12-14 09:33"
+    },
+    {
+      "id": "66376303987e",
+      "title": "人民币兑美元中间价报6.7057，上调31点",
+      "desc": "36氪获悉，人民币兑美元中间价报6.7057，上调31点；上一交易日中间价6.7088，上一交易日官方收盘价6.6785，上日夜盘报收6.6829。",
+      "link": "https://www.36kr.com/newsflashes/4111385072518664",
+      "source": "36氪快讯",
+      "icon": "🚀",
+      "region": "domestic",
+      "domain": "finance",
+      "tags": [],
+      "pub_date": "Mon, 14 Dec 2026 01:17:10 GMT",
+      "fetched_at": "2026-12-14 09:33"
+    },
+    {
+      "id": "f169a328319b",
+      "title": "扩大内需，方向明确之后关键在力度",
+      "desc": "要使政策力度与需求缺口的规模相匹配，打破需求收缩的负循环，让中国经济重新进入消费、投资和收入增长相互促进的良性循环 2026年11月29日，浙江湖州，游人在集市活动上挑选商品。图：视觉中国 12月10日结束的中央经济工作会议，将实施扩大内需战略和就业优先战略摆在突出位置，提出实施更加积极有效的财政政策和适度宽松的货币政",
+      "link": "https://opinion.caixin.com/2026-12-14/102515036.html",
+      "source": "财新",
+      "icon": "💰",
+      "region": "domestic",
+      "domain": "finance",
+      "tags": [],
+      "pub_date": "Mon, 14 Dec 2026 01:15:43 GMT",
+      "fetched_at": "2026-12-14 09:33"
+    },
+    {
+      "id": "8091e67410d8",
+      "title": "“百曜科技”完成连续两轮融资",
+      "desc": "36氪获悉，12月14日，“百曜科技”宣布完成连续两轮融资，股东方包括华控基金、康君资本、零一创投、凯泰资本、齐济投资。公司在半年内已相继完成四轮融资交割。资金将重点用于虚拟细胞底层算法创新、两条独家高通量数据产线建设、肿瘤、再生医学和抗衰老领域商业化落地，以及全球顶尖人才引进。",
+      "link": "https://www.36kr.com/newsflashes/4111380998997509",
+      "source": "36氪快讯",
+      "icon": "🚀",
+      "region": "domestic",
+      "domain": "finance",
+      "tags": [],
+      "pub_date": "Mon, 14 Dec 2026 01:13:01 GMT",
+      "fetched_at": "2026-12-14 09:33"
+    },
+    {
+      "id": "94189e5c649f",
+      "title": "微软Azure存储服务故障持续恢复，约一半受影响虚拟机已恢复",
+      "desc": "12月14日，微软表示，Azure存储基础设施故障出现明显恢复迹象，过去45分钟内，约50%的受影响虚拟机已恢复。SQL数据库、MySQL等数据平台也在持续改善，微软已启动新一轮存储集群恢复程序，以加快服务恢复。微软表示，故障可能与近期软件或配置变更有关，但具体变更及根本原因尚未确认。部分存储集群仍需进一步调查和人工恢",
+      "link": "https://www.36kr.com/newsflashes/4111379231720969",
+      "source": "36氪快讯",
+      "icon": "🚀",
+      "region": "domestic",
+      "domain": "industry",
+      "tags": [
+        "存储"
+      ],
+      "pub_date": "Mon, 14 Dec 2026 01:11:13 GMT",
+      "fetched_at": "2026-12-14 09:33"
+    },
+    {
+      "id": "db586be0a1f7",
+      "title": "银河证券：配置机会上实施“杠铃”策略",
+      "desc": "36氪获悉，银河证券策略指出，配置机会上实施“杠铃”策略。一端聚焦成长板块，重点布局国产算力、半导体设备材料、AI应用等自主可控链条，外部技术与数据风险下安全概念重要性抬升，关注网络安全配套机会；另一端重视红利资产配置价值，布局银行、煤炭、食品饮料、公用事业、交通运输等板块；内需方面，以“六张网”为确定性投资底盘，关注",
+      "link": "https://www.36kr.com/newsflashes/4111360173475336",
+      "source": "36氪快讯",
+      "icon": "🚀",
+      "region": "domestic",
+      "domain": "industry",
+      "tags": [],
+      "pub_date": "Mon, 14 Dec 2026 01:06:41 GMT",
+      "fetched_at": "2026-12-14 09:33"
+    },
+    {
+      "id": "e3a5f53824ca",
+      "title": "特斯拉手机车钥匙新增防盗功能：手机静止时车辆无法启动",
+      "desc": "IT之家 12 月 14 日消息，特斯拉悄然为手机车钥匙新增了一项防盗功能：如果你的手机在一段时间内没有移动过，你的特斯拉将无法启动。 用户 @BLKMDL3 将一部备用 iPhone 遗落在他的 Model 3 中后发现了这项功能。他在 X（原推特）上表示，车子“无法启动，因为它检测到手机处于静止状态”。屏幕上弹出了",
+      "link": "https://www.ithome.com/1/041/301.htm",
+      "source": "IT之家",
+      "icon": "📡",
+      "region": "domestic",
+      "domain": "finance",
+      "tags": [],
+      "pub_date": "Mon, 14 Dec 2026 01:04:46 GMT",
+      "fetched_at": "2026-12-14 09:33"
+    },
+    {
+      "id": "40c94f3bcae2",
+      "title": "贾跃亭 12 年造车梦落幕！法拉第未来宣布正式退出整车制造业务：拟整体出售汽车业务",
+      "desc": "IT之家 12 月 14 日消息，法拉第未来（FaradayFuture）今日（12 月 14 日）发文， 称计划整体出售整车业务及相关资产，正式退出 AI 整车制造业务，进一步聚焦机器人产业链 AI 技术和 AI 视舱平台应用及 Physical AI 投资控股业务 。公司已正式签约某投行，面向全球发出公开竞争性出售",
+      "link": "https://www.ithome.com/1/041/300.htm",
+      "source": "IT之家",
+      "icon": "📡",
+      "region": "domestic",
+      "domain": "finance",
+      "tags": [],
+      "pub_date": "Mon, 14 Dec 2026 01:04:10 GMT",
+      "fetched_at": "2026-12-14 09:33"
+    },
+    {
+      "id": "9dc83866bf6c",
+      "title": "票房｜王俊凯演唱会电影带动观影 中国成法国新版《悲惨世界》最大市场",
+      "desc": "即将在12月16日先于北美上映的《复仇者联盟5：毁灭之日》预售票房已经超过2亿元 【财新网】 一部演唱会电影为低迷的岁末电影市场带来改观。国家电影专资办数据显示，第49周（12月7日-12月13日），全国电影票房收入1.98亿元，环比提升25%。在此之前，由于缺少商业大片，周票房已连续七周不足2亿元。“偶像经济”对票房",
+      "link": "https://www.caixin.com/2026-12-14/102515032.html",
+      "source": "财新",
+      "icon": "💰",
+      "region": "domestic",
+      "domain": "finance",
+      "tags": [],
+      "pub_date": "Mon, 14 Dec 2026 01:02:42 GMT",
+      "fetched_at": "2026-12-14 09:33"
+    },
+    {
+      "id": "d84cca379113",
+      "title": "SK海力士20万亿韩元股票回购计划预计本周提前完成",
+      "desc": "12月14日，据报道，SK海力士追加实施的20万亿韩元（约合150亿美元）股票回购计划预计将于本周提前完成。三星证券预计，按照当前回购速度，该计划可能于12月15日完成，NH投资证券则预计完成时间为12月16日。韩国交易所数据显示，SK海力士上周五下单回购75万股，尚有87万股待回购。（界面）",
+      "link": "https://www.36kr.com/newsflashes/4111359208867589",
+      "source": "36氪快讯",
+      "icon": "🚀",
+      "region": "domestic",
+      "domain": "finance",
+      "tags": [],
+      "pub_date": "Mon, 14 Dec 2026 01:00:45 GMT",
+      "fetched_at": "2026-12-14 09:33"
+    },
+    {
+      "id": "dbfc0f93d0f5",
+      "title": "中信建投：美国数据中心审批政策边际回暖，燃机订单有望超预期",
+      "desc": "36氪获悉，中信建投认为近期电新板块在建设端与订单端呈现出边际回暖趋势：1、建设端：11月数据中心在建容量首次净减少，审批暂停是影响因素之一。近两周观测到联邦及得州审批层面呈现边际回暖：①BAAJA已完成立法，加快数据中心建设审批进度；②得州TCEQ在冻结53天后于11月13日恢复审批。2、订单侧：①2026年四季度G",
+      "link": "https://www.36kr.com/newsflashes/4111355820099330",
+      "source": "36氪快讯",
+      "icon": "🚀",
+      "region": "domestic",
+      "domain": "industry",
+      "tags": [
+        "政策"
+      ],
+      "pub_date": "Mon, 14 Dec 2026 00:56:14 GMT",
+      "fetched_at": "2026-12-14 09:33"
+    },
+    {
+      "id": "92e69e19d5b4",
+      "title": "T早报｜OpenAI发布GPT‑6.3 Astra；黄峥拟减持拼多多；B站被上海市通信管理局约谈",
+      "desc": "推荐：比尔·盖茨预警AI致使网络攻击增加；密码学界呼吁AI模型公司放松研究限制；泰国拟划定数据中心专属区域 【财新网】 B站被上海市通信管理局约谈 12月11日下午，上海市通信管理局公告称，哔哩哔哩存在平台反诈主体责任落实不力、涉诈风险持续外溢的问题，上海市通信管理局依据《反电信网络诈骗法》《网络安全法》《数据安全法》",
+      "link": "https://www.caixin.com/2026-12-14/102515025.html",
+      "source": "财新",
+      "icon": "💰",
+      "region": "domestic",
+      "domain": "finance",
+      "tags": [],
+      "pub_date": "Mon, 14 Dec 2026 00:54:18 GMT",
+      "fetched_at": "2026-12-14 09:33"
+    },
+    {
+      "id": "6c0698adadbb",
+      "title": "“卖出美国”风潮退去，全球资金争相涌入美元",
+      "desc": "一年前，“卖出美国”交易曾席卷全球市场并引发美元霸权终结的严峻警告，而如今美元正以强劲涨势迈向新的一年。美元创出两年来最长连周上涨纪录，并且上周触及2025年4月以来最高水平，华尔街众多大公司目前都预计这波涨势将持续进入2027年。摩根大通甚至推测，美元的强势未来几年可能持续保持。（新浪财经）",
+      "link": "https://www.36kr.com/newsflashes/4111353572312580",
+      "source": "36氪快讯",
+      "icon": "🚀",
+      "region": "domestic",
+      "domain": "finance",
+      "tags": [],
+      "pub_date": "Mon, 14 Dec 2026 00:53:03 GMT",
+      "fetched_at": "2026-12-14 09:33"
+    },
+    {
+      "id": "5a5711fb967b",
+      "title": "FFAI计划整体出售整车业务及相关资产",
+      "desc": "12月14日，Faraday Future Intelligent Electric Inc.宣布，计划整体出售整车业务和相关资产，正式退出整车制造业务，并进一步聚焦机器人产业链AI技术和AI视舱应用及Physical AI投资控股业务。（界面）",
+      "link": "https://www.36kr.com/newsflashes/4111352844043777",
+      "source": "36氪快讯",
+      "icon": "🚀",
+      "region": "domestic",
+      "domain": "industry",
+      "tags": [],
+      "pub_date": "Mon, 14 Dec 2026 00:50:19 GMT",
+      "fetched_at": "2026-12-14 09:33"
+    },
+    {
+      "id": "8cec5e9d357c",
+      "title": "伦敦万人游行悼念梁杰财 呼吁反对种族歧视",
+      "desc": "此次游行由在英志愿者自发组织，呼吁美国公正审理梁杰财案，同时敦促英国政府重视亚裔群体的安全问题 【财新网】 华人厨师梁杰财（Jacky Jie Cai Liang）在美国纽约遇害，引发海外华人群体广泛关注。继美国多地举行悼念活动后，当地时间12月13日下午，英国伦敦也举行了反对种族歧视的游行。据伦敦警方估算，逾1.2万",
+      "link": "https://international.caixin.com/2026-12-14/102515010.html",
+      "source": "财新",
+      "icon": "💰",
+      "region": "domestic",
+      "domain": "finance",
+      "tags": [],
+      "pub_date": "Mon, 14 Dec 2026 00:50:05 GMT",
+      "fetched_at": "2026-12-14 09:33"
+    },
+    {
+      "id": "2d05733dbe72",
+      "title": "两市融资余额减少89.88亿元",
+      "desc": "36氪获悉，截至12月11日，上交所融资余额报11515.62亿元，较前一交易日减少29.64亿元；深交所融资余额报10380.26亿元，较前一交易日减少60.24亿元；两市合计21895.88亿元，较前一交易日减少89.88亿元。",
+      "link": "https://www.36kr.com/newsflashes/4111357000697608",
+      "source": "36氪快讯",
+      "icon": "🚀",
+      "region": "domestic",
+      "domain": "finance",
+      "tags": [],
+      "pub_date": "Mon, 14 Dec 2026 00:48:36 GMT",
+      "fetched_at": "2026-12-14 09:33"
+    },
+    {
+      "id": "89b76c7db19d",
+      "title": "苹果生态下的游戏体验如何炼成？IT之家现场体验",
+      "desc": "IT之家 12 月 14 日消息，近日，苹果面向IT之家等国内媒体介绍了目前苹果生态中的游戏体验是“如何炼成的”，即他们是怎样通过硬件、软件、开发者工具与服务的深度整合，为玩家带来更加精彩的游戏体验？如果你是一名热爱游戏的苹果用户，相信会对这些讲解比较感兴趣。 简单来说，依托硬件、软件、开发者工具与服务的整合，苹果正在",
+      "link": "https://www.ithome.com/1/041/297.htm",
+      "source": "IT之家",
+      "icon": "📡",
+      "region": "domestic",
+      "domain": "industry",
+      "tags": [],
+      "pub_date": "Mon, 14 Dec 2026 00:47:26 GMT",
+      "fetched_at": "2026-12-14 09:33"
+    },
+    {
+      "id": "4aa91cbb13bb",
+      "title": "上周ETF资金整体净流入762.16亿元",
+      "desc": "12月7日-12月11日，ETF资金整体净流入762.16亿元，股票型净流入582.55亿元，宽基型净流入398.38亿元。当周ETF资金净流入榜单排名前3依次为：易方达上证科创板50ETF净流入108.07亿元，易方达创业板ETF净流入81.91亿元，华夏上证科创板半导体材料设备主题ETF净流入75.28亿元。（新浪",
+      "link": "https://www.36kr.com/newsflashes/4111337694758404",
+      "source": "36氪快讯",
+      "icon": "🚀",
+      "region": "domestic",
+      "domain": "industry",
+      "tags": [],
+      "pub_date": "Mon, 14 Dec 2026 00:45:31 GMT",
+      "fetched_at": "2026-12-14 09:33"
+    },
+    {
+      "id": "7e89efa26d87",
+      "title": "Club 3D 推出 7 合 1 磁吸扩展坞 CSV-2516，内置主动散热 M.2 盘位",
+      "desc": "IT之家 12 月 14 日消息，荷兰品牌 Club 3D 近日推出了 7 合 1 便携磁吸 SSD 集线器 CSV-2516。这款扩展坞拥有丰富功能，主要面向需要便携性的内容创作者和办公人员。 CSV-2516 采用金属机身，三维 99.5 × 61.5 × 13 (mm)，质量 106g。其 上行接口为 USB-C",
+      "link": "https://www.ithome.com/1/041/296.htm",
+      "source": "IT之家",
+      "icon": "📡",
+      "region": "domestic",
+      "domain": "finance",
+      "tags": [],
+      "pub_date": "Mon, 14 Dec 2026 00:45:22 GMT",
+      "fetched_at": "2026-12-14 09:33"
+    },
+    {
+      "id": "d44f92481691",
+      "title": "欧盟中国商会：欧营商环境政治化加剧 抑制部分中企增资意愿",
+      "desc": "在欧投资中企认为，真正制约长期投资的是制度的不确定性；他们期待公平、透明、可预期的投资环境 【财新网】 72%的受访中资企业机构认为，过去一年欧盟营商环境政治化程度进一步加剧，一定程度抑制了中企增加在欧投资的意愿。 当地时间12月11日，欧盟中国商会（CCCEU）与罗兰贝格联合发布报告《中国企业在欧盟发展报告2026/",
+      "link": "https://www.caixin.com/2026-12-14/102515006.html",
+      "source": "财新",
+      "icon": "💰",
+      "region": "domestic",
+      "domain": "finance",
+      "tags": [],
+      "pub_date": "Mon, 14 Dec 2026 00:40:52 GMT",
+      "fetched_at": "2026-12-14 09:33"
+    },
+    {
+      "id": "db524cd64185",
+      "title": "AI芯片担保融资规模达2320亿美元，小摩预计到2031年需求将达数据中心融资的四倍",
+      "desc": "依托AI算力浪潮，以芯片资产为担保的债务融资规模已经突破2000亿美元。众多AI企业与新兴云厂商纷纷举债，采购英伟达、谷歌的AI处理器。据测算，截至12月，这类芯片担保融资交易总规模达到2320亿美元，几乎全部是今年完成募集，已经成为AI基础设施领域增长最快的融资赛道。摩根大通分析师预计，未来几年芯片采购融资需求将“大",
+      "link": "https://www.36kr.com/newsflashes/4111332023682818",
+      "source": "36氪快讯",
+      "icon": "🚀",
+      "region": "domestic",
+      "domain": "finance",
+      "tags": [],
+      "pub_date": "Mon, 14 Dec 2026 00:36:16 GMT",
+      "fetched_at": "2026-12-14 09:33"
+    },
+    {
+      "id": "ab85cd612712",
+      "title": "MINIX 推出 ER949-AI Ultra 迷你工作站：192GB 内存，集成 3.8\" 屏显",
+      "desc": "IT之家 12 月 14 日消息，MINIX 近日推出了工作站迷你主机 ER949-AI Ultra。其基于 AMD 锐龙 AI Max+ PRO 495 处理器，配备 192GB LPDDR5X-8533 内存、2TB M.2 (PCIe Gen4 ×4) SSD 存储， 标价 6,599 美元 （IT之家注：现汇率",
+      "link": "https://www.ithome.com/1/041/292.htm",
+      "source": "IT之家",
+      "icon": "📡",
+      "region": "domestic",
+      "domain": "finance",
+      "tags": [
+        "AI",
+        "存储"
+      ],
+      "pub_date": "Mon, 14 Dec 2026 00:32:04 GMT",
+      "fetched_at": "2026-12-14 09:33"
+    },
+    {
+      "id": "3c7ce7ce9d17",
+      "title": "金刚石散热片“放量”尚需时日",
+      "desc": "“我被问得最多的问题就是：金刚石散热片到底什么时候能放量？”近期，国内一家头部金刚石生产加工企业负责人告诉记者，测试订单在增加，客户也有反馈，但距离规模化量产还得闯几道关。相比之下，培育钻石毛坯端的情况要确定一些。今年以来，培育钻石行业供需关系改善，毛坯价格上涨，其中宝石级培育钻石价格上涨约50%。业内预计，到2030",
+      "link": "https://www.36kr.com/newsflashes/4111310153877257",
+      "source": "36氪快讯",
+      "icon": "🚀",
+      "region": "domestic",
+      "domain": "industry",
+      "tags": [],
+      "pub_date": "Mon, 14 Dec 2026 00:28:42 GMT",
+      "fetched_at": "2026-12-14 09:33"
+    },
+    {
+      "id": "e9f67c26d490",
+      "title": "微软 Azure 云服务部分存储资源不可用，影响全球广泛区域",
+      "desc": "IT之家 12 月 14 日消息，根据 Microsoft（微软）北京时间今日 08:07 更新，其 Azure 云计算服务部分存储资源无法使用。此次 故障影响美洲、欧洲、亚太、中东非洲等多个数据中心地域 。 此次故障始于北京时间昨日 23:30 左右，一个名为主机代理 (RDAgent) 的软件组件出现内存损坏，该组",
+      "link": "https://www.ithome.com/1/041/290.htm",
+      "source": "IT之家",
+      "icon": "📡",
+      "region": "domestic",
+      "domain": "industry",
+      "tags": [
+        "存储"
+      ],
+      "pub_date": "Mon, 14 Dec 2026 00:20:39 GMT",
+      "fetched_at": "2026-12-14 09:33"
+    },
+    {
+      "id": "f398ee7de31a",
+      "title": "Integration Of MicroLED Chiplets Using Fluidic Self-Assembly",
+      "desc": "Researchers at Technische Universität Ilmenau and Friedrich Schiller University Jena published “Microscopic light-emitting diode integration by fluidic self-ass",
+      "link": "https://semiengineering.com/integration-of-microled-chiplets-using-fluidic-self-assembly/",
+      "source": "Semiconductor Engineering",
+      "icon": "⚙️",
+      "region": "international",
+      "domain": "industry",
+      "tags": [],
+      "pub_date": "Mon, 14 Dec 2026 00:19:15 +0000",
+      "fetched_at": "2026-12-14 09:33"
+    },
+    {
+      "id": "224e99a6f9c5",
+      "title": "Sandboxed AI Agents Discover GPU Side Channels For Communication",
+      "desc": "Researchers at Pivotal Research, MATS, George Washington University, and Intelligence Security Laboratories (ISL) published “Sandboxed Agents Autonomously Disco",
+      "link": "https://semiengineering.com/sandboxed-ai-agents-discover-gpu-side-channels-for-communication/",
+      "source": "Semiconductor Engineering",
+      "icon": "⚙️",
+      "region": "international",
+      "domain": "industry",
+      "tags": [
+        "AI"
+      ],
+      "pub_date": "Mon, 14 Dec 2026 00:10:34 +0000",
+      "fetched_at": "2026-12-14 09:33"
+    },
+    {
+      "id": "954aad3cc7e6",
+      "title": "“首颗全国产化 DPU 芯片”：益思芯 C3000 成功点亮，采用国产 28nm 制程",
+      "desc": "IT之家 12 月 14 日消息，益思芯科技本月 11 日宣布，其自研的全国产化 DPU 智能网卡芯片 C3000 成功点亮。 官方将 C3000 称为“首颗全国产化 DPU 芯片” ，并表示这意味着国产 DPU（数据处理器）完成了从技术验证到产品交付的关键跨越。 据介绍， C3000 采用国产 28nm 成熟制程 ，",
+      "link": "https://www.ithome.com/1/041/287.htm",
+      "source": "IT之家",
+      "icon": "📡",
+      "region": "domestic",
+      "domain": "industry",
+      "tags": [],
+      "pub_date": "Mon, 14 Dec 2026 00:07:37 GMT",
+      "fetched_at": "2026-12-14 09:33"
+    },
+    {
+      "id": "03cfe37123aa",
+      "title": "Accelerating Processing-Using-DRAM Through Dynamic Number Representation Selection (ETH Zurich, NYU)",
+      "desc": "Researchers at ETH Zurich and New York University (NYU) published “PolyPUM: High Performance Processing-Using-DRAM via Dynamic Number Representation Selection.”",
+      "link": "https://semiengineering.com/accelerating-processing-using-dram-through-dynamic-number-representation-selection-eth-zurich-nyu/",
+      "source": "Semiconductor Engineering",
+      "icon": "⚙️",
+      "region": "international",
+      "domain": "industry",
+      "tags": [
+        "存储"
+      ],
+      "pub_date": "Mon, 14 Dec 2026 00:02:00 +0000",
+      "fetched_at": "2026-12-14 09:33"
     },
     {
       "id": "a583eb87540d",
@@ -2787,27 +3829,27 @@
   ],
   "daily_summary": {
     "generated_by": "rules",
-    "date": "2026-12-13",
+    "date": "2026-12-14",
     "domestic_industry": [
-      "魅族将于 2027 年起停止海外地区的 Flyme 云服务（IT之家）",
-      "三星 Galaxy Watch 9、Galaxy Watch Ultra 2 高尔夫特别版手表曝光，有望近期发布（IT之家）",
-      "三星电子李在镕之女入职谷歌担任数据科学家（36氪快讯）",
-      "三星与SK海力士的全球HBM市场份额差距进一步缩小（36氪快讯）",
-      "湖北：前11个月进出口值超8000亿元（36氪快讯）"
+      "恒指开盘涨0.72%，恒生科技指数涨1.38%（36氪快讯）",
+      "中信建投：美国数据中心审批政策边际回暖，燃机订单有望超预期（36氪快讯）",
+      "微软Azure存储服务故障持续恢复，约一半受影响虚拟机已恢复（36氪快讯）",
+      "银河证券：配置机会上实施“杠铃”策略（36氪快讯）",
+      "FFAI计划整体出售整车业务及相关资产（36氪快讯）"
     ],
     "international_industry": [
-      "Microsoft admits Task Manager might misreport CPU clocks after the November Windows update（Tom's Hardware）",
-      "Read Tom's Hardware ad-free and dive into this week's Premium exclusives（Tom's Hardware）",
-      "Intel's first gaming-optimized chip with massive L3 cache breaks cover in early Geekbench results., challenges AMD's X3D（Tom's Hardware）",
-      "Corsair packs $1,000 64GB memory kit in crumpled paper and leaves it in mailbox（Tom's Hardware）",
-      "Grab a new pre-built gaming PC before the holidays, starting from $1,099（Tom's Hardware）"
+      "Accelerating Parallel RTL Simulation With Wafer-Scale Spatial Architectures (U. of Toronto, Cerebras Systems)（Semiconductor Engineering）",
+      "The Integration Of HBF Into GPU Memory Systems For MoE inference (Oxford)（Semiconductor Engineering）",
+      "F1 racing ends its CPU-only era with the introduction of GPUs and machine learning in 2028（Tom's Hardware）",
+      "Electronics whiz stranded by proprietary Sony SSD, so they built their own（Tom's Hardware）",
+      "Co-founder of China's leading chipmaker says the country is now five or six years behind TSMC（Tom's Hardware）"
     ],
     "domestic_finance": [
-      "补贴到手价约 1439.1 元：铁威马 F2-213 两盘位 NAS 开售，RK3576 八核处理器（IT之家）",
-      "欧英日央行，下周或集体加息（36氪快讯）",
-      "中信证券首席经济学家明明：未来或通过多种货币政策工具配合 降低社会融资成本（36氪快讯）",
-      "【市场洞察】彭博：2027年美股AI抛售或加剧 美联储下半年或重启降息（财新）",
-      "日本央行据悉认为12月加息后仍有进一步加息空间，部分官员认为利率或升至2%（36氪快讯）"
+      "中证500股指期货（IC）主力合约日内涨幅扩大至1.00%，现报6557.8点。（金十数据）",
+      "深证成指、创业板指盘初均涨超1%。（金十数据）",
+      "A股电机板块走高，华新精科涨停，华阳智能、华瑞股份、鸣志电器、江苏雷利、科力尔等纷纷走高。（金十数据）",
+      "港股机器人概念盘初活跃，图达通(02665.HK)涨超10%，兆威机电(02692.HK)涨超7%，优必选(09880.HK)、禾赛-W(02525.HK)等跟涨。（金十数据）",
+      "中证转债指数开盘上涨0.34%。N圣晖转、福新转债、欧通转债、奥普转债、精测转2涨幅居前，分别涨30.00%、4.04%、3.87%、3.50%、2.88%。丰茂转债、中科转债、山河...（金十数据）"
     ],
     "international_finance": [
       "鹰派信号叠加AI隐忧，美联储或正在酿成“政策失误”（金十数据）",
@@ -2822,8 +3864,8 @@
     "IT之家": "ok",
     "Semiconductor Engineering": "ok",
     "Tom's Hardware": "ok",
-    "财新": "HTTPSConnectionPool(host='rsshub.rssforever.com', port=443): Read timed out. (re",
-    "金十数据": "HTTPSConnectionPool(host='rsshub.rssforever.com', port=443): Read timed out. (re",
+    "财新": "ok",
+    "金十数据": "ok",
     "美联储": "ok"
   }
 }
