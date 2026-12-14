@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14 01:36",
+  "generated_at": "2026-12-14 02:01",
   "window_labels": {
     "d1": "日",
     "d7": "周",
@@ -15,30 +15,30 @@
       "brand": null,
       "price": 50.0,
       "currency": "$",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-14",
       "windows": {
         "d1": {
           "pct": 0.0,
-          "base": "2026-09-28",
-          "span_days": 74,
+          "base": "2026-12-11",
+          "span_days": 3,
           "exact": false
         },
         "d7": {
           "pct": 0.0,
           "base": "2026-09-28",
-          "span_days": 74,
+          "span_days": 77,
           "exact": false
         },
         "d30": {
           "pct": 0.0,
           "base": "2026-09-28",
-          "span_days": 74,
+          "span_days": 77,
           "exact": false
         },
         "d90": {
           "pct": 0.0,
-          "base": "2026-09-10",
-          "span_days": 92,
+          "base": "2026-09-14",
+          "span_days": 91,
           "exact": true
         }
       },
@@ -68,34 +68,34 @@
       "brand": null,
       "price": 22.4,
       "currency": "$",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-14",
       "windows": {
         "d1": {
-          "pct": 1.8,
-          "base": "2026-09-28",
-          "span_days": 74,
+          "pct": 0.0,
+          "base": "2026-12-11",
+          "span_days": 3,
           "exact": false
         },
         "d7": {
           "pct": 1.8,
           "base": "2026-09-28",
-          "span_days": 74,
+          "span_days": 77,
           "exact": false
         },
         "d30": {
           "pct": 1.8,
           "base": "2026-09-28",
-          "span_days": 74,
+          "span_days": 77,
           "exact": false
         },
         "d90": {
           "pct": 1.8,
-          "base": "2026-09-10",
-          "span_days": 92,
+          "base": "2026-09-14",
+          "span_days": 91,
           "exact": true
         }
       },
-      "amplitude_30d": 24.4,
+      "amplitude_30d": 0.0,
       "percentile": 100.0,
       "factoring": {
         "label": "观望",
@@ -107,9 +107,9 @@
         "reason": ""
       },
       "volatility": {
-        "level": "caution",
-        "text": "30天振幅 24%，建议质押率上限 ≤60%",
-        "ltv_cap": 60
+        "level": "normal",
+        "text": "30天振幅 0%，波动正常",
+        "ltv_cap": 100
       },
       "trust_note": ""
     },
@@ -174,34 +174,34 @@
       "brand": null,
       "price": 58.0,
       "currency": "$",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-14",
       "windows": {
         "d1": {
-          "pct": 5.5,
-          "base": "2026-09-28",
-          "span_days": 74,
+          "pct": 0.0,
+          "base": "2026-12-11",
+          "span_days": 3,
           "exact": false
         },
         "d7": {
           "pct": 5.5,
           "base": "2026-09-28",
-          "span_days": 74,
+          "span_days": 77,
           "exact": false
         },
         "d30": {
           "pct": 5.5,
           "base": "2026-09-28",
-          "span_days": 74,
+          "span_days": 77,
           "exact": false
         },
         "d90": {
           "pct": 5.5,
-          "base": "2026-09-10",
-          "span_days": 92,
+          "base": "2026-09-14",
+          "span_days": 91,
           "exact": true
         }
       },
-      "amplitude_30d": 45.0,
+      "amplitude_30d": 0.0,
       "percentile": 100.0,
       "factoring": {
         "label": "应收机会",
@@ -213,9 +213,9 @@
         "reason": ""
       },
       "volatility": {
-        "level": "avoid",
-        "text": "30天振幅 45%，高波动，不建议做存货保理",
-        "ltv_cap": 0
+        "level": "normal",
+        "text": "30天振幅 0%，波动正常",
+        "ltv_cap": 100
       },
       "trust_note": ""
     },
@@ -227,34 +227,34 @@
       "brand": null,
       "price": 46.0,
       "currency": "$",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-14",
       "windows": {
         "d1": {
-          "pct": 2.2,
-          "base": "2026-09-28",
-          "span_days": 74,
+          "pct": 0.0,
+          "base": "2026-12-11",
+          "span_days": 3,
           "exact": false
         },
         "d7": {
           "pct": 2.2,
           "base": "2026-09-28",
-          "span_days": 74,
+          "span_days": 77,
           "exact": false
         },
         "d30": {
           "pct": 2.2,
           "base": "2026-09-28",
-          "span_days": 74,
+          "span_days": 77,
           "exact": false
         },
         "d90": {
           "pct": 4.5,
-          "base": "2026-09-10",
-          "span_days": 92,
+          "base": "2026-09-14",
+          "span_days": 91,
           "exact": true
         }
       },
-      "amplitude_30d": 31.4,
+      "amplitude_30d": 0.0,
       "percentile": 100.0,
       "factoring": {
         "label": "观望",
@@ -266,9 +266,9 @@
         "reason": ""
       },
       "volatility": {
-        "level": "avoid",
-        "text": "30天振幅 31%，高波动，不建议做存货保理",
-        "ltv_cap": 0
+        "level": "normal",
+        "text": "30天振幅 0%，波动正常",
+        "ltv_cap": 100
       },
       "trust_note": ""
     },
@@ -280,34 +280,34 @@
       "brand": null,
       "price": 27.0,
       "currency": "$",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-14",
       "windows": {
         "d1": {
-          "pct": 3.8,
-          "base": "2026-09-28",
-          "span_days": 74,
+          "pct": 0.0,
+          "base": "2026-12-11",
+          "span_days": 3,
           "exact": false
         },
         "d7": {
           "pct": 3.8,
           "base": "2026-09-28",
-          "span_days": 74,
+          "span_days": 77,
           "exact": false
         },
         "d30": {
           "pct": 3.8,
           "base": "2026-09-28",
-          "span_days": 74,
+          "span_days": 77,
           "exact": false
         },
         "d90": {
           "pct": 8.9,
-          "base": "2026-09-10",
-          "span_days": 92,
+          "base": "2026-09-14",
+          "span_days": 91,
           "exact": true
         }
       },
-      "amplitude_30d": 20.0,
+      "amplitude_30d": 0.0,
       "percentile": 100.0,
       "factoring": {
         "label": "应收机会",
@@ -319,9 +319,9 @@
         "reason": ""
       },
       "volatility": {
-        "level": "caution",
-        "text": "30天振幅 20%，建议质押率上限 ≤60%",
-        "ltv_cap": 60
+        "level": "normal",
+        "text": "30天振幅 0%，波动正常",
+        "ltv_cap": 100
       },
       "trust_note": ""
     },
@@ -333,34 +333,34 @@
       "brand": null,
       "price": 1100.0,
       "currency": "$",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-14",
       "windows": {
         "d1": {
-          "pct": 18.3,
-          "base": "2026-09-28",
-          "span_days": 74,
+          "pct": 0.0,
+          "base": "2026-12-11",
+          "span_days": 3,
           "exact": false
         },
         "d7": {
           "pct": 18.3,
           "base": "2026-09-28",
-          "span_days": 74,
+          "span_days": 77,
           "exact": false
         },
         "d30": {
           "pct": 18.3,
           "base": "2026-09-28",
-          "span_days": 74,
+          "span_days": 77,
           "exact": false
         },
         "d90": {
           "pct": 18.3,
-          "base": "2026-09-10",
-          "span_days": 92,
+          "base": "2026-09-14",
+          "span_days": 91,
           "exact": true
         }
       },
-      "amplitude_30d": 50.7,
+      "amplitude_30d": 0.0,
       "percentile": 100.0,
       "factoring": {
         "label": "应收机会",
@@ -372,9 +372,9 @@
         "reason": ""
       },
       "volatility": {
-        "level": "avoid",
-        "text": "30天振幅 51%，高波动，不建议做存货保理",
-        "ltv_cap": 0
+        "level": "normal",
+        "text": "30天振幅 0%，波动正常",
+        "ltv_cap": 100
       },
       "trust_note": ""
     },
@@ -386,34 +386,34 @@
       "brand": null,
       "price": 1900.0,
       "currency": "$",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-14",
       "windows": {
         "d1": {
-          "pct": 16.6,
-          "base": "2026-09-28",
-          "span_days": 74,
+          "pct": 0.0,
+          "base": "2026-12-11",
+          "span_days": 3,
           "exact": false
         },
         "d7": {
           "pct": 16.6,
           "base": "2026-09-28",
-          "span_days": 74,
+          "span_days": 77,
           "exact": false
         },
         "d30": {
           "pct": 16.6,
           "base": "2026-09-28",
-          "span_days": 74,
+          "span_days": 77,
           "exact": false
         },
         "d90": {
           "pct": 16.6,
-          "base": "2026-09-10",
-          "span_days": 92,
+          "base": "2026-09-14",
+          "span_days": 91,
           "exact": true
         }
       },
-      "amplitude_30d": 37.7,
+      "amplitude_30d": 0.0,
       "percentile": 100.0,
       "factoring": {
         "label": "应收机会",
@@ -425,9 +425,9 @@
         "reason": ""
       },
       "volatility": {
-        "level": "avoid",
-        "text": "30天振幅 38%，高波动，不建议做存货保理",
-        "ltv_cap": 0
+        "level": "normal",
+        "text": "30天振幅 0%，波动正常",
+        "ltv_cap": 100
       },
       "trust_note": ""
     },
@@ -439,34 +439,34 @@
       "brand": null,
       "price": 3025.0,
       "currency": "$",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-14",
       "windows": {
         "d1": {
-          "pct": 14.2,
-          "base": "2026-09-28",
-          "span_days": 74,
+          "pct": 0.0,
+          "base": "2026-12-11",
+          "span_days": 3,
           "exact": false
         },
         "d7": {
           "pct": 14.2,
           "base": "2026-09-28",
-          "span_days": 74,
+          "span_days": 77,
           "exact": false
         },
         "d30": {
           "pct": 14.2,
           "base": "2026-09-28",
-          "span_days": 74,
+          "span_days": 77,
           "exact": false
         },
         "d90": {
           "pct": 14.2,
-          "base": "2026-09-10",
-          "span_days": 92,
+          "base": "2026-09-14",
+          "span_days": 91,
           "exact": true
         }
       },
-      "amplitude_30d": 31.0,
+      "amplitude_30d": 0.0,
       "percentile": 100.0,
       "factoring": {
         "label": "应收机会",
@@ -478,9 +478,9 @@
         "reason": ""
       },
       "volatility": {
-        "level": "avoid",
-        "text": "30天振幅 31%，高波动，不建议做存货保理",
-        "ltv_cap": 0
+        "level": "normal",
+        "text": "30天振幅 0%，波动正常",
+        "ltv_cap": 100
       },
       "trust_note": ""
     },
@@ -492,30 +492,30 @@
       "brand": null,
       "price": 235.0,
       "currency": "$",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-14",
       "windows": {
         "d1": {
           "pct": 0.0,
-          "base": "2026-09-28",
-          "span_days": 74,
+          "base": "2026-12-11",
+          "span_days": 3,
           "exact": false
         },
         "d7": {
           "pct": 0.0,
           "base": "2026-09-28",
-          "span_days": 74,
+          "span_days": 77,
           "exact": false
         },
         "d30": {
           "pct": 0.0,
           "base": "2026-09-28",
-          "span_days": 74,
+          "span_days": 77,
           "exact": false
         },
         "d90": {
           "pct": 0.0,
-          "base": "2026-09-10",
-          "span_days": 92,
+          "base": "2026-09-14",
+          "span_days": 91,
           "exact": true
         }
       },
@@ -545,30 +545,30 @@
       "brand": null,
       "price": 175.0,
       "currency": "$",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-14",
       "windows": {
         "d1": {
           "pct": 0.0,
-          "base": "2026-09-28",
-          "span_days": 74,
+          "base": "2026-12-11",
+          "span_days": 3,
           "exact": false
         },
         "d7": {
           "pct": 0.0,
           "base": "2026-09-28",
-          "span_days": 74,
+          "span_days": 77,
           "exact": false
         },
         "d30": {
           "pct": 0.0,
           "base": "2026-09-28",
-          "span_days": 74,
+          "span_days": 77,
           "exact": false
         },
         "d90": {
           "pct": 0.0,
-          "base": "2026-09-10",
-          "span_days": 92,
+          "base": "2026-09-14",
+          "span_days": 91,
           "exact": true
         }
       },
@@ -598,30 +598,30 @@
       "brand": null,
       "price": 114.0,
       "currency": "$",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-14",
       "windows": {
         "d1": {
           "pct": 0.0,
-          "base": "2026-09-28",
-          "span_days": 74,
+          "base": "2026-12-11",
+          "span_days": 3,
           "exact": false
         },
         "d7": {
           "pct": 0.0,
           "base": "2026-09-28",
-          "span_days": 74,
+          "span_days": 77,
           "exact": false
         },
         "d30": {
           "pct": 0.0,
           "base": "2026-09-28",
-          "span_days": 74,
+          "span_days": 77,
           "exact": false
         },
         "d90": {
           "pct": 0.0,
-          "base": "2026-09-10",
-          "span_days": 92,
+          "base": "2026-09-14",
+          "span_days": 91,
           "exact": true
         }
       },
@@ -1075,35 +1075,35 @@
       "brand": null,
       "price": 60.0,
       "currency": "$",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-14",
       "windows": {
         "d1": {
-          "pct": 57.9,
-          "base": "2026-09-28",
-          "span_days": 74,
+          "pct": 0.0,
+          "base": "2026-12-11",
+          "span_days": 3,
           "exact": false
         },
         "d7": {
           "pct": 57.9,
           "base": "2026-09-28",
-          "span_days": 74,
+          "span_days": 77,
           "exact": false
         },
         "d30": {
           "pct": 57.9,
           "base": "2026-09-28",
-          "span_days": 74,
+          "span_days": 77,
           "exact": false
         },
         "d90": {
           "pct": -17.8,
-          "base": "2026-09-10",
-          "span_days": 92,
+          "base": "2026-09-14",
+          "span_days": 91,
           "exact": true
         }
       },
-      "amplitude_30d": 97.4,
-      "percentile": 33.3,
+      "amplitude_30d": 0.0,
+      "percentile": 40.0,
       "factoring": {
         "label": "应收机会",
         "text": "涨价+放量，上游订单旺、应收增长，保理标的充足",
@@ -1114,9 +1114,9 @@
         "reason": ""
       },
       "volatility": {
-        "level": "avoid",
-        "text": "30天振幅 97%，高波动，不建议做存货保理",
-        "ltv_cap": 0
+        "level": "normal",
+        "text": "30天振幅 0%，波动正常",
+        "ltv_cap": 100
       },
       "trust_note": ""
     },
@@ -1128,35 +1128,35 @@
       "brand": null,
       "price": 105.0,
       "currency": "$",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-14",
       "windows": {
         "d1": {
-          "pct": 40.0,
-          "base": "2026-09-28",
-          "span_days": 74,
+          "pct": 0.0,
+          "base": "2026-12-11",
+          "span_days": 3,
           "exact": false
         },
         "d7": {
           "pct": 40.0,
           "base": "2026-09-28",
-          "span_days": 74,
+          "span_days": 77,
           "exact": false
         },
         "d30": {
           "pct": 40.0,
           "base": "2026-09-28",
-          "span_days": 74,
+          "span_days": 77,
           "exact": false
         },
         "d90": {
           "pct": -16.0,
-          "base": "2026-09-10",
-          "span_days": 92,
+          "base": "2026-09-14",
+          "span_days": 91,
           "exact": true
         }
       },
-      "amplitude_30d": 70.7,
-      "percentile": 33.3,
+      "amplitude_30d": 0.0,
+      "percentile": 40.0,
       "factoring": {
         "label": "应收机会",
         "text": "涨价+放量，上游订单旺、应收增长，保理标的充足",
@@ -1167,9 +1167,9 @@
         "reason": ""
       },
       "volatility": {
-        "level": "avoid",
-        "text": "30天振幅 71%，高波动，不建议做存货保理",
-        "ltv_cap": 0
+        "level": "normal",
+        "text": "30天振幅 0%，波动正常",
+        "ltv_cap": 100
       },
       "trust_note": ""
     },
@@ -1181,35 +1181,35 @@
       "brand": null,
       "price": 185.0,
       "currency": "$",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-14",
       "windows": {
         "d1": {
-          "pct": 59.5,
-          "base": "2026-09-28",
-          "span_days": 74,
+          "pct": 0.0,
+          "base": "2026-12-11",
+          "span_days": 3,
           "exact": false
         },
         "d7": {
           "pct": 59.5,
           "base": "2026-09-28",
-          "span_days": 74,
+          "span_days": 77,
           "exact": false
         },
         "d30": {
           "pct": 59.5,
           "base": "2026-09-28",
-          "span_days": 74,
+          "span_days": 77,
           "exact": false
         },
         "d90": {
           "pct": -7.5,
-          "base": "2026-09-10",
-          "span_days": 92,
+          "base": "2026-09-14",
+          "span_days": 91,
           "exact": true
         }
       },
-      "amplitude_30d": 72.4,
-      "percentile": 33.3,
+      "amplitude_30d": 0.0,
+      "percentile": 40.0,
       "factoring": {
         "label": "应收机会",
         "text": "涨价+放量，上游订单旺、应收增长，保理标的充足",
@@ -1220,9 +1220,9 @@
         "reason": ""
       },
       "volatility": {
-        "level": "avoid",
-        "text": "30天振幅 72%，高波动，不建议做存货保理",
-        "ltv_cap": 0
+        "level": "normal",
+        "text": "30天振幅 0%，波动正常",
+        "ltv_cap": 100
       },
       "trust_note": ""
     },
@@ -1234,35 +1234,35 @@
       "brand": null,
       "price": 132.0,
       "currency": "$",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-14",
       "windows": {
         "d1": {
-          "pct": 65.0,
-          "base": "2026-09-28",
-          "span_days": 74,
+          "pct": 0.0,
+          "base": "2026-12-11",
+          "span_days": 3,
           "exact": false
         },
         "d7": {
           "pct": 65.0,
           "base": "2026-09-28",
-          "span_days": 74,
+          "span_days": 77,
           "exact": false
         },
         "d30": {
           "pct": 65.0,
           "base": "2026-09-28",
-          "span_days": 74,
+          "span_days": 77,
           "exact": false
         },
         "d90": {
           "pct": -7.0,
-          "base": "2026-09-10",
-          "span_days": 92,
+          "base": "2026-09-14",
+          "span_days": 91,
           "exact": true
         }
       },
-      "amplitude_30d": 77.5,
-      "percentile": 33.3,
+      "amplitude_30d": 0.0,
+      "percentile": 40.0,
       "factoring": {
         "label": "应收机会",
         "text": "涨价+放量，上游订单旺、应收增长，保理标的充足",
@@ -1273,9 +1273,9 @@
         "reason": ""
       },
       "volatility": {
-        "level": "avoid",
-        "text": "30天振幅 78%，高波动，不建议做存货保理",
-        "ltv_cap": 0
+        "level": "normal",
+        "text": "30天振幅 0%，波动正常",
+        "ltv_cap": 100
       },
       "trust_note": ""
     },
@@ -1287,35 +1287,35 @@
       "brand": null,
       "price": 220.0,
       "currency": "$",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-14",
       "windows": {
         "d1": {
-          "pct": 69.2,
-          "base": "2026-09-28",
-          "span_days": 74,
+          "pct": 0.0,
+          "base": "2026-12-11",
+          "span_days": 3,
           "exact": false
         },
         "d7": {
           "pct": 69.2,
           "base": "2026-09-28",
-          "span_days": 74,
+          "span_days": 77,
           "exact": false
         },
         "d30": {
           "pct": 69.2,
           "base": "2026-09-28",
-          "span_days": 74,
+          "span_days": 77,
           "exact": false
         },
         "d90": {
           "pct": -4.3,
-          "base": "2026-09-10",
-          "span_days": 92,
+          "base": "2026-09-14",
+          "span_days": 91,
           "exact": true
         }
       },
-      "amplitude_30d": 76.9,
-      "percentile": 33.3,
+      "amplitude_30d": 0.0,
+      "percentile": 40.0,
       "factoring": {
         "label": "应收机会",
         "text": "涨价+放量，上游订单旺、应收增长，保理标的充足",
@@ -1326,9 +1326,9 @@
         "reason": ""
       },
       "volatility": {
-        "level": "avoid",
-        "text": "30天振幅 77%，高波动，不建议做存货保理",
-        "ltv_cap": 0
+        "level": "normal",
+        "text": "30天振幅 0%，波动正常",
+        "ltv_cap": 100
       },
       "trust_note": ""
     },
@@ -1340,35 +1340,35 @@
       "brand": null,
       "price": 385.0,
       "currency": "$",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-14",
       "windows": {
         "d1": {
-          "pct": 54.0,
-          "base": "2026-09-28",
-          "span_days": 74,
+          "pct": 0.0,
+          "base": "2026-12-11",
+          "span_days": 3,
           "exact": false
         },
         "d7": {
           "pct": 54.0,
           "base": "2026-09-28",
-          "span_days": 74,
+          "span_days": 77,
           "exact": false
         },
         "d30": {
           "pct": 54.0,
           "base": "2026-09-28",
-          "span_days": 74,
+          "span_days": 77,
           "exact": false
         },
         "d90": {
           "pct": -3.8,
-          "base": "2026-09-10",
-          "span_days": 92,
+          "base": "2026-09-14",
+          "span_days": 91,
           "exact": true
         }
       },
-      "amplitude_30d": 60.0,
-      "percentile": 33.3,
+      "amplitude_30d": 0.0,
+      "percentile": 40.0,
       "factoring": {
         "label": "应收机会",
         "text": "涨价+放量，上游订单旺、应收增长，保理标的充足",
@@ -1379,9 +1379,9 @@
         "reason": ""
       },
       "volatility": {
-        "level": "avoid",
-        "text": "30天振幅 60%，高波动，不建议做存货保理",
-        "ltv_cap": 0
+        "level": "normal",
+        "text": "30天振幅 0%，波动正常",
+        "ltv_cap": 100
       },
       "trust_note": ""
     },
@@ -1393,35 +1393,35 @@
       "brand": null,
       "price": 18.0,
       "currency": "$",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-14",
       "windows": {
         "d1": {
-          "pct": -30.8,
-          "base": "2026-09-28",
-          "span_days": 74,
+          "pct": 0.0,
+          "base": "2026-12-11",
+          "span_days": 3,
           "exact": false
         },
         "d7": {
           "pct": -30.8,
           "base": "2026-09-28",
-          "span_days": 74,
+          "span_days": 77,
           "exact": false
         },
         "d30": {
           "pct": -30.8,
           "base": "2026-09-28",
-          "span_days": 74,
+          "span_days": 77,
           "exact": false
         },
         "d90": {
           "pct": -30.8,
-          "base": "2026-09-10",
-          "span_days": 92,
+          "base": "2026-09-14",
+          "span_days": 91,
           "exact": true
         }
       },
-      "amplitude_30d": 47.2,
-      "percentile": 11.1,
+      "amplitude_30d": 0.0,
+      "percentile": 20.0,
       "factoring": {
         "label": "风险",
         "text": "持货方存货减值、现金流吃紧，盯存量、调降质押率",
@@ -1432,9 +1432,9 @@
         "reason": "30天累计跌幅 -30.8%（红色预警线 -25.0%）"
       },
       "volatility": {
-        "level": "avoid",
-        "text": "30天振幅 47%，高波动，不建议做存货保理",
-        "ltv_cap": 0
+        "level": "normal",
+        "text": "30天振幅 0%，波动正常",
+        "ltv_cap": 100
       },
       "trust_note": ""
     },
@@ -1446,30 +1446,30 @@
       "brand": null,
       "price": 29.0,
       "currency": "$",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-14",
       "windows": {
         "d1": {
           "pct": 0.0,
-          "base": "2026-09-28",
-          "span_days": 74,
+          "base": "2026-12-11",
+          "span_days": 3,
           "exact": false
         },
         "d7": {
           "pct": 0.0,
           "base": "2026-09-28",
-          "span_days": 74,
+          "span_days": 77,
           "exact": false
         },
         "d30": {
           "pct": 0.0,
           "base": "2026-09-28",
-          "span_days": 74,
+          "span_days": 77,
           "exact": false
         },
         "d90": {
           "pct": 0.0,
-          "base": "2026-09-10",
-          "span_days": 92,
+          "base": "2026-09-14",
+          "span_days": 91,
           "exact": true
         }
       },
@@ -1499,35 +1499,35 @@
       "brand": null,
       "price": 14.0,
       "currency": "$",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-14",
       "windows": {
         "d1": {
-          "pct": -36.4,
-          "base": "2026-09-28",
-          "span_days": 74,
+          "pct": 0.0,
+          "base": "2026-12-11",
+          "span_days": 3,
           "exact": false
         },
         "d7": {
           "pct": -36.4,
           "base": "2026-09-28",
-          "span_days": 74,
+          "span_days": 77,
           "exact": false
         },
         "d30": {
           "pct": -36.4,
           "base": "2026-09-28",
-          "span_days": 74,
+          "span_days": 77,
           "exact": false
         },
         "d90": {
           "pct": -36.4,
-          "base": "2026-09-10",
-          "span_days": 92,
+          "base": "2026-09-14",
+          "span_days": 91,
           "exact": true
         }
       },
-      "amplitude_30d": 60.7,
-      "percentile": 11.1,
+      "amplitude_30d": 0.0,
+      "percentile": 20.0,
       "factoring": {
         "label": "风险",
         "text": "持货方存货减值、现金流吃紧，盯存量、调降质押率",
@@ -1538,9 +1538,9 @@
         "reason": "30天累计跌幅 -36.4%（红色预警线 -25.0%）"
       },
       "volatility": {
-        "level": "avoid",
-        "text": "30天振幅 61%，高波动，不建议做存货保理",
-        "ltv_cap": 0
+        "level": "normal",
+        "text": "30天振幅 0%，波动正常",
+        "ltv_cap": 100
       },
       "trust_note": ""
     },
@@ -1552,35 +1552,35 @@
       "brand": null,
       "price": 9.0,
       "currency": "$",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-14",
       "windows": {
         "d1": {
-          "pct": -18.2,
-          "base": "2026-09-28",
-          "span_days": 74,
+          "pct": 0.0,
+          "base": "2026-12-11",
+          "span_days": 3,
           "exact": false
         },
         "d7": {
           "pct": -18.2,
           "base": "2026-09-28",
-          "span_days": 74,
+          "span_days": 77,
           "exact": false
         },
         "d30": {
           "pct": -18.2,
           "base": "2026-09-28",
-          "span_days": 74,
+          "span_days": 77,
           "exact": false
         },
         "d90": {
           "pct": -18.2,
-          "base": "2026-09-10",
-          "span_days": 92,
+          "base": "2026-09-14",
+          "span_days": 91,
           "exact": true
         }
       },
-      "amplitude_30d": 22.2,
-      "percentile": 11.1,
+      "amplitude_30d": 0.0,
+      "percentile": 20.0,
       "factoring": {
         "label": "风险",
         "text": "持货方存货减值、现金流吃紧，盯存量、调降质押率",
@@ -1591,9 +1591,9 @@
         "reason": "30天累计跌幅 -18.2%（黄色预警线 -15.0%）"
       },
       "volatility": {
-        "level": "caution",
-        "text": "30天振幅 22%，建议质押率上限 ≤60%",
-        "ltv_cap": 60
+        "level": "normal",
+        "text": "30天振幅 0%，波动正常",
+        "ltv_cap": 100
       },
       "trust_note": ""
     },
@@ -2353,28 +2353,28 @@
   ],
   "highlights": [
     {
-      "title": "PCIe4.0 1TB 月涨69.2%（实际跨度 74 天）",
-      "desc": "PCIe4.0 1TB 现价 $220.0（2026-12-11），30 天窗口 +69.2%（实际跨度 74 天）；应收机会：涨价+放量，上游订单旺、应收增长，保理标的充足",
+      "title": "PCIe4.0 1TB 月涨69.2%（实际跨度 77 天）",
+      "desc": "PCIe4.0 1TB 现价 $220.0（2026-12-14），30 天窗口 +69.2%（实际跨度 77 天）；应收机会：涨价+放量，上游订单旺、应收增长，保理标的充足",
       "tag": "应收机会"
     },
     {
-      "title": "PCIe4.0 512GB 月涨65.0%（实际跨度 74 天）",
-      "desc": "PCIe4.0 512GB 现价 $132.0（2026-12-11），30 天窗口 +65.0%（实际跨度 74 天）；应收机会：涨价+放量，上游订单旺、应收增长，保理标的充足",
+      "title": "PCIe4.0 512GB 月涨65.0%（实际跨度 77 天）",
+      "desc": "PCIe4.0 512GB 现价 $132.0（2026-12-14），30 天窗口 +65.0%（实际跨度 77 天）；应收机会：涨价+放量，上游订单旺、应收增长，保理标的充足",
       "tag": "应收机会"
     },
     {
-      "title": "PCIe3.0 1TB 月涨59.5%（实际跨度 74 天）",
-      "desc": "PCIe3.0 1TB 现价 $185.0（2026-12-11），30 天窗口 +59.5%（实际跨度 74 天）；应收机会：涨价+放量，上游订单旺、应收增长，保理标的充足",
+      "title": "PCIe3.0 1TB 月涨59.5%（实际跨度 77 天）",
+      "desc": "PCIe3.0 1TB 现价 $185.0（2026-12-14），30 天窗口 +59.5%（实际跨度 77 天）；应收机会：涨价+放量，上游订单旺、应收增长，保理标的充足",
       "tag": "应收机会"
     },
     {
-      "title": "PCIe3.0 256GB 月涨57.9%（实际跨度 74 天）",
-      "desc": "PCIe3.0 256GB 现价 $60.0（2026-12-11），30 天窗口 +57.9%（实际跨度 74 天）；应收机会：涨价+放量，上游订单旺、应收增长，保理标的充足",
+      "title": "PCIe3.0 256GB 月涨57.9%（实际跨度 77 天）",
+      "desc": "PCIe3.0 256GB 现价 $60.0（2026-12-14），30 天窗口 +57.9%（实际跨度 77 天）；应收机会：涨价+放量，上游订单旺、应收增长，保理标的充足",
       "tag": "应收机会"
     },
     {
-      "title": "PCIe4.0 2TB 月涨54.0%（实际跨度 74 天）",
-      "desc": "PCIe4.0 2TB 现价 $385.0（2026-12-11），30 天窗口 +54.0%（实际跨度 74 天）；应收机会：涨价+放量，上游订单旺、应收增长，保理标的充足",
+      "title": "PCIe4.0 2TB 月涨54.0%（实际跨度 77 天）",
+      "desc": "PCIe4.0 2TB 现价 $385.0（2026-12-14），30 天窗口 +54.0%（实际跨度 77 天）；应收机会：涨价+放量，上游订单旺、应收增长，保理标的充足",
       "tag": "应收机会"
     }
   ],
