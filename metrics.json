@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14 20:15",
+  "generated_at": "2026-12-15 16:53",
   "window_labels": {
     "d1": "较昨日",
     "d7": "较上周",
@@ -2353,28 +2353,28 @@
   ],
   "highlights": [
     {
+      "title": "利通电子董事长邵树伟辞职 此前被美方指控违反芯片出口管制",
+      "desc": "邵树伟仍为利通电子实际控制人之一；算力业务已成为公司主要利润来源，上半年境外算力业务收入同比增长近15倍 【财新网】 遭美国司法部起诉一周，A股算力租赁商利通电子董事长邵树伟辞去董",
+      "tag": "政策",
+      "kind": "news",
+      "link": "https://www.caixin.com/2026-12-15/102515816.html",
+      "source": "财新"
+    },
+    {
+      "title": "中国商务部解除一德企业出口管制 涉及荷兰光刻机巨头供应链",
+      "desc": "德国辛德豪瑟材料公司生产半导体精密光学制造所需的上游材料，高度依赖中国稀土和关键矿产供应 【财新网】 中国商务部将德国辛德豪瑟材料公司移出出口管制管控名单。中国商务部12月14日发",
+      "tag": "政策",
+      "kind": "news",
+      "link": "https://www.caixin.com/2026-12-15/102515759.html",
+      "source": "财新"
+    },
+    {
       "title": "消息称台积电下季度成熟制程涨价约一成，部分下游 IC 设计公司也将涨价",
       "desc": "IT之家 12 月 14 日消息，据台媒《经济日报》援引供应链消息， 台积电下季度成熟制程价格涨幅约一成 ，部分 IC 设计公司为转移成本，也将对客户调价，瑞昱即为代表厂商之一。 ",
       "tag": "涨价",
       "kind": "news",
       "link": "https://www.ithome.com/1/041/729.htm",
       "source": "IT之家"
-    },
-    {
-      "title": "英伟达警告称，可能因向台湾客户发货而面临出口管制罚款",
-      "desc": "虽然有关英伟达在人工智能芯片转移中所扮演角色的调查仍在进行中，但该公司似乎正在为各种意外情况做好准备。",
-      "tag": "政策",
-      "kind": "news",
-      "link": "https://www.tomshardware.com/tech-industry/policy/nvidia-warns-it-may-face-export-control-fines-over-shipments-to-taiwan-customer-company-vows-to-self-report-any-violations-says-penalties-reasonably-possible-and-could-be-material",
-      "source": "Tom's Hardware"
-    },
-    {
-      "title": "英伟达走私举报人声称，他们在提出出口管制担忧一个月后被超微解雇",
-      "desc": "约书亚·布朗 (Joshua Brown) 声称，在庆祝与科技大学达成协议后，已向公司高管发送了可能违反出口管制行为的电子邮件",
-      "tag": "政策",
-      "kind": "news",
-      "link": "https://www.tomshardware.com/tech-industry/policy/nvidia-smuggling-whistleblower-claims-they-were-fired-by-supermicro-a-month-after-raising-export-control-concerns-former-sales-director-was-fired-because-of-subpar-performance-company-claims",
-      "source": "Tom's Hardware"
     },
     {
       "title": "PCIe4.0 1TB 较上月涨69.2%（对比 09-28）",

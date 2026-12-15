@@ -1,10 +1,52 @@
 {
-  "updated_at": "2026-12-14 10:52",
+  "updated_at": "2026-12-15 16:53",
   "items": [
+    {
+      "key": "UDI",
+      "name": "美元指数",
+      "value": 105.84,
+      "change_pct": -0.08,
+      "unit": ""
+    },
+    {
+      "key": "USDCNH",
+      "name": "美元/人民币(离岸)",
+      "value": 6.7068,
+      "change_pct": 0.13,
+      "unit": ""
+    },
+    {
+      "key": "SOX",
+      "name": "费城半导体",
+      "value": 9017.7,
+      "change_pct": 1.48,
+      "unit": ""
+    },
+    {
+      "key": "DJIA",
+      "name": "道琼斯",
+      "value": 48040.35,
+      "change_pct": -0.95,
+      "unit": ""
+    },
+    {
+      "key": "NDX",
+      "name": "纳斯达克",
+      "value": 23380.0,
+      "change_pct": 0.31,
+      "unit": ""
+    },
+    {
+      "key": "SPX",
+      "name": "标普500",
+      "value": 6962.98,
+      "change_pct": -0.31,
+      "unit": ""
+    },
     {
       "key": "USDCNY_REF",
       "name": "USD/CNY 中间价",
-      "value": 6.688,
+      "value": 6.7017,
       "change_pct": null,
       "unit": ""
     }
