@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15 16:53",
+  "generated_at": "2026-12-16 10:15",
   "window_labels": {
     "d1": "较昨日",
     "d7": "较上周",
@@ -204,9 +204,9 @@
       "amplitude_30d": 0.0,
       "percentile": 100.0,
       "factoring": {
-        "label": "应收机会",
-        "text": "涨价+放量，上游订单旺、应收增长，保理标的充足",
-        "state": "up_volume"
+        "label": "预付机会",
+        "text": "涨价+缺货，下游锁货意愿强，预付款/备货融资需求上升",
+        "state": "up_shortage"
       },
       "alert": {
         "level": "none",
@@ -310,9 +310,9 @@
       "amplitude_30d": 0.0,
       "percentile": 100.0,
       "factoring": {
-        "label": "应收机会",
-        "text": "涨价+放量，上游订单旺、应收增长，保理标的充足",
-        "state": "up_volume"
+        "label": "预付机会",
+        "text": "涨价+缺货，下游锁货意愿强，预付款/备货融资需求上升",
+        "state": "up_shortage"
       },
       "alert": {
         "level": "none",
@@ -2459,7 +2459,9 @@
   ],
   "signals": {
     "dram": {
-      "shortage": [],
+      "shortage": [
+        "机构：预计2027年逾5000万部智能手机将搭载翻新存储芯片"
+      ],
       "volume": []
     },
     "rdimm": {

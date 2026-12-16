@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 16:52",
+  "updated_at": "2026-12-16 10:14",
   "companies": [
     {
       "id": "英伟达",
@@ -123,6 +123,136 @@
       "priority": true,
       "last_news": "2026-12-15",
       "news_digest": "近期动态：2026-12-15 苹果 Apple Music 推出「自拍自唱」功能：用 iPhone 一边 K 歌一边录视频——IT之家 12 月 15 日消息，苹果今日宣布为 Apple Music 正式推出「自拍自唱」功能，用户在跟唱部分歌曲时；2026-12-15 Apple Home Collection 智能家居配件海外开售：含 LG 摄像头、门铃及智能门锁等——IT之家 12 月 15 日消息，在 10 月随 HomeView 发布之后，Apple Home Collection；2026-12-15 苹果首次在美国得州休斯敦工厂组装Mac mini——12月15日，苹果公司宣布，已在美国得克萨斯州休斯敦工厂启动Mac mini最终组装，并首次从该工厂发货，产品预计下周交。综合信号：扩产、合作签约"
+    },
+    {
+      "id": "华为",
+      "name": "华为",
+      "pool": "MLCC代理",
+      "profile": {
+        "主营": "终端/ICT 龙头",
+        "适配场景": "观察：终端需求与国产供应链"
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "合作签约": true,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [
+        {
+          "date": "2026-12-16",
+          "title": "中国移动拟266亿元采购AI超节点设备 中标供应商均为华为昇腾合作伙伴",
+          "desc": "中国移动下半年两批超节点设备集采金额合计约383亿元，中国电信同期启动的百亿元级集采亦已公示中标候选人 【财新网】 12月15日，中国移动（600941.SH/00941.HK）公示2026年至202",
+          "link": "https://www.caixin.com/2026-12-16/102516070.html",
+          "source": "财新"
+        },
+        {
+          "date": "2026-12-14",
+          "title": "Huawei to detail new 64-channel, 4,096-bit custom HBM at trade show",
+          "desc": "Huawei set to detail its custom high-bandwidth memory with a 4,096 interface at the ISSCC 2027.",
+          "link": "https://www.tomshardware.com/pc-components/dram/huawei-to-detail-new-64-channel-4-096-bit-custom-hbm-at-trade-show-5-layer-hybrid-bonded-design-doubles-hbm4-width-to-bypass-chinas-process-limits",
+          "source": "Tom's Hardware"
+        },
+        {
+          "date": "2026-12-14",
+          "title": "华为2026年营收将首次突破万亿元 昇腾芯片发货量超过百万",
+          "desc": "财新了解到，华为计算业务今年营收已突破1000亿元，研发投入也首次超过无线业务 【财新网】 “华为经受住了最严峻的考验，今年公司经营稳健，规模有望突破历史最高值，超过万亿人民币，整体好于预期。”近日，",
+          "link": "https://www.caixin.com/2026-12-14/102515234.html",
+          "source": "财新"
+        },
+        {
+          "date": "2026-12-12",
+          "title": "消息称有厂商考虑推出四曲面阔直板手机，兼顾曲面手感 + 阔屏视野",
+          "desc": "IT之家 12 月 12 日消息，博主 @数码闲聊站 今日爆料，有手机厂商在考虑推出四曲面阔直板手机，兼顾曲面手感 + 阔屏视野，缺点是不好贴膜。 IT之家注意到，此前爆料显示京东方 / 华星 / 天",
+          "link": "https://www.ithome.com/1/041/029.htm",
+          "source": "IT之家"
+        },
+        {
+          "date": "2026-12-12",
+          "title": "为徐直军：明后年华为终端可能遇到暂时困难",
+          "desc": "华为轮值董事长徐直军日前表示，由于存储大幅涨价及全球消费低迷，华为终端明后年可能遇到暂时困难，华为的应对策略是把AI与终端结合起来，打造精品，让鸿蒙终端的智能化竞争力、智能化体验领先。（财联社）",
+          "link": "https://www.36kr.com/newsflashes/4108905168914185",
+          "source": "36氪快讯"
+        }
+      ],
+      "notes": "",
+      "source": "seed",
+      "score": 1,
+      "priority": false,
+      "last_news": "2026-12-16",
+      "news_digest": "近期动态：2026-12-16 中国移动拟266亿元采购AI超节点设备 中标供应商均为华为昇腾合作伙伴——中国移动下半年两批超节点设备集采金额合计约383亿元，中国电信同期启动的百亿元级集采亦已公示中标候选人 【财新网】 12；2026-12-14 Huawei to detail new 64-channel, 4,096-bit custom HBM at trade show——Huawei set to detail its custom high-bandwidth memory with a；2026-12-14 华为2026年营收将首次突破万亿元 昇腾芯片发货量超过百万——财新了解到，华为计算业务今年营收已突破1000亿元，研发投入也首次超过无线业务 【财新网】 “华为经受住了最严峻的考验，。综合信号：合作签约"
+    },
+    {
+      "id": "意法半导体",
+      "name": "意法半导体",
+      "pool": "电源IC",
+      "profile": {
+        "主营": "",
+        "下游": "",
+        "营收区间": "",
+        "账期": "",
+        "适配场景": ""
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "合作签约": true,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [
+        {
+          "date": "2026-12-16",
+          "title": "意法半导体同亚马逊云科技达成数十亿美元供应协议",
+          "desc": "意法半导体12月16日宣布与亚马逊云科技（AWS）进一步扩大合作，达成第二项多年期、价值数十亿美元的商业协议，旨在支持AWS的光互连技术平台。声明称，意法半导体将开发并大规模供应适用于AI数据中心光互",
+          "link": "https://www.36kr.com/newsflashes/4114656325191172",
+          "source": "36氪快讯"
+        }
+      ],
+      "notes": "",
+      "source": "watchlist",
+      "score": 1,
+      "priority": false,
+      "last_news": "2026-12-16",
+      "news_digest": "近期动态：2026-12-16 意法半导体同亚马逊云科技达成数十亿美元供应协议——意法半导体12月16日宣布与亚马逊云科技（AWS）进一步扩大合作，达成第二项多年期、价值数十亿美元的商业协议，旨在支持A。综合信号：合作签约"
+    },
+    {
+      "id": "瑞声科技",
+      "name": "瑞声科技",
+      "pool": "液冷散热",
+      "profile": {
+        "主营": "",
+        "下游": "",
+        "营收区间": "",
+        "账期": "",
+        "适配场景": ""
+      },
+      "signals": {
+        "扩产": true,
+        "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [
+        {
+          "date": "2026-12-16",
+          "title": "业内首个，瑞声科技 3.2 MW、4.5 MW 超高功率液冷 CDU 全球化量产交付",
+          "desc": "IT之家 12 月 16 日消息，瑞声科技昨日宣布，瑞声科技旗下远地科技 ATAHORAN 系列 3.2MW / 4.5MW 超高功率集中式液冷 CDU（IT之家注：冷却液分配装置，Coolant D",
+          "link": "https://www.ithome.com/1/042/956.htm",
+          "source": "IT之家"
+        }
+      ],
+      "notes": "",
+      "source": "news",
+      "score": 1,
+      "priority": false,
+      "last_news": "2026-12-16",
+      "news_digest": "近期动态：2026-12-16 业内首个，瑞声科技 3.2 MW、4.5 MW 超高功率液冷 CDU 全球化量产交付——IT之家 12 月 16 日消息，瑞声科技昨日宣布，瑞声科技旗下远地科技 ATAHORAN 系列 3.2MW / 4.5。综合信号：扩产"
     },
     {
       "id": "英特尔",
@@ -432,66 +562,6 @@
       "priority": false,
       "last_news": "2026-12-14",
       "news_digest": "近期动态：2026-12-14 恒指开盘涨0.72%，恒生科技指数涨1.38%——36氪获悉，恒指开盘涨0.72%，恒生科技指数涨1.38%；半导体、科技板块领涨，骏码半导体涨近14%，澜起科技涨超3%"
-    },
-    {
-      "id": "华为",
-      "name": "华为",
-      "pool": "MLCC代理",
-      "profile": {
-        "主营": "终端/ICT 龙头",
-        "适配场景": "观察：终端需求与国产供应链"
-      },
-      "signals": {
-        "扩产": false,
-        "新进供应链": false,
-        "合作签约": false,
-        "备货囤货": false,
-        "账期拉长": false,
-        "订单爆发小资本": false
-      },
-      "news_hits": [
-        {
-          "date": "2026-12-14",
-          "title": "Huawei to detail new 64-channel, 4,096-bit custom HBM at trade show",
-          "desc": "Huawei set to detail its custom high-bandwidth memory with a 4,096 interface at the ISSCC 2027.",
-          "link": "https://www.tomshardware.com/pc-components/dram/huawei-to-detail-new-64-channel-4-096-bit-custom-hbm-at-trade-show-5-layer-hybrid-bonded-design-doubles-hbm4-width-to-bypass-chinas-process-limits",
-          "source": "Tom's Hardware"
-        },
-        {
-          "date": "2026-12-14",
-          "title": "华为2026年营收将首次突破万亿元 昇腾芯片发货量超过百万",
-          "desc": "财新了解到，华为计算业务今年营收已突破1000亿元，研发投入也首次超过无线业务 【财新网】 “华为经受住了最严峻的考验，今年公司经营稳健，规模有望突破历史最高值，超过万亿人民币，整体好于预期。”近日，",
-          "link": "https://www.caixin.com/2026-12-14/102515234.html",
-          "source": "财新"
-        },
-        {
-          "date": "2026-12-12",
-          "title": "消息称有厂商考虑推出四曲面阔直板手机，兼顾曲面手感 + 阔屏视野",
-          "desc": "IT之家 12 月 12 日消息，博主 @数码闲聊站 今日爆料，有手机厂商在考虑推出四曲面阔直板手机，兼顾曲面手感 + 阔屏视野，缺点是不好贴膜。 IT之家注意到，此前爆料显示京东方 / 华星 / 天",
-          "link": "https://www.ithome.com/1/041/029.htm",
-          "source": "IT之家"
-        },
-        {
-          "date": "2026-12-12",
-          "title": "为徐直军：明后年华为终端可能遇到暂时困难",
-          "desc": "华为轮值董事长徐直军日前表示，由于存储大幅涨价及全球消费低迷，华为终端明后年可能遇到暂时困难，华为的应对策略是把AI与终端结合起来，打造精品，让鸿蒙终端的智能化竞争力、智能化体验领先。（财联社）",
-          "link": "https://www.36kr.com/newsflashes/4108905168914185",
-          "source": "36氪快讯"
-        },
-        {
-          "date": "2026-12-12",
-          "title": "华为徐直军：要有底线思维，提前做好AI关键供应产能准备和国产化替代",
-          "desc": "12月12日消息，华为“心声社区”日前发布华为轮值董事长徐直军在“2026全球核心供应伙伴大会”上的致辞。徐直军表示，将与各方共同推进中国人工智能战略落地。但面对未来技术发展和地缘政治的不确定性，若要",
-          "link": "https://www.36kr.com/newsflashes/4108755651151366",
-          "source": "36氪快讯"
-        }
-      ],
-      "notes": "",
-      "source": "seed",
-      "score": 0,
-      "priority": false,
-      "last_news": "2026-12-14",
-      "news_digest": "近期动态：2026-12-14 Huawei to detail new 64-channel, 4,096-bit custom HBM at trade show——Huawei set to detail its custom high-bandwidth memory with a；2026-12-14 华为2026年营收将首次突破万亿元 昇腾芯片发货量超过百万——财新了解到，华为计算业务今年营收已突破1000亿元，研发投入也首次超过无线业务 【财新网】 “华为经受住了最严峻的考验，；2026-12-12 消息称有厂商考虑推出四曲面阔直板手机，兼顾曲面手感 + 阔屏视野——IT之家 12 月 12 日消息，博主 @数码闲聊站 今日爆料，有手机厂商在考虑推出四曲面阔直板手机，兼顾曲面手感 + "
     },
     {
       "id": "小米集团",
@@ -1964,33 +2034,6 @@
       "news_hits": [],
       "notes": "",
       "source": "seed",
-      "score": 0,
-      "priority": false,
-      "last_news": "",
-      "news_digest": ""
-    },
-    {
-      "id": "意法半导体",
-      "name": "意法半导体",
-      "pool": "电源IC",
-      "profile": {
-        "主营": "",
-        "下游": "",
-        "营收区间": "",
-        "账期": "",
-        "适配场景": ""
-      },
-      "signals": {
-        "扩产": false,
-        "新进供应链": false,
-        "合作签约": false,
-        "备货囤货": false,
-        "账期拉长": false,
-        "订单爆发小资本": false
-      },
-      "news_hits": [],
-      "notes": "",
-      "source": "watchlist",
       "score": 0,
       "priority": false,
       "last_news": "",
