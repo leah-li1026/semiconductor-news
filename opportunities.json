@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 10:14",
+  "updated_at": "2026-12-17 03:19",
   "companies": [
     {
       "id": "英伟达",
@@ -19,38 +19,38 @@
       },
       "news_hits": [
         {
-          "date": "2026-12-15",
-          "title": "在国会山残酷拷问后，Nvidia 发布了“en-VID-ee-uh”发音课程",
-          "desc": "英伟达决定解决一场关于如何发音的争论，不仅涉及公司名称，还涉及有争议的产品名称。",
-          "link": "https://www.tomshardware.com/tech-industry/big-tech/nvidia-decides-that-now-is-a-good-time-to-teach-us-how-to-pronounce-its-name-then-doubles-down-with-something-even-worse",
+          "date": "2026-12-17",
+          "title": "海光推出2900亿晶体管AI加速器，声称性能高达GB300的70%，但牺牲了效率",
+          "desc": "Hygon 声称其最新的 DCU-4G AI 加速器可实现 Nvidia GB300 性能的 60% - 70%，但功耗为 3,000W。",
+          "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/hygon-unveils-290-billion-transistor-ai-accelerator-claims-up-to-70-percent-of-the-performance-of-gb300-at-the-cost-of-efficiency-nvidia-retains-6-49x-performance-per-watt-lead-in-fp4-operations",
           "source": "Tom's Hardware"
         },
         {
-          "date": "2026-12-15",
-          "title": "Rapidus 押注于 Nvidia 驱动的数字双胞胎，以在 2 纳米生产延迟的情况下加速生产",
-          "desc": "Rapidus 聘请 Nvidia 的 Omniverse 来加速芯片生产，因为据报道其 2nm 挑战称其推迟了复杂处理器的大规模生产。",
-          "link": "https://www.tomshardware.com/tech-industry/semiconductors/rapidus-bets-on-nvidia-powered-digital-twins-to-accelerate-production-amid-2nm-production-delays-virtual-fab-simulations-compress-development-cycles-before-volume-production-begins",
+          "date": "2026-12-17",
+          "title": "在加利福尼亚州发现的两辆被盗拖车内装有价值 2 亿美元的 Nvidia 芯片；警方称调查正在进行中",
+          "desc": "警方追踪到从安大略省出发的第一辆装有 Nvidia 的拖车后，成功捕获了该拖车。第二个预告片也充满了 Nvidia 硬件，于晚些时候曝光",
+          "link": "https://www.tomshardware.com/pc-components/gpus/two-stolen-trailers-containing-usd200-million-in-nvidia-chips-recovered-in-california-police-say-investigation-is-ongoing-two-arrested-after-tractor-trailer-reported-on-freeway-pulled-over",
           "source": "Tom's Hardware"
         },
         {
-          "date": "2026-12-15",
-          "title": "英伟达暂停向中国运送美国出口规则允许的人工智能芯片，并取消计划中的 RTX Pro 5500 服务器",
-          "desc": "L20、RTX Pro 5000 和 RTX Pro 6000D 向中国的发货已悄悄停止，该公司没有任何公告，同时它还告诉客户，它正在",
-          "link": "https://www.tomshardware.com/tech-industry/policy/nvidia-suspends-china-shipments-of-ai-chips-permitted-under-us-export-rules-cancels-planned-rtx-pro-5500-servers-move-comes-amid-heightened-scrutiny-on-firms-china-business",
+          "date": "2026-12-17",
+          "title": "运行 Android 16、4GB RAM 的 Nvidia Shield 2 在开源 YouTube 代码中泄露",
+          "desc": "官方 YouTube Cobalt 项目中的 GitHub Pull 请求明确提到了 Nvidia Shield 2，包括新的 darcy_nova 代号。",
+          "link": "https://www.tomshardware.com/tech-industry/nvidia-shield-2-running-android-16-with-4gb-of-ram-leaked-in-open-source-youtube-code-github-commit-suggests-developers-are-already-testing-the-product",
           "source": "Tom's Hardware"
         },
         {
-          "date": "2026-12-15",
-          "title": "中国的 DeepSeek 在华为 Ascend 950DT 和 Nvidia GPU 上训练其最新的人工智能",
-          "desc": "DeepSeek 表示，V4.1-Flash-1214 在 Nvidia 和华为 Ascend 950DT GPU 上联合训练，并以相同的价格添加了计算机使用。",
-          "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/deepseek-trained-its-newest-v4-1-flash-on-huaweis-ascend-950dt-alongside-nvidia-gpus-in-its-own-tests-the-model-now-writes-ascend-kernels-that-run-about-3-57x-faster-than-its-predecessor",
-          "source": "Tom's Hardware"
+          "date": "2026-12-17",
+          "title": "中兴通讯向长鑫科技配售募资26.44亿港元 用于算力产品研发",
+          "desc": "与英伟达入股诺基亚类似，长鑫科技此次亦通过入股通信设备厂商拓展AI基础设施业务 【财新网】 国内存储芯片厂商长鑫科技拟入股中兴通讯。12月16日晚间，中兴通讯（000063.SZ；00763.HK）发",
+          "link": "https://www.caixin.com/2026-12-16/102516258.html",
+          "source": "财新"
         },
         {
-          "date": "2026-12-15",
-          "title": "购买这款配备 RTX 5060 Ti 16GB 和 32GB DDR5 的 1440p 游戏电脑可节省近 400 美元",
-          "desc": "购买这款配备 20 核 Intel CPU、Nvidia GeForce RTX 5060 Ti 16GB、1TB SSD 和 32GB DDR5 RAM 的 ABS 游戏 PC，现在只需 1,804",
-          "link": "https://www.tomshardware.com/desktops/gaming-pcs/save-almost-usd400-on-this-1440p-gaming-pc-with-an-rtx-5060-ti-16gb-and-32gb-ddr5-liquid-cooled-abs-machine-ships-with-an-exclusive-intel-cpu-and-a-1tb-ssd-for-usd1-804",
+          "date": "2026-12-17",
+          "title": "开发人员构建一个开源操作系统，在 Nvidia GPU 内运行人工智能代理",
+          "desc": "Generation Computers 的开源 GCPU 在 Nvidia GPU 内（而不是在 CPU 上）运行 AI 代理、其工具和文件。",
+          "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/developers-build-an-open-source-os-that-runs-ai-agents-inside-an-nvidia-gpu-gcpu-ditches-cpu-round-trips-to-run-bash-git-and-python-in-vram-claims-sandboxes-130x-faster-than-on-a-cpu",
           "source": "Tom's Hardware"
         }
       ],
@@ -58,8 +58,8 @@
       "source": "seed",
       "score": 2,
       "priority": true,
-      "last_news": "2026-12-15",
-      "news_digest": "近期动态：2026-12-15 在国会山残酷拷问后，Nvidia 发布了“en-VID-ee-uh”发音课程——英伟达决定解决一场关于如何发音的争论，不仅涉及公司名称，还涉及有争议的产品名称。；2026-12-15 Rapidus 押注于 Nvidia 驱动的数字双胞胎，以在 2 纳米生产延迟的情况下加速生产——Rapidus 聘请 Nvidia 的 Omniverse 来加速芯片生产，因为据报道其 2nm 挑战称其推迟了复杂处理；2026-12-15 英伟达暂停向中国运送美国出口规则允许的人工智能芯片，并取消计划中的 RTX Pro 5500 服务器——L20、RTX Pro 5000 和 RTX Pro 6000D 向中国的发货已悄悄停止，该公司没有任何公告，同时它还告。综合信号：扩产、合作签约"
+      "last_news": "2026-12-17",
+      "news_digest": "近期动态：2026-12-17 海光推出2900亿晶体管AI加速器，声称性能高达GB300的70%，但牺牲了效率——Hygon 声称其最新的 DCU-4G AI 加速器可实现 Nvidia GB300 性能的 60% - 70%，但功耗；2026-12-17 在加利福尼亚州发现的两辆被盗拖车内装有价值 2 亿美元的 Nvidia 芯片；警方称调查正在进行中——警方追踪到从安大略省出发的第一辆装有 Nvidia 的拖车后，成功捕获了该拖车。第二个预告片也充满了 Nvidia 硬件；2026-12-17 运行 Android 16、4GB RAM 的 Nvidia Shield 2 在开源 YouTube 代码中泄露——官方 YouTube Cobalt 项目中的 GitHub Pull 请求明确提到了 Nvidia Shield 2，包。综合信号：扩产、合作签约"
     },
     {
       "id": "苹果",
@@ -123,6 +123,319 @@
       "priority": true,
       "last_news": "2026-12-15",
       "news_digest": "近期动态：2026-12-15 苹果 Apple Music 推出「自拍自唱」功能：用 iPhone 一边 K 歌一边录视频——IT之家 12 月 15 日消息，苹果今日宣布为 Apple Music 正式推出「自拍自唱」功能，用户在跟唱部分歌曲时；2026-12-15 Apple Home Collection 智能家居配件海外开售：含 LG 摄像头、门铃及智能门锁等——IT之家 12 月 15 日消息，在 10 月随 HomeView 发布之后，Apple Home Collection；2026-12-15 苹果首次在美国得州休斯敦工厂组装Mac mini——12月15日，苹果公司宣布，已在美国得克萨斯州休斯敦工厂启动Mac mini最终组装，并首次从该工厂发货，产品预计下周交。综合信号：扩产、合作签约"
+    },
+    {
+      "id": "英特尔",
+      "name": "英特尔",
+      "pool": "电源IC",
+      "profile": {
+        "主营": "",
+        "下游": "",
+        "营收区间": "",
+        "账期": "",
+        "适配场景": ""
+      },
+      "signals": {
+        "扩产": true,
+        "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [
+        {
+          "date": "2026-12-17",
+          "title": "英特尔即将推出的 Nova Lake Core Ultra 7 4850K 在泄露的多核测试中比上一代旗舰 270K Plus 领先 10%",
+          "desc": "泄露的多核基准测试显示，英特尔的 Core Ultra 7 4850K 比 Core Ultra 7 270K Plus 性能高出 10%，而早期的 Core Ultra 5 4650KF 样本则落后",
+          "link": "https://www.tomshardware.com/pc-components/cpus/core-ultra-7-4850k-tops-270k-plus-by-10-percent-in-leaked-multi-core-test-yet-core-ultra-5-4650kf-sample-stumbles",
+          "source": "Tom's Hardware"
+        },
+        {
+          "date": "2026-12-17",
+          "title": "铭瑄英特尔 Z990 芯片组主板规划曝光，已有 7 个型号备案注册",
+          "desc": "IT之家 12 月 17 日消息，主板制造商铭瑄 (Maxsun) 此前已对两款采用英特尔 Z990 芯片组的主板进行了预热，分别是旗舰款式 MS-iCraft Z990 Vertex 和面向主流的 ",
+          "link": "https://www.ithome.com/1/043/237.htm",
+          "source": "IT之家"
+        },
+        {
+          "date": "2026-12-15",
+          "title": "Intel Nova Lake CPU 解锁原生 DDR5-8000，但 32GB 套件起价 710 美元",
+          "desc": "泄露的主板图表明下一代英特尔 Nova Lake 台式机处理器将原生支持 DDR5-8000，这意味着内存的成本可能会更高",
+          "link": "https://www.tomshardware.com/pc-components/cpus/intel-nova-lake-cpus-unlock-native-ddr5-8000-your-ram-could-cost-more-than-the-cpu",
+          "source": "Tom's Hardware"
+        },
+        {
+          "date": "2026-12-13",
+          "title": "Intel's first gaming-optimized chip with massive L3 cache breaks cover in early ",
+          "desc": "The launch of Intel's next-gen processors looms large as an unreleased Core Ultra 9 4970K BFC breaks",
+          "link": "https://www.tomshardware.com/pc-components/cpus/intels-next-gen-core-ultra-9-4970k-bfc-cpu-breaks-cover-in-early-geekbench-results-unreleased-bllc-chip-leads-9950x3d2-in-single-threaded-perf-but-trails-in-multi-threaded-work",
+          "source": "Tom's Hardware"
+        },
+        {
+          "date": "2026-12-12",
+          "title": "英特尔马来西亚槟城先进封装厂 PG18 计划 2027 年 1 月开业：计划投资 27 亿美元，EMIB-T 量产同步启动",
+          "desc": "IT之家 12 月 12 日消息，英特尔在 12 月初的一场线上先进封装圆桌会议上披露了多项进展：其新一代 EMIB-T 封装已完成首个客户流片，计划 2027 年进入量产爬坡；位于马来西亚槟城的先进",
+          "link": "https://www.ithome.com/1/041/027.htm",
+          "source": "IT之家"
+        }
+      ],
+      "notes": "",
+      "source": "watchlist",
+      "score": 1,
+      "priority": false,
+      "last_news": "2026-12-17",
+      "news_digest": "近期动态：2026-12-17 英特尔即将推出的 Nova Lake Core Ultra 7 4850K 在泄露的多核测试中比上一代旗舰 270K Plus 领先 10%——泄露的多核基准测试显示，英特尔的 Core Ultra 7 4850K 比 Core Ultra 7 270K Plus；2026-12-17 铭瑄英特尔 Z990 芯片组主板规划曝光，已有 7 个型号备案注册——IT之家 12 月 17 日消息，主板制造商铭瑄 (Maxsun) 此前已对两款采用英特尔 Z990 芯片组的主板进行了；2026-12-15 Intel Nova Lake CPU 解锁原生 DDR5-8000，但 32GB 套件起价 710 美元——泄露的主板图表明下一代英特尔 Nova Lake 台式机处理器将原生支持 DDR5-8000，这意味着内存的成本可能会更。综合信号：扩产"
+    },
+    {
+      "id": "超威半导体",
+      "name": "超威半导体",
+      "pool": "电源IC",
+      "profile": {
+        "主营": "",
+        "下游": "",
+        "营收区间": "",
+        "账期": "",
+        "适配场景": ""
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "合作签约": true,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [
+        {
+          "date": "2026-12-17",
+          "title": "令人难以置信的华硕游戏 PC 促销，配备 64GB DDR5 的 9950X3D，售价 2,799 美元",
+          "desc": "目前，您可以在 B&H Photo 购买这款功能强大的基于 AMD 的 Asus Republic of Gamers 台式游戏电脑，节省 300 美元。里面装的是 9950X3D 和 RX 9070",
+          "link": "https://www.tomshardware.com/desktops/gaming-pcs/unbelievable-asus-gaming-pc-deal-ships-9950x3d-with-64gb-of-ddr5-for-usd2-799-get-usd300-off-9070xt-rig-with-2tb-ssd",
+          "source": "Tom's Hardware"
+        },
+        {
+          "date": "2026-12-14",
+          "title": "MINIX 推出 ER949-AI Ultra 迷你工作站：192GB 内存，集成 3.8\" 屏显",
+          "desc": "IT之家 12 月 14 日消息，MINIX 近日推出了工作站迷你主机 ER949-AI Ultra。其基于 AMD 锐龙 AI Max+ PRO 495 处理器，配备 192GB LPDDR5X-8",
+          "link": "https://www.ithome.com/1/041/292.htm",
+          "source": "IT之家"
+        },
+        {
+          "date": "2026-12-12",
+          "title": "惠普发布 Z2 Mini G3a 迷你工作站：最高搭载 AMD 锐龙 AI Max+ PRO 495、192GB 内存",
+          "desc": "IT之家 12 月 12 日消息，惠普本周新推出了一款 Z2 Mini G3a 迷你工作站，采用 AMD 锐龙 AI Max PRO 400 系列处理器平台，最高可选锐龙 AI Max+ PRO 49",
+          "link": "https://www.ithome.com/1/041/033.htm",
+          "source": "IT之家"
+        },
+        {
+          "date": "2026-12-11",
+          "title": "惠普确认下一代 AMD Zen 6 移动处理器将于明年夏季上市",
+          "desc": "惠普确认其 EliteBook G3a 将在夏季推出，搭载下一代 AMD CPU，最终为 AMD 备受期待的 Zen 6 推出制定了时间表。",
+          "link": "https://www.tomshardware.com/pc-components/cpus/hp-confirms-next-gen-amd-zen-6-mobile-processors-will-arrive-by-summer-next-year-elitebook-x-g3-launches-with-amd-and-intel-nova-lake-in-2027",
+          "source": "Tom's Hardware"
+        },
+        {
+          "date": "2026-12-11",
+          "title": "AMD 与 ComfyUI 合作，Radeon AI PRO R9700 视频生成提速多达 84%",
+          "desc": "IT之家 12 月 11 日消息，AMD 在其当地时间本月 9 日发布的博客中展示了该企业与开源人工智能引擎 ComfyUI 的合作成果：通过双方以及开源社区的共同努力， Radeon AI PRO ",
+          "link": "https://www.ithome.com/1/040/622.htm",
+          "source": "IT之家"
+        }
+      ],
+      "notes": "",
+      "source": "watchlist",
+      "score": 1,
+      "priority": false,
+      "last_news": "2026-12-17",
+      "news_digest": "近期动态：2026-12-17 令人难以置信的华硕游戏 PC 促销，配备 64GB DDR5 的 9950X3D，售价 2,799 美元——目前，您可以在 B&H Photo 购买这款功能强大的基于 AMD 的 Asus Republic of Gamers ；2026-12-14 MINIX 推出 ER949-AI Ultra 迷你工作站：192GB 内存，集成 3.8\" 屏显——IT之家 12 月 14 日消息，MINIX 近日推出了工作站迷你主机 ER949-AI Ultra。其基于 AMD 锐；2026-12-12 惠普发布 Z2 Mini G3a 迷你工作站：最高搭载 AMD 锐龙 AI Max+ PRO 495、192GB 内存——IT之家 12 月 12 日消息，惠普本周新推出了一款 Z2 Mini G3a 迷你工作站，采用 AMD 锐龙 AI M。综合信号：合作签约"
+    },
+    {
+      "id": "三星电子",
+      "name": "三星电子",
+      "pool": "存储模组",
+      "profile": {
+        "主营": "存储/终端 原厂",
+        "适配场景": "观察：原厂价格与产能动向"
+      },
+      "signals": {
+        "扩产": true,
+        "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [
+        {
+          "date": "2026-12-17",
+          "title": "三星拟在德克萨斯州半导体业务追加近960亿美元投资",
+          "desc": "三星电子公司宣布，计划在美国德克萨斯州的半导体业务上追加近960亿美元的投资，其中包括新建三座芯片制造工厂。此项投资计划将使这家韩国科技巨头在德克萨斯州的半导体投资总额达到1330亿美元，远高于此前宣",
+          "link": "https://www.36kr.com/newsflashes/4115676339209984",
+          "source": "36氪快讯"
+        },
+        {
+          "date": "2026-12-13",
+          "title": "三星电子李在镕之女入职谷歌担任数据科学家",
+          "desc": "据报道，三星电子会长李在镕之女李沅珠于本周初入职，在加州山景城的谷歌总部担任数据科学家。 报道称，她今年夏天从芝加哥大学数据科学专业毕业，此前曾在美国芯片企业高通实习。 谷歌既是三星电子重要的商业伙伴",
+          "link": "https://www.36kr.com/newsflashes/4110233595627012",
+          "source": "36氪快讯"
+        }
+      ],
+      "notes": "",
+      "source": "seed",
+      "score": 1,
+      "priority": false,
+      "last_news": "2026-12-17",
+      "news_digest": "近期动态：2026-12-17 三星拟在德克萨斯州半导体业务追加近960亿美元投资——三星电子公司宣布，计划在美国德克萨斯州的半导体业务上追加近960亿美元的投资，其中包括新建三座芯片制造工厂。此项投资计划；2026-12-13 三星电子李在镕之女入职谷歌担任数据科学家——据报道，三星电子会长李在镕之女李沅珠于本周初入职，在加州山景城的谷歌总部担任数据科学家。 报道称，她今年夏天从芝加哥大学。综合信号：扩产"
+    },
+    {
+      "id": "SK海力士",
+      "name": "SK海力士",
+      "pool": "存储模组",
+      "profile": {
+        "主营": "DRAM/NAND/HBM 原厂",
+        "适配场景": "观察：原厂价格与产能动向"
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [
+        {
+          "date": "2026-12-17",
+          "title": "SK 海力士计划斥资 31 亿美元建设首家日本芯片封装工厂和研发中心",
+          "desc": "据报道，SK海力士打算在日本建立后端工厂，或许是为了开发下一代先进内存封装技术。",
+          "link": "https://www.tomshardware.com/tech-industry/semiconductors/sk-hynix-eyes-up-to-usd3-1-billion-for-its-first-japanese-chip-packaging-plant-and-r-and-d-hub-memory-giant-passed-on-a-full-wafer-fab-over-tech-transfer-concerns",
+          "source": "Tom's Hardware"
+        },
+        {
+          "date": "2026-12-17",
+          "title": "<span class=\"section-news\">1. 美光与苹果签署85亿美元美国制造存储芯片协议。</span><br/><span class=\"section-news\">2. 长约到期迎涨价窗口，大摩：美光HBM...",
+          "desc": "1. 美光与苹果签署85亿美元美国制造存储芯片协议。 2. 长约到期迎涨价窗口，大摩：美光HBM售价明年有望翻倍。 3. 三星将得州投资增至1330亿美元，拟再建三座晶圆厂。 4. 三星展示16层堆叠",
+          "link": "#",
+          "source": "金十数据"
+        },
+        {
+          "date": "2026-12-15",
+          "title": "美股大型科技股盘前多数上涨，甲骨文涨超4%",
+          "desc": "36氪获悉，美股大型科技股盘前多数上涨，截至发稿，甲骨文涨超4%，特斯拉涨超2%，Anthropic、英特尔、微软、亚马逊、Meta涨超1%，谷歌涨0.95%，英伟达涨0.84%；SK海力士跌0.67",
+          "link": "https://www.36kr.com/newsflashes/4113480969258752",
+          "source": "36氪快讯"
+        },
+        {
+          "date": "2026-12-14",
+          "title": "SK海力士20万亿韩元股票回购计划预计本周提前完成",
+          "desc": "12月14日，据报道，SK海力士追加实施的20万亿韩元（约合150亿美元）股票回购计划预计将于本周提前完成。三星证券预计，按照当前回购速度，该计划可能于12月15日完成，NH投资证券则预计完成时间为1",
+          "link": "https://www.36kr.com/newsflashes/4111359208867589",
+          "source": "36氪快讯"
+        },
+        {
+          "date": "2026-12-13",
+          "title": "三星与SK海力士的全球HBM市场份额差距进一步缩小",
+          "desc": "数据于周日公布，按营收统计，三星电子在全球高带宽内存（HBM）市场上与 SK 海力士的差距在第三季度有所缩小。市场调研机构 Counterpoint Research 的数据显示，7 至 9 月，三星",
+          "link": "https://www.36kr.com/newsflashes/4110231212082695",
+          "source": "36氪快讯"
+        }
+      ],
+      "notes": "",
+      "source": "seed",
+      "score": 0,
+      "priority": false,
+      "last_news": "2026-12-17",
+      "news_digest": "近期动态：2026-12-17 SK 海力士计划斥资 31 亿美元建设首家日本芯片封装工厂和研发中心——据报道，SK海力士打算在日本建立后端工厂，或许是为了开发下一代先进内存封装技术。；2026-12-17 <span class=\"section-news\">1. 美光与苹果签署85亿美元美国制造存储芯片协议。</span><br/><span class=\"section-news\">2. 长约到期迎涨价窗口，大摩：美光HBM...——1. 美光与苹果签署85亿美元美国制造存储芯片协议。 2. 长约到期迎涨价窗口，大摩：美光HBM售价明年有望翻倍。 3.；2026-12-15 美股大型科技股盘前多数上涨，甲骨文涨超4%——36氪获悉，美股大型科技股盘前多数上涨，截至发稿，甲骨文涨超4%，特斯拉涨超2%，Anthropic、英特尔、微软、亚马"
+    },
+    {
+      "id": "高通",
+      "name": "高通",
+      "pool": "连接器",
+      "profile": {
+        "主营": "",
+        "下游": "",
+        "营收区间": "",
+        "账期": "",
+        "适配场景": ""
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [
+        {
+          "date": "2026-12-17",
+          "title": "【市场动态】贝森特：美联储过于关注过去",
+          "desc": "美联储决策者在拜登政府时期的高通胀环境下“栽过跟头，辜负了美国人民”,“如今一直盯着自己脚下，这会让他们栽更多跟头”",
+          "link": "https://database.caixin.com/2026-12-17/102516317.html",
+          "source": "财新"
+        },
+        {
+          "date": "2026-12-15",
+          "title": "海光发布国产高端GPU深算四号（DCU-4G）",
+          "desc": "36氪获悉，12月15日，在北京举行的光合组织2026人工智能创新大会（HAIC 2026）上，海光信息发布新一代加速芯片深算四号（DCU-4G）。面向前沿大模型训练、高通量推理及多智能体协作，深算四",
+          "link": "https://www.36kr.com/newsflashes/4113409743291913",
+          "source": "36氪快讯"
+        },
+        {
+          "date": "2026-12-14",
+          "title": "“百曜科技”完成连续两轮融资",
+          "desc": "36氪获悉，12月14日，“百曜科技”宣布完成连续两轮融资，股东方包括华控基金、康君资本、零一创投、凯泰资本、齐济投资。公司在半年内已相继完成四轮融资交割。资金将重点用于虚拟细胞底层算法创新、两条独家",
+          "link": "https://www.36kr.com/newsflashes/4111380998997509",
+          "source": "36氪快讯"
+        },
+        {
+          "date": "2026-12-14",
+          "title": "海光信息：新一代 DCU 深算四号发布，满足大规模参数的模型训练及高并发云端推理场景",
+          "desc": "IT之家 12 月 14 日消息，海光信息今日公告，海光发布自主研发的新一代深度计算处理器（DCU）产品“深算四号（DCU-4G）”，目前处于客户送样及生态适配阶段。 深算四号延续了海光 DCU 系列",
+          "link": "https://www.ithome.com/1/041/745.htm",
+          "source": "IT之家"
+        }
+      ],
+      "notes": "",
+      "source": "watchlist",
+      "score": 0,
+      "priority": false,
+      "last_news": "2026-12-17",
+      "news_digest": "近期动态：2026-12-17 【市场动态】贝森特：美联储过于关注过去——美联储决策者在拜登政府时期的高通胀环境下“栽过跟头，辜负了美国人民”,“如今一直盯着自己脚下，这会让他们栽更多跟头”；2026-12-15 海光发布国产高端GPU深算四号（DCU-4G）——36氪获悉，12月15日，在北京举行的光合组织2026人工智能创新大会（HAIC 2026）上，海光信息发布新一代加速芯；2026-12-14 “百曜科技”完成连续两轮融资——36氪获悉，12月14日，“百曜科技”宣布完成连续两轮融资，股东方包括华控基金、康君资本、零一创投、凯泰资本、齐济投资。"
+    },
+    {
+      "id": "美光科技",
+      "name": "美光科技",
+      "pool": "存储模组",
+      "profile": {
+        "主营": "DRAM/NAND 原厂",
+        "适配场景": "观察：原厂价格与产能动向"
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [
+        {
+          "date": "2026-12-17",
+          "title": "苹果将​​从 2028 年开始并在 2030 年以后从美光采购美国制造的内存",
+          "desc": "美光销售了价值数十亿美元的 LPDDR5X 内存，这些内存采用过时的工艺技术制成，用于苹果调制解调器和其他设备。",
+          "link": "https://www.tomshardware.com/pc-components/dram/apple-to-procure-american-made-memory-from-micron-starting-in-2028-and-beyond-2030-companies-announce-usd8-5-billion-deal",
+          "source": "Tom's Hardware"
+        }
+      ],
+      "notes": "",
+      "source": "seed",
+      "score": 0,
+      "priority": false,
+      "last_news": "2026-12-17",
+      "news_digest": "近期动态：2026-12-17 苹果将​​从 2028 年开始并在 2030 年以后从美光采购美国制造的内存——美光销售了价值数十亿美元的 LPDDR5X 内存，这些内存采用过时的工艺技术制成，用于苹果调制解调器和其他设备。"
     },
     {
       "id": "华为",
@@ -255,220 +568,6 @@
       "news_digest": "近期动态：2026-12-16 业内首个，瑞声科技 3.2 MW、4.5 MW 超高功率液冷 CDU 全球化量产交付——IT之家 12 月 16 日消息，瑞声科技昨日宣布，瑞声科技旗下远地科技 ATAHORAN 系列 3.2MW / 4.5。综合信号：扩产"
     },
     {
-      "id": "英特尔",
-      "name": "英特尔",
-      "pool": "电源IC",
-      "profile": {
-        "主营": "",
-        "下游": "",
-        "营收区间": "",
-        "账期": "",
-        "适配场景": ""
-      },
-      "signals": {
-        "扩产": true,
-        "新进供应链": false,
-        "合作签约": false,
-        "备货囤货": false,
-        "账期拉长": false,
-        "订单爆发小资本": false
-      },
-      "news_hits": [
-        {
-          "date": "2026-12-15",
-          "title": "Intel Nova Lake CPU 解锁原生 DDR5-8000，但 32GB 套件起价 710 美元",
-          "desc": "泄露的主板图表明下一代英特尔 Nova Lake 台式机处理器将原生支持 DDR5-8000，这意味着内存的成本可能会更高",
-          "link": "https://www.tomshardware.com/pc-components/cpus/intel-nova-lake-cpus-unlock-native-ddr5-8000-your-ram-could-cost-more-than-the-cpu",
-          "source": "Tom's Hardware"
-        },
-        {
-          "date": "2026-12-13",
-          "title": "Intel's first gaming-optimized chip with massive L3 cache breaks cover in early ",
-          "desc": "The launch of Intel's next-gen processors looms large as an unreleased Core Ultra 9 4970K BFC breaks",
-          "link": "https://www.tomshardware.com/pc-components/cpus/intels-next-gen-core-ultra-9-4970k-bfc-cpu-breaks-cover-in-early-geekbench-results-unreleased-bllc-chip-leads-9950x3d2-in-single-threaded-perf-but-trails-in-multi-threaded-work",
-          "source": "Tom's Hardware"
-        },
-        {
-          "date": "2026-12-12",
-          "title": "英特尔马来西亚槟城先进封装厂 PG18 计划 2027 年 1 月开业：计划投资 27 亿美元，EMIB-T 量产同步启动",
-          "desc": "IT之家 12 月 12 日消息，英特尔在 12 月初的一场线上先进封装圆桌会议上披露了多项进展：其新一代 EMIB-T 封装已完成首个客户流片，计划 2027 年进入量产爬坡；位于马来西亚槟城的先进",
-          "link": "https://www.ithome.com/1/041/027.htm",
-          "source": "IT之家"
-        },
-        {
-          "date": "2026-12-11",
-          "title": "仅 887.5g：七彩虹发布 Epoch Air 14 SE 轻薄本，搭载酷睿 5 处理器 315",
-          "desc": "IT之家 12 月 11 日消息，七彩虹 (Colorful) 今日面向海外市场发布了 Epoch Air 14 SE 轻薄笔记本电脑。其搭载英特尔酷睿 5 处理器 315， 质量仅 887.5g ，",
-          "link": "https://www.ithome.com/1/040/691.htm",
-          "source": "IT之家"
-        },
-        {
-          "date": "2026-12-11",
-          "title": "消息称英特尔计划于 \"Razor Lake\" 世代导入 Wi-Fi 8 支持，\"AX\" 变体首发",
-          "desc": "IT之家 12 月 11 日消息，X 平台消息人士 @jaykihn0 北京时间本月 9 日表示，Intel（英特尔） 计划于 \"Razor Lake\" 世代将 Wi-Fi 8 (802.11bn) ",
-          "link": "https://www.ithome.com/1/040/655.htm",
-          "source": "IT之家"
-        }
-      ],
-      "notes": "",
-      "source": "watchlist",
-      "score": 1,
-      "priority": false,
-      "last_news": "2026-12-15",
-      "news_digest": "近期动态：2026-12-15 Intel Nova Lake CPU 解锁原生 DDR5-8000，但 32GB 套件起价 710 美元——泄露的主板图表明下一代英特尔 Nova Lake 台式机处理器将原生支持 DDR5-8000，这意味着内存的成本可能会更；2026-12-13 Intel's first gaming-optimized chip with massive L3 cache breaks cover in early ——The launch of Intel's next-gen processors looms large as an ；2026-12-12 英特尔马来西亚槟城先进封装厂 PG18 计划 2027 年 1 月开业：计划投资 27 亿美元，EMIB-T 量产同步启动——IT之家 12 月 12 日消息，英特尔在 12 月初的一场线上先进封装圆桌会议上披露了多项进展：其新一代 EMIB-T。综合信号：扩产"
-    },
-    {
-      "id": "SK海力士",
-      "name": "SK海力士",
-      "pool": "存储模组",
-      "profile": {
-        "主营": "DRAM/NAND/HBM 原厂",
-        "适配场景": "观察：原厂价格与产能动向"
-      },
-      "signals": {
-        "扩产": false,
-        "新进供应链": false,
-        "合作签约": false,
-        "备货囤货": false,
-        "账期拉长": false,
-        "订单爆发小资本": false
-      },
-      "news_hits": [
-        {
-          "date": "2026-12-15",
-          "title": "美股大型科技股盘前多数上涨，甲骨文涨超4%",
-          "desc": "36氪获悉，美股大型科技股盘前多数上涨，截至发稿，甲骨文涨超4%，特斯拉涨超2%，Anthropic、英特尔、微软、亚马逊、Meta涨超1%，谷歌涨0.95%，英伟达涨0.84%；SK海力士跌0.67",
-          "link": "https://www.36kr.com/newsflashes/4113480969258752",
-          "source": "36氪快讯"
-        },
-        {
-          "date": "2026-12-14",
-          "title": "SK海力士20万亿韩元股票回购计划预计本周提前完成",
-          "desc": "12月14日，据报道，SK海力士追加实施的20万亿韩元（约合150亿美元）股票回购计划预计将于本周提前完成。三星证券预计，按照当前回购速度，该计划可能于12月15日完成，NH投资证券则预计完成时间为1",
-          "link": "https://www.36kr.com/newsflashes/4111359208867589",
-          "source": "36氪快讯"
-        },
-        {
-          "date": "2026-12-13",
-          "title": "三星与SK海力士的全球HBM市场份额差距进一步缩小",
-          "desc": "数据于周日公布，按营收统计，三星电子在全球高带宽内存（HBM）市场上与 SK 海力士的差距在第三季度有所缩小。市场调研机构 Counterpoint Research 的数据显示，7 至 9 月，三星",
-          "link": "https://www.36kr.com/newsflashes/4110231212082695",
-          "source": "36氪快讯"
-        }
-      ],
-      "notes": "",
-      "source": "seed",
-      "score": 0,
-      "priority": false,
-      "last_news": "2026-12-15",
-      "news_digest": "近期动态：2026-12-15 美股大型科技股盘前多数上涨，甲骨文涨超4%——36氪获悉，美股大型科技股盘前多数上涨，截至发稿，甲骨文涨超4%，特斯拉涨超2%，Anthropic、英特尔、微软、亚马；2026-12-14 SK海力士20万亿韩元股票回购计划预计本周提前完成——12月14日，据报道，SK海力士追加实施的20万亿韩元（约合150亿美元）股票回购计划预计将于本周提前完成。三星证券预计；2026-12-13 三星与SK海力士的全球HBM市场份额差距进一步缩小——数据于周日公布，按营收统计，三星电子在全球高带宽内存（HBM）市场上与 SK 海力士的差距在第三季度有所缩小。市场调研机"
-    },
-    {
-      "id": "高通",
-      "name": "高通",
-      "pool": "连接器",
-      "profile": {
-        "主营": "",
-        "下游": "",
-        "营收区间": "",
-        "账期": "",
-        "适配场景": ""
-      },
-      "signals": {
-        "扩产": false,
-        "新进供应链": false,
-        "合作签约": false,
-        "备货囤货": false,
-        "账期拉长": false,
-        "订单爆发小资本": false
-      },
-      "news_hits": [
-        {
-          "date": "2026-12-15",
-          "title": "海光发布国产高端GPU深算四号（DCU-4G）",
-          "desc": "36氪获悉，12月15日，在北京举行的光合组织2026人工智能创新大会（HAIC 2026）上，海光信息发布新一代加速芯片深算四号（DCU-4G）。面向前沿大模型训练、高通量推理及多智能体协作，深算四",
-          "link": "https://www.36kr.com/newsflashes/4113409743291913",
-          "source": "36氪快讯"
-        },
-        {
-          "date": "2026-12-14",
-          "title": "“百曜科技”完成连续两轮融资",
-          "desc": "36氪获悉，12月14日，“百曜科技”宣布完成连续两轮融资，股东方包括华控基金、康君资本、零一创投、凯泰资本、齐济投资。公司在半年内已相继完成四轮融资交割。资金将重点用于虚拟细胞底层算法创新、两条独家",
-          "link": "https://www.36kr.com/newsflashes/4111380998997509",
-          "source": "36氪快讯"
-        },
-        {
-          "date": "2026-12-14",
-          "title": "海光信息：新一代 DCU 深算四号发布，满足大规模参数的模型训练及高并发云端推理场景",
-          "desc": "IT之家 12 月 14 日消息，海光信息今日公告，海光发布自主研发的新一代深度计算处理器（DCU）产品“深算四号（DCU-4G）”，目前处于客户送样及生态适配阶段。 深算四号延续了海光 DCU 系列",
-          "link": "https://www.ithome.com/1/041/745.htm",
-          "source": "IT之家"
-        }
-      ],
-      "notes": "",
-      "source": "watchlist",
-      "score": 0,
-      "priority": false,
-      "last_news": "2026-12-15",
-      "news_digest": "近期动态：2026-12-15 海光发布国产高端GPU深算四号（DCU-4G）——36氪获悉，12月15日，在北京举行的光合组织2026人工智能创新大会（HAIC 2026）上，海光信息发布新一代加速芯；2026-12-14 “百曜科技”完成连续两轮融资——36氪获悉，12月14日，“百曜科技”宣布完成连续两轮融资，股东方包括华控基金、康君资本、零一创投、凯泰资本、齐济投资。；2026-12-14 海光信息：新一代 DCU 深算四号发布，满足大规模参数的模型训练及高并发云端推理场景——IT之家 12 月 14 日消息，海光信息今日公告，海光发布自主研发的新一代深度计算处理器（DCU）产品“深算四号（DC"
-    },
-    {
-      "id": "超威半导体",
-      "name": "超威半导体",
-      "pool": "电源IC",
-      "profile": {
-        "主营": "",
-        "下游": "",
-        "营收区间": "",
-        "账期": "",
-        "适配场景": ""
-      },
-      "signals": {
-        "扩产": false,
-        "新进供应链": false,
-        "合作签约": true,
-        "备货囤货": false,
-        "账期拉长": false,
-        "订单爆发小资本": false
-      },
-      "news_hits": [
-        {
-          "date": "2026-12-14",
-          "title": "MINIX 推出 ER949-AI Ultra 迷你工作站：192GB 内存，集成 3.8\" 屏显",
-          "desc": "IT之家 12 月 14 日消息，MINIX 近日推出了工作站迷你主机 ER949-AI Ultra。其基于 AMD 锐龙 AI Max+ PRO 495 处理器，配备 192GB LPDDR5X-8",
-          "link": "https://www.ithome.com/1/041/292.htm",
-          "source": "IT之家"
-        },
-        {
-          "date": "2026-12-12",
-          "title": "惠普发布 Z2 Mini G3a 迷你工作站：最高搭载 AMD 锐龙 AI Max+ PRO 495、192GB 内存",
-          "desc": "IT之家 12 月 12 日消息，惠普本周新推出了一款 Z2 Mini G3a 迷你工作站，采用 AMD 锐龙 AI Max PRO 400 系列处理器平台，最高可选锐龙 AI Max+ PRO 49",
-          "link": "https://www.ithome.com/1/041/033.htm",
-          "source": "IT之家"
-        },
-        {
-          "date": "2026-12-11",
-          "title": "惠普确认下一代 AMD Zen 6 移动处理器将于明年夏季上市",
-          "desc": "惠普确认其 EliteBook G3a 将在夏季推出，搭载下一代 AMD CPU，最终为 AMD 备受期待的 Zen 6 推出制定了时间表。",
-          "link": "https://www.tomshardware.com/pc-components/cpus/hp-confirms-next-gen-amd-zen-6-mobile-processors-will-arrive-by-summer-next-year-elitebook-x-g3-launches-with-amd-and-intel-nova-lake-in-2027",
-          "source": "Tom's Hardware"
-        },
-        {
-          "date": "2026-12-11",
-          "title": "AMD 与 ComfyUI 合作，Radeon AI PRO R9700 视频生成提速多达 84%",
-          "desc": "IT之家 12 月 11 日消息，AMD 在其当地时间本月 9 日发布的博客中展示了该企业与开源人工智能引擎 ComfyUI 的合作成果：通过双方以及开源社区的共同努力， Radeon AI PRO ",
-          "link": "https://www.ithome.com/1/040/622.htm",
-          "source": "IT之家"
-        }
-      ],
-      "notes": "",
-      "source": "watchlist",
-      "score": 1,
-      "priority": false,
-      "last_news": "2026-12-14",
-      "news_digest": "近期动态：2026-12-14 MINIX 推出 ER949-AI Ultra 迷你工作站：192GB 内存，集成 3.8\" 屏显——IT之家 12 月 14 日消息，MINIX 近日推出了工作站迷你主机 ER949-AI Ultra。其基于 AMD 锐；2026-12-12 惠普发布 Z2 Mini G3a 迷你工作站：最高搭载 AMD 锐龙 AI Max+ PRO 495、192GB 内存——IT之家 12 月 12 日消息，惠普本周新推出了一款 Z2 Mini G3a 迷你工作站，采用 AMD 锐龙 AI M；2026-12-11 惠普确认下一代 AMD Zen 6 移动处理器将于明年夏季上市——惠普确认其 EliteBook G3a 将在夏季推出，搭载下一代 AMD CPU，最终为 AMD 备受期待的 Zen 6。综合信号：合作签约"
-    },
-    {
       "id": "台积电",
       "name": "台积电",
       "pool": "PCB",
@@ -594,38 +693,6 @@
       "priority": false,
       "last_news": "2026-12-14",
       "news_digest": "近期动态：2026-12-14 港股科网股持续走强，哔哩哔哩(09626.HK)涨超5%，小米集团(01810.HK)涨超4%，网易-S(09999.HK)、百度(09888.HK)等跟涨。——港股科网股持续走强，哔哩哔哩(09626.HK)涨超5%，小米集团(01810.HK)涨超4%，网易-S(09999.H"
-    },
-    {
-      "id": "三星电子",
-      "name": "三星电子",
-      "pool": "存储模组",
-      "profile": {
-        "主营": "存储/终端 原厂",
-        "适配场景": "观察：原厂价格与产能动向"
-      },
-      "signals": {
-        "扩产": false,
-        "新进供应链": false,
-        "合作签约": false,
-        "备货囤货": false,
-        "账期拉长": false,
-        "订单爆发小资本": false
-      },
-      "news_hits": [
-        {
-          "date": "2026-12-13",
-          "title": "三星电子李在镕之女入职谷歌担任数据科学家",
-          "desc": "据报道，三星电子会长李在镕之女李沅珠于本周初入职，在加州山景城的谷歌总部担任数据科学家。 报道称，她今年夏天从芝加哥大学数据科学专业毕业，此前曾在美国芯片企业高通实习。 谷歌既是三星电子重要的商业伙伴",
-          "link": "https://www.36kr.com/newsflashes/4110233595627012",
-          "source": "36氪快讯"
-        }
-      ],
-      "notes": "",
-      "source": "seed",
-      "score": 0,
-      "priority": false,
-      "last_news": "2026-12-13",
-      "news_digest": "近期动态：2026-12-13 三星电子李在镕之女入职谷歌担任数据科学家——据报道，三星电子会长李在镕之女李沅珠于本周初入职，在加州山景城的谷歌总部担任数据科学家。 报道称，她今年夏天从芝加哥大学"
     },
     {
       "id": "联发科",
@@ -2010,30 +2077,6 @@
       "news_hits": [],
       "notes": "",
       "source": "watchlist",
-      "score": 0,
-      "priority": false,
-      "last_news": "",
-      "news_digest": ""
-    },
-    {
-      "id": "美光科技",
-      "name": "美光科技",
-      "pool": "存储模组",
-      "profile": {
-        "主营": "DRAM/NAND 原厂",
-        "适配场景": "观察：原厂价格与产能动向"
-      },
-      "signals": {
-        "扩产": false,
-        "新进供应链": false,
-        "合作签约": false,
-        "备货囤货": false,
-        "账期拉长": false,
-        "订单爆发小资本": false
-      },
-      "news_hits": [],
-      "notes": "",
-      "source": "seed",
       "score": 0,
       "priority": false,
       "last_news": "",
