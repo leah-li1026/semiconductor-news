@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 03:19",
+  "updated_at": "2026-12-18 02:29",
   "companies": [
     {
       "id": "英伟达",
@@ -19,47 +19,47 @@
       },
       "news_hits": [
         {
-          "date": "2026-12-17",
-          "title": "海光推出2900亿晶体管AI加速器，声称性能高达GB300的70%，但牺牲了效率",
-          "desc": "Hygon 声称其最新的 DCU-4G AI 加速器可实现 Nvidia GB300 性能的 60% - 70%，但功耗为 3,000W。",
-          "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/hygon-unveils-290-billion-transistor-ai-accelerator-claims-up-to-70-percent-of-the-performance-of-gb300-at-the-cost-of-efficiency-nvidia-retains-6-49x-performance-per-watt-lead-in-fp4-operations",
+          "date": "2026-12-18",
+          "title": "卢特尼克称英伟达芯片从戴尔和超微走私到中国",
+          "desc": "他还将出口管制失败的部分责任归咎于特朗普政府的其他成员。",
+          "link": "https://www.tomshardware.com/tech-industry/policy/lutnick-says-smuggled-nvidia-chips-went-from-dell-and-supermicro-to-china-commerce-secretary-tells-senators-that-chips-likely-did-not-go-directly-from-nvidia-to-megaspeed",
           "source": "Tom's Hardware"
         },
         {
-          "date": "2026-12-17",
-          "title": "在加利福尼亚州发现的两辆被盗拖车内装有价值 2 亿美元的 Nvidia 芯片；警方称调查正在进行中",
-          "desc": "警方追踪到从安大略省出发的第一辆装有 Nvidia 的拖车后，成功捕获了该拖车。第二个预告片也充满了 Nvidia 硬件，于晚些时候曝光",
-          "link": "https://www.tomshardware.com/pc-components/gpus/two-stolen-trailers-containing-usd200-million-in-nvidia-chips-recovered-in-california-police-say-investigation-is-ongoing-two-arrested-after-tractor-trailer-reported-on-freeway-pulled-over",
+          "date": "2026-12-18",
+          "title": "联想可能会将 Nvidia 的 RTX Spark 引入其 Legion 游戏阵容",
+          "desc": "联想可能会在 1 月 6 日的 Tech World 活动中推出 Legion 7n，这可能会给 RTX Spark 带来首款专用 Legion 游戏笔记本电脑。",
+          "link": "https://www.tomshardware.com/laptops/gaming-laptops/lenovo-could-bring-nvidias-rtx-spark-to-its-legion-gaming-lineup-legion-7n-to-make-ces-2027-debut",
           "source": "Tom's Hardware"
         },
         {
-          "date": "2026-12-17",
-          "title": "运行 Android 16、4GB RAM 的 Nvidia Shield 2 在开源 YouTube 代码中泄露",
-          "desc": "官方 YouTube Cobalt 项目中的 GitHub Pull 请求明确提到了 Nvidia Shield 2，包括新的 darcy_nova 代号。",
-          "link": "https://www.tomshardware.com/tech-industry/nvidia-shield-2-running-android-16-with-4gb-of-ram-leaked-in-open-source-youtube-code-github-commit-suggests-developers-are-already-testing-the-product",
+          "date": "2026-12-18",
+          "title": "免费的 vivi 编码项目为 PC 上的电影和视频带来 GPU 增强和 10 倍帧生成",
+          "desc": "该免费实用程序添加了基于 CUDA 的帧插值以及 NVIDIA 的视频效果 SDK，用于本地和浏览器播放。",
+          "link": "https://www.tomshardware.com/software/video-editing-graphic-design/free-vibe-coded-project-brings-gpu-enhancement-and-10x-frame-generation-to-movies-and-videos-on-pc-mpc-hc-and-separate-browser-extension-work-on-hd-fhd-and-even-uhd",
           "source": "Tom's Hardware"
         },
         {
-          "date": "2026-12-17",
-          "title": "中兴通讯向长鑫科技配售募资26.44亿港元 用于算力产品研发",
-          "desc": "与英伟达入股诺基亚类似，长鑫科技此次亦通过入股通信设备厂商拓展AI基础设施业务 【财新网】 国内存储芯片厂商长鑫科技拟入股中兴通讯。12月16日晚间，中兴通讯（000063.SZ；00763.HK）发",
-          "link": "https://www.caixin.com/2026-12-16/102516258.html",
-          "source": "财新"
+          "date": "2026-12-18",
+          "title": "富士康解雇因窃取 Nvidia B200 GPU 的子公司员工",
+          "desc": "这起盗窃案已经持续数月，甚至还涉及直接在生产线上工作的员工。",
+          "link": "https://www.tomshardware.com/tech-industry/semiconductors/foxconn-fires-subsidiary-employees-for-stealing-nvidia-b200-gpus-ingrasys-workers-accused-of-lifting-hundreds-of-chips-and-selling-them-in-china",
+          "source": "Tom's Hardware"
         },
         {
-          "date": "2026-12-17",
-          "title": "开发人员构建一个开源操作系统，在 Nvidia GPU 内运行人工智能代理",
-          "desc": "Generation Computers 的开源 GCPU 在 Nvidia GPU 内（而不是在 CPU 上）运行 AI 代理、其工具和文件。",
-          "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/developers-build-an-open-source-os-that-runs-ai-agents-inside-an-nvidia-gpu-gcpu-ditches-cpu-round-trips-to-run-bash-git-and-python-in-vram-claims-sandboxes-130x-faster-than-on-a-cpu",
-          "source": "Tom's Hardware"
+          "date": "2026-12-18",
+          "title": "老游戏也能尝鲜英伟达新特性：支持 DLSS 的 DX12 单机游戏都有机会用上 Reflex 2 Frame Warp 功能",
+          "desc": "IT之家 12 月 18 日消息，据外媒 TweakTown 报道，开发者 JeanueOW 推出 reflex2warp 项目，旨在借助 ReShade 将英伟达 Reflex 2 的 DLL 文件",
+          "link": "https://www.ithome.com/1/043/831.htm",
+          "source": "IT之家"
         }
       ],
       "notes": "",
       "source": "seed",
       "score": 2,
       "priority": true,
-      "last_news": "2026-12-17",
-      "news_digest": "近期动态：2026-12-17 海光推出2900亿晶体管AI加速器，声称性能高达GB300的70%，但牺牲了效率——Hygon 声称其最新的 DCU-4G AI 加速器可实现 Nvidia GB300 性能的 60% - 70%，但功耗；2026-12-17 在加利福尼亚州发现的两辆被盗拖车内装有价值 2 亿美元的 Nvidia 芯片；警方称调查正在进行中——警方追踪到从安大略省出发的第一辆装有 Nvidia 的拖车后，成功捕获了该拖车。第二个预告片也充满了 Nvidia 硬件；2026-12-17 运行 Android 16、4GB RAM 的 Nvidia Shield 2 在开源 YouTube 代码中泄露——官方 YouTube Cobalt 项目中的 GitHub Pull 请求明确提到了 Nvidia Shield 2，包。综合信号：扩产、合作签约"
+      "last_news": "2026-12-18",
+      "news_digest": "近期动态：2026-12-18 卢特尼克称英伟达芯片从戴尔和超微走私到中国——他还将出口管制失败的部分责任归咎于特朗普政府的其他成员。；2026-12-18 联想可能会将 Nvidia 的 RTX Spark 引入其 Legion 游戏阵容——联想可能会在 1 月 6 日的 Tech World 活动中推出 Legion 7n，这可能会给 RTX Spark 带；2026-12-18 免费的 vivi 编码项目为 PC 上的电影和视频带来 GPU 增强和 10 倍帧生成——该免费实用程序添加了基于 CUDA 的帧插值以及 NVIDIA 的视频效果 SDK，用于本地和浏览器播放。。综合信号：扩产、合作签约"
     },
     {
       "id": "苹果",
@@ -81,6 +81,13 @@
         "订单爆发小资本": false
       },
       "news_hits": [
+        {
+          "date": "2026-12-18",
+          "title": "终结刘海设计：苹果 iPhone 18e 机模曝光，配灵动岛、相机控制按钮",
+          "desc": "IT之家 12 月 18 日消息，消息源 @VadimYuryev 今天（12 月 18 日）在 X 平台发布推文，分享了一组渲染图， 展示了苹果 iPhone 18e 和 iPhone 18 两款手",
+          "link": "https://www.ithome.com/1/043/833.htm",
+          "source": "IT之家"
+        },
         {
           "date": "2026-12-15",
           "title": "苹果 Apple Music 推出「自拍自唱」功能：用 iPhone 一边 K 歌一边录视频",
@@ -108,21 +115,14 @@
           "desc": "IT之家 12 月 14 日消息，近期不断有传闻表明，苹果正在推进其“私有云计算”（Private Cloud Compute）基础设施的升级计划。目前的服务器芯片基于 M2 Ultra 打造，但这一",
           "link": "https://www.ithome.com/1/041/354.htm",
           "source": "IT之家"
-        },
-        {
-          "date": "2026-12-14",
-          "title": "小米 SU7 / Ultra 车型获 OTA 1.20 版本更新：新增苹果 iPhone 数字钥匙、组队出行等功能",
-          "desc": "IT之家 12 月 14 日消息，小米现已为旗下 SU7 / Ultra 车型发布 OTA 1.20 版本（Xiaomi HyperOS 1.20）更新，带来多项新增功能与体验优化，更新内容分为辅助驾",
-          "link": "https://www.ithome.com/1/041/349.htm",
-          "source": "IT之家"
         }
       ],
       "notes": "",
       "source": "watchlist",
       "score": 2,
       "priority": true,
-      "last_news": "2026-12-15",
-      "news_digest": "近期动态：2026-12-15 苹果 Apple Music 推出「自拍自唱」功能：用 iPhone 一边 K 歌一边录视频——IT之家 12 月 15 日消息，苹果今日宣布为 Apple Music 正式推出「自拍自唱」功能，用户在跟唱部分歌曲时；2026-12-15 Apple Home Collection 智能家居配件海外开售：含 LG 摄像头、门铃及智能门锁等——IT之家 12 月 15 日消息，在 10 月随 HomeView 发布之后，Apple Home Collection；2026-12-15 苹果首次在美国得州休斯敦工厂组装Mac mini——12月15日，苹果公司宣布，已在美国得克萨斯州休斯敦工厂启动Mac mini最终组装，并首次从该工厂发货，产品预计下周交。综合信号：扩产、合作签约"
+      "last_news": "2026-12-18",
+      "news_digest": "近期动态：2026-12-18 终结刘海设计：苹果 iPhone 18e 机模曝光，配灵动岛、相机控制按钮——IT之家 12 月 18 日消息，消息源 @VadimYuryev 今天（12 月 18 日）在 X 平台发布推文，分享；2026-12-15 苹果 Apple Music 推出「自拍自唱」功能：用 iPhone 一边 K 歌一边录视频——IT之家 12 月 15 日消息，苹果今日宣布为 Apple Music 正式推出「自拍自唱」功能，用户在跟唱部分歌曲时；2026-12-15 Apple Home Collection 智能家居配件海外开售：含 LG 摄像头、门铃及智能门锁等——IT之家 12 月 15 日消息，在 10 月随 HomeView 发布之后，Apple Home Collection。综合信号：扩产、合作签约"
     },
     {
       "id": "英特尔",
@@ -145,6 +145,27 @@
       },
       "news_hits": [
         {
+          "date": "2026-12-18",
+          "title": "泄露的英特尔 Nova Lake“die shot”展示了巨大的 144 MB 游戏加速 L3 缓存",
+          "desc": "新泄露的英特尔 Nova Lake 桌面 CPU 渲染图似乎证实了有关 144 MB“BFC”缓存的传言。这次 CPU 的大幅升级应该有助于英特尔挽回颓势。",
+          "link": "https://www.tomshardware.com/pc-components/cpus/leaked-intel-nova-lake-die-shot-shows-off-massive-144-mb-game-boosting-l3-cache-bfc-cache-and-tiled-cpu-layout-to-challenge-amds-stacked-x3d-tech",
+          "source": "Tom's Hardware"
+        },
+        {
+          "date": "2026-12-18",
+          "title": "Micro-ATX 板型 Z990 主板首曝，铭瑄预览 eSport 系列新品",
+          "desc": "IT之家 12 月 18 日消息，铭瑄 (Maxsun) 昨日发布视频，预览介绍了旗下 eSport“电竞”系列英特尔 Z990 主板新品。 从上图可以看出，该主板采用 Micro-ATX 板型，设有",
+          "link": "https://www.ithome.com/1/043/841.htm",
+          "source": "IT之家"
+        },
+        {
+          "date": "2026-12-18",
+          "title": "铭瑄推出 MS-iCraft Z890 Vertex Pro 主板，集成独立时钟发生器",
+          "desc": "IT之家 12 月 18 日消息，铭瑄 (Maxsun) 本月 14 日上线了“电竞之心”MS-iCraft Z890 Vertex Pro“珠峰”主板。 作为英特尔 Z890 芯片组生命周期后期的改",
+          "link": "https://www.ithome.com/1/043/826.htm",
+          "source": "IT之家"
+        },
+        {
           "date": "2026-12-17",
           "title": "英特尔即将推出的 Nova Lake Core Ultra 7 4850K 在泄露的多核测试中比上一代旗舰 270K Plus 领先 10%",
           "desc": "泄露的多核基准测试显示，英特尔的 Core Ultra 7 4850K 比 Core Ultra 7 270K Plus 性能高出 10%，而早期的 Core Ultra 5 4650KF 样本则落后",
@@ -157,35 +178,14 @@
           "desc": "IT之家 12 月 17 日消息，主板制造商铭瑄 (Maxsun) 此前已对两款采用英特尔 Z990 芯片组的主板进行了预热，分别是旗舰款式 MS-iCraft Z990 Vertex 和面向主流的 ",
           "link": "https://www.ithome.com/1/043/237.htm",
           "source": "IT之家"
-        },
-        {
-          "date": "2026-12-15",
-          "title": "Intel Nova Lake CPU 解锁原生 DDR5-8000，但 32GB 套件起价 710 美元",
-          "desc": "泄露的主板图表明下一代英特尔 Nova Lake 台式机处理器将原生支持 DDR5-8000，这意味着内存的成本可能会更高",
-          "link": "https://www.tomshardware.com/pc-components/cpus/intel-nova-lake-cpus-unlock-native-ddr5-8000-your-ram-could-cost-more-than-the-cpu",
-          "source": "Tom's Hardware"
-        },
-        {
-          "date": "2026-12-13",
-          "title": "Intel's first gaming-optimized chip with massive L3 cache breaks cover in early ",
-          "desc": "The launch of Intel's next-gen processors looms large as an unreleased Core Ultra 9 4970K BFC breaks",
-          "link": "https://www.tomshardware.com/pc-components/cpus/intels-next-gen-core-ultra-9-4970k-bfc-cpu-breaks-cover-in-early-geekbench-results-unreleased-bllc-chip-leads-9950x3d2-in-single-threaded-perf-but-trails-in-multi-threaded-work",
-          "source": "Tom's Hardware"
-        },
-        {
-          "date": "2026-12-12",
-          "title": "英特尔马来西亚槟城先进封装厂 PG18 计划 2027 年 1 月开业：计划投资 27 亿美元，EMIB-T 量产同步启动",
-          "desc": "IT之家 12 月 12 日消息，英特尔在 12 月初的一场线上先进封装圆桌会议上披露了多项进展：其新一代 EMIB-T 封装已完成首个客户流片，计划 2027 年进入量产爬坡；位于马来西亚槟城的先进",
-          "link": "https://www.ithome.com/1/041/027.htm",
-          "source": "IT之家"
         }
       ],
       "notes": "",
       "source": "watchlist",
       "score": 1,
       "priority": false,
-      "last_news": "2026-12-17",
-      "news_digest": "近期动态：2026-12-17 英特尔即将推出的 Nova Lake Core Ultra 7 4850K 在泄露的多核测试中比上一代旗舰 270K Plus 领先 10%——泄露的多核基准测试显示，英特尔的 Core Ultra 7 4850K 比 Core Ultra 7 270K Plus；2026-12-17 铭瑄英特尔 Z990 芯片组主板规划曝光，已有 7 个型号备案注册——IT之家 12 月 17 日消息，主板制造商铭瑄 (Maxsun) 此前已对两款采用英特尔 Z990 芯片组的主板进行了；2026-12-15 Intel Nova Lake CPU 解锁原生 DDR5-8000，但 32GB 套件起价 710 美元——泄露的主板图表明下一代英特尔 Nova Lake 台式机处理器将原生支持 DDR5-8000，这意味着内存的成本可能会更。综合信号：扩产"
+      "last_news": "2026-12-18",
+      "news_digest": "近期动态：2026-12-18 泄露的英特尔 Nova Lake“die shot”展示了巨大的 144 MB 游戏加速 L3 缓存——新泄露的英特尔 Nova Lake 桌面 CPU 渲染图似乎证实了有关 144 MB“BFC”缓存的传言。这次 CPU ；2026-12-18 Micro-ATX 板型 Z990 主板首曝，铭瑄预览 eSport 系列新品——IT之家 12 月 18 日消息，铭瑄 (Maxsun) 昨日发布视频，预览介绍了旗下 eSport“电竞”系列英特尔 ；2026-12-18 铭瑄推出 MS-iCraft Z890 Vertex Pro 主板，集成独立时钟发生器——IT之家 12 月 18 日消息，铭瑄 (Maxsun) 本月 14 日上线了“电竞之心”MS-iCraft Z890 。综合信号：扩产"
     },
     {
       "id": "超威半导体",
@@ -207,6 +207,13 @@
         "订单爆发小资本": false
       },
       "news_hits": [
+        {
+          "date": "2026-12-18",
+          "title": "AceMagic Retro X5 2026 评测：现代 Ryzen 肌肉隐藏在怀旧的塑料盒中",
+          "desc": "AceMagic 重新调整了其类似 NES 的 Retro X5 迷你电脑，这次配备了 AMD Ryzen AI 9 365，并配备了 32GB 焊接 LPDDR5-7500 RAM。它提供",
+          "link": "https://www.tomshardware.com/desktops/mini-pcs/acemagic-retro-x5-2026-review",
+          "source": "Tom's Hardware"
+        },
         {
           "date": "2026-12-17",
           "title": "令人难以置信的华硕游戏 PC 促销，配备 64GB DDR5 的 9950X3D，售价 2,799 美元",
@@ -234,21 +241,109 @@
           "desc": "惠普确认其 EliteBook G3a 将在夏季推出，搭载下一代 AMD CPU，最终为 AMD 备受期待的 Zen 6 推出制定了时间表。",
           "link": "https://www.tomshardware.com/pc-components/cpus/hp-confirms-next-gen-amd-zen-6-mobile-processors-will-arrive-by-summer-next-year-elitebook-x-g3-launches-with-amd-and-intel-nova-lake-in-2027",
           "source": "Tom's Hardware"
-        },
-        {
-          "date": "2026-12-11",
-          "title": "AMD 与 ComfyUI 合作，Radeon AI PRO R9700 视频生成提速多达 84%",
-          "desc": "IT之家 12 月 11 日消息，AMD 在其当地时间本月 9 日发布的博客中展示了该企业与开源人工智能引擎 ComfyUI 的合作成果：通过双方以及开源社区的共同努力， Radeon AI PRO ",
-          "link": "https://www.ithome.com/1/040/622.htm",
-          "source": "IT之家"
         }
       ],
       "notes": "",
       "source": "watchlist",
       "score": 1,
       "priority": false,
-      "last_news": "2026-12-17",
-      "news_digest": "近期动态：2026-12-17 令人难以置信的华硕游戏 PC 促销，配备 64GB DDR5 的 9950X3D，售价 2,799 美元——目前，您可以在 B&H Photo 购买这款功能强大的基于 AMD 的 Asus Republic of Gamers ；2026-12-14 MINIX 推出 ER949-AI Ultra 迷你工作站：192GB 内存，集成 3.8\" 屏显——IT之家 12 月 14 日消息，MINIX 近日推出了工作站迷你主机 ER949-AI Ultra。其基于 AMD 锐；2026-12-12 惠普发布 Z2 Mini G3a 迷你工作站：最高搭载 AMD 锐龙 AI Max+ PRO 495、192GB 内存——IT之家 12 月 12 日消息，惠普本周新推出了一款 Z2 Mini G3a 迷你工作站，采用 AMD 锐龙 AI M。综合信号：合作签约"
+      "last_news": "2026-12-18",
+      "news_digest": "近期动态：2026-12-18 AceMagic Retro X5 2026 评测：现代 Ryzen 肌肉隐藏在怀旧的塑料盒中——AceMagic 重新调整了其类似 NES 的 Retro X5 迷你电脑，这次配备了 AMD Ryzen AI 9 3；2026-12-17 令人难以置信的华硕游戏 PC 促销，配备 64GB DDR5 的 9950X3D，售价 2,799 美元——目前，您可以在 B&H Photo 购买这款功能强大的基于 AMD 的 Asus Republic of Gamers ；2026-12-14 MINIX 推出 ER949-AI Ultra 迷你工作站：192GB 内存，集成 3.8\" 屏显——IT之家 12 月 14 日消息，MINIX 近日推出了工作站迷你主机 ER949-AI Ultra。其基于 AMD 锐。综合信号：合作签约"
+    },
+    {
+      "id": "美光科技",
+      "name": "美光科技",
+      "pool": "存储模组",
+      "profile": {
+        "主营": "DRAM/NAND 原厂",
+        "适配场景": "观察：原厂价格与产能动向"
+      },
+      "signals": {
+        "扩产": true,
+        "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [
+        {
+          "date": "2026-12-18",
+          "title": "美光宣布在纽约州投资 250 亿美元建设 HBM 封装工厂",
+          "desc": "该地点距离美光公司在纽约克莱市建造的耗资 1000 亿美元的“巨型工厂”不到 50 英里。",
+          "link": "https://www.tomshardware.com/tech-industry/semiconductors/micron-announces-usd25-billion-hbm-packaging-facility-in-new-york-state-site-expected-to-begin-production-in-2031-create-18-000-jobs",
+          "source": "Tom's Hardware"
+        },
+        {
+          "date": "2026-12-18",
+          "title": "美光CEO：预计2027年HBM潜在市场规模同比增长两倍，接近2000亿美元",
+          "desc": "当地时间12月17日，美光科技公司总裁兼首席执行官桑杰·梅赫罗特拉在财报电话会上表示，在HBM赛道，预计2027日历年行业潜在市场规模（TAM）同比增长两倍，接近2000亿美元；同时，2027、202",
+          "link": "https://www.36kr.com/newsflashes/4117071208990980",
+          "source": "36氪快讯"
+        },
+        {
+          "date": "2026-12-18",
+          "title": "美光科技CEO：大型数据中心客户带来的需求增量足以对冲负面影响",
+          "desc": "美东时间周四盘后，美光科技CEO桑杰・梅赫罗特拉在财报会上强调，尽管半导体行业需求面临多重负面因素冲击，但大型数据中心需求仍足以对冲该负面影响。他表示：“出口管制、数据中心融资监管、消费低迷全部因素叠",
+          "link": "https://www.36kr.com/newsflashes/4117037054118146",
+          "source": "36氪快讯"
+        },
+        {
+          "date": "2026-12-18",
+          "title": "新加坡胜科工业与美光签电力协议并宣布19亿美元项目",
+          "desc": "新加坡胜科工业周五表示，其旗下子公司已签署一项长期协议，将于2028年至2042年期间向美国芯片制造商美光科技在新加坡的业务提供最高700兆瓦的电力。胜科工业还表示，其联营公司森诺科能源将在其位于新加",
+          "link": "https://www.36kr.com/newsflashes/4117005402408960",
+          "source": "36氪快讯"
+        },
+        {
+          "date": "2026-12-17",
+          "title": "苹果将​​从 2028 年开始并在 2030 年以后从美光采购美国制造的内存",
+          "desc": "美光销售了价值数十亿美元的 LPDDR5X 内存，这些内存采用过时的工艺技术制成，用于苹果调制解调器和其他设备。",
+          "link": "https://www.tomshardware.com/pc-components/dram/apple-to-procure-american-made-memory-from-micron-starting-in-2028-and-beyond-2030-companies-announce-usd8-5-billion-deal",
+          "source": "Tom's Hardware"
+        }
+      ],
+      "notes": "",
+      "source": "seed",
+      "score": 1,
+      "priority": false,
+      "last_news": "2026-12-18",
+      "news_digest": "近期动态：2026-12-18 美光宣布在纽约州投资 250 亿美元建设 HBM 封装工厂——该地点距离美光公司在纽约克莱市建造的耗资 1000 亿美元的“巨型工厂”不到 50 英里。；2026-12-18 美光CEO：预计2027年HBM潜在市场规模同比增长两倍，接近2000亿美元——当地时间12月17日，美光科技公司总裁兼首席执行官桑杰·梅赫罗特拉在财报电话会上表示，在HBM赛道，预计2027日历年行；2026-12-18 美光科技CEO：大型数据中心客户带来的需求增量足以对冲负面影响——美东时间周四盘后，美光科技CEO桑杰・梅赫罗特拉在财报会上强调，尽管半导体行业需求面临多重负面因素冲击，但大型数据中心需。综合信号：扩产"
+    },
+    {
+      "id": "德州仪器",
+      "name": "德州仪器",
+      "pool": "电源IC",
+      "profile": {
+        "主营": "",
+        "下游": "",
+        "营收区间": "",
+        "账期": "",
+        "适配场景": ""
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [
+        {
+          "date": "2026-12-18",
+          "title": "“经典”回归：耕升推出 GeForce RTX 3070 Ti 追风 X3 OC 显卡",
+          "desc": "IT之家 12 月 18 日消息，耕升 (Gainward) 现已在电商平台上架 GeForce RTX 3070 Ti 追风 X3 OC 显卡。其配备 8GB GDDR6X 显存， 标价 3,649",
+          "link": "https://www.ithome.com/1/043/824.htm",
+          "source": "IT之家"
+        }
+      ],
+      "notes": "",
+      "source": "watchlist",
+      "score": 0,
+      "priority": false,
+      "last_news": "2026-12-18",
+      "news_digest": "近期动态：2026-12-18 “经典”回归：耕升推出 GeForce RTX 3070 Ti 追风 X3 OC 显卡——IT之家 12 月 18 日消息，耕升 (Gainward) 现已在电商平台上架 GeForce RTX 3070 Ti"
     },
     {
       "id": "三星电子",
@@ -404,38 +499,6 @@
       "priority": false,
       "last_news": "2026-12-17",
       "news_digest": "近期动态：2026-12-17 【市场动态】贝森特：美联储过于关注过去——美联储决策者在拜登政府时期的高通胀环境下“栽过跟头，辜负了美国人民”,“如今一直盯着自己脚下，这会让他们栽更多跟头”；2026-12-15 海光发布国产高端GPU深算四号（DCU-4G）——36氪获悉，12月15日，在北京举行的光合组织2026人工智能创新大会（HAIC 2026）上，海光信息发布新一代加速芯；2026-12-14 “百曜科技”完成连续两轮融资——36氪获悉，12月14日，“百曜科技”宣布完成连续两轮融资，股东方包括华控基金、康君资本、零一创投、凯泰资本、齐济投资。"
-    },
-    {
-      "id": "美光科技",
-      "name": "美光科技",
-      "pool": "存储模组",
-      "profile": {
-        "主营": "DRAM/NAND 原厂",
-        "适配场景": "观察：原厂价格与产能动向"
-      },
-      "signals": {
-        "扩产": false,
-        "新进供应链": false,
-        "合作签约": false,
-        "备货囤货": false,
-        "账期拉长": false,
-        "订单爆发小资本": false
-      },
-      "news_hits": [
-        {
-          "date": "2026-12-17",
-          "title": "苹果将​​从 2028 年开始并在 2030 年以后从美光采购美国制造的内存",
-          "desc": "美光销售了价值数十亿美元的 LPDDR5X 内存，这些内存采用过时的工艺技术制成，用于苹果调制解调器和其他设备。",
-          "link": "https://www.tomshardware.com/pc-components/dram/apple-to-procure-american-made-memory-from-micron-starting-in-2028-and-beyond-2030-companies-announce-usd8-5-billion-deal",
-          "source": "Tom's Hardware"
-        }
-      ],
-      "notes": "",
-      "source": "seed",
-      "score": 0,
-      "priority": false,
-      "last_news": "2026-12-17",
-      "news_digest": "近期动态：2026-12-17 苹果将​​从 2028 年开始并在 2030 年以后从美光采购美国制造的内存——美光销售了价值数十亿美元的 LPDDR5X 内存，这些内存采用过时的工艺技术制成，用于苹果调制解调器和其他设备。"
     },
     {
       "id": "华为",
@@ -2085,33 +2148,6 @@
     {
       "id": "英飞凌",
       "name": "英飞凌",
-      "pool": "电源IC",
-      "profile": {
-        "主营": "",
-        "下游": "",
-        "营收区间": "",
-        "账期": "",
-        "适配场景": ""
-      },
-      "signals": {
-        "扩产": false,
-        "新进供应链": false,
-        "合作签约": false,
-        "备货囤货": false,
-        "账期拉长": false,
-        "订单爆发小资本": false
-      },
-      "news_hits": [],
-      "notes": "",
-      "source": "watchlist",
-      "score": 0,
-      "priority": false,
-      "last_news": "",
-      "news_digest": ""
-    },
-    {
-      "id": "德州仪器",
-      "name": "德州仪器",
       "pool": "电源IC",
       "profile": {
         "主营": "",
