@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 02:29",
+  "updated_at": "2026-12-19 02:19",
   "companies": [
     {
       "id": "英伟达",
@@ -19,47 +19,110 @@
       },
       "news_hits": [
         {
-          "date": "2026-12-18",
-          "title": "卢特尼克称英伟达芯片从戴尔和超微走私到中国",
-          "desc": "他还将出口管制失败的部分责任归咎于特朗普政府的其他成员。",
-          "link": "https://www.tomshardware.com/tech-industry/policy/lutnick-says-smuggled-nvidia-chips-went-from-dell-and-supermicro-to-china-commerce-secretary-tells-senators-that-chips-likely-did-not-go-directly-from-nvidia-to-megaspeed",
-          "source": "Tom's Hardware"
-        },
-        {
-          "date": "2026-12-18",
-          "title": "联想可能会将 Nvidia 的 RTX Spark 引入其 Legion 游戏阵容",
-          "desc": "联想可能会在 1 月 6 日的 Tech World 活动中推出 Legion 7n，这可能会给 RTX Spark 带来首款专用 Legion 游戏笔记本电脑。",
-          "link": "https://www.tomshardware.com/laptops/gaming-laptops/lenovo-could-bring-nvidias-rtx-spark-to-its-legion-gaming-lineup-legion-7n-to-make-ces-2027-debut",
-          "source": "Tom's Hardware"
-        },
-        {
-          "date": "2026-12-18",
-          "title": "免费的 vivi 编码项目为 PC 上的电影和视频带来 GPU 增强和 10 倍帧生成",
-          "desc": "该免费实用程序添加了基于 CUDA 的帧插值以及 NVIDIA 的视频效果 SDK，用于本地和浏览器播放。",
-          "link": "https://www.tomshardware.com/software/video-editing-graphic-design/free-vibe-coded-project-brings-gpu-enhancement-and-10x-frame-generation-to-movies-and-videos-on-pc-mpc-hc-and-separate-browser-extension-work-on-hd-fhd-and-even-uhd",
-          "source": "Tom's Hardware"
-        },
-        {
-          "date": "2026-12-18",
-          "title": "富士康解雇因窃取 Nvidia B200 GPU 的子公司员工",
-          "desc": "这起盗窃案已经持续数月，甚至还涉及直接在生产线上工作的员工。",
-          "link": "https://www.tomshardware.com/tech-industry/semiconductors/foxconn-fires-subsidiary-employees-for-stealing-nvidia-b200-gpus-ingrasys-workers-accused-of-lifting-hundreds-of-chips-and-selling-them-in-china",
-          "source": "Tom's Hardware"
-        },
-        {
-          "date": "2026-12-18",
-          "title": "老游戏也能尝鲜英伟达新特性：支持 DLSS 的 DX12 单机游戏都有机会用上 Reflex 2 Frame Warp 功能",
-          "desc": "IT之家 12 月 18 日消息，据外媒 TweakTown 报道，开发者 JeanueOW 推出 reflex2warp 项目，旨在借助 ReShade 将英伟达 Reflex 2 的 DLL 文件",
-          "link": "https://www.ithome.com/1/043/831.htm",
+          "date": "2026-12-19",
+          "title": "父女联手打响声誉保卫战：黄仁勋女儿现身英伟达 GTC 大会，宣告“黄氏家族回来了”",
+          "desc": "IT之家 12 月 19 日消息，彭博社今天（12 月 19 日）发布博文，报道称在 12 月初在美国华盛顿召开的 GTC 大会上， 除了英伟达首席执行官黄仁勋“突袭”外 ， 其女儿黄敏珊（Madis",
+          "link": "https://www.ithome.com/1/044/388.htm",
           "source": "IT之家"
+        },
+        {
+          "date": "2026-12-19",
+          "title": "美股三大指数集体收涨，Anthropic市值突破2万亿美元",
+          "desc": "36氪获悉，12月18日收盘，美股三大指数集体上涨，纳指涨1.92%，标普500指数涨1.46%，道指涨1.23%。大型科技股集体走强，Anthropic涨超12%，总市值突破2万亿美元，特斯拉涨超4",
+          "link": "https://www.36kr.com/newsflashes/4118445388828932",
+          "source": "36氪快讯"
+        },
+        {
+          "date": "2026-12-19",
+          "title": "英伟达董事会告诉国会，在黄仁勋辞职一天后，它与特朗普政府进行了交谈",
+          "desc": "黄仁勋辞去首席执行官职务的第二天，英伟达董事会成员开始与特朗普政府对话，并且没有明确的替代人选。",
+          "link": "https://www.tomshardware.com/tech-industry/big-tech/nvidia-reinstated-jensen-huang-because-it-was-worried-about-the-companys-future-a-letter-to-congress-shows-it-had-no-other-replacement",
+          "source": "Tom's Hardware"
+        },
+        {
+          "date": "2026-12-19",
+          "title": "Nvidia RTX 3070 Ti 正式起死回生，限量发售",
+          "desc": "耕升开始在中国销售“新”RTX 3070 Ti，证实了之前的传闻。",
+          "link": "https://www.tomshardware.com/pc-components/gpus/nvidias-rtx-3070-ti-is-officially-back-from-the-dead-in-a-limited-run-and-it-costs-more-than-the-rtx-5060",
+          "source": "Tom's Hardware"
+        },
+        {
+          "date": "2026-12-19",
+          "title": "英伟达将向客户收取每 GPU 小时 5 美元的费用，而不是出售人工智能服务器，以遏制向中国走私",
+          "desc": "英伟达正在寻求将服务器借给数据中心提供商，而不是出售它们，以采用新的商业模式并降低硬件走私到中国的风险",
+          "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-will-charge-usd5-per-gpu-hour-to-rent-ai-servers-to-its-customers-instead-of-selling-them-to-curb-smuggling-to-china-cloud-providers-will-get-a-cut-of-usd3-per-hour-and-profit-sharing-above-usd8-but-nvidia-reportedly-retains-hardware-ownership",
+          "source": "Tom's Hardware"
         }
       ],
       "notes": "",
       "source": "seed",
       "score": 2,
       "priority": true,
-      "last_news": "2026-12-18",
-      "news_digest": "近期动态：2026-12-18 卢特尼克称英伟达芯片从戴尔和超微走私到中国——他还将出口管制失败的部分责任归咎于特朗普政府的其他成员。；2026-12-18 联想可能会将 Nvidia 的 RTX Spark 引入其 Legion 游戏阵容——联想可能会在 1 月 6 日的 Tech World 活动中推出 Legion 7n，这可能会给 RTX Spark 带；2026-12-18 免费的 vivi 编码项目为 PC 上的电影和视频带来 GPU 增强和 10 倍帧生成——该免费实用程序添加了基于 CUDA 的帧插值以及 NVIDIA 的视频效果 SDK，用于本地和浏览器播放。。综合信号：扩产、合作签约"
+      "last_news": "2026-12-19",
+      "news_digest": "近期动态：2026-12-19 父女联手打响声誉保卫战：黄仁勋女儿现身英伟达 GTC 大会，宣告“黄氏家族回来了”——IT之家 12 月 19 日消息，彭博社今天（12 月 19 日）发布博文，报道称在 12 月初在美国华盛顿召开的 GT；2026-12-19 美股三大指数集体收涨，Anthropic市值突破2万亿美元——36氪获悉，12月18日收盘，美股三大指数集体上涨，纳指涨1.92%，标普500指数涨1.46%，道指涨1.23%。大型；2026-12-19 英伟达董事会告诉国会，在黄仁勋辞职一天后，它与特朗普政府进行了交谈——黄仁勋辞去首席执行官职务的第二天，英伟达董事会成员开始与特朗普政府对话，并且没有明确的替代人选。。综合信号：扩产、合作签约"
+    },
+    {
+      "id": "超威半导体",
+      "name": "超威半导体",
+      "pool": "电源IC",
+      "profile": {
+        "主营": "",
+        "下游": "",
+        "营收区间": "",
+        "账期": "",
+        "适配场景": ""
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": true,
+        "合作签约": true,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [
+        {
+          "date": "2026-12-19",
+          "title": "得益于一名 Valve 开发者的帮助，已有 15 年历史的 AMD GPU 获得了 Vulkan 更新",
+          "desc": "一位致力于 AMD 驱动程序的 Valve 开发人员发布了一个更新，允许旧的低 VRAM GPU 更好地利用其有限的资源。",
+          "link": "https://www.tomshardware.com/pc-components/gpu-drivers/15-year-old-amd-gpus-get-a-vulkan-update-thanks-to-a-lone-valve-developer-select-radeon-hd-7000-and-rx-200-gpus-make-better-use-of-limited-vram-and-get-a-cache-sync-bug-fix",
+          "source": "Tom's Hardware"
+        },
+        {
+          "date": "2026-12-19",
+          "title": "AMD 22 核“Medusa Point”APU 搭载 Radeon 960M 显卡",
+          "desc": "AMD 的下一代移动处理器可以将 10 核 Zen 6 APU 与 12 核小芯片结合起来，同时保留 RDNA 3.5 集成显卡。",
+          "link": "https://www.tomshardware.com/pc-components/cpus/amds-22-core-medusa-point-apu-surfaces-with-radeon-960m-graphics-zen-6-engineering-sample-beats-last-gen-ryzen-ai-400-by-30-percent-in-published-multi-core-geekbench-result",
+          "source": "Tom's Hardware"
+        },
+        {
+          "date": "2026-12-19",
+          "title": "Strix Halo 和 Gorgon Halo 仍在赢得新的设计胜利，但额外的 RAM 无法弥补 AMD 的计算差距",
+          "desc": "Strix Halo 的广泛普及并没有转化为在当地人工智能先驱者中的主导地位。 AMD 本地人工智能雄心的持续问题不在于采用",
+          "link": "https://www.tomshardware.com/desktops/mini-pcs/strix-halo-and-gorgon-halo-are-still-scoring-new-design-wins-but-extra-ram-cant-fix-amds-compute-gap-nvidias-gb10-and-apple-silicon-squeeze-amds-uma-socs-on-performance-despite-early-start",
+          "source": "Tom's Hardware"
+        },
+        {
+          "date": "2026-12-18",
+          "title": "AceMagic Retro X5 2026 评测：现代 Ryzen 肌肉隐藏在怀旧的塑料盒中",
+          "desc": "AceMagic 重新调整了其类似 NES 的 Retro X5 迷你电脑，这次配备了 AMD Ryzen AI 9 365，并配备了 32GB 焊接 LPDDR5-7500 RAM。它提供",
+          "link": "https://www.tomshardware.com/desktops/mini-pcs/acemagic-retro-x5-2026-review",
+          "source": "Tom's Hardware"
+        },
+        {
+          "date": "2026-12-17",
+          "title": "令人难以置信的华硕游戏 PC 促销，配备 64GB DDR5 的 9950X3D，售价 2,799 美元",
+          "desc": "目前，您可以在 B&H Photo 购买这款功能强大的基于 AMD 的 Asus Republic of Gamers 台式游戏电脑，节省 300 美元。里面装的是 9950X3D 和 RX 9070",
+          "link": "https://www.tomshardware.com/desktops/gaming-pcs/unbelievable-asus-gaming-pc-deal-ships-9950x3d-with-64gb-of-ddr5-for-usd2-799-get-usd300-off-9070xt-rig-with-2tb-ssd",
+          "source": "Tom's Hardware"
+        }
+      ],
+      "notes": "",
+      "source": "watchlist",
+      "score": 2,
+      "priority": true,
+      "last_news": "2026-12-19",
+      "news_digest": "近期动态：2026-12-19 得益于一名 Valve 开发者的帮助，已有 15 年历史的 AMD GPU 获得了 Vulkan 更新——一位致力于 AMD 驱动程序的 Valve 开发人员发布了一个更新，允许旧的低 VRAM GPU 更好地利用其有限的资源；2026-12-19 AMD 22 核“Medusa Point”APU 搭载 Radeon 960M 显卡——AMD 的下一代移动处理器可以将 10 核 Zen 6 APU 与 12 核小芯片结合起来，同时保留 RDNA 3.5 ；2026-12-19 Strix Halo 和 Gorgon Halo 仍在赢得新的设计胜利，但额外的 RAM 无法弥补 AMD 的计算差距——Strix Halo 的广泛普及并没有转化为在当地人工智能先驱者中的主导地位。 AMD 本地人工智能雄心的持续问题不在于。综合信号：新进供应链、合作签约"
     },
     {
       "id": "苹果",
@@ -145,6 +208,13 @@
       },
       "news_hits": [
         {
+          "date": "2026-12-19",
+          "title": "宏碁 Predator Atlas 8 评测：迄今为止价格最优惠的 Arc G3 Extreme 手持设备，但价格仍然昂贵",
+          "desc": "宏碁 Predator Atlas 8 在 1200p 分辨率下与 MSI Claw 8 EX AI+ 和英特尔 Arc G3 Extreme 相匹配，价格便宜 350 美元，为 1,449.99 美",
+          "link": "https://www.tomshardware.com/video-games/handheld-gaming/acer-predator-atlas-8-review-the-best-priced-arc-g3-extreme-handheld-yet-but-still-pricey",
+          "source": "Tom's Hardware"
+        },
+        {
           "date": "2026-12-18",
           "title": "泄露的英特尔 Nova Lake“die shot”展示了巨大的 144 MB 游戏加速 L3 缓存",
           "desc": "新泄露的英特尔 Nova Lake 桌面 CPU 渲染图似乎证实了有关 144 MB“BFC”缓存的传言。这次 CPU 的大幅升级应该有助于英特尔挽回颓势。",
@@ -171,84 +241,14 @@
           "desc": "泄露的多核基准测试显示，英特尔的 Core Ultra 7 4850K 比 Core Ultra 7 270K Plus 性能高出 10%，而早期的 Core Ultra 5 4650KF 样本则落后",
           "link": "https://www.tomshardware.com/pc-components/cpus/core-ultra-7-4850k-tops-270k-plus-by-10-percent-in-leaked-multi-core-test-yet-core-ultra-5-4650kf-sample-stumbles",
           "source": "Tom's Hardware"
-        },
-        {
-          "date": "2026-12-17",
-          "title": "铭瑄英特尔 Z990 芯片组主板规划曝光，已有 7 个型号备案注册",
-          "desc": "IT之家 12 月 17 日消息，主板制造商铭瑄 (Maxsun) 此前已对两款采用英特尔 Z990 芯片组的主板进行了预热，分别是旗舰款式 MS-iCraft Z990 Vertex 和面向主流的 ",
-          "link": "https://www.ithome.com/1/043/237.htm",
-          "source": "IT之家"
         }
       ],
       "notes": "",
       "source": "watchlist",
       "score": 1,
       "priority": false,
-      "last_news": "2026-12-18",
-      "news_digest": "近期动态：2026-12-18 泄露的英特尔 Nova Lake“die shot”展示了巨大的 144 MB 游戏加速 L3 缓存——新泄露的英特尔 Nova Lake 桌面 CPU 渲染图似乎证实了有关 144 MB“BFC”缓存的传言。这次 CPU ；2026-12-18 Micro-ATX 板型 Z990 主板首曝，铭瑄预览 eSport 系列新品——IT之家 12 月 18 日消息，铭瑄 (Maxsun) 昨日发布视频，预览介绍了旗下 eSport“电竞”系列英特尔 ；2026-12-18 铭瑄推出 MS-iCraft Z890 Vertex Pro 主板，集成独立时钟发生器——IT之家 12 月 18 日消息，铭瑄 (Maxsun) 本月 14 日上线了“电竞之心”MS-iCraft Z890 。综合信号：扩产"
-    },
-    {
-      "id": "超威半导体",
-      "name": "超威半导体",
-      "pool": "电源IC",
-      "profile": {
-        "主营": "",
-        "下游": "",
-        "营收区间": "",
-        "账期": "",
-        "适配场景": ""
-      },
-      "signals": {
-        "扩产": false,
-        "新进供应链": false,
-        "合作签约": true,
-        "备货囤货": false,
-        "账期拉长": false,
-        "订单爆发小资本": false
-      },
-      "news_hits": [
-        {
-          "date": "2026-12-18",
-          "title": "AceMagic Retro X5 2026 评测：现代 Ryzen 肌肉隐藏在怀旧的塑料盒中",
-          "desc": "AceMagic 重新调整了其类似 NES 的 Retro X5 迷你电脑，这次配备了 AMD Ryzen AI 9 365，并配备了 32GB 焊接 LPDDR5-7500 RAM。它提供",
-          "link": "https://www.tomshardware.com/desktops/mini-pcs/acemagic-retro-x5-2026-review",
-          "source": "Tom's Hardware"
-        },
-        {
-          "date": "2026-12-17",
-          "title": "令人难以置信的华硕游戏 PC 促销，配备 64GB DDR5 的 9950X3D，售价 2,799 美元",
-          "desc": "目前，您可以在 B&H Photo 购买这款功能强大的基于 AMD 的 Asus Republic of Gamers 台式游戏电脑，节省 300 美元。里面装的是 9950X3D 和 RX 9070",
-          "link": "https://www.tomshardware.com/desktops/gaming-pcs/unbelievable-asus-gaming-pc-deal-ships-9950x3d-with-64gb-of-ddr5-for-usd2-799-get-usd300-off-9070xt-rig-with-2tb-ssd",
-          "source": "Tom's Hardware"
-        },
-        {
-          "date": "2026-12-14",
-          "title": "MINIX 推出 ER949-AI Ultra 迷你工作站：192GB 内存，集成 3.8\" 屏显",
-          "desc": "IT之家 12 月 14 日消息，MINIX 近日推出了工作站迷你主机 ER949-AI Ultra。其基于 AMD 锐龙 AI Max+ PRO 495 处理器，配备 192GB LPDDR5X-8",
-          "link": "https://www.ithome.com/1/041/292.htm",
-          "source": "IT之家"
-        },
-        {
-          "date": "2026-12-12",
-          "title": "惠普发布 Z2 Mini G3a 迷你工作站：最高搭载 AMD 锐龙 AI Max+ PRO 495、192GB 内存",
-          "desc": "IT之家 12 月 12 日消息，惠普本周新推出了一款 Z2 Mini G3a 迷你工作站，采用 AMD 锐龙 AI Max PRO 400 系列处理器平台，最高可选锐龙 AI Max+ PRO 49",
-          "link": "https://www.ithome.com/1/041/033.htm",
-          "source": "IT之家"
-        },
-        {
-          "date": "2026-12-11",
-          "title": "惠普确认下一代 AMD Zen 6 移动处理器将于明年夏季上市",
-          "desc": "惠普确认其 EliteBook G3a 将在夏季推出，搭载下一代 AMD CPU，最终为 AMD 备受期待的 Zen 6 推出制定了时间表。",
-          "link": "https://www.tomshardware.com/pc-components/cpus/hp-confirms-next-gen-amd-zen-6-mobile-processors-will-arrive-by-summer-next-year-elitebook-x-g3-launches-with-amd-and-intel-nova-lake-in-2027",
-          "source": "Tom's Hardware"
-        }
-      ],
-      "notes": "",
-      "source": "watchlist",
-      "score": 1,
-      "priority": false,
-      "last_news": "2026-12-18",
-      "news_digest": "近期动态：2026-12-18 AceMagic Retro X5 2026 评测：现代 Ryzen 肌肉隐藏在怀旧的塑料盒中——AceMagic 重新调整了其类似 NES 的 Retro X5 迷你电脑，这次配备了 AMD Ryzen AI 9 3；2026-12-17 令人难以置信的华硕游戏 PC 促销，配备 64GB DDR5 的 9950X3D，售价 2,799 美元——目前，您可以在 B&H Photo 购买这款功能强大的基于 AMD 的 Asus Republic of Gamers ；2026-12-14 MINIX 推出 ER949-AI Ultra 迷你工作站：192GB 内存，集成 3.8\" 屏显——IT之家 12 月 14 日消息，MINIX 近日推出了工作站迷你主机 ER949-AI Ultra。其基于 AMD 锐。综合信号：合作签约"
+      "last_news": "2026-12-19",
+      "news_digest": "近期动态：2026-12-19 宏碁 Predator Atlas 8 评测：迄今为止价格最优惠的 Arc G3 Extreme 手持设备，但价格仍然昂贵——宏碁 Predator Atlas 8 在 1200p 分辨率下与 MSI Claw 8 EX AI+ 和英特尔 Arc；2026-12-18 泄露的英特尔 Nova Lake“die shot”展示了巨大的 144 MB 游戏加速 L3 缓存——新泄露的英特尔 Nova Lake 桌面 CPU 渲染图似乎证实了有关 144 MB“BFC”缓存的传言。这次 CPU ；2026-12-18 Micro-ATX 板型 Z990 主板首曝，铭瑄预览 eSport 系列新品——IT之家 12 月 18 日消息，铭瑄 (Maxsun) 昨日发布视频，预览介绍了旗下 eSport“电竞”系列英特尔 。综合信号：扩产"
     },
     {
       "id": "美光科技",
@@ -267,6 +267,20 @@
         "订单爆发小资本": false
       },
       "news_hits": [
+        {
+          "date": "2026-12-19",
+          "title": "用于半导体制造中根本原因分析的代理人工智能（Google、Micron）",
+          "desc": "谷歌和美光科技的研究人员发表了一篇题为“半导体根本原因分析的多代理验证者验证框架”的技术论文",
+          "link": "https://semiengineering.com/agentic-ai-for-root-cause-analysis-in-semiconductor-manufacturing-google-micron/",
+          "source": "Semiconductor Engineering"
+        },
+        {
+          "date": "2026-12-19",
+          "title": "美光在内存价格上涨的推动下毛利率跃升 621%，达到令人瞠目结舌的 86.7%",
+          "desc": "美光科技 (Micron) 公布了财务业绩，收入增长了 366%，但这对人工智能买家来说似乎并不是一个好消息。",
+          "link": "https://www.tomshardware.com/pc-components/dram/micron-hits-an-eye-watering-86-7-percent-gross-margin-after-a-621-percent-jump-driven-by-increased-memory-pricing-company-is-already-sold-out-for-2027-and-half-of-2028",
+          "source": "Tom's Hardware"
+        },
         {
           "date": "2026-12-18",
           "title": "美光宣布在纽约州投资 250 亿美元建设 HBM 封装工厂",
@@ -287,28 +301,74 @@
           "desc": "美东时间周四盘后，美光科技CEO桑杰・梅赫罗特拉在财报会上强调，尽管半导体行业需求面临多重负面因素冲击，但大型数据中心需求仍足以对冲该负面影响。他表示：“出口管制、数据中心融资监管、消费低迷全部因素叠",
           "link": "https://www.36kr.com/newsflashes/4117037054118146",
           "source": "36氪快讯"
-        },
-        {
-          "date": "2026-12-18",
-          "title": "新加坡胜科工业与美光签电力协议并宣布19亿美元项目",
-          "desc": "新加坡胜科工业周五表示，其旗下子公司已签署一项长期协议，将于2028年至2042年期间向美国芯片制造商美光科技在新加坡的业务提供最高700兆瓦的电力。胜科工业还表示，其联营公司森诺科能源将在其位于新加",
-          "link": "https://www.36kr.com/newsflashes/4117005402408960",
-          "source": "36氪快讯"
-        },
-        {
-          "date": "2026-12-17",
-          "title": "苹果将​​从 2028 年开始并在 2030 年以后从美光采购美国制造的内存",
-          "desc": "美光销售了价值数十亿美元的 LPDDR5X 内存，这些内存采用过时的工艺技术制成，用于苹果调制解调器和其他设备。",
-          "link": "https://www.tomshardware.com/pc-components/dram/apple-to-procure-american-made-memory-from-micron-starting-in-2028-and-beyond-2030-companies-announce-usd8-5-billion-deal",
-          "source": "Tom's Hardware"
         }
       ],
       "notes": "",
       "source": "seed",
       "score": 1,
       "priority": false,
-      "last_news": "2026-12-18",
-      "news_digest": "近期动态：2026-12-18 美光宣布在纽约州投资 250 亿美元建设 HBM 封装工厂——该地点距离美光公司在纽约克莱市建造的耗资 1000 亿美元的“巨型工厂”不到 50 英里。；2026-12-18 美光CEO：预计2027年HBM潜在市场规模同比增长两倍，接近2000亿美元——当地时间12月17日，美光科技公司总裁兼首席执行官桑杰·梅赫罗特拉在财报电话会上表示，在HBM赛道，预计2027日历年行；2026-12-18 美光科技CEO：大型数据中心客户带来的需求增量足以对冲负面影响——美东时间周四盘后，美光科技CEO桑杰・梅赫罗特拉在财报会上强调，尽管半导体行业需求面临多重负面因素冲击，但大型数据中心需。综合信号：扩产"
+      "last_news": "2026-12-19",
+      "news_digest": "近期动态：2026-12-19 用于半导体制造中根本原因分析的代理人工智能（Google、Micron）——谷歌和美光科技的研究人员发表了一篇题为“半导体根本原因分析的多代理验证者验证框架”的技术论文；2026-12-19 美光在内存价格上涨的推动下毛利率跃升 621%，达到令人瞠目结舌的 86.7%——美光科技 (Micron) 公布了财务业绩，收入增长了 366%，但这对人工智能买家来说似乎并不是一个好消息。；2026-12-18 美光宣布在纽约州投资 250 亿美元建设 HBM 封装工厂——该地点距离美光公司在纽约克莱市建造的耗资 1000 亿美元的“巨型工厂”不到 50 英里。。综合信号：扩产"
+    },
+    {
+      "id": "SK海力士",
+      "name": "SK海力士",
+      "pool": "存储模组",
+      "profile": {
+        "主营": "DRAM/NAND/HBM 原厂",
+        "适配场景": "观察：原厂价格与产能动向"
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [
+        {
+          "date": "2026-12-19",
+          "title": "美股大型科技股盘前涨跌不一，美光科技跌超5%",
+          "desc": "36氪获悉，美股大型科技股盘前涨跌不一，截至发稿，美光科技、闪迪跌超5%，SK海力士跌超4%，谷歌跌0.82%，英伟达跌0.8%，特斯拉跌0.16%，微软涨0.78%，Meta涨0.72%，苹果涨0.",
+          "link": "https://www.36kr.com/newsflashes/4117728572920070",
+          "source": "36氪快讯"
+        },
+        {
+          "date": "2026-12-17",
+          "title": "SK 海力士计划斥资 31 亿美元建设首家日本芯片封装工厂和研发中心",
+          "desc": "据报道，SK海力士打算在日本建立后端工厂，或许是为了开发下一代先进内存封装技术。",
+          "link": "https://www.tomshardware.com/tech-industry/semiconductors/sk-hynix-eyes-up-to-usd3-1-billion-for-its-first-japanese-chip-packaging-plant-and-r-and-d-hub-memory-giant-passed-on-a-full-wafer-fab-over-tech-transfer-concerns",
+          "source": "Tom's Hardware"
+        },
+        {
+          "date": "2026-12-17",
+          "title": "<span class=\"section-news\">1. 美光与苹果签署85亿美元美国制造存储芯片协议。</span><br/><span class=\"section-news\">2. 长约到期迎涨价窗口，大摩：美光HBM...",
+          "desc": "1. 美光与苹果签署85亿美元美国制造存储芯片协议。 2. 长约到期迎涨价窗口，大摩：美光HBM售价明年有望翻倍。 3. 三星将得州投资增至1330亿美元，拟再建三座晶圆厂。 4. 三星展示16层堆叠",
+          "link": "#",
+          "source": "金十数据"
+        },
+        {
+          "date": "2026-12-15",
+          "title": "美股大型科技股盘前多数上涨，甲骨文涨超4%",
+          "desc": "36氪获悉，美股大型科技股盘前多数上涨，截至发稿，甲骨文涨超4%，特斯拉涨超2%，Anthropic、英特尔、微软、亚马逊、Meta涨超1%，谷歌涨0.95%，英伟达涨0.84%；SK海力士跌0.67",
+          "link": "https://www.36kr.com/newsflashes/4113480969258752",
+          "source": "36氪快讯"
+        },
+        {
+          "date": "2026-12-14",
+          "title": "SK海力士20万亿韩元股票回购计划预计本周提前完成",
+          "desc": "12月14日，据报道，SK海力士追加实施的20万亿韩元（约合150亿美元）股票回购计划预计将于本周提前完成。三星证券预计，按照当前回购速度，该计划可能于12月15日完成，NH投资证券则预计完成时间为1",
+          "link": "https://www.36kr.com/newsflashes/4111359208867589",
+          "source": "36氪快讯"
+        }
+      ],
+      "notes": "",
+      "source": "seed",
+      "score": 0,
+      "priority": false,
+      "last_news": "2026-12-19",
+      "news_digest": "近期动态：2026-12-19 美股大型科技股盘前涨跌不一，美光科技跌超5%——36氪获悉，美股大型科技股盘前涨跌不一，截至发稿，美光科技、闪迪跌超5%，SK海力士跌超4%，谷歌跌0.82%，英伟达跌；2026-12-17 SK 海力士计划斥资 31 亿美元建设首家日本芯片封装工厂和研发中心——据报道，SK海力士打算在日本建立后端工厂，或许是为了开发下一代先进内存封装技术。；2026-12-17 <span class=\"section-news\">1. 美光与苹果签署85亿美元美国制造存储芯片协议。</span><br/><span class=\"section-news\">2. 长约到期迎涨价窗口，大摩：美光HBM...——1. 美光与苹果签署85亿美元美国制造存储芯片协议。 2. 长约到期迎涨价窗口，大摩：美光HBM售价明年有望翻倍。 3."
     },
     {
       "id": "德州仪器",
@@ -383,66 +443,6 @@
       "priority": false,
       "last_news": "2026-12-17",
       "news_digest": "近期动态：2026-12-17 三星拟在德克萨斯州半导体业务追加近960亿美元投资——三星电子公司宣布，计划在美国德克萨斯州的半导体业务上追加近960亿美元的投资，其中包括新建三座芯片制造工厂。此项投资计划；2026-12-13 三星电子李在镕之女入职谷歌担任数据科学家——据报道，三星电子会长李在镕之女李沅珠于本周初入职，在加州山景城的谷歌总部担任数据科学家。 报道称，她今年夏天从芝加哥大学。综合信号：扩产"
-    },
-    {
-      "id": "SK海力士",
-      "name": "SK海力士",
-      "pool": "存储模组",
-      "profile": {
-        "主营": "DRAM/NAND/HBM 原厂",
-        "适配场景": "观察：原厂价格与产能动向"
-      },
-      "signals": {
-        "扩产": false,
-        "新进供应链": false,
-        "合作签约": false,
-        "备货囤货": false,
-        "账期拉长": false,
-        "订单爆发小资本": false
-      },
-      "news_hits": [
-        {
-          "date": "2026-12-17",
-          "title": "SK 海力士计划斥资 31 亿美元建设首家日本芯片封装工厂和研发中心",
-          "desc": "据报道，SK海力士打算在日本建立后端工厂，或许是为了开发下一代先进内存封装技术。",
-          "link": "https://www.tomshardware.com/tech-industry/semiconductors/sk-hynix-eyes-up-to-usd3-1-billion-for-its-first-japanese-chip-packaging-plant-and-r-and-d-hub-memory-giant-passed-on-a-full-wafer-fab-over-tech-transfer-concerns",
-          "source": "Tom's Hardware"
-        },
-        {
-          "date": "2026-12-17",
-          "title": "<span class=\"section-news\">1. 美光与苹果签署85亿美元美国制造存储芯片协议。</span><br/><span class=\"section-news\">2. 长约到期迎涨价窗口，大摩：美光HBM...",
-          "desc": "1. 美光与苹果签署85亿美元美国制造存储芯片协议。 2. 长约到期迎涨价窗口，大摩：美光HBM售价明年有望翻倍。 3. 三星将得州投资增至1330亿美元，拟再建三座晶圆厂。 4. 三星展示16层堆叠",
-          "link": "#",
-          "source": "金十数据"
-        },
-        {
-          "date": "2026-12-15",
-          "title": "美股大型科技股盘前多数上涨，甲骨文涨超4%",
-          "desc": "36氪获悉，美股大型科技股盘前多数上涨，截至发稿，甲骨文涨超4%，特斯拉涨超2%，Anthropic、英特尔、微软、亚马逊、Meta涨超1%，谷歌涨0.95%，英伟达涨0.84%；SK海力士跌0.67",
-          "link": "https://www.36kr.com/newsflashes/4113480969258752",
-          "source": "36氪快讯"
-        },
-        {
-          "date": "2026-12-14",
-          "title": "SK海力士20万亿韩元股票回购计划预计本周提前完成",
-          "desc": "12月14日，据报道，SK海力士追加实施的20万亿韩元（约合150亿美元）股票回购计划预计将于本周提前完成。三星证券预计，按照当前回购速度，该计划可能于12月15日完成，NH投资证券则预计完成时间为1",
-          "link": "https://www.36kr.com/newsflashes/4111359208867589",
-          "source": "36氪快讯"
-        },
-        {
-          "date": "2026-12-13",
-          "title": "三星与SK海力士的全球HBM市场份额差距进一步缩小",
-          "desc": "数据于周日公布，按营收统计，三星电子在全球高带宽内存（HBM）市场上与 SK 海力士的差距在第三季度有所缩小。市场调研机构 Counterpoint Research 的数据显示，7 至 9 月，三星",
-          "link": "https://www.36kr.com/newsflashes/4110231212082695",
-          "source": "36氪快讯"
-        }
-      ],
-      "notes": "",
-      "source": "seed",
-      "score": 0,
-      "priority": false,
-      "last_news": "2026-12-17",
-      "news_digest": "近期动态：2026-12-17 SK 海力士计划斥资 31 亿美元建设首家日本芯片封装工厂和研发中心——据报道，SK海力士打算在日本建立后端工厂，或许是为了开发下一代先进内存封装技术。；2026-12-17 <span class=\"section-news\">1. 美光与苹果签署85亿美元美国制造存储芯片协议。</span><br/><span class=\"section-news\">2. 长约到期迎涨价窗口，大摩：美光HBM...——1. 美光与苹果签署85亿美元美国制造存储芯片协议。 2. 长约到期迎涨价窗口，大摩：美光HBM售价明年有望翻倍。 3.；2026-12-15 美股大型科技股盘前多数上涨，甲骨文涨超4%——36氪获悉，美股大型科技股盘前多数上涨，截至发稿，甲骨文涨超4%，特斯拉涨超2%，Anthropic、英特尔、微软、亚马"
     },
     {
       "id": "高通",
