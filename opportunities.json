@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 02:19",
+  "updated_at": "2026-12-20 01:59",
   "companies": [
     {
       "id": "英伟达",
@@ -18,6 +18,20 @@
         "订单爆发小资本": false
       },
       "news_hits": [
+        {
+          "date": "2026-12-20",
+          "title": "Nvidia 的新规则迫使 AI 云追踪谁真正租用了他们的 AI GPU",
+          "desc": "Nvidia 将未经授权访问其硬件的责任转嫁给了云服务提供商。",
+          "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidias-new-rules-force-ai-clouds-to-track-who-really-rents-their-ai-gpus-move-targets-chinese-remote-access-risks-shipment-delays",
+          "source": "Tom's Hardware"
+        },
+        {
+          "date": "2026-12-20",
+          "title": "免费开源工具使 Nvidia 游戏笔记本电脑恢复了 210 MHz 的性能，功率读数达到不可能的 752W",
+          "desc": "一个免费的 GitHub 工具通过解决错误的功率读数问题，使 Nvidia GeForce 笔记本电脑 GPU 再次卡在 210 MHz 加速上。",
+          "link": "https://www.tomshardware.com/pc-components/gpus/free-open-source-tool-revives-nvidia-gaming-laptops-stuck-at-210-mhz-with-impossible-752w-power-readings-workaround-needs-no-gpu-flashing-one-owners-game-went-from-15-27-fps-to-69-115-fps",
+          "source": "Tom's Hardware"
+        },
         {
           "date": "2026-12-19",
           "title": "父女联手打响声誉保卫战：黄仁勋女儿现身英伟达 GTC 大会，宣告“黄氏家族回来了”",
@@ -38,28 +52,14 @@
           "desc": "黄仁勋辞去首席执行官职务的第二天，英伟达董事会成员开始与特朗普政府对话，并且没有明确的替代人选。",
           "link": "https://www.tomshardware.com/tech-industry/big-tech/nvidia-reinstated-jensen-huang-because-it-was-worried-about-the-companys-future-a-letter-to-congress-shows-it-had-no-other-replacement",
           "source": "Tom's Hardware"
-        },
-        {
-          "date": "2026-12-19",
-          "title": "Nvidia RTX 3070 Ti 正式起死回生，限量发售",
-          "desc": "耕升开始在中国销售“新”RTX 3070 Ti，证实了之前的传闻。",
-          "link": "https://www.tomshardware.com/pc-components/gpus/nvidias-rtx-3070-ti-is-officially-back-from-the-dead-in-a-limited-run-and-it-costs-more-than-the-rtx-5060",
-          "source": "Tom's Hardware"
-        },
-        {
-          "date": "2026-12-19",
-          "title": "英伟达将向客户收取每 GPU 小时 5 美元的费用，而不是出售人工智能服务器，以遏制向中国走私",
-          "desc": "英伟达正在寻求将服务器借给数据中心提供商，而不是出售它们，以采用新的商业模式并降低硬件走私到中国的风险",
-          "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-will-charge-usd5-per-gpu-hour-to-rent-ai-servers-to-its-customers-instead-of-selling-them-to-curb-smuggling-to-china-cloud-providers-will-get-a-cut-of-usd3-per-hour-and-profit-sharing-above-usd8-but-nvidia-reportedly-retains-hardware-ownership",
-          "source": "Tom's Hardware"
         }
       ],
       "notes": "",
       "source": "seed",
       "score": 2,
       "priority": true,
-      "last_news": "2026-12-19",
-      "news_digest": "近期动态：2026-12-19 父女联手打响声誉保卫战：黄仁勋女儿现身英伟达 GTC 大会，宣告“黄氏家族回来了”——IT之家 12 月 19 日消息，彭博社今天（12 月 19 日）发布博文，报道称在 12 月初在美国华盛顿召开的 GT；2026-12-19 美股三大指数集体收涨，Anthropic市值突破2万亿美元——36氪获悉，12月18日收盘，美股三大指数集体上涨，纳指涨1.92%，标普500指数涨1.46%，道指涨1.23%。大型；2026-12-19 英伟达董事会告诉国会，在黄仁勋辞职一天后，它与特朗普政府进行了交谈——黄仁勋辞去首席执行官职务的第二天，英伟达董事会成员开始与特朗普政府对话，并且没有明确的替代人选。。综合信号：扩产、合作签约"
+      "last_news": "2026-12-20",
+      "news_digest": "近期动态：2026-12-20 Nvidia 的新规则迫使 AI 云追踪谁真正租用了他们的 AI GPU——Nvidia 将未经授权访问其硬件的责任转嫁给了云服务提供商。；2026-12-20 免费开源工具使 Nvidia 游戏笔记本电脑恢复了 210 MHz 的性能，功率读数达到不可能的 752W——一个免费的 GitHub 工具通过解决错误的功率读数问题，使 Nvidia GeForce 笔记本电脑 GPU 再次卡在；2026-12-19 父女联手打响声誉保卫战：黄仁勋女儿现身英伟达 GTC 大会，宣告“黄氏家族回来了”——IT之家 12 月 19 日消息，彭博社今天（12 月 19 日）发布博文，报道称在 12 月初在美国华盛顿召开的 GT。综合信号：扩产、合作签约"
     },
     {
       "id": "超威半导体",
@@ -81,6 +81,13 @@
         "订单爆发小资本": false
       },
       "news_hits": [
+        {
+          "date": "2026-12-20",
+          "title": "内存短缺迫使全新游戏电脑配备二手 RAM",
+          "desc": "Unitcom 推出了 Memory Re 系列游戏 PC，将 AMD Ryzen 7 5700X CPU 与单个翻新 16GB DDR4-3200 内存模块配对。",
+          "link": "https://www.tomshardware.com/pc-components/ram/memory-shortage-pushes-brand-new-gaming-pcs-to-ship-with-used-ram-unitcom-pairs-a-single-refurbished-16gb-ddr4-stick-with-ryzen-chip-starting-at-usd1-112",
+          "source": "Tom's Hardware"
+        },
         {
           "date": "2026-12-19",
           "title": "得益于一名 Valve 开发者的帮助，已有 15 年历史的 AMD GPU 获得了 Vulkan 更新",
@@ -108,21 +115,14 @@
           "desc": "AceMagic 重新调整了其类似 NES 的 Retro X5 迷你电脑，这次配备了 AMD Ryzen AI 9 365，并配备了 32GB 焊接 LPDDR5-7500 RAM。它提供",
           "link": "https://www.tomshardware.com/desktops/mini-pcs/acemagic-retro-x5-2026-review",
           "source": "Tom's Hardware"
-        },
-        {
-          "date": "2026-12-17",
-          "title": "令人难以置信的华硕游戏 PC 促销，配备 64GB DDR5 的 9950X3D，售价 2,799 美元",
-          "desc": "目前，您可以在 B&H Photo 购买这款功能强大的基于 AMD 的 Asus Republic of Gamers 台式游戏电脑，节省 300 美元。里面装的是 9950X3D 和 RX 9070",
-          "link": "https://www.tomshardware.com/desktops/gaming-pcs/unbelievable-asus-gaming-pc-deal-ships-9950x3d-with-64gb-of-ddr5-for-usd2-799-get-usd300-off-9070xt-rig-with-2tb-ssd",
-          "source": "Tom's Hardware"
         }
       ],
       "notes": "",
       "source": "watchlist",
       "score": 2,
       "priority": true,
-      "last_news": "2026-12-19",
-      "news_digest": "近期动态：2026-12-19 得益于一名 Valve 开发者的帮助，已有 15 年历史的 AMD GPU 获得了 Vulkan 更新——一位致力于 AMD 驱动程序的 Valve 开发人员发布了一个更新，允许旧的低 VRAM GPU 更好地利用其有限的资源；2026-12-19 AMD 22 核“Medusa Point”APU 搭载 Radeon 960M 显卡——AMD 的下一代移动处理器可以将 10 核 Zen 6 APU 与 12 核小芯片结合起来，同时保留 RDNA 3.5 ；2026-12-19 Strix Halo 和 Gorgon Halo 仍在赢得新的设计胜利，但额外的 RAM 无法弥补 AMD 的计算差距——Strix Halo 的广泛普及并没有转化为在当地人工智能先驱者中的主导地位。 AMD 本地人工智能雄心的持续问题不在于。综合信号：新进供应链、合作签约"
+      "last_news": "2026-12-20",
+      "news_digest": "近期动态：2026-12-20 内存短缺迫使全新游戏电脑配备二手 RAM——Unitcom 推出了 Memory Re 系列游戏 PC，将 AMD Ryzen 7 5700X CPU 与单个翻新 ；2026-12-19 得益于一名 Valve 开发者的帮助，已有 15 年历史的 AMD GPU 获得了 Vulkan 更新——一位致力于 AMD 驱动程序的 Valve 开发人员发布了一个更新，允许旧的低 VRAM GPU 更好地利用其有限的资源；2026-12-19 AMD 22 核“Medusa Point”APU 搭载 Radeon 960M 显卡——AMD 的下一代移动处理器可以将 10 核 Zen 6 APU 与 12 核小芯片结合起来，同时保留 RDNA 3.5 。综合信号：新进供应链、合作签约"
     },
     {
       "id": "苹果",
@@ -145,6 +145,20 @@
       },
       "news_hits": [
         {
+          "date": "2026-12-20",
+          "title": "苹果新任 CEO 特努斯：不会急于调整战略，iPhone 的发展远未到尽头",
+          "desc": "IT之家 12 月 20 日消息，自接替蒂姆 · 库克（Tim Cook）出任苹果 CEO 以来，约翰 · 特努斯（John Ternus）首次到访伦敦，并在巴特西发电站内新近开业的 Apple Mu",
+          "link": "https://www.ithome.com/1/044/666.htm",
+          "source": "IT之家"
+        },
+        {
+          "date": "2026-12-20",
+          "title": "Perplexity 为苹果 Mac 版客户端上线 Engineering 编程智能体，支持一键导入 Codex 与 Claude Code 配置",
+          "desc": "IT之家 12 月 20 日消息，Perplexity 本周推出了面向 Mac 用户的 AI 编程智能体 Perplexity for Engineering，同时为 Perplexity Mac 应",
+          "link": "https://www.ithome.com/1/044/664.htm",
+          "source": "IT之家"
+        },
+        {
           "date": "2026-12-18",
           "title": "终结刘海设计：苹果 iPhone 18e 机模曝光，配灵动岛、相机控制按钮",
           "desc": "IT之家 12 月 18 日消息，消息源 @VadimYuryev 今天（12 月 18 日）在 X 平台发布推文，分享了一组渲染图， 展示了苹果 iPhone 18e 和 iPhone 18 两款手",
@@ -164,28 +178,14 @@
           "desc": "IT之家 12 月 15 日消息，在 10 月随 HomeView 发布之后，Apple Home Collection 智能家居配件直到今天才开始在苹果官网及线下零售店销售。 该系列产品由苹果与 L",
           "link": "https://www.ithome.com/1/042/482.htm",
           "source": "IT之家"
-        },
-        {
-          "date": "2026-12-15",
-          "title": "苹果首次在美国得州休斯敦工厂组装Mac mini",
-          "desc": "12月15日，苹果公司宣布，已在美国得克萨斯州休斯敦工厂启动Mac mini最终组装，并首次从该工厂发货，产品预计下周交付美国客户。该工厂此前已开始生产用于苹果数据中心的人工智能服务器，此次Mac m",
-          "link": "https://www.36kr.com/newsflashes/4113460424279809",
-          "source": "36氪快讯"
-        },
-        {
-          "date": "2026-12-14",
-          "title": "消息称苹果 2027 年升级私有云计算服务器：基于 M5 Ultra 强化云端 AI 算力",
-          "desc": "IT之家 12 月 14 日消息，近期不断有传闻表明，苹果正在推进其“私有云计算”（Private Cloud Compute）基础设施的升级计划。目前的服务器芯片基于 M2 Ultra 打造，但这一",
-          "link": "https://www.ithome.com/1/041/354.htm",
-          "source": "IT之家"
         }
       ],
       "notes": "",
       "source": "watchlist",
       "score": 2,
       "priority": true,
-      "last_news": "2026-12-18",
-      "news_digest": "近期动态：2026-12-18 终结刘海设计：苹果 iPhone 18e 机模曝光，配灵动岛、相机控制按钮——IT之家 12 月 18 日消息，消息源 @VadimYuryev 今天（12 月 18 日）在 X 平台发布推文，分享；2026-12-15 苹果 Apple Music 推出「自拍自唱」功能：用 iPhone 一边 K 歌一边录视频——IT之家 12 月 15 日消息，苹果今日宣布为 Apple Music 正式推出「自拍自唱」功能，用户在跟唱部分歌曲时；2026-12-15 Apple Home Collection 智能家居配件海外开售：含 LG 摄像头、门铃及智能门锁等——IT之家 12 月 15 日消息，在 10 月随 HomeView 发布之后，Apple Home Collection。综合信号：扩产、合作签约"
+      "last_news": "2026-12-20",
+      "news_digest": "近期动态：2026-12-20 苹果新任 CEO 特努斯：不会急于调整战略，iPhone 的发展远未到尽头——IT之家 12 月 20 日消息，自接替蒂姆 · 库克（Tim Cook）出任苹果 CEO 以来，约翰 · 特努斯（Jo；2026-12-20 Perplexity 为苹果 Mac 版客户端上线 Engineering 编程智能体，支持一键导入 Codex 与 Claude Code 配置——IT之家 12 月 20 日消息，Perplexity 本周推出了面向 Mac 用户的 AI 编程智能体 Perplex；2026-12-18 终结刘海设计：苹果 iPhone 18e 机模曝光，配灵动岛、相机控制按钮——IT之家 12 月 18 日消息，消息源 @VadimYuryev 今天（12 月 18 日）在 X 平台发布推文，分享。综合信号：扩产、合作签约"
     },
     {
       "id": "英特尔",
@@ -208,6 +208,20 @@
       },
       "news_hits": [
         {
+          "date": "2026-12-20",
+          "title": "装在室外空调装置内的游戏 PC 在 RTX 3080 GPU 上运行 30 摄氏度的冷却器",
+          "desc": "TrashBench 雕刻了一台旧 AC 室外机的内部结构，并在里面放入了 Intel Core i9-14900K 和 RTX 3080。",
+          "link": "https://www.tomshardware.com/pc-components/pc-cases/gaming-pc-stuffed-inside-an-outdoor-air-conditioning-unit-runs-30c-cooler-on-the-rtx-3080-gpu-intel-core-i9-14900k-cpu-temps-drop-to-20c",
+          "source": "Tom's Hardware"
+        },
+        {
+          "date": "2026-12-20",
+          "title": "开源工具为 AMD 和 Intel 游戏 PC 带来多线程 PhysX 效果",
+          "desc": "新的开源工具 UnhobbleX 解锁了对经典 PhysX PC 游戏的多线程 CPU 支持。它为 AMD 和 Intel 系统的游戏玩家提供了机会",
+          "link": "https://www.tomshardware.com/video-games/pc-gaming/open-source-tool-brings-multi-threaded-physx-effects-to-amd-and-intel-gaming-pcs-boosts-metro-last-light-to-245-fps-and-beats-gpu-acceleration",
+          "source": "Tom's Hardware"
+        },
+        {
           "date": "2026-12-19",
           "title": "宏碁 Predator Atlas 8 评测：迄今为止价格最优惠的 Arc G3 Extreme 手持设备，但价格仍然昂贵",
           "desc": "宏碁 Predator Atlas 8 在 1200p 分辨率下与 MSI Claw 8 EX AI+ 和英特尔 Arc G3 Extreme 相匹配，价格便宜 350 美元，为 1,449.99 美",
@@ -227,28 +241,49 @@
           "desc": "IT之家 12 月 18 日消息，铭瑄 (Maxsun) 昨日发布视频，预览介绍了旗下 eSport“电竞”系列英特尔 Z990 主板新品。 从上图可以看出，该主板采用 Micro-ATX 板型，设有",
           "link": "https://www.ithome.com/1/043/841.htm",
           "source": "IT之家"
-        },
-        {
-          "date": "2026-12-18",
-          "title": "铭瑄推出 MS-iCraft Z890 Vertex Pro 主板，集成独立时钟发生器",
-          "desc": "IT之家 12 月 18 日消息，铭瑄 (Maxsun) 本月 14 日上线了“电竞之心”MS-iCraft Z890 Vertex Pro“珠峰”主板。 作为英特尔 Z890 芯片组生命周期后期的改",
-          "link": "https://www.ithome.com/1/043/826.htm",
-          "source": "IT之家"
-        },
-        {
-          "date": "2026-12-17",
-          "title": "英特尔即将推出的 Nova Lake Core Ultra 7 4850K 在泄露的多核测试中比上一代旗舰 270K Plus 领先 10%",
-          "desc": "泄露的多核基准测试显示，英特尔的 Core Ultra 7 4850K 比 Core Ultra 7 270K Plus 性能高出 10%，而早期的 Core Ultra 5 4650KF 样本则落后",
-          "link": "https://www.tomshardware.com/pc-components/cpus/core-ultra-7-4850k-tops-270k-plus-by-10-percent-in-leaked-multi-core-test-yet-core-ultra-5-4650kf-sample-stumbles",
-          "source": "Tom's Hardware"
         }
       ],
       "notes": "",
       "source": "watchlist",
       "score": 1,
       "priority": false,
-      "last_news": "2026-12-19",
-      "news_digest": "近期动态：2026-12-19 宏碁 Predator Atlas 8 评测：迄今为止价格最优惠的 Arc G3 Extreme 手持设备，但价格仍然昂贵——宏碁 Predator Atlas 8 在 1200p 分辨率下与 MSI Claw 8 EX AI+ 和英特尔 Arc；2026-12-18 泄露的英特尔 Nova Lake“die shot”展示了巨大的 144 MB 游戏加速 L3 缓存——新泄露的英特尔 Nova Lake 桌面 CPU 渲染图似乎证实了有关 144 MB“BFC”缓存的传言。这次 CPU ；2026-12-18 Micro-ATX 板型 Z990 主板首曝，铭瑄预览 eSport 系列新品——IT之家 12 月 18 日消息，铭瑄 (Maxsun) 昨日发布视频，预览介绍了旗下 eSport“电竞”系列英特尔 。综合信号：扩产"
+      "last_news": "2026-12-20",
+      "news_digest": "近期动态：2026-12-20 装在室外空调装置内的游戏 PC 在 RTX 3080 GPU 上运行 30 摄氏度的冷却器——TrashBench 雕刻了一台旧 AC 室外机的内部结构，并在里面放入了 Intel Core i9-14900K 和；2026-12-20 开源工具为 AMD 和 Intel 游戏 PC 带来多线程 PhysX 效果——新的开源工具 UnhobbleX 解锁了对经典 PhysX PC 游戏的多线程 CPU 支持。它为 AMD 和 Inte；2026-12-19 宏碁 Predator Atlas 8 评测：迄今为止价格最优惠的 Arc G3 Extreme 手持设备，但价格仍然昂贵——宏碁 Predator Atlas 8 在 1200p 分辨率下与 MSI Claw 8 EX AI+ 和英特尔 Arc。综合信号：扩产"
+    },
+    {
+      "id": "沪电股份",
+      "name": "沪电股份",
+      "pool": "PCB",
+      "profile": {
+        "主营": "",
+        "下游": "",
+        "营收区间": "",
+        "账期": "",
+        "适配场景": ""
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [
+        {
+          "date": "2026-12-20",
+          "title": "近一周76只个股获机构调研 机器人概念股、千亿市值AI硬件龙头均获调研",
+          "desc": "近一周（12月12日至18日），有76只个股获机构调研，其中20股获得10家及以上机构调研。东微半导获调研的机构数量最多，有68家机构参与调研，包括23家证券公司、16家基金、5家保险机构等。海伦哲、",
+          "link": "https://www.36kr.com/newsflashes/4119851931963392",
+          "source": "36氪快讯"
+        }
+      ],
+      "notes": "",
+      "source": "watchlist",
+      "score": 0,
+      "priority": false,
+      "last_news": "2026-12-20",
+      "news_digest": "近期动态：2026-12-20 近一周76只个股获机构调研 机器人概念股、千亿市值AI硬件龙头均获调研——近一周（12月12日至18日），有76只个股获机构调研，其中20股获得10家及以上机构调研。东微半导获调研的机构数量最多"
     },
     {
       "id": "美光科技",
@@ -1690,33 +1725,6 @@
       "id": "瑞可达",
       "name": "瑞可达",
       "pool": "连接器",
-      "profile": {
-        "主营": "",
-        "下游": "",
-        "营收区间": "",
-        "账期": "",
-        "适配场景": ""
-      },
-      "signals": {
-        "扩产": false,
-        "新进供应链": false,
-        "合作签约": false,
-        "备货囤货": false,
-        "账期拉长": false,
-        "订单爆发小资本": false
-      },
-      "news_hits": [],
-      "notes": "",
-      "source": "watchlist",
-      "score": 0,
-      "priority": false,
-      "last_news": "",
-      "news_digest": ""
-    },
-    {
-      "id": "沪电股份",
-      "name": "沪电股份",
-      "pool": "PCB",
       "profile": {
         "主营": "",
         "下游": "",
