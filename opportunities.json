@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 01:59",
+  "updated_at": "2026-12-21 02:20",
   "companies": [
     {
       "id": "英伟达",
@@ -18,6 +18,20 @@
         "订单爆发小资本": false
       },
       "news_hits": [
+        {
+          "date": "2026-12-21",
+          "title": "美国因芯片走私将三家英伟达支持的日本人工智能公司列入黑名单，并将其添加到实体名单中",
+          "desc": "总部位于东京的公司 Ubitus、Visual Technology 和 NHP Solution 被添加到出口管制名单中，这使得他们很难甚至不可能购买",
+          "link": "https://www.tomshardware.com/tech-industry/policy/us-blacklists-three-nvidia-backed-japanese-ai-firms-for-chip-smuggling-adds-them-to-entity-list-move-comes-amid-scrutiny-of-nvidia-commerce-sec-lutnick-for-chip-smuggling",
+          "source": "Tom's Hardware"
+        },
+        {
+          "date": "2026-12-21",
+          "title": "大模型摆脱矩阵乘法，研究人员借助英特尔类脑芯片将 AI 推理能耗降低逾 96%",
+          "desc": "IT之家 12 月 21 日消息，尽管 AI 推理对算力的需求低于模型训练，但大规模部署仍需消耗大量电力。为了降低 AI 服务的响应延迟，开发商正考虑在美国各地建设微型数据中心。 就连英伟达也在考虑将",
+          "link": "https://www.ithome.com/1/044/876.htm",
+          "source": "IT之家"
+        },
         {
           "date": "2026-12-20",
           "title": "Nvidia 的新规则迫使 AI 云追踪谁真正租用了他们的 AI GPU",
@@ -38,28 +52,14 @@
           "desc": "IT之家 12 月 19 日消息，彭博社今天（12 月 19 日）发布博文，报道称在 12 月初在美国华盛顿召开的 GTC 大会上， 除了英伟达首席执行官黄仁勋“突袭”外 ， 其女儿黄敏珊（Madis",
           "link": "https://www.ithome.com/1/044/388.htm",
           "source": "IT之家"
-        },
-        {
-          "date": "2026-12-19",
-          "title": "美股三大指数集体收涨，Anthropic市值突破2万亿美元",
-          "desc": "36氪获悉，12月18日收盘，美股三大指数集体上涨，纳指涨1.92%，标普500指数涨1.46%，道指涨1.23%。大型科技股集体走强，Anthropic涨超12%，总市值突破2万亿美元，特斯拉涨超4",
-          "link": "https://www.36kr.com/newsflashes/4118445388828932",
-          "source": "36氪快讯"
-        },
-        {
-          "date": "2026-12-19",
-          "title": "英伟达董事会告诉国会，在黄仁勋辞职一天后，它与特朗普政府进行了交谈",
-          "desc": "黄仁勋辞去首席执行官职务的第二天，英伟达董事会成员开始与特朗普政府对话，并且没有明确的替代人选。",
-          "link": "https://www.tomshardware.com/tech-industry/big-tech/nvidia-reinstated-jensen-huang-because-it-was-worried-about-the-companys-future-a-letter-to-congress-shows-it-had-no-other-replacement",
-          "source": "Tom's Hardware"
         }
       ],
       "notes": "",
       "source": "seed",
       "score": 2,
       "priority": true,
-      "last_news": "2026-12-20",
-      "news_digest": "近期动态：2026-12-20 Nvidia 的新规则迫使 AI 云追踪谁真正租用了他们的 AI GPU——Nvidia 将未经授权访问其硬件的责任转嫁给了云服务提供商。；2026-12-20 免费开源工具使 Nvidia 游戏笔记本电脑恢复了 210 MHz 的性能，功率读数达到不可能的 752W——一个免费的 GitHub 工具通过解决错误的功率读数问题，使 Nvidia GeForce 笔记本电脑 GPU 再次卡在；2026-12-19 父女联手打响声誉保卫战：黄仁勋女儿现身英伟达 GTC 大会，宣告“黄氏家族回来了”——IT之家 12 月 19 日消息，彭博社今天（12 月 19 日）发布博文，报道称在 12 月初在美国华盛顿召开的 GT。综合信号：扩产、合作签约"
+      "last_news": "2026-12-21",
+      "news_digest": "近期动态：2026-12-21 美国因芯片走私将三家英伟达支持的日本人工智能公司列入黑名单，并将其添加到实体名单中——总部位于东京的公司 Ubitus、Visual Technology 和 NHP Solution 被添加到出口管制名单；2026-12-21 大模型摆脱矩阵乘法，研究人员借助英特尔类脑芯片将 AI 推理能耗降低逾 96%——IT之家 12 月 21 日消息，尽管 AI 推理对算力的需求低于模型训练，但大规模部署仍需消耗大量电力。为了降低 AI；2026-12-20 Nvidia 的新规则迫使 AI 云追踪谁真正租用了他们的 AI GPU——Nvidia 将未经授权访问其硬件的责任转嫁给了云服务提供商。。综合信号：扩产、合作签约"
     },
     {
       "id": "超威半导体",
@@ -81,6 +81,13 @@
         "订单爆发小资本": false
       },
       "news_hits": [
+        {
+          "date": "2026-12-21",
+          "title": "AMD 在单个 192GB Ryzen 芯片上运行 DeepSeek 的 7630 亿参数 AI 模型",
+          "desc": "AMD 表示，192GB Ryzen AI Max+ PRO 495 能够以每秒高达 32 个令牌的速度运行 DeepSeek V4.1 Flash，其查找表位于 SSD 上。",
+          "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/amd-runs-deepseeks-massive-763-billion-parameter-flash-ai-model-on-a-single-192gb-ryzen-chip-by-keeping-a-135gb-lookup-table-on-the-ssd-hits-up-to-32-tokens-per-second-with-a-drafter",
+          "source": "Tom's Hardware"
+        },
         {
           "date": "2026-12-20",
           "title": "内存短缺迫使全新游戏电脑配备二手 RAM",
@@ -108,21 +115,14 @@
           "desc": "Strix Halo 的广泛普及并没有转化为在当地人工智能先驱者中的主导地位。 AMD 本地人工智能雄心的持续问题不在于采用",
           "link": "https://www.tomshardware.com/desktops/mini-pcs/strix-halo-and-gorgon-halo-are-still-scoring-new-design-wins-but-extra-ram-cant-fix-amds-compute-gap-nvidias-gb10-and-apple-silicon-squeeze-amds-uma-socs-on-performance-despite-early-start",
           "source": "Tom's Hardware"
-        },
-        {
-          "date": "2026-12-18",
-          "title": "AceMagic Retro X5 2026 评测：现代 Ryzen 肌肉隐藏在怀旧的塑料盒中",
-          "desc": "AceMagic 重新调整了其类似 NES 的 Retro X5 迷你电脑，这次配备了 AMD Ryzen AI 9 365，并配备了 32GB 焊接 LPDDR5-7500 RAM。它提供",
-          "link": "https://www.tomshardware.com/desktops/mini-pcs/acemagic-retro-x5-2026-review",
-          "source": "Tom's Hardware"
         }
       ],
       "notes": "",
       "source": "watchlist",
       "score": 2,
       "priority": true,
-      "last_news": "2026-12-20",
-      "news_digest": "近期动态：2026-12-20 内存短缺迫使全新游戏电脑配备二手 RAM——Unitcom 推出了 Memory Re 系列游戏 PC，将 AMD Ryzen 7 5700X CPU 与单个翻新 ；2026-12-19 得益于一名 Valve 开发者的帮助，已有 15 年历史的 AMD GPU 获得了 Vulkan 更新——一位致力于 AMD 驱动程序的 Valve 开发人员发布了一个更新，允许旧的低 VRAM GPU 更好地利用其有限的资源；2026-12-19 AMD 22 核“Medusa Point”APU 搭载 Radeon 960M 显卡——AMD 的下一代移动处理器可以将 10 核 Zen 6 APU 与 12 核小芯片结合起来，同时保留 RDNA 3.5 。综合信号：新进供应链、合作签约"
+      "last_news": "2026-12-21",
+      "news_digest": "近期动态：2026-12-21 AMD 在单个 192GB Ryzen 芯片上运行 DeepSeek 的 7630 亿参数 AI 模型——AMD 表示，192GB Ryzen AI Max+ PRO 495 能够以每秒高达 32 个令牌的速度运行 DeepS；2026-12-20 内存短缺迫使全新游戏电脑配备二手 RAM——Unitcom 推出了 Memory Re 系列游戏 PC，将 AMD Ryzen 7 5700X CPU 与单个翻新 ；2026-12-19 得益于一名 Valve 开发者的帮助，已有 15 年历史的 AMD GPU 获得了 Vulkan 更新——一位致力于 AMD 驱动程序的 Valve 开发人员发布了一个更新，允许旧的低 VRAM GPU 更好地利用其有限的资源。综合信号：新进供应链、合作签约"
     },
     {
       "id": "苹果",
@@ -144,6 +144,13 @@
         "订单爆发小资本": false
       },
       "news_hits": [
+        {
+          "date": "2026-12-21",
+          "title": "开发者为 OPPO Pad Mini 近乎完美移植苹果 macOS 27.3，虚拟键盘 / 原彩显示 / 手写笔 / 自动旋屏都能用",
+          "desc": "IT之家 12 月 21 日消息，开发者 GuangYiDing 联手 hikkiflove 和 NEORUAA，成功将苹果 macOS 27.3 适配至 OPPO Pad Mini，并针对触控屏、虚",
+          "link": "https://www.ithome.com/1/044/890.htm",
+          "source": "IT之家"
+        },
         {
           "date": "2026-12-20",
           "title": "苹果新任 CEO 特努斯：不会急于调整战略，iPhone 的发展远未到尽头",
@@ -171,21 +178,14 @@
           "desc": "IT之家 12 月 15 日消息，苹果今日宣布为 Apple Music 正式推出「自拍自唱」功能，用户在跟唱部分歌曲时，可以通过 iPhone 前置摄像头录制自己的演唱视频，并将片段分享给亲朋好友。",
           "link": "https://www.ithome.com/1/042/491.htm",
           "source": "IT之家"
-        },
-        {
-          "date": "2026-12-15",
-          "title": "Apple Home Collection 智能家居配件海外开售：含 LG 摄像头、门铃及智能门锁等",
-          "desc": "IT之家 12 月 15 日消息，在 10 月随 HomeView 发布之后，Apple Home Collection 智能家居配件直到今天才开始在苹果官网及线下零售店销售。 该系列产品由苹果与 L",
-          "link": "https://www.ithome.com/1/042/482.htm",
-          "source": "IT之家"
         }
       ],
       "notes": "",
       "source": "watchlist",
       "score": 2,
       "priority": true,
-      "last_news": "2026-12-20",
-      "news_digest": "近期动态：2026-12-20 苹果新任 CEO 特努斯：不会急于调整战略，iPhone 的发展远未到尽头——IT之家 12 月 20 日消息，自接替蒂姆 · 库克（Tim Cook）出任苹果 CEO 以来，约翰 · 特努斯（Jo；2026-12-20 Perplexity 为苹果 Mac 版客户端上线 Engineering 编程智能体，支持一键导入 Codex 与 Claude Code 配置——IT之家 12 月 20 日消息，Perplexity 本周推出了面向 Mac 用户的 AI 编程智能体 Perplex；2026-12-18 终结刘海设计：苹果 iPhone 18e 机模曝光，配灵动岛、相机控制按钮——IT之家 12 月 18 日消息，消息源 @VadimYuryev 今天（12 月 18 日）在 X 平台发布推文，分享。综合信号：扩产、合作签约"
+      "last_news": "2026-12-21",
+      "news_digest": "近期动态：2026-12-21 开发者为 OPPO Pad Mini 近乎完美移植苹果 macOS 27.3，虚拟键盘 / 原彩显示 / 手写笔 / 自动旋屏都能用——IT之家 12 月 21 日消息，开发者 GuangYiDing 联手 hikkiflove 和 NEORUAA，成功将；2026-12-20 苹果新任 CEO 特努斯：不会急于调整战略，iPhone 的发展远未到尽头——IT之家 12 月 20 日消息，自接替蒂姆 · 库克（Tim Cook）出任苹果 CEO 以来，约翰 · 特努斯（Jo；2026-12-20 Perplexity 为苹果 Mac 版客户端上线 Engineering 编程智能体，支持一键导入 Codex 与 Claude Code 配置——IT之家 12 月 20 日消息，Perplexity 本周推出了面向 Mac 用户的 AI 编程智能体 Perplex。综合信号：扩产、合作签约"
     },
     {
       "id": "英特尔",
@@ -208,6 +208,20 @@
       },
       "news_hits": [
         {
+          "date": "2026-12-21",
+          "title": "Intel 支持的开源 AV2 编码器现已可供测试",
+          "desc": "SVT-AV2 发布，潜在采用者现在可以评估 AV2 编码器的可行性。",
+          "link": "https://www.tomshardware.com/service-providers/streaming/intel-backed-open-source-av2-encoder-is-now-available-for-testing-aomedia-claims-av2-is-typically-30-percent-more-efficient-than-av1",
+          "source": "Tom's Hardware"
+        },
+        {
+          "date": "2026-12-21",
+          "title": "Radxa 推出 X5 单板计算机：N150 + RP2350，标准信用卡级尺寸",
+          "desc": "IT之家 12 月 21 日消息，Radxa（瑞莎）近日推出单板计算机 (SBC) 新品 X5。这一型号 基于英特尔 N150 四核 \"Twin Lake\" 处理器 ，搭配 Raspberry Pi ",
+          "link": "https://www.ithome.com/1/044/872.htm",
+          "source": "IT之家"
+        },
+        {
           "date": "2026-12-20",
           "title": "装在室外空调装置内的游戏 PC 在 RTX 3080 GPU 上运行 30 摄氏度的冷却器",
           "desc": "TrashBench 雕刻了一台旧 AC 室外机的内部结构，并在里面放入了 Intel Core i9-14900K 和 RTX 3080。",
@@ -227,28 +241,214 @@
           "desc": "宏碁 Predator Atlas 8 在 1200p 分辨率下与 MSI Claw 8 EX AI+ 和英特尔 Arc G3 Extreme 相匹配，价格便宜 350 美元，为 1,449.99 美",
           "link": "https://www.tomshardware.com/video-games/handheld-gaming/acer-predator-atlas-8-review-the-best-priced-arc-g3-extreme-handheld-yet-but-still-pricey",
           "source": "Tom's Hardware"
-        },
-        {
-          "date": "2026-12-18",
-          "title": "泄露的英特尔 Nova Lake“die shot”展示了巨大的 144 MB 游戏加速 L3 缓存",
-          "desc": "新泄露的英特尔 Nova Lake 桌面 CPU 渲染图似乎证实了有关 144 MB“BFC”缓存的传言。这次 CPU 的大幅升级应该有助于英特尔挽回颓势。",
-          "link": "https://www.tomshardware.com/pc-components/cpus/leaked-intel-nova-lake-die-shot-shows-off-massive-144-mb-game-boosting-l3-cache-bfc-cache-and-tiled-cpu-layout-to-challenge-amds-stacked-x3d-tech",
-          "source": "Tom's Hardware"
-        },
-        {
-          "date": "2026-12-18",
-          "title": "Micro-ATX 板型 Z990 主板首曝，铭瑄预览 eSport 系列新品",
-          "desc": "IT之家 12 月 18 日消息，铭瑄 (Maxsun) 昨日发布视频，预览介绍了旗下 eSport“电竞”系列英特尔 Z990 主板新品。 从上图可以看出，该主板采用 Micro-ATX 板型，设有",
-          "link": "https://www.ithome.com/1/043/841.htm",
-          "source": "IT之家"
         }
       ],
       "notes": "",
       "source": "watchlist",
       "score": 1,
       "priority": false,
-      "last_news": "2026-12-20",
-      "news_digest": "近期动态：2026-12-20 装在室外空调装置内的游戏 PC 在 RTX 3080 GPU 上运行 30 摄氏度的冷却器——TrashBench 雕刻了一台旧 AC 室外机的内部结构，并在里面放入了 Intel Core i9-14900K 和；2026-12-20 开源工具为 AMD 和 Intel 游戏 PC 带来多线程 PhysX 效果——新的开源工具 UnhobbleX 解锁了对经典 PhysX PC 游戏的多线程 CPU 支持。它为 AMD 和 Inte；2026-12-19 宏碁 Predator Atlas 8 评测：迄今为止价格最优惠的 Arc G3 Extreme 手持设备，但价格仍然昂贵——宏碁 Predator Atlas 8 在 1200p 分辨率下与 MSI Claw 8 EX AI+ 和英特尔 Arc。综合信号：扩产"
+      "last_news": "2026-12-21",
+      "news_digest": "近期动态：2026-12-21 Intel 支持的开源 AV2 编码器现已可供测试——SVT-AV2 发布，潜在采用者现在可以评估 AV2 编码器的可行性。；2026-12-21 Radxa 推出 X5 单板计算机：N150 + RP2350，标准信用卡级尺寸——IT之家 12 月 21 日消息，Radxa（瑞莎）近日推出单板计算机 (SBC) 新品 X5。这一型号 基于英特尔 N；2026-12-20 装在室外空调装置内的游戏 PC 在 RTX 3080 GPU 上运行 30 摄氏度的冷却器——TrashBench 雕刻了一台旧 AC 室外机的内部结构，并在里面放入了 Intel Core i9-14900K 和。综合信号：扩产"
+    },
+    {
+      "id": "华为",
+      "name": "华为",
+      "pool": "MLCC代理",
+      "profile": {
+        "主营": "终端/ICT 龙头",
+        "适配场景": "观察：终端需求与国产供应链"
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "合作签约": true,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [
+        {
+          "date": "2026-12-21",
+          "title": "A股华为算力概念震荡反弹，浙大网新涨停，彩讯股份、云天励飞、华宇软件、天源迪科、云鼎科技、常山北明跟涨。",
+          "desc": "A股华为算力概念震荡反弹，浙大网新涨停，彩讯股份、云天励飞、华宇软件、天源迪科、云鼎科技、常山北明跟涨。",
+          "link": "#",
+          "source": "金十数据"
+        },
+        {
+          "date": "2026-12-21",
+          "title": "网友许愿 OSTA 小直屏手机：华为星芒刘赫直言“努力规划了好几次了，真的叫好不叫座”",
+          "desc": "IT之家 12 月 21 日消息，华为全新子品牌星芒 OSTA 及品牌首款机型已于今年 11 月正式发布。华为星芒品牌总经理刘赫随后开通了微博，解答用户疑惑。而他也因不回避热议问题而被网友所熟知。 ▲",
+          "link": "https://www.ithome.com/1/044/873.htm",
+          "source": "IT之家"
+        },
+        {
+          "date": "2026-12-16",
+          "title": "中国移动拟266亿元采购AI超节点设备 中标供应商均为华为昇腾合作伙伴",
+          "desc": "中国移动下半年两批超节点设备集采金额合计约383亿元，中国电信同期启动的百亿元级集采亦已公示中标候选人 【财新网】 12月15日，中国移动（600941.SH/00941.HK）公示2026年至202",
+          "link": "https://www.caixin.com/2026-12-16/102516070.html",
+          "source": "财新"
+        },
+        {
+          "date": "2026-12-14",
+          "title": "Huawei to detail new 64-channel, 4,096-bit custom HBM at trade show",
+          "desc": "Huawei set to detail its custom high-bandwidth memory with a 4,096 interface at the ISSCC 2027.",
+          "link": "https://www.tomshardware.com/pc-components/dram/huawei-to-detail-new-64-channel-4-096-bit-custom-hbm-at-trade-show-5-layer-hybrid-bonded-design-doubles-hbm4-width-to-bypass-chinas-process-limits",
+          "source": "Tom's Hardware"
+        },
+        {
+          "date": "2026-12-14",
+          "title": "华为2026年营收将首次突破万亿元 昇腾芯片发货量超过百万",
+          "desc": "财新了解到，华为计算业务今年营收已突破1000亿元，研发投入也首次超过无线业务 【财新网】 “华为经受住了最严峻的考验，今年公司经营稳健，规模有望突破历史最高值，超过万亿人民币，整体好于预期。”近日，",
+          "link": "https://www.caixin.com/2026-12-14/102515234.html",
+          "source": "财新"
+        }
+      ],
+      "notes": "",
+      "source": "seed",
+      "score": 1,
+      "priority": false,
+      "last_news": "2026-12-21",
+      "news_digest": "近期动态：2026-12-21 A股华为算力概念震荡反弹，浙大网新涨停，彩讯股份、云天励飞、华宇软件、天源迪科、云鼎科技、常山北明跟涨。——A股华为算力概念震荡反弹，浙大网新涨停，彩讯股份、云天励飞、华宇软件、天源迪科、云鼎科技、常山北明跟涨。；2026-12-21 网友许愿 OSTA 小直屏手机：华为星芒刘赫直言“努力规划了好几次了，真的叫好不叫座”——IT之家 12 月 21 日消息，华为全新子品牌星芒 OSTA 及品牌首款机型已于今年 11 月正式发布。华为星芒品牌总；2026-12-16 中国移动拟266亿元采购AI超节点设备 中标供应商均为华为昇腾合作伙伴——中国移动下半年两批超节点设备集采金额合计约383亿元，中国电信同期启动的百亿元级集采亦已公示中标候选人 【财新网】 12。综合信号：合作签约"
+    },
+    {
+      "id": "德州仪器",
+      "name": "德州仪器",
+      "pool": "电源IC",
+      "profile": {
+        "主营": "",
+        "下游": "",
+        "营收区间": "",
+        "账期": "",
+        "适配场景": ""
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [
+        {
+          "date": "2026-12-21",
+          "title": "功耗 320W：微星推出 GeForce RTX 3070 Ti VENTUS 3X Plus 8G (OC) 显卡",
+          "desc": "IT之家 12 月 21 日消息，微星 (MSI) 近期推出了 GeForce RTX 3070 Ti VENTUS 3X Plus 8G 显卡，提供标准和超频 (OC) 变体。从当前的时间来看， 这",
+          "link": "https://www.ithome.com/1/044/879.htm",
+          "source": "IT之家"
+        },
+        {
+          "date": "2026-12-18",
+          "title": "“经典”回归：耕升推出 GeForce RTX 3070 Ti 追风 X3 OC 显卡",
+          "desc": "IT之家 12 月 18 日消息，耕升 (Gainward) 现已在电商平台上架 GeForce RTX 3070 Ti 追风 X3 OC 显卡。其配备 8GB GDDR6X 显存， 标价 3,649",
+          "link": "https://www.ithome.com/1/043/824.htm",
+          "source": "IT之家"
+        }
+      ],
+      "notes": "",
+      "source": "watchlist",
+      "score": 0,
+      "priority": false,
+      "last_news": "2026-12-21",
+      "news_digest": "近期动态：2026-12-21 功耗 320W：微星推出 GeForce RTX 3070 Ti VENTUS 3X Plus 8G (OC) 显卡——IT之家 12 月 21 日消息，微星 (MSI) 近期推出了 GeForce RTX 3070 Ti VENTUS 3；2026-12-18 “经典”回归：耕升推出 GeForce RTX 3070 Ti 追风 X3 OC 显卡——IT之家 12 月 18 日消息，耕升 (Gainward) 现已在电商平台上架 GeForce RTX 3070 Ti"
+    },
+    {
+      "id": "高通",
+      "name": "高通",
+      "pool": "连接器",
+      "profile": {
+        "主营": "",
+        "下游": "",
+        "营收区间": "",
+        "账期": "",
+        "适配场景": ""
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [
+        {
+          "date": "2026-12-21",
+          "title": "实测 Skydive，CyboPal Lab发布DuplexCUA-Bench发布",
+          "desc": "近日，CyboPal Lab 联合中科院、清华、华科等机构研究人员发布全双工电脑操作基准 DuplexCUA-Bench，实测含 OpenAI Skydive 在内的10个系统。9款实时语音系统在英文",
+          "link": "https://www.36kr.com/newsflashes/4120279236349959",
+          "source": "36氪快讯"
+        },
+        {
+          "date": "2026-12-17",
+          "title": "【市场动态】贝森特：美联储过于关注过去",
+          "desc": "美联储决策者在拜登政府时期的高通胀环境下“栽过跟头，辜负了美国人民”,“如今一直盯着自己脚下，这会让他们栽更多跟头”",
+          "link": "https://database.caixin.com/2026-12-17/102516317.html",
+          "source": "财新"
+        },
+        {
+          "date": "2026-12-15",
+          "title": "海光发布国产高端GPU深算四号（DCU-4G）",
+          "desc": "36氪获悉，12月15日，在北京举行的光合组织2026人工智能创新大会（HAIC 2026）上，海光信息发布新一代加速芯片深算四号（DCU-4G）。面向前沿大模型训练、高通量推理及多智能体协作，深算四",
+          "link": "https://www.36kr.com/newsflashes/4113409743291913",
+          "source": "36氪快讯"
+        },
+        {
+          "date": "2026-12-14",
+          "title": "“百曜科技”完成连续两轮融资",
+          "desc": "36氪获悉，12月14日，“百曜科技”宣布完成连续两轮融资，股东方包括华控基金、康君资本、零一创投、凯泰资本、齐济投资。公司在半年内已相继完成四轮融资交割。资金将重点用于虚拟细胞底层算法创新、两条独家",
+          "link": "https://www.36kr.com/newsflashes/4111380998997509",
+          "source": "36氪快讯"
+        },
+        {
+          "date": "2026-12-14",
+          "title": "海光信息：新一代 DCU 深算四号发布，满足大规模参数的模型训练及高并发云端推理场景",
+          "desc": "IT之家 12 月 14 日消息，海光信息今日公告，海光发布自主研发的新一代深度计算处理器（DCU）产品“深算四号（DCU-4G）”，目前处于客户送样及生态适配阶段。 深算四号延续了海光 DCU 系列",
+          "link": "https://www.ithome.com/1/041/745.htm",
+          "source": "IT之家"
+        }
+      ],
+      "notes": "",
+      "source": "watchlist",
+      "score": 0,
+      "priority": false,
+      "last_news": "2026-12-21",
+      "news_digest": "近期动态：2026-12-21 实测 Skydive，CyboPal Lab发布DuplexCUA-Bench发布——近日，CyboPal Lab 联合中科院、清华、华科等机构研究人员发布全双工电脑操作基准 DuplexCUA-Bench；2026-12-17 【市场动态】贝森特：美联储过于关注过去——美联储决策者在拜登政府时期的高通胀环境下“栽过跟头，辜负了美国人民”,“如今一直盯着自己脚下，这会让他们栽更多跟头”；2026-12-15 海光发布国产高端GPU深算四号（DCU-4G）——36氪获悉，12月15日，在北京举行的光合组织2026人工智能创新大会（HAIC 2026）上，海光信息发布新一代加速芯"
+    },
+    {
+      "id": "烽火通信",
+      "name": "烽火通信",
+      "pool": "液冷散热",
+      "profile": {
+        "主营": "",
+        "下游": "",
+        "营收区间": "",
+        "账期": "",
+        "适配场景": ""
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [
+        {
+          "date": "2026-12-21",
+          "title": "烽火通信旗下长江计算中标中国移动新一代人工智能超节点设备集采项目 中标金额约31.78亿元",
+          "desc": "金十数据12月21日讯，近日，中国移动2026年至2027年新一代人工智能超节点设备（第二批）集中采购项目中标结果公布。烽火通信旗下长江计算成功中标，中标金额约31.78亿元（含税）。本次中标产品为长",
+          "link": "#",
+          "source": "金十数据"
+        }
+      ],
+      "notes": "",
+      "source": "news",
+      "score": 0,
+      "priority": false,
+      "last_news": "2026-12-21",
+      "news_digest": "近期动态：2026-12-21 烽火通信旗下长江计算中标中国移动新一代人工智能超节点设备集采项目 中标金额约31.78亿元——金十数据12月21日讯，近日，中国移动2026年至2027年新一代人工智能超节点设备（第二批）集中采购项目中标结果公布。"
     },
     {
       "id": "沪电股份",
@@ -406,41 +606,6 @@
       "news_digest": "近期动态：2026-12-19 美股大型科技股盘前涨跌不一，美光科技跌超5%——36氪获悉，美股大型科技股盘前涨跌不一，截至发稿，美光科技、闪迪跌超5%，SK海力士跌超4%，谷歌跌0.82%，英伟达跌；2026-12-17 SK 海力士计划斥资 31 亿美元建设首家日本芯片封装工厂和研发中心——据报道，SK海力士打算在日本建立后端工厂，或许是为了开发下一代先进内存封装技术。；2026-12-17 <span class=\"section-news\">1. 美光与苹果签署85亿美元美国制造存储芯片协议。</span><br/><span class=\"section-news\">2. 长约到期迎涨价窗口，大摩：美光HBM...——1. 美光与苹果签署85亿美元美国制造存储芯片协议。 2. 长约到期迎涨价窗口，大摩：美光HBM售价明年有望翻倍。 3."
     },
     {
-      "id": "德州仪器",
-      "name": "德州仪器",
-      "pool": "电源IC",
-      "profile": {
-        "主营": "",
-        "下游": "",
-        "营收区间": "",
-        "账期": "",
-        "适配场景": ""
-      },
-      "signals": {
-        "扩产": false,
-        "新进供应链": false,
-        "合作签约": false,
-        "备货囤货": false,
-        "账期拉长": false,
-        "订单爆发小资本": false
-      },
-      "news_hits": [
-        {
-          "date": "2026-12-18",
-          "title": "“经典”回归：耕升推出 GeForce RTX 3070 Ti 追风 X3 OC 显卡",
-          "desc": "IT之家 12 月 18 日消息，耕升 (Gainward) 现已在电商平台上架 GeForce RTX 3070 Ti 追风 X3 OC 显卡。其配备 8GB GDDR6X 显存， 标价 3,649",
-          "link": "https://www.ithome.com/1/043/824.htm",
-          "source": "IT之家"
-        }
-      ],
-      "notes": "",
-      "source": "watchlist",
-      "score": 0,
-      "priority": false,
-      "last_news": "2026-12-18",
-      "news_digest": "近期动态：2026-12-18 “经典”回归：耕升推出 GeForce RTX 3070 Ti 追风 X3 OC 显卡——IT之家 12 月 18 日消息，耕升 (Gainward) 现已在电商平台上架 GeForce RTX 3070 Ti"
-    },
-    {
       "id": "三星电子",
       "name": "三星电子",
       "pool": "存储模组",
@@ -478,122 +643,6 @@
       "priority": false,
       "last_news": "2026-12-17",
       "news_digest": "近期动态：2026-12-17 三星拟在德克萨斯州半导体业务追加近960亿美元投资——三星电子公司宣布，计划在美国德克萨斯州的半导体业务上追加近960亿美元的投资，其中包括新建三座芯片制造工厂。此项投资计划；2026-12-13 三星电子李在镕之女入职谷歌担任数据科学家——据报道，三星电子会长李在镕之女李沅珠于本周初入职，在加州山景城的谷歌总部担任数据科学家。 报道称，她今年夏天从芝加哥大学。综合信号：扩产"
-    },
-    {
-      "id": "高通",
-      "name": "高通",
-      "pool": "连接器",
-      "profile": {
-        "主营": "",
-        "下游": "",
-        "营收区间": "",
-        "账期": "",
-        "适配场景": ""
-      },
-      "signals": {
-        "扩产": false,
-        "新进供应链": false,
-        "合作签约": false,
-        "备货囤货": false,
-        "账期拉长": false,
-        "订单爆发小资本": false
-      },
-      "news_hits": [
-        {
-          "date": "2026-12-17",
-          "title": "【市场动态】贝森特：美联储过于关注过去",
-          "desc": "美联储决策者在拜登政府时期的高通胀环境下“栽过跟头，辜负了美国人民”,“如今一直盯着自己脚下，这会让他们栽更多跟头”",
-          "link": "https://database.caixin.com/2026-12-17/102516317.html",
-          "source": "财新"
-        },
-        {
-          "date": "2026-12-15",
-          "title": "海光发布国产高端GPU深算四号（DCU-4G）",
-          "desc": "36氪获悉，12月15日，在北京举行的光合组织2026人工智能创新大会（HAIC 2026）上，海光信息发布新一代加速芯片深算四号（DCU-4G）。面向前沿大模型训练、高通量推理及多智能体协作，深算四",
-          "link": "https://www.36kr.com/newsflashes/4113409743291913",
-          "source": "36氪快讯"
-        },
-        {
-          "date": "2026-12-14",
-          "title": "“百曜科技”完成连续两轮融资",
-          "desc": "36氪获悉，12月14日，“百曜科技”宣布完成连续两轮融资，股东方包括华控基金、康君资本、零一创投、凯泰资本、齐济投资。公司在半年内已相继完成四轮融资交割。资金将重点用于虚拟细胞底层算法创新、两条独家",
-          "link": "https://www.36kr.com/newsflashes/4111380998997509",
-          "source": "36氪快讯"
-        },
-        {
-          "date": "2026-12-14",
-          "title": "海光信息：新一代 DCU 深算四号发布，满足大规模参数的模型训练及高并发云端推理场景",
-          "desc": "IT之家 12 月 14 日消息，海光信息今日公告，海光发布自主研发的新一代深度计算处理器（DCU）产品“深算四号（DCU-4G）”，目前处于客户送样及生态适配阶段。 深算四号延续了海光 DCU 系列",
-          "link": "https://www.ithome.com/1/041/745.htm",
-          "source": "IT之家"
-        }
-      ],
-      "notes": "",
-      "source": "watchlist",
-      "score": 0,
-      "priority": false,
-      "last_news": "2026-12-17",
-      "news_digest": "近期动态：2026-12-17 【市场动态】贝森特：美联储过于关注过去——美联储决策者在拜登政府时期的高通胀环境下“栽过跟头，辜负了美国人民”,“如今一直盯着自己脚下，这会让他们栽更多跟头”；2026-12-15 海光发布国产高端GPU深算四号（DCU-4G）——36氪获悉，12月15日，在北京举行的光合组织2026人工智能创新大会（HAIC 2026）上，海光信息发布新一代加速芯；2026-12-14 “百曜科技”完成连续两轮融资——36氪获悉，12月14日，“百曜科技”宣布完成连续两轮融资，股东方包括华控基金、康君资本、零一创投、凯泰资本、齐济投资。"
-    },
-    {
-      "id": "华为",
-      "name": "华为",
-      "pool": "MLCC代理",
-      "profile": {
-        "主营": "终端/ICT 龙头",
-        "适配场景": "观察：终端需求与国产供应链"
-      },
-      "signals": {
-        "扩产": false,
-        "新进供应链": false,
-        "合作签约": true,
-        "备货囤货": false,
-        "账期拉长": false,
-        "订单爆发小资本": false
-      },
-      "news_hits": [
-        {
-          "date": "2026-12-16",
-          "title": "中国移动拟266亿元采购AI超节点设备 中标供应商均为华为昇腾合作伙伴",
-          "desc": "中国移动下半年两批超节点设备集采金额合计约383亿元，中国电信同期启动的百亿元级集采亦已公示中标候选人 【财新网】 12月15日，中国移动（600941.SH/00941.HK）公示2026年至202",
-          "link": "https://www.caixin.com/2026-12-16/102516070.html",
-          "source": "财新"
-        },
-        {
-          "date": "2026-12-14",
-          "title": "Huawei to detail new 64-channel, 4,096-bit custom HBM at trade show",
-          "desc": "Huawei set to detail its custom high-bandwidth memory with a 4,096 interface at the ISSCC 2027.",
-          "link": "https://www.tomshardware.com/pc-components/dram/huawei-to-detail-new-64-channel-4-096-bit-custom-hbm-at-trade-show-5-layer-hybrid-bonded-design-doubles-hbm4-width-to-bypass-chinas-process-limits",
-          "source": "Tom's Hardware"
-        },
-        {
-          "date": "2026-12-14",
-          "title": "华为2026年营收将首次突破万亿元 昇腾芯片发货量超过百万",
-          "desc": "财新了解到，华为计算业务今年营收已突破1000亿元，研发投入也首次超过无线业务 【财新网】 “华为经受住了最严峻的考验，今年公司经营稳健，规模有望突破历史最高值，超过万亿人民币，整体好于预期。”近日，",
-          "link": "https://www.caixin.com/2026-12-14/102515234.html",
-          "source": "财新"
-        },
-        {
-          "date": "2026-12-12",
-          "title": "消息称有厂商考虑推出四曲面阔直板手机，兼顾曲面手感 + 阔屏视野",
-          "desc": "IT之家 12 月 12 日消息，博主 @数码闲聊站 今日爆料，有手机厂商在考虑推出四曲面阔直板手机，兼顾曲面手感 + 阔屏视野，缺点是不好贴膜。 IT之家注意到，此前爆料显示京东方 / 华星 / 天",
-          "link": "https://www.ithome.com/1/041/029.htm",
-          "source": "IT之家"
-        },
-        {
-          "date": "2026-12-12",
-          "title": "为徐直军：明后年华为终端可能遇到暂时困难",
-          "desc": "华为轮值董事长徐直军日前表示，由于存储大幅涨价及全球消费低迷，华为终端明后年可能遇到暂时困难，华为的应对策略是把AI与终端结合起来，打造精品，让鸿蒙终端的智能化竞争力、智能化体验领先。（财联社）",
-          "link": "https://www.36kr.com/newsflashes/4108905168914185",
-          "source": "36氪快讯"
-        }
-      ],
-      "notes": "",
-      "source": "seed",
-      "score": 1,
-      "priority": false,
-      "last_news": "2026-12-16",
-      "news_digest": "近期动态：2026-12-16 中国移动拟266亿元采购AI超节点设备 中标供应商均为华为昇腾合作伙伴——中国移动下半年两批超节点设备集采金额合计约383亿元，中国电信同期启动的百亿元级集采亦已公示中标候选人 【财新网】 12；2026-12-14 Huawei to detail new 64-channel, 4,096-bit custom HBM at trade show——Huawei set to detail its custom high-bandwidth memory with a；2026-12-14 华为2026年营收将首次突破万亿元 昇腾芯片发货量超过百万——财新了解到，华为计算业务今年营收已突破1000亿元，研发投入也首次超过无线业务 【财新网】 “华为经受住了最严峻的考验，。综合信号：合作签约"
     },
     {
       "id": "意法半导体",
