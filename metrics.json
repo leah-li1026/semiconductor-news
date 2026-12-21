@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21 02:20",
+  "generated_at": "2026-12-21 06:06",
   "window_labels": {
     "d1": "较昨日",
     "d7": "较上周",
@@ -15,30 +15,30 @@
       "brand": null,
       "price": 50.0,
       "currency": "$",
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-21",
       "windows": {
         "d1": {
           "pct": 0.0,
-          "base": "2026-12-11",
-          "span_days": 3,
+          "base": "2026-12-14",
+          "span_days": 7,
           "exact": false
         },
         "d7": {
           "pct": 0.0,
-          "base": "2026-09-28",
-          "span_days": 77,
-          "exact": false
+          "base": "2026-12-14",
+          "span_days": 7,
+          "exact": true
         },
         "d30": {
           "pct": 0.0,
           "base": "2026-09-28",
-          "span_days": 77,
+          "span_days": 84,
           "exact": false
         },
         "d90": {
           "pct": 0.0,
-          "base": "2026-09-14",
-          "span_days": 91,
+          "base": "2026-09-22",
+          "span_days": 90,
           "exact": true
         }
       },
@@ -68,30 +68,30 @@
       "brand": null,
       "price": 22.4,
       "currency": "$",
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-21",
       "windows": {
         "d1": {
           "pct": 0.0,
-          "base": "2026-12-11",
-          "span_days": 3,
+          "base": "2026-12-14",
+          "span_days": 7,
           "exact": false
         },
         "d7": {
-          "pct": 1.8,
-          "base": "2026-09-28",
-          "span_days": 77,
-          "exact": false
+          "pct": 0.0,
+          "base": "2026-12-14",
+          "span_days": 7,
+          "exact": true
         },
         "d30": {
           "pct": 1.8,
           "base": "2026-09-28",
-          "span_days": 77,
+          "span_days": 84,
           "exact": false
         },
         "d90": {
           "pct": 1.8,
-          "base": "2026-09-14",
-          "span_days": 91,
+          "base": "2026-09-22",
+          "span_days": 90,
           "exact": true
         }
       },
@@ -174,30 +174,30 @@
       "brand": null,
       "price": 58.0,
       "currency": "$",
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-21",
       "windows": {
         "d1": {
           "pct": 0.0,
-          "base": "2026-12-11",
-          "span_days": 3,
+          "base": "2026-12-14",
+          "span_days": 7,
           "exact": false
         },
         "d7": {
-          "pct": 5.5,
-          "base": "2026-09-28",
-          "span_days": 77,
-          "exact": false
+          "pct": 0.0,
+          "base": "2026-12-14",
+          "span_days": 7,
+          "exact": true
         },
         "d30": {
           "pct": 5.5,
           "base": "2026-09-28",
-          "span_days": 77,
+          "span_days": 84,
           "exact": false
         },
         "d90": {
           "pct": 5.5,
-          "base": "2026-09-14",
-          "span_days": 91,
+          "base": "2026-09-22",
+          "span_days": 90,
           "exact": true
         }
       },
@@ -227,30 +227,30 @@
       "brand": null,
       "price": 46.0,
       "currency": "$",
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-21",
       "windows": {
         "d1": {
           "pct": 0.0,
-          "base": "2026-12-11",
-          "span_days": 3,
+          "base": "2026-12-14",
+          "span_days": 7,
           "exact": false
         },
         "d7": {
-          "pct": 2.2,
-          "base": "2026-09-28",
-          "span_days": 77,
-          "exact": false
+          "pct": 0.0,
+          "base": "2026-12-14",
+          "span_days": 7,
+          "exact": true
         },
         "d30": {
           "pct": 2.2,
           "base": "2026-09-28",
-          "span_days": 77,
+          "span_days": 84,
           "exact": false
         },
         "d90": {
-          "pct": 4.5,
-          "base": "2026-09-14",
-          "span_days": 91,
+          "pct": 2.2,
+          "base": "2026-09-22",
+          "span_days": 90,
           "exact": true
         }
       },
@@ -280,30 +280,30 @@
       "brand": null,
       "price": 27.0,
       "currency": "$",
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-21",
       "windows": {
         "d1": {
           "pct": 0.0,
-          "base": "2026-12-11",
-          "span_days": 3,
+          "base": "2026-12-14",
+          "span_days": 7,
           "exact": false
         },
         "d7": {
-          "pct": 3.8,
-          "base": "2026-09-28",
-          "span_days": 77,
-          "exact": false
+          "pct": 0.0,
+          "base": "2026-12-14",
+          "span_days": 7,
+          "exact": true
         },
         "d30": {
           "pct": 3.8,
           "base": "2026-09-28",
-          "span_days": 77,
+          "span_days": 84,
           "exact": false
         },
         "d90": {
-          "pct": 8.9,
-          "base": "2026-09-14",
-          "span_days": 91,
+          "pct": 3.8,
+          "base": "2026-09-22",
+          "span_days": 90,
           "exact": true
         }
       },
@@ -333,30 +333,30 @@
       "brand": null,
       "price": 1100.0,
       "currency": "$",
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-21",
       "windows": {
         "d1": {
           "pct": 0.0,
-          "base": "2026-12-11",
-          "span_days": 3,
+          "base": "2026-12-14",
+          "span_days": 7,
           "exact": false
         },
         "d7": {
-          "pct": 18.3,
-          "base": "2026-09-28",
-          "span_days": 77,
-          "exact": false
+          "pct": 0.0,
+          "base": "2026-12-14",
+          "span_days": 7,
+          "exact": true
         },
         "d30": {
           "pct": 18.3,
           "base": "2026-09-28",
-          "span_days": 77,
+          "span_days": 84,
           "exact": false
         },
         "d90": {
           "pct": 18.3,
-          "base": "2026-09-14",
-          "span_days": 91,
+          "base": "2026-09-22",
+          "span_days": 90,
           "exact": true
         }
       },
@@ -386,30 +386,30 @@
       "brand": null,
       "price": 1900.0,
       "currency": "$",
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-21",
       "windows": {
         "d1": {
           "pct": 0.0,
-          "base": "2026-12-11",
-          "span_days": 3,
+          "base": "2026-12-14",
+          "span_days": 7,
           "exact": false
         },
         "d7": {
-          "pct": 16.6,
-          "base": "2026-09-28",
-          "span_days": 77,
-          "exact": false
+          "pct": 0.0,
+          "base": "2026-12-14",
+          "span_days": 7,
+          "exact": true
         },
         "d30": {
           "pct": 16.6,
           "base": "2026-09-28",
-          "span_days": 77,
+          "span_days": 84,
           "exact": false
         },
         "d90": {
           "pct": 16.6,
-          "base": "2026-09-14",
-          "span_days": 91,
+          "base": "2026-09-22",
+          "span_days": 90,
           "exact": true
         }
       },
@@ -439,30 +439,30 @@
       "brand": null,
       "price": 3025.0,
       "currency": "$",
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-21",
       "windows": {
         "d1": {
           "pct": 0.0,
-          "base": "2026-12-11",
-          "span_days": 3,
+          "base": "2026-12-14",
+          "span_days": 7,
           "exact": false
         },
         "d7": {
-          "pct": 14.2,
-          "base": "2026-09-28",
-          "span_days": 77,
-          "exact": false
+          "pct": 0.0,
+          "base": "2026-12-14",
+          "span_days": 7,
+          "exact": true
         },
         "d30": {
           "pct": 14.2,
           "base": "2026-09-28",
-          "span_days": 77,
+          "span_days": 84,
           "exact": false
         },
         "d90": {
           "pct": 14.2,
-          "base": "2026-09-14",
-          "span_days": 91,
+          "base": "2026-09-22",
+          "span_days": 90,
           "exact": true
         }
       },
@@ -492,30 +492,30 @@
       "brand": null,
       "price": 235.0,
       "currency": "$",
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-21",
       "windows": {
         "d1": {
           "pct": 0.0,
-          "base": "2026-12-11",
-          "span_days": 3,
+          "base": "2026-12-14",
+          "span_days": 7,
           "exact": false
         },
         "d7": {
           "pct": 0.0,
-          "base": "2026-09-28",
-          "span_days": 77,
-          "exact": false
+          "base": "2026-12-14",
+          "span_days": 7,
+          "exact": true
         },
         "d30": {
           "pct": 0.0,
           "base": "2026-09-28",
-          "span_days": 77,
+          "span_days": 84,
           "exact": false
         },
         "d90": {
           "pct": 0.0,
-          "base": "2026-09-14",
-          "span_days": 91,
+          "base": "2026-09-22",
+          "span_days": 90,
           "exact": true
         }
       },
@@ -545,30 +545,30 @@
       "brand": null,
       "price": 175.0,
       "currency": "$",
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-21",
       "windows": {
         "d1": {
           "pct": 0.0,
-          "base": "2026-12-11",
-          "span_days": 3,
+          "base": "2026-12-14",
+          "span_days": 7,
           "exact": false
         },
         "d7": {
           "pct": 0.0,
-          "base": "2026-09-28",
-          "span_days": 77,
-          "exact": false
+          "base": "2026-12-14",
+          "span_days": 7,
+          "exact": true
         },
         "d30": {
           "pct": 0.0,
           "base": "2026-09-28",
-          "span_days": 77,
+          "span_days": 84,
           "exact": false
         },
         "d90": {
           "pct": 0.0,
-          "base": "2026-09-14",
-          "span_days": 91,
+          "base": "2026-09-22",
+          "span_days": 90,
           "exact": true
         }
       },
@@ -598,30 +598,30 @@
       "brand": null,
       "price": 114.0,
       "currency": "$",
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-21",
       "windows": {
         "d1": {
           "pct": 0.0,
-          "base": "2026-12-11",
-          "span_days": 3,
+          "base": "2026-12-14",
+          "span_days": 7,
           "exact": false
         },
         "d7": {
           "pct": 0.0,
-          "base": "2026-09-28",
-          "span_days": 77,
-          "exact": false
+          "base": "2026-12-14",
+          "span_days": 7,
+          "exact": true
         },
         "d30": {
           "pct": 0.0,
           "base": "2026-09-28",
-          "span_days": 77,
+          "span_days": 84,
           "exact": false
         },
         "d90": {
           "pct": 0.0,
-          "base": "2026-09-14",
-          "span_days": 91,
+          "base": "2026-09-22",
+          "span_days": 90,
           "exact": true
         }
       },
@@ -1073,37 +1073,37 @@
       "group": "consumer_ssd",
       "group_label": "消费级SSD",
       "brand": null,
-      "price": 60.0,
+      "price": 58.0,
       "currency": "$",
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-21",
       "windows": {
         "d1": {
-          "pct": 0.0,
-          "base": "2026-12-11",
-          "span_days": 3,
+          "pct": -3.3,
+          "base": "2026-12-14",
+          "span_days": 7,
           "exact": false
         },
         "d7": {
-          "pct": 57.9,
-          "base": "2026-09-28",
-          "span_days": 77,
-          "exact": false
+          "pct": -3.3,
+          "base": "2026-12-14",
+          "span_days": 7,
+          "exact": true
         },
         "d30": {
-          "pct": 57.9,
+          "pct": 52.6,
           "base": "2026-09-28",
-          "span_days": 77,
+          "span_days": 84,
           "exact": false
         },
         "d90": {
-          "pct": -17.8,
-          "base": "2026-09-14",
-          "span_days": 91,
+          "pct": 52.6,
+          "base": "2026-09-22",
+          "span_days": 90,
           "exact": true
         }
       },
-      "amplitude_30d": 0.0,
-      "percentile": 40.0,
+      "amplitude_30d": 3.4,
+      "percentile": 27.3,
       "factoring": {
         "label": "应收机会",
         "text": "涨价+放量，上游订单旺、应收增长，保理标的充足",
@@ -1115,7 +1115,7 @@
       },
       "volatility": {
         "level": "normal",
-        "text": "30天振幅 0%，波动正常",
+        "text": "30天振幅 3%，波动正常",
         "ltv_cap": 100
       },
       "trust_note": ""
@@ -1126,37 +1126,37 @@
       "group": "consumer_ssd",
       "group_label": "消费级SSD",
       "brand": null,
-      "price": 105.0,
+      "price": 102.0,
       "currency": "$",
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-21",
       "windows": {
         "d1": {
-          "pct": 0.0,
-          "base": "2026-12-11",
-          "span_days": 3,
+          "pct": -2.9,
+          "base": "2026-12-14",
+          "span_days": 7,
           "exact": false
         },
         "d7": {
-          "pct": 40.0,
-          "base": "2026-09-28",
-          "span_days": 77,
-          "exact": false
+          "pct": -2.9,
+          "base": "2026-12-14",
+          "span_days": 7,
+          "exact": true
         },
         "d30": {
-          "pct": 40.0,
+          "pct": 36.0,
           "base": "2026-09-28",
-          "span_days": 77,
+          "span_days": 84,
           "exact": false
         },
         "d90": {
-          "pct": -16.0,
-          "base": "2026-09-14",
-          "span_days": 91,
+          "pct": 36.0,
+          "base": "2026-09-22",
+          "span_days": 90,
           "exact": true
         }
       },
-      "amplitude_30d": 0.0,
-      "percentile": 40.0,
+      "amplitude_30d": 2.9,
+      "percentile": 27.3,
       "factoring": {
         "label": "应收机会",
         "text": "涨价+放量，上游订单旺、应收增长，保理标的充足",
@@ -1168,7 +1168,7 @@
       },
       "volatility": {
         "level": "normal",
-        "text": "30天振幅 0%，波动正常",
+        "text": "30天振幅 3%，波动正常",
         "ltv_cap": 100
       },
       "trust_note": ""
@@ -1179,37 +1179,37 @@
       "group": "consumer_ssd",
       "group_label": "消费级SSD",
       "brand": null,
-      "price": 185.0,
+      "price": 182.0,
       "currency": "$",
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-21",
       "windows": {
         "d1": {
-          "pct": 0.0,
-          "base": "2026-12-11",
-          "span_days": 3,
+          "pct": -1.6,
+          "base": "2026-12-14",
+          "span_days": 7,
           "exact": false
         },
         "d7": {
-          "pct": 59.5,
-          "base": "2026-09-28",
-          "span_days": 77,
-          "exact": false
+          "pct": -1.6,
+          "base": "2026-12-14",
+          "span_days": 7,
+          "exact": true
         },
         "d30": {
-          "pct": 59.5,
+          "pct": 56.9,
           "base": "2026-09-28",
-          "span_days": 77,
+          "span_days": 84,
           "exact": false
         },
         "d90": {
-          "pct": -7.5,
-          "base": "2026-09-14",
-          "span_days": 91,
+          "pct": 56.9,
+          "base": "2026-09-22",
+          "span_days": 90,
           "exact": true
         }
       },
-      "amplitude_30d": 0.0,
-      "percentile": 40.0,
+      "amplitude_30d": 1.6,
+      "percentile": 27.3,
       "factoring": {
         "label": "应收机会",
         "text": "涨价+放量，上游订单旺、应收增长，保理标的充足",
@@ -1221,7 +1221,7 @@
       },
       "volatility": {
         "level": "normal",
-        "text": "30天振幅 0%，波动正常",
+        "text": "30天振幅 2%，波动正常",
         "ltv_cap": 100
       },
       "trust_note": ""
@@ -1232,37 +1232,37 @@
       "group": "consumer_ssd",
       "group_label": "消费级SSD",
       "brand": null,
-      "price": 132.0,
+      "price": 129.0,
       "currency": "$",
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-21",
       "windows": {
         "d1": {
-          "pct": 0.0,
-          "base": "2026-12-11",
-          "span_days": 3,
+          "pct": -2.3,
+          "base": "2026-12-14",
+          "span_days": 7,
           "exact": false
         },
         "d7": {
-          "pct": 65.0,
-          "base": "2026-09-28",
-          "span_days": 77,
-          "exact": false
+          "pct": -2.3,
+          "base": "2026-12-14",
+          "span_days": 7,
+          "exact": true
         },
         "d30": {
-          "pct": 65.0,
+          "pct": 61.3,
           "base": "2026-09-28",
-          "span_days": 77,
+          "span_days": 84,
           "exact": false
         },
         "d90": {
-          "pct": -7.0,
-          "base": "2026-09-14",
-          "span_days": 91,
+          "pct": 61.3,
+          "base": "2026-09-22",
+          "span_days": 90,
           "exact": true
         }
       },
-      "amplitude_30d": 0.0,
-      "percentile": 40.0,
+      "amplitude_30d": 2.3,
+      "percentile": 27.3,
       "factoring": {
         "label": "应收机会",
         "text": "涨价+放量，上游订单旺、应收增长，保理标的充足",
@@ -1274,7 +1274,7 @@
       },
       "volatility": {
         "level": "normal",
-        "text": "30天振幅 0%，波动正常",
+        "text": "30天振幅 2%，波动正常",
         "ltv_cap": 100
       },
       "trust_note": ""
@@ -1285,37 +1285,37 @@
       "group": "consumer_ssd",
       "group_label": "消费级SSD",
       "brand": null,
-      "price": 220.0,
+      "price": 217.0,
       "currency": "$",
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-21",
       "windows": {
         "d1": {
-          "pct": 0.0,
-          "base": "2026-12-11",
-          "span_days": 3,
+          "pct": -1.4,
+          "base": "2026-12-14",
+          "span_days": 7,
           "exact": false
         },
         "d7": {
-          "pct": 69.2,
-          "base": "2026-09-28",
-          "span_days": 77,
-          "exact": false
+          "pct": -1.4,
+          "base": "2026-12-14",
+          "span_days": 7,
+          "exact": true
         },
         "d30": {
-          "pct": 69.2,
+          "pct": 66.9,
           "base": "2026-09-28",
-          "span_days": 77,
+          "span_days": 84,
           "exact": false
         },
         "d90": {
-          "pct": -4.3,
-          "base": "2026-09-14",
-          "span_days": 91,
+          "pct": 66.9,
+          "base": "2026-09-22",
+          "span_days": 90,
           "exact": true
         }
       },
-      "amplitude_30d": 0.0,
-      "percentile": 40.0,
+      "amplitude_30d": 1.4,
+      "percentile": 27.3,
       "factoring": {
         "label": "应收机会",
         "text": "涨价+放量，上游订单旺、应收增长，保理标的充足",
@@ -1327,7 +1327,7 @@
       },
       "volatility": {
         "level": "normal",
-        "text": "30天振幅 0%，波动正常",
+        "text": "30天振幅 1%，波动正常",
         "ltv_cap": 100
       },
       "trust_note": ""
@@ -1338,37 +1338,37 @@
       "group": "consumer_ssd",
       "group_label": "消费级SSD",
       "brand": null,
-      "price": 385.0,
+      "price": 382.0,
       "currency": "$",
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-21",
       "windows": {
         "d1": {
-          "pct": 0.0,
-          "base": "2026-12-11",
-          "span_days": 3,
+          "pct": -0.8,
+          "base": "2026-12-14",
+          "span_days": 7,
           "exact": false
         },
         "d7": {
-          "pct": 54.0,
-          "base": "2026-09-28",
-          "span_days": 77,
-          "exact": false
+          "pct": -0.8,
+          "base": "2026-12-14",
+          "span_days": 7,
+          "exact": true
         },
         "d30": {
-          "pct": 54.0,
+          "pct": 52.8,
           "base": "2026-09-28",
-          "span_days": 77,
+          "span_days": 84,
           "exact": false
         },
         "d90": {
-          "pct": -3.8,
-          "base": "2026-09-14",
-          "span_days": 91,
+          "pct": 52.8,
+          "base": "2026-09-22",
+          "span_days": 90,
           "exact": true
         }
       },
-      "amplitude_30d": 0.0,
-      "percentile": 40.0,
+      "amplitude_30d": 0.8,
+      "percentile": 27.3,
       "factoring": {
         "label": "应收机会",
         "text": "涨价+放量，上游订单旺、应收增长，保理标的充足",
@@ -1380,7 +1380,7 @@
       },
       "volatility": {
         "level": "normal",
-        "text": "30天振幅 0%，波动正常",
+        "text": "30天振幅 1%，波动正常",
         "ltv_cap": 100
       },
       "trust_note": ""
@@ -1393,35 +1393,35 @@
       "brand": null,
       "price": 18.0,
       "currency": "$",
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-21",
       "windows": {
         "d1": {
           "pct": 0.0,
-          "base": "2026-12-11",
-          "span_days": 3,
+          "base": "2026-12-14",
+          "span_days": 7,
           "exact": false
         },
         "d7": {
-          "pct": -30.8,
-          "base": "2026-09-28",
-          "span_days": 77,
-          "exact": false
+          "pct": 0.0,
+          "base": "2026-12-14",
+          "span_days": 7,
+          "exact": true
         },
         "d30": {
           "pct": -30.8,
           "base": "2026-09-28",
-          "span_days": 77,
+          "span_days": 84,
           "exact": false
         },
         "d90": {
           "pct": -30.8,
-          "base": "2026-09-14",
-          "span_days": 91,
+          "base": "2026-09-22",
+          "span_days": 90,
           "exact": true
         }
       },
       "amplitude_30d": 0.0,
-      "percentile": 20.0,
+      "percentile": 27.3,
       "factoring": {
         "label": "风险",
         "text": "持货方存货减值、现金流吃紧，盯存量、调降质押率",
@@ -1446,30 +1446,30 @@
       "brand": null,
       "price": 29.0,
       "currency": "$",
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-21",
       "windows": {
         "d1": {
           "pct": 0.0,
-          "base": "2026-12-11",
-          "span_days": 3,
+          "base": "2026-12-14",
+          "span_days": 7,
           "exact": false
         },
         "d7": {
           "pct": 0.0,
-          "base": "2026-09-28",
-          "span_days": 77,
-          "exact": false
+          "base": "2026-12-14",
+          "span_days": 7,
+          "exact": true
         },
         "d30": {
           "pct": 0.0,
           "base": "2026-09-28",
-          "span_days": 77,
+          "span_days": 84,
           "exact": false
         },
         "d90": {
           "pct": 0.0,
-          "base": "2026-09-14",
-          "span_days": 91,
+          "base": "2026-09-22",
+          "span_days": 90,
           "exact": true
         }
       },
@@ -1499,35 +1499,35 @@
       "brand": null,
       "price": 14.0,
       "currency": "$",
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-21",
       "windows": {
         "d1": {
           "pct": 0.0,
-          "base": "2026-12-11",
-          "span_days": 3,
+          "base": "2026-12-14",
+          "span_days": 7,
           "exact": false
         },
         "d7": {
-          "pct": -36.4,
-          "base": "2026-09-28",
-          "span_days": 77,
-          "exact": false
+          "pct": 0.0,
+          "base": "2026-12-14",
+          "span_days": 7,
+          "exact": true
         },
         "d30": {
           "pct": -36.4,
           "base": "2026-09-28",
-          "span_days": 77,
+          "span_days": 84,
           "exact": false
         },
         "d90": {
           "pct": -36.4,
-          "base": "2026-09-14",
-          "span_days": 91,
+          "base": "2026-09-22",
+          "span_days": 90,
           "exact": true
         }
       },
       "amplitude_30d": 0.0,
-      "percentile": 20.0,
+      "percentile": 27.3,
       "factoring": {
         "label": "风险",
         "text": "持货方存货减值、现金流吃紧，盯存量、调降质押率",
@@ -1552,35 +1552,35 @@
       "brand": null,
       "price": 9.0,
       "currency": "$",
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-21",
       "windows": {
         "d1": {
           "pct": 0.0,
-          "base": "2026-12-11",
-          "span_days": 3,
+          "base": "2026-12-14",
+          "span_days": 7,
           "exact": false
         },
         "d7": {
-          "pct": -18.2,
-          "base": "2026-09-28",
-          "span_days": 77,
-          "exact": false
+          "pct": 0.0,
+          "base": "2026-12-14",
+          "span_days": 7,
+          "exact": true
         },
         "d30": {
           "pct": -18.2,
           "base": "2026-09-28",
-          "span_days": 77,
+          "span_days": 84,
           "exact": false
         },
         "d90": {
           "pct": -18.2,
-          "base": "2026-09-14",
-          "span_days": 91,
+          "base": "2026-09-22",
+          "span_days": 90,
           "exact": true
         }
       },
       "amplitude_30d": 0.0,
-      "percentile": 20.0,
+      "percentile": 27.3,
       "factoring": {
         "label": "风险",
         "text": "持货方存货减值、现金流吃紧，盯存量、调降质押率",
@@ -2377,14 +2377,14 @@
       "source": "金十数据"
     },
     {
-      "title": "PCIe4.0 1TB 较上月涨69.2%（对比 09-28）",
-      "desc": "PCIe4.0 1TB 现价 $220.0（2026-12-14），较上月 +69.2%（对比 09-28）；应收机会：涨价+放量，上游订单旺、应收增长，保理标的充足",
+      "title": "PCIe4.0 1TB 较上月涨66.9%（对比 09-28）",
+      "desc": "PCIe4.0 1TB 现价 $217.0（2026-12-21），较上月 +66.9%（对比 09-28）；应收机会：涨价+放量，上游订单旺、应收增长，保理标的充足",
       "tag": "应收机会",
       "kind": "price"
     },
     {
-      "title": "PCIe4.0 512GB 较上月涨65.0%（对比 09-28）",
-      "desc": "PCIe4.0 512GB 现价 $132.0（2026-12-14），较上月 +65.0%（对比 09-28）；应收机会：涨价+放量，上游订单旺、应收增长，保理标的充足",
+      "title": "PCIe4.0 512GB 较上月涨61.3%（对比 09-28）",
+      "desc": "PCIe4.0 512GB 现价 $129.0（2026-12-21），较上月 +61.3%（对比 09-28）；应收机会：涨价+放量，上游订单旺、应收增长，保理标的充足",
       "tag": "应收机会",
       "kind": "price"
     }
