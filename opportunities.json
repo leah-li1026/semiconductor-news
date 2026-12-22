@@ -1,6 +1,69 @@
 {
-  "updated_at": "2026-12-21 02:20",
+  "updated_at": "2026-12-22 03:59",
   "companies": [
+    {
+      "id": "超威半导体",
+      "name": "超威半导体",
+      "pool": "电源IC",
+      "profile": {
+        "主营": "",
+        "下游": "",
+        "营收区间": "",
+        "账期": "",
+        "适配场景": ""
+      },
+      "signals": {
+        "扩产": true,
+        "新进供应链": true,
+        "合作签约": true,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [
+        {
+          "date": "2026-12-22",
+          "title": "AMD EPYC 9006 SP8 服务器处理器投产，SP7 版本此前已发货",
+          "desc": "IT之家 12 月 22 日消息，AMD 当地时间 21 日宣布， SP8 平台的 EPYC 9006 服务器 CPU 处理器现已投入生产 ，主打的 128 核型号已达到量产就绪状态，合作伙伴平台预计",
+          "link": "https://www.ithome.com/1/045/492.htm",
+          "source": "IT之家"
+        },
+        {
+          "date": "2026-12-22",
+          "title": "据报道，AMD 最新的 Radeon 驱动程序会破坏 RX 7000 和部分 RX 6000 GPU 上的视频播放",
+          "desc": "据报道，AMD 的 Adrenalin 26.12.1 驱动程序会在 Radeon RX 7000 和某些 RX 6000 卡上造成硬件加速视频卡顿和循环。",
+          "link": "https://www.tomshardware.com/pc-components/gpu-drivers/amds-latest-radeon-driver-reportedly-breaks-video-playback-on-rx-7000-and-some-rx-6000-gpus-a-forum-user-found-the-looping-bug-in-a-test-build-days-before-launch",
+          "source": "Tom's Hardware"
+        },
+        {
+          "date": "2026-12-22",
+          "title": "日本零售商在 1 月份涨价传闻之前将 AMD Radeon RX 9000 价格大幅下调 29%",
+          "desc": "由于有传言称 AMD 计划在 2027 年提高 GPU 和内存价格，日本零售商对部分 AMD Radeon RX 9000 系列显卡进行折扣。",
+          "link": "https://www.tomshardware.com/pc-components/gpus/japanese-retailer-slashes-amd-radeon-rx-9000-prices-up-to-29-percent-ahead-of-rumored-january-hikes-two-of-three-rx-9000-deals-sold-out-leaving-a-usd929-rx-9070-xt-oc",
+          "source": "Tom's Hardware"
+        },
+        {
+          "date": "2026-12-22",
+          "title": "在这款 9800X3D 准系统​​捆绑包中，32GB DDR5 的价格为 294 美元，比单独购买便宜 145 美元",
+          "desc": "只需 295 美元即可购买 RAM，搭配 AMD Ryzen 7 9800X3D 和华硕 X870E 游戏主板，Newegg 组合捆绑包价格为 1,028.98 美元，折扣价为 205 美元。",
+          "link": "https://www.tomshardware.com/pc-components/score-32gb-of-ddr5-for-usd294-in-this-9800x3d-barebones-bundle-usd145-cheaper-than-buying-it-separately-newegg-deal-saves-usd205-and-comes-with-an-asus-x870e-motherboard-and-a-free-usd85-msi-aio-cooler",
+          "source": "Tom's Hardware"
+        },
+        {
+          "date": "2026-12-21",
+          "title": "AMD 在单个 192GB Ryzen 芯片上运行 DeepSeek 的 7630 亿参数 AI 模型",
+          "desc": "AMD 表示，192GB Ryzen AI Max+ PRO 495 能够以每秒高达 32 个令牌的速度运行 DeepSeek V4.1 Flash，其查找表位于 SSD 上。",
+          "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/amd-runs-deepseeks-massive-763-billion-parameter-flash-ai-model-on-a-single-192gb-ryzen-chip-by-keeping-a-135gb-lookup-table-on-the-ssd-hits-up-to-32-tokens-per-second-with-a-drafter",
+          "source": "Tom's Hardware"
+        }
+      ],
+      "notes": "",
+      "source": "watchlist",
+      "score": 3,
+      "priority": true,
+      "last_news": "2026-12-22",
+      "news_digest": "近期动态：2026-12-22 AMD EPYC 9006 SP8 服务器处理器投产，SP7 版本此前已发货——IT之家 12 月 22 日消息，AMD 当地时间 21 日宣布， SP8 平台的 EPYC 9006 服务器 CPU ；2026-12-22 据报道，AMD 最新的 Radeon 驱动程序会破坏 RX 7000 和部分 RX 6000 GPU 上的视频播放——据报道，AMD 的 Adrenalin 26.12.1 驱动程序会在 Radeon RX 7000 和某些 RX 600；2026-12-22 日本零售商在 1 月份涨价传闻之前将 AMD Radeon RX 9000 价格大幅下调 29%——由于有传言称 AMD 计划在 2027 年提高 GPU 和内存价格，日本零售商对部分 AMD Radeon RX 900。综合信号：扩产、新进供应链、合作签约"
+    },
     {
       "id": "英伟达",
       "name": "英伟达",
@@ -19,62 +82,59 @@
       },
       "news_hits": [
         {
-          "date": "2026-12-21",
-          "title": "美国因芯片走私将三家英伟达支持的日本人工智能公司列入黑名单，并将其添加到实体名单中",
-          "desc": "总部位于东京的公司 Ubitus、Visual Technology 和 NHP Solution 被添加到出口管制名单中，这使得他们很难甚至不可能购买",
-          "link": "https://www.tomshardware.com/tech-industry/policy/us-blacklists-three-nvidia-backed-japanese-ai-firms-for-chip-smuggling-adds-them-to-entity-list-move-comes-amid-scrutiny-of-nvidia-commerce-sec-lutnick-for-chip-smuggling",
-          "source": "Tom's Hardware"
+          "date": "2026-12-22",
+          "title": "机构：OpenAI借GPT-Ada自主编写软件栈绕开英伟达“软件护城河” GB300性能反超Rubin",
+          "desc": "金十数据12月22日讯，知名半导体分析机构SemiAnalysis最新披露，OpenAI已利用其模型GPT-Ada以智能体方式自主编写(agentically written)软件栈，成功绕开英伟达的",
+          "link": "#",
+          "source": "金十数据"
         },
         {
-          "date": "2026-12-21",
-          "title": "大模型摆脱矩阵乘法，研究人员借助英特尔类脑芯片将 AI 推理能耗降低逾 96%",
-          "desc": "IT之家 12 月 21 日消息，尽管 AI 推理对算力的需求低于模型训练，但大规模部署仍需消耗大量电力。为了降低 AI 服务的响应延迟，开发商正考虑在美国各地建设微型数据中心。 就连英伟达也在考虑将",
-          "link": "https://www.ithome.com/1/044/876.htm",
+          "date": "2026-12-22",
+          "title": "12GB 显存 RTX 3060 显卡跑起 5520 亿参数 DeepSeek，借助 SSD 每秒生成 6 个 Token",
+          "desc": "IT之家 12 月 22 日消息，据外媒 Tom's Hardware 昨日报道，开源推理引擎 Magnitude 团队用一张 12GB 显存的英伟达 GeForce RTX 3060 显卡，搭配 3",
+          "link": "https://www.ithome.com/1/045/534.htm",
           "source": "IT之家"
         },
         {
-          "date": "2026-12-20",
-          "title": "Nvidia 的新规则迫使 AI 云追踪谁真正租用了他们的 AI GPU",
-          "desc": "Nvidia 将未经授权访问其硬件的责任转嫁给了云服务提供商。",
-          "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidias-new-rules-force-ai-clouds-to-track-who-really-rents-their-ai-gpus-move-targets-chinese-remote-access-risks-shipment-delays",
-          "source": "Tom's Hardware"
-        },
-        {
-          "date": "2026-12-20",
-          "title": "免费开源工具使 Nvidia 游戏笔记本电脑恢复了 210 MHz 的性能，功率读数达到不可能的 752W",
-          "desc": "一个免费的 GitHub 工具通过解决错误的功率读数问题，使 Nvidia GeForce 笔记本电脑 GPU 再次卡在 210 MHz 加速上。",
-          "link": "https://www.tomshardware.com/pc-components/gpus/free-open-source-tool-revives-nvidia-gaming-laptops-stuck-at-210-mhz-with-impossible-752w-power-readings-workaround-needs-no-gpu-flashing-one-owners-game-went-from-15-27-fps-to-69-115-fps",
-          "source": "Tom's Hardware"
-        },
-        {
-          "date": "2026-12-19",
-          "title": "父女联手打响声誉保卫战：黄仁勋女儿现身英伟达 GTC 大会，宣告“黄氏家族回来了”",
-          "desc": "IT之家 12 月 19 日消息，彭博社今天（12 月 19 日）发布博文，报道称在 12 月初在美国华盛顿召开的 GTC 大会上， 除了英伟达首席执行官黄仁勋“突袭”外 ， 其女儿黄敏珊（Madis",
-          "link": "https://www.ithome.com/1/044/388.htm",
+          "date": "2026-12-22",
+          "title": "纽约时报：英伟达黄仁勋被迫低调，其一手扶植的“开源 AI 军团”遭遇监管逆风",
+          "desc": "IT之家 12 月 22 日消息，《纽约时报》昨日（12 月 21 日）发布博文，指出英伟达在过去 1 年力挺开源模型，成为对抗 OpenAI 和 Anthropic 的重要力量， 但由于黄仁勋的婚外",
+          "link": "https://www.ithome.com/1/045/529.htm",
           "source": "IT之家"
+        },
+        {
+          "date": "2026-12-22",
+          "title": "OpenAI参加RoboColiseum II评测，GPT-Ada获58.4分排名第一",
+          "desc": "近日，OpenAI正式发布Voyager计划，并披露了最新模型GPT-Ada在具身智能评测平台RoboColiseum第二赛季的成绩。GPT-Ada在未经事先练习的情况下取得58.4分，位列此次公布的",
+          "link": "https://www.36kr.com/newsflashes/4122789566091269",
+          "source": "36氪快讯"
+        },
+        {
+          "date": "2026-12-22",
+          "title": "【市场动态】美商务部准备出台规定 禁止中国企业远程获取美国数据中心AI算力",
+          "desc": "商务部工业与安全局11月推出的这项规定，适用于任何算力相当于约200颗英伟达Blackwell芯片，或数量更少的该公司最新Vera Rubin处理器的计算集群",
+          "link": "https://database.caixin.com/2026-12-22/102517680.html",
+          "source": "财新"
         }
       ],
       "notes": "",
       "source": "seed",
       "score": 2,
       "priority": true,
-      "last_news": "2026-12-21",
-      "news_digest": "近期动态：2026-12-21 美国因芯片走私将三家英伟达支持的日本人工智能公司列入黑名单，并将其添加到实体名单中——总部位于东京的公司 Ubitus、Visual Technology 和 NHP Solution 被添加到出口管制名单；2026-12-21 大模型摆脱矩阵乘法，研究人员借助英特尔类脑芯片将 AI 推理能耗降低逾 96%——IT之家 12 月 21 日消息，尽管 AI 推理对算力的需求低于模型训练，但大规模部署仍需消耗大量电力。为了降低 AI；2026-12-20 Nvidia 的新规则迫使 AI 云追踪谁真正租用了他们的 AI GPU——Nvidia 将未经授权访问其硬件的责任转嫁给了云服务提供商。。综合信号：扩产、合作签约"
+      "last_news": "2026-12-22",
+      "news_digest": "近期动态：2026-12-22 机构：OpenAI借GPT-Ada自主编写软件栈绕开英伟达“软件护城河” GB300性能反超Rubin——金十数据12月22日讯，知名半导体分析机构SemiAnalysis最新披露，OpenAI已利用其模型GPT-Ada以智能；2026-12-22 12GB 显存 RTX 3060 显卡跑起 5520 亿参数 DeepSeek，借助 SSD 每秒生成 6 个 Token——IT之家 12 月 22 日消息，据外媒 Tom's Hardware 昨日报道，开源推理引擎 Magnitude 团队；2026-12-22 纽约时报：英伟达黄仁勋被迫低调，其一手扶植的“开源 AI 军团”遭遇监管逆风——IT之家 12 月 22 日消息，《纽约时报》昨日（12 月 21 日）发布博文，指出英伟达在过去 1 年力挺开源模型，。综合信号：扩产、合作签约"
     },
     {
-      "id": "超威半导体",
-      "name": "超威半导体",
-      "pool": "电源IC",
+      "id": "美光科技",
+      "name": "美光科技",
+      "pool": "存储模组",
       "profile": {
-        "主营": "",
-        "下游": "",
-        "营收区间": "",
-        "账期": "",
-        "适配场景": ""
+        "主营": "DRAM/NAND 原厂",
+        "适配场景": "观察：原厂价格与产能动向"
       },
       "signals": {
-        "扩产": false,
-        "新进供应链": true,
+        "扩产": true,
+        "新进供应链": false,
         "合作签约": true,
         "备货囤货": false,
         "账期拉长": false,
@@ -82,47 +142,47 @@
       },
       "news_hits": [
         {
-          "date": "2026-12-21",
-          "title": "AMD 在单个 192GB Ryzen 芯片上运行 DeepSeek 的 7630 亿参数 AI 模型",
-          "desc": "AMD 表示，192GB Ryzen AI Max+ PRO 495 能够以每秒高达 32 个令牌的速度运行 DeepSeek V4.1 Flash，其查找表位于 SSD 上。",
-          "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/amd-runs-deepseeks-massive-763-billion-parameter-flash-ai-model-on-a-single-192gb-ryzen-chip-by-keeping-a-135gb-lookup-table-on-the-ssd-hits-up-to-32-tokens-per-second-with-a-drafter",
-          "source": "Tom's Hardware"
-        },
-        {
-          "date": "2026-12-20",
-          "title": "内存短缺迫使全新游戏电脑配备二手 RAM",
-          "desc": "Unitcom 推出了 Memory Re 系列游戏 PC，将 AMD Ryzen 7 5700X CPU 与单个翻新 16GB DDR4-3200 内存模块配对。",
-          "link": "https://www.tomshardware.com/pc-components/ram/memory-shortage-pushes-brand-new-gaming-pcs-to-ship-with-used-ram-unitcom-pairs-a-single-refurbished-16gb-ddr4-stick-with-ryzen-chip-starting-at-usd1-112",
+          "date": "2026-12-22",
+          "title": "美光表示与中国企业零战略协议",
+          "desc": "公司董事长兼首席执行官 Sanjay Mehrotra 表示，美光预计其收入中只有个位数百分比来自中国。",
+          "link": "https://www.tomshardware.com/tech-industry/semiconductors/micron-says-it-holds-zero-strategic-agreements-with-chinese-firms-company-says-china-expected-to-account-for-less-than-10-percent-of-2027-revenue",
           "source": "Tom's Hardware"
         },
         {
           "date": "2026-12-19",
-          "title": "得益于一名 Valve 开发者的帮助，已有 15 年历史的 AMD GPU 获得了 Vulkan 更新",
-          "desc": "一位致力于 AMD 驱动程序的 Valve 开发人员发布了一个更新，允许旧的低 VRAM GPU 更好地利用其有限的资源。",
-          "link": "https://www.tomshardware.com/pc-components/gpu-drivers/15-year-old-amd-gpus-get-a-vulkan-update-thanks-to-a-lone-valve-developer-select-radeon-hd-7000-and-rx-200-gpus-make-better-use-of-limited-vram-and-get-a-cache-sync-bug-fix",
-          "source": "Tom's Hardware"
+          "title": "用于半导体制造中根本原因分析的代理人工智能（Google、Micron）",
+          "desc": "谷歌和美光科技的研究人员发表了一篇题为“半导体根本原因分析的多代理验证者验证框架”的技术论文",
+          "link": "https://semiengineering.com/agentic-ai-for-root-cause-analysis-in-semiconductor-manufacturing-google-micron/",
+          "source": "Semiconductor Engineering"
         },
         {
           "date": "2026-12-19",
-          "title": "AMD 22 核“Medusa Point”APU 搭载 Radeon 960M 显卡",
-          "desc": "AMD 的下一代移动处理器可以将 10 核 Zen 6 APU 与 12 核小芯片结合起来，同时保留 RDNA 3.5 集成显卡。",
-          "link": "https://www.tomshardware.com/pc-components/cpus/amds-22-core-medusa-point-apu-surfaces-with-radeon-960m-graphics-zen-6-engineering-sample-beats-last-gen-ryzen-ai-400-by-30-percent-in-published-multi-core-geekbench-result",
+          "title": "美光在内存价格上涨的推动下毛利率跃升 621%，达到令人瞠目结舌的 86.7%",
+          "desc": "美光科技 (Micron) 公布了财务业绩，收入增长了 366%，但这对人工智能买家来说似乎并不是一个好消息。",
+          "link": "https://www.tomshardware.com/pc-components/dram/micron-hits-an-eye-watering-86-7-percent-gross-margin-after-a-621-percent-jump-driven-by-increased-memory-pricing-company-is-already-sold-out-for-2027-and-half-of-2028",
           "source": "Tom's Hardware"
         },
         {
-          "date": "2026-12-19",
-          "title": "Strix Halo 和 Gorgon Halo 仍在赢得新的设计胜利，但额外的 RAM 无法弥补 AMD 的计算差距",
-          "desc": "Strix Halo 的广泛普及并没有转化为在当地人工智能先驱者中的主导地位。 AMD 本地人工智能雄心的持续问题不在于采用",
-          "link": "https://www.tomshardware.com/desktops/mini-pcs/strix-halo-and-gorgon-halo-are-still-scoring-new-design-wins-but-extra-ram-cant-fix-amds-compute-gap-nvidias-gb10-and-apple-silicon-squeeze-amds-uma-socs-on-performance-despite-early-start",
+          "date": "2026-12-18",
+          "title": "美光宣布在纽约州投资 250 亿美元建设 HBM 封装工厂",
+          "desc": "该地点距离美光公司在纽约克莱市建造的耗资 1000 亿美元的“巨型工厂”不到 50 英里。",
+          "link": "https://www.tomshardware.com/tech-industry/semiconductors/micron-announces-usd25-billion-hbm-packaging-facility-in-new-york-state-site-expected-to-begin-production-in-2031-create-18-000-jobs",
           "source": "Tom's Hardware"
+        },
+        {
+          "date": "2026-12-18",
+          "title": "美光CEO：预计2027年HBM潜在市场规模同比增长两倍，接近2000亿美元",
+          "desc": "当地时间12月17日，美光科技公司总裁兼首席执行官桑杰·梅赫罗特拉在财报电话会上表示，在HBM赛道，预计2027日历年行业潜在市场规模（TAM）同比增长两倍，接近2000亿美元；同时，2027、202",
+          "link": "https://www.36kr.com/newsflashes/4117071208990980",
+          "source": "36氪快讯"
         }
       ],
       "notes": "",
-      "source": "watchlist",
+      "source": "seed",
       "score": 2,
       "priority": true,
-      "last_news": "2026-12-21",
-      "news_digest": "近期动态：2026-12-21 AMD 在单个 192GB Ryzen 芯片上运行 DeepSeek 的 7630 亿参数 AI 模型——AMD 表示，192GB Ryzen AI Max+ PRO 495 能够以每秒高达 32 个令牌的速度运行 DeepS；2026-12-20 内存短缺迫使全新游戏电脑配备二手 RAM——Unitcom 推出了 Memory Re 系列游戏 PC，将 AMD Ryzen 7 5700X CPU 与单个翻新 ；2026-12-19 得益于一名 Valve 开发者的帮助，已有 15 年历史的 AMD GPU 获得了 Vulkan 更新——一位致力于 AMD 驱动程序的 Valve 开发人员发布了一个更新，允许旧的低 VRAM GPU 更好地利用其有限的资源。综合信号：新进供应链、合作签约"
+      "last_news": "2026-12-22",
+      "news_digest": "近期动态：2026-12-22 美光表示与中国企业零战略协议——公司董事长兼首席执行官 Sanjay Mehrotra 表示，美光预计其收入中只有个位数百分比来自中国。；2026-12-19 用于半导体制造中根本原因分析的代理人工智能（Google、Micron）——谷歌和美光科技的研究人员发表了一篇题为“半导体根本原因分析的多代理验证者验证框架”的技术论文；2026-12-19 美光在内存价格上涨的推动下毛利率跃升 621%，达到令人瞠目结舌的 86.7%——美光科技 (Micron) 公布了财务业绩，收入增长了 366%，但这对人工智能买家来说似乎并不是一个好消息。。综合信号：扩产、合作签约"
     },
     {
       "id": "苹果",
@@ -186,6 +246,38 @@
       "priority": true,
       "last_news": "2026-12-21",
       "news_digest": "近期动态：2026-12-21 开发者为 OPPO Pad Mini 近乎完美移植苹果 macOS 27.3，虚拟键盘 / 原彩显示 / 手写笔 / 自动旋屏都能用——IT之家 12 月 21 日消息，开发者 GuangYiDing 联手 hikkiflove 和 NEORUAA，成功将；2026-12-20 苹果新任 CEO 特努斯：不会急于调整战略，iPhone 的发展远未到尽头——IT之家 12 月 20 日消息，自接替蒂姆 · 库克（Tim Cook）出任苹果 CEO 以来，约翰 · 特努斯（Jo；2026-12-20 Perplexity 为苹果 Mac 版客户端上线 Engineering 编程智能体，支持一键导入 Codex 与 Claude Code 配置——IT之家 12 月 20 日消息，Perplexity 本周推出了面向 Mac 用户的 AI 编程智能体 Perplex。综合信号：扩产、合作签约"
+    },
+    {
+      "id": "铠侠",
+      "name": "铠侠",
+      "pool": "存储模组",
+      "profile": {
+        "主营": "NAND 原厂",
+        "适配场景": "观察：原厂价格与产能动向"
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [
+        {
+          "date": "2026-12-22",
+          "title": "Kioxia 将以约 1.86 亿美元以上收购东芝的菲律宾企业级 SSD 组装业务",
+          "desc": "Kioxia 将收购东芝在菲律宾组装数据中心和企业 SSD 的业务。",
+          "link": "https://www.tomshardware.com/pc-components/ssds/kioxia-to-buy-the-toshiba-business-that-assembles-its-data-center-ssds-as-ai-demand-grows-toshiba-keeps-hard-drives-and-aims-to-nearly-double-production-capacity",
+          "source": "Tom's Hardware"
+        }
+      ],
+      "notes": "",
+      "source": "seed",
+      "score": 0,
+      "priority": false,
+      "last_news": "2026-12-22",
+      "news_digest": "近期动态：2026-12-22 Kioxia 将以约 1.86 亿美元以上收购东芝的菲律宾企业级 SSD 组装业务——Kioxia 将收购东芝在菲律宾组装数据中心和企业 SSD 的业务。"
     },
     {
       "id": "英特尔",
@@ -484,66 +576,6 @@
       "priority": false,
       "last_news": "2026-12-20",
       "news_digest": "近期动态：2026-12-20 近一周76只个股获机构调研 机器人概念股、千亿市值AI硬件龙头均获调研——近一周（12月12日至18日），有76只个股获机构调研，其中20股获得10家及以上机构调研。东微半导获调研的机构数量最多"
-    },
-    {
-      "id": "美光科技",
-      "name": "美光科技",
-      "pool": "存储模组",
-      "profile": {
-        "主营": "DRAM/NAND 原厂",
-        "适配场景": "观察：原厂价格与产能动向"
-      },
-      "signals": {
-        "扩产": true,
-        "新进供应链": false,
-        "合作签约": false,
-        "备货囤货": false,
-        "账期拉长": false,
-        "订单爆发小资本": false
-      },
-      "news_hits": [
-        {
-          "date": "2026-12-19",
-          "title": "用于半导体制造中根本原因分析的代理人工智能（Google、Micron）",
-          "desc": "谷歌和美光科技的研究人员发表了一篇题为“半导体根本原因分析的多代理验证者验证框架”的技术论文",
-          "link": "https://semiengineering.com/agentic-ai-for-root-cause-analysis-in-semiconductor-manufacturing-google-micron/",
-          "source": "Semiconductor Engineering"
-        },
-        {
-          "date": "2026-12-19",
-          "title": "美光在内存价格上涨的推动下毛利率跃升 621%，达到令人瞠目结舌的 86.7%",
-          "desc": "美光科技 (Micron) 公布了财务业绩，收入增长了 366%，但这对人工智能买家来说似乎并不是一个好消息。",
-          "link": "https://www.tomshardware.com/pc-components/dram/micron-hits-an-eye-watering-86-7-percent-gross-margin-after-a-621-percent-jump-driven-by-increased-memory-pricing-company-is-already-sold-out-for-2027-and-half-of-2028",
-          "source": "Tom's Hardware"
-        },
-        {
-          "date": "2026-12-18",
-          "title": "美光宣布在纽约州投资 250 亿美元建设 HBM 封装工厂",
-          "desc": "该地点距离美光公司在纽约克莱市建造的耗资 1000 亿美元的“巨型工厂”不到 50 英里。",
-          "link": "https://www.tomshardware.com/tech-industry/semiconductors/micron-announces-usd25-billion-hbm-packaging-facility-in-new-york-state-site-expected-to-begin-production-in-2031-create-18-000-jobs",
-          "source": "Tom's Hardware"
-        },
-        {
-          "date": "2026-12-18",
-          "title": "美光CEO：预计2027年HBM潜在市场规模同比增长两倍，接近2000亿美元",
-          "desc": "当地时间12月17日，美光科技公司总裁兼首席执行官桑杰·梅赫罗特拉在财报电话会上表示，在HBM赛道，预计2027日历年行业潜在市场规模（TAM）同比增长两倍，接近2000亿美元；同时，2027、202",
-          "link": "https://www.36kr.com/newsflashes/4117071208990980",
-          "source": "36氪快讯"
-        },
-        {
-          "date": "2026-12-18",
-          "title": "美光科技CEO：大型数据中心客户带来的需求增量足以对冲负面影响",
-          "desc": "美东时间周四盘后，美光科技CEO桑杰・梅赫罗特拉在财报会上强调，尽管半导体行业需求面临多重负面因素冲击，但大型数据中心需求仍足以对冲该负面影响。他表示：“出口管制、数据中心融资监管、消费低迷全部因素叠",
-          "link": "https://www.36kr.com/newsflashes/4117037054118146",
-          "source": "36氪快讯"
-        }
-      ],
-      "notes": "",
-      "source": "seed",
-      "score": 1,
-      "priority": false,
-      "last_news": "2026-12-19",
-      "news_digest": "近期动态：2026-12-19 用于半导体制造中根本原因分析的代理人工智能（Google、Micron）——谷歌和美光科技的研究人员发表了一篇题为“半导体根本原因分析的多代理验证者验证框架”的技术论文；2026-12-19 美光在内存价格上涨的推动下毛利率跃升 621%，达到令人瞠目结舌的 86.7%——美光科技 (Micron) 公布了财务业绩，收入增长了 366%，但这对人工智能买家来说似乎并不是一个好消息。；2026-12-18 美光宣布在纽约州投资 250 亿美元建设 HBM 封装工厂——该地点距离美光公司在纽约克莱市建造的耗资 1000 亿美元的“巨型工厂”不到 50 英里。。综合信号：扩产"
     },
     {
       "id": "SK海力士",
@@ -2305,30 +2337,6 @@
       "news_hits": [],
       "notes": "",
       "source": "watchlist",
-      "score": 0,
-      "priority": false,
-      "last_news": "",
-      "news_digest": ""
-    },
-    {
-      "id": "铠侠",
-      "name": "铠侠",
-      "pool": "存储模组",
-      "profile": {
-        "主营": "NAND 原厂",
-        "适配场景": "观察：原厂价格与产能动向"
-      },
-      "signals": {
-        "扩产": false,
-        "新进供应链": false,
-        "合作签约": false,
-        "备货囤货": false,
-        "账期拉长": false,
-        "订单爆发小资本": false
-      },
-      "news_hits": [],
-      "notes": "",
-      "source": "seed",
       "score": 0,
       "priority": false,
       "last_news": "",
