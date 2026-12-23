@@ -1,6 +1,129 @@
 {
-  "updated_at": "2026-12-22 03:59",
+  "updated_at": "2026-12-23 03:23",
   "companies": [
+    {
+      "id": "英伟达",
+      "name": "英伟达",
+      "pool": "存储模组",
+      "profile": {
+        "主营": "AI GPU 龙头",
+        "适配场景": "观察：AI 需求与供应链动向"
+      },
+      "signals": {
+        "扩产": true,
+        "新进供应链": false,
+        "合作签约": true,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [
+        {
+          "date": "2026-12-23",
+          "title": "英伟达为何不立“太子”？黄仁勋回应称：提拔 1 人，等于打压另外 59 人",
+          "desc": "IT之家 12 月 23 日消息，当地时间 12 月 22 日接受 @NoPriorsPod 采访时候，英伟达首席执行官黄仁勋回应了“英伟达为何不指定接班人”话题。 黄仁勋表示英伟达是培养首席执行官（",
+          "link": "https://www.ithome.com/1/046/074.htm",
+          "source": "IT之家"
+        },
+        {
+          "date": "2026-12-23",
+          "title": "Save $750 on the Asus V16 at Best Buy",
+          "desc": "Asus' entry-level V16 gaming laptop with an Nvidia RTX 5050 GPU is now under $900",
+          "link": "https://www.tomshardware.com/laptops/gaming-laptops/save-usd750-on-the-asus-v16-at-best-buy-this-affordable-entry-level-gaming-laptop-comes-with-a-large-144hz-16-inch-display-and-rtx-5050-graphics",
+          "source": "Tom's Hardware"
+        },
+        {
+          "date": "2026-12-23",
+          "title": "Custom AI chips projected to outsell AI GPUs for the first time in 2027, report claims",
+          "desc": "Shipments of custom AI accelerators from hyperscalers set to surpass shipments of AI GPUs from AMD a",
+          "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/google-tpus-will-close-in-on-nvidias-hbm-share-for-ai-accelerators-next-year-report-claims-the-two-companies-will-consume-71-9-percent-of-global-hbm-supply-in-2027",
+          "source": "Tom's Hardware"
+        },
+        {
+          "date": "2026-12-22",
+          "title": "机构：OpenAI借GPT-Ada自主编写软件栈绕开英伟达“软件护城河” GB300性能反超Rubin",
+          "desc": "金十数据12月22日讯，知名半导体分析机构SemiAnalysis最新披露，OpenAI已利用其模型GPT-Ada以智能体方式自主编写(agentically written)软件栈，成功绕开英伟达的",
+          "link": "#",
+          "source": "金十数据"
+        },
+        {
+          "date": "2026-12-22",
+          "title": "12GB 显存 RTX 3060 显卡跑起 5520 亿参数 DeepSeek，借助 SSD 每秒生成 6 个 Token",
+          "desc": "IT之家 12 月 22 日消息，据外媒 Tom's Hardware 昨日报道，开源推理引擎 Magnitude 团队用一张 12GB 显存的英伟达 GeForce RTX 3060 显卡，搭配 3",
+          "link": "https://www.ithome.com/1/045/534.htm",
+          "source": "IT之家"
+        }
+      ],
+      "notes": "",
+      "source": "seed",
+      "score": 2,
+      "priority": true,
+      "last_news": "2026-12-23",
+      "news_digest": "近期动态：2026-12-23 英伟达为何不立“太子”？黄仁勋回应称：提拔 1 人，等于打压另外 59 人——IT之家 12 月 23 日消息，当地时间 12 月 22 日接受 @NoPriorsPod 采访时候，英伟达首席执行官；2026-12-23 Save $750 on the Asus V16 at Best Buy——Asus' entry-level V16 gaming laptop with an Nvidia RTX 5050 ；2026-12-23 Custom AI chips projected to outsell AI GPUs for the first time in 2027, report claims——Shipments of custom AI accelerators from hyperscalers set to。综合信号：扩产、合作签约"
+    },
+    {
+      "id": "苹果",
+      "name": "苹果",
+      "pool": "MLCC代理",
+      "profile": {
+        "主营": "",
+        "下游": "",
+        "营收区间": "",
+        "账期": "",
+        "适配场景": ""
+      },
+      "signals": {
+        "扩产": true,
+        "新进供应链": false,
+        "合作签约": true,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [
+        {
+          "date": "2026-12-23",
+          "title": "T早报｜黄仁勋已制定应急继任计划；商务部回应美国出口管制新法案；京东拟注资追觅纾困",
+          "desc": "推荐：苹果披露安全漏洞或遭利用；Kimi发布首款Flash模型；李开复判断2027年将迎产业AI洗牌 【财新网】 美银CEO称季度网络安全防御支出增加2亿美元 当地时间12月22日，美国银行CEO布莱",
+          "link": "https://www.caixin.com/2026-12-23/102517998.html",
+          "source": "财新"
+        },
+        {
+          "date": "2026-12-21",
+          "title": "开发者为 OPPO Pad Mini 近乎完美移植苹果 macOS 27.3，虚拟键盘 / 原彩显示 / 手写笔 / 自动旋屏都能用",
+          "desc": "IT之家 12 月 21 日消息，开发者 GuangYiDing 联手 hikkiflove 和 NEORUAA，成功将苹果 macOS 27.3 适配至 OPPO Pad Mini，并针对触控屏、虚",
+          "link": "https://www.ithome.com/1/044/890.htm",
+          "source": "IT之家"
+        },
+        {
+          "date": "2026-12-20",
+          "title": "苹果新任 CEO 特努斯：不会急于调整战略，iPhone 的发展远未到尽头",
+          "desc": "IT之家 12 月 20 日消息，自接替蒂姆 · 库克（Tim Cook）出任苹果 CEO 以来，约翰 · 特努斯（John Ternus）首次到访伦敦，并在巴特西发电站内新近开业的 Apple Mu",
+          "link": "https://www.ithome.com/1/044/666.htm",
+          "source": "IT之家"
+        },
+        {
+          "date": "2026-12-20",
+          "title": "Perplexity 为苹果 Mac 版客户端上线 Engineering 编程智能体，支持一键导入 Codex 与 Claude Code 配置",
+          "desc": "IT之家 12 月 20 日消息，Perplexity 本周推出了面向 Mac 用户的 AI 编程智能体 Perplexity for Engineering，同时为 Perplexity Mac 应",
+          "link": "https://www.ithome.com/1/044/664.htm",
+          "source": "IT之家"
+        },
+        {
+          "date": "2026-12-18",
+          "title": "终结刘海设计：苹果 iPhone 18e 机模曝光，配灵动岛、相机控制按钮",
+          "desc": "IT之家 12 月 18 日消息，消息源 @VadimYuryev 今天（12 月 18 日）在 X 平台发布推文，分享了一组渲染图， 展示了苹果 iPhone 18e 和 iPhone 18 两款手",
+          "link": "https://www.ithome.com/1/043/833.htm",
+          "source": "IT之家"
+        }
+      ],
+      "notes": "",
+      "source": "watchlist",
+      "score": 2,
+      "priority": true,
+      "last_news": "2026-12-23",
+      "news_digest": "近期动态：2026-12-23 T早报｜黄仁勋已制定应急继任计划；商务部回应美国出口管制新法案；京东拟注资追觅纾困——推荐：苹果披露安全漏洞或遭利用；Kimi发布首款Flash模型；李开复判断2027年将迎产业AI洗牌 【财新网】 美银C；2026-12-21 开发者为 OPPO Pad Mini 近乎完美移植苹果 macOS 27.3，虚拟键盘 / 原彩显示 / 手写笔 / 自动旋屏都能用——IT之家 12 月 21 日消息，开发者 GuangYiDing 联手 hikkiflove 和 NEORUAA，成功将；2026-12-20 苹果新任 CEO 特努斯：不会急于调整战略，iPhone 的发展远未到尽头——IT之家 12 月 20 日消息，自接替蒂姆 · 库克（Tim Cook）出任苹果 CEO 以来，约翰 · 特努斯（Jo。综合信号：扩产、合作签约"
+    },
     {
       "id": "超威半导体",
       "name": "超威半导体",
@@ -65,66 +188,6 @@
       "news_digest": "近期动态：2026-12-22 AMD EPYC 9006 SP8 服务器处理器投产，SP7 版本此前已发货——IT之家 12 月 22 日消息，AMD 当地时间 21 日宣布， SP8 平台的 EPYC 9006 服务器 CPU ；2026-12-22 据报道，AMD 最新的 Radeon 驱动程序会破坏 RX 7000 和部分 RX 6000 GPU 上的视频播放——据报道，AMD 的 Adrenalin 26.12.1 驱动程序会在 Radeon RX 7000 和某些 RX 600；2026-12-22 日本零售商在 1 月份涨价传闻之前将 AMD Radeon RX 9000 价格大幅下调 29%——由于有传言称 AMD 计划在 2027 年提高 GPU 和内存价格，日本零售商对部分 AMD Radeon RX 900。综合信号：扩产、新进供应链、合作签约"
     },
     {
-      "id": "英伟达",
-      "name": "英伟达",
-      "pool": "存储模组",
-      "profile": {
-        "主营": "AI GPU 龙头",
-        "适配场景": "观察：AI 需求与供应链动向"
-      },
-      "signals": {
-        "扩产": true,
-        "新进供应链": false,
-        "合作签约": true,
-        "备货囤货": false,
-        "账期拉长": false,
-        "订单爆发小资本": false
-      },
-      "news_hits": [
-        {
-          "date": "2026-12-22",
-          "title": "机构：OpenAI借GPT-Ada自主编写软件栈绕开英伟达“软件护城河” GB300性能反超Rubin",
-          "desc": "金十数据12月22日讯，知名半导体分析机构SemiAnalysis最新披露，OpenAI已利用其模型GPT-Ada以智能体方式自主编写(agentically written)软件栈，成功绕开英伟达的",
-          "link": "#",
-          "source": "金十数据"
-        },
-        {
-          "date": "2026-12-22",
-          "title": "12GB 显存 RTX 3060 显卡跑起 5520 亿参数 DeepSeek，借助 SSD 每秒生成 6 个 Token",
-          "desc": "IT之家 12 月 22 日消息，据外媒 Tom's Hardware 昨日报道，开源推理引擎 Magnitude 团队用一张 12GB 显存的英伟达 GeForce RTX 3060 显卡，搭配 3",
-          "link": "https://www.ithome.com/1/045/534.htm",
-          "source": "IT之家"
-        },
-        {
-          "date": "2026-12-22",
-          "title": "纽约时报：英伟达黄仁勋被迫低调，其一手扶植的“开源 AI 军团”遭遇监管逆风",
-          "desc": "IT之家 12 月 22 日消息，《纽约时报》昨日（12 月 21 日）发布博文，指出英伟达在过去 1 年力挺开源模型，成为对抗 OpenAI 和 Anthropic 的重要力量， 但由于黄仁勋的婚外",
-          "link": "https://www.ithome.com/1/045/529.htm",
-          "source": "IT之家"
-        },
-        {
-          "date": "2026-12-22",
-          "title": "OpenAI参加RoboColiseum II评测，GPT-Ada获58.4分排名第一",
-          "desc": "近日，OpenAI正式发布Voyager计划，并披露了最新模型GPT-Ada在具身智能评测平台RoboColiseum第二赛季的成绩。GPT-Ada在未经事先练习的情况下取得58.4分，位列此次公布的",
-          "link": "https://www.36kr.com/newsflashes/4122789566091269",
-          "source": "36氪快讯"
-        },
-        {
-          "date": "2026-12-22",
-          "title": "【市场动态】美商务部准备出台规定 禁止中国企业远程获取美国数据中心AI算力",
-          "desc": "商务部工业与安全局11月推出的这项规定，适用于任何算力相当于约200颗英伟达Blackwell芯片，或数量更少的该公司最新Vera Rubin处理器的计算集群",
-          "link": "https://database.caixin.com/2026-12-22/102517680.html",
-          "source": "财新"
-        }
-      ],
-      "notes": "",
-      "source": "seed",
-      "score": 2,
-      "priority": true,
-      "last_news": "2026-12-22",
-      "news_digest": "近期动态：2026-12-22 机构：OpenAI借GPT-Ada自主编写软件栈绕开英伟达“软件护城河” GB300性能反超Rubin——金十数据12月22日讯，知名半导体分析机构SemiAnalysis最新披露，OpenAI已利用其模型GPT-Ada以智能；2026-12-22 12GB 显存 RTX 3060 显卡跑起 5520 亿参数 DeepSeek，借助 SSD 每秒生成 6 个 Token——IT之家 12 月 22 日消息，据外媒 Tom's Hardware 昨日报道，开源推理引擎 Magnitude 团队；2026-12-22 纽约时报：英伟达黄仁勋被迫低调，其一手扶植的“开源 AI 军团”遭遇监管逆风——IT之家 12 月 22 日消息，《纽约时报》昨日（12 月 21 日）发布博文，指出英伟达在过去 1 年力挺开源模型，。综合信号：扩产、合作签约"
-    },
-    {
       "id": "美光科技",
       "name": "美光科技",
       "pool": "存储模组",
@@ -185,9 +248,9 @@
       "news_digest": "近期动态：2026-12-22 美光表示与中国企业零战略协议——公司董事长兼首席执行官 Sanjay Mehrotra 表示，美光预计其收入中只有个位数百分比来自中国。；2026-12-19 用于半导体制造中根本原因分析的代理人工智能（Google、Micron）——谷歌和美光科技的研究人员发表了一篇题为“半导体根本原因分析的多代理验证者验证框架”的技术论文；2026-12-19 美光在内存价格上涨的推动下毛利率跃升 621%，达到令人瞠目结舌的 86.7%——美光科技 (Micron) 公布了财务业绩，收入增长了 366%，但这对人工智能买家来说似乎并不是一个好消息。。综合信号：扩产、合作签约"
     },
     {
-      "id": "苹果",
-      "name": "苹果",
-      "pool": "MLCC代理",
+      "id": "英特尔",
+      "name": "英特尔",
+      "pool": "电源IC",
       "profile": {
         "主营": "",
         "下游": "",
@@ -198,6 +261,66 @@
       "signals": {
         "扩产": true,
         "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [
+        {
+          "date": "2026-12-23",
+          "title": "Intel reportedly lands up to $22 billion in Crescent Island AI GPU commitments from Chinese cloud giants",
+          "desc": "Intel hopes to sell at least two million Crescend Island AI accelerators to China, but export contro",
+          "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/intel-reportedly-lands-up-to-usd22-billion-in-crescent-island-ai-gpu-commitments-from-chinese-cloud-giants-alibaba-bytedance-and-tencent-said-to-want-over-two-million-accelerators",
+          "source": "Tom's Hardware"
+        },
+        {
+          "date": "2026-12-23",
+          "title": "Score a $300 saving on this all-white RTX 5060 gaming PC with 32GB DDR5, now $1,699",
+          "desc": "You can save $300 on this RTX 5060 gaming PC from Newegg's ABS brand, with an exclusive Intel CPU, 3",
+          "link": "https://www.tomshardware.com/desktops/gaming-pcs/score-a-usd300-saving-on-this-all-white-rtx-5060-gaming-pc-with-32gb-ddr5-now-usd1-699-liquid-cooled-abs-rig-ships-with-an-exclusive-20-core-intel-cpu-and-a-1tb-ssd",
+          "source": "Tom's Hardware"
+        },
+        {
+          "date": "2026-12-21",
+          "title": "Intel 支持的开源 AV2 编码器现已可供测试",
+          "desc": "SVT-AV2 发布，潜在采用者现在可以评估 AV2 编码器的可行性。",
+          "link": "https://www.tomshardware.com/service-providers/streaming/intel-backed-open-source-av2-encoder-is-now-available-for-testing-aomedia-claims-av2-is-typically-30-percent-more-efficient-than-av1",
+          "source": "Tom's Hardware"
+        },
+        {
+          "date": "2026-12-21",
+          "title": "Radxa 推出 X5 单板计算机：N150 + RP2350，标准信用卡级尺寸",
+          "desc": "IT之家 12 月 21 日消息，Radxa（瑞莎）近日推出单板计算机 (SBC) 新品 X5。这一型号 基于英特尔 N150 四核 \"Twin Lake\" 处理器 ，搭配 Raspberry Pi ",
+          "link": "https://www.ithome.com/1/044/872.htm",
+          "source": "IT之家"
+        },
+        {
+          "date": "2026-12-20",
+          "title": "装在室外空调装置内的游戏 PC 在 RTX 3080 GPU 上运行 30 摄氏度的冷却器",
+          "desc": "TrashBench 雕刻了一台旧 AC 室外机的内部结构，并在里面放入了 Intel Core i9-14900K 和 RTX 3080。",
+          "link": "https://www.tomshardware.com/pc-components/pc-cases/gaming-pc-stuffed-inside-an-outdoor-air-conditioning-unit-runs-30c-cooler-on-the-rtx-3080-gpu-intel-core-i9-14900k-cpu-temps-drop-to-20c",
+          "source": "Tom's Hardware"
+        }
+      ],
+      "notes": "",
+      "source": "watchlist",
+      "score": 1,
+      "priority": false,
+      "last_news": "2026-12-23",
+      "news_digest": "近期动态：2026-12-23 Intel reportedly lands up to $22 billion in Crescent Island AI GPU commitments from Chinese cloud giants——Intel hopes to sell at least two million Crescend Island AI ；2026-12-23 Score a $300 saving on this all-white RTX 5060 gaming PC with 32GB DDR5, now $1,699——You can save $300 on this RTX 5060 gaming PC from Newegg's A；2026-12-21 Intel 支持的开源 AV2 编码器现已可供测试——SVT-AV2 发布，潜在采用者现在可以评估 AV2 编码器的可行性。。综合信号：扩产"
+    },
+    {
+      "id": "华为",
+      "name": "华为",
+      "pool": "MLCC代理",
+      "profile": {
+        "主营": "终端/ICT 龙头",
+        "适配场景": "观察：终端需求与国产供应链"
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
         "合作签约": true,
         "备货囤货": false,
         "账期拉长": false,
@@ -205,47 +328,113 @@
       },
       "news_hits": [
         {
+          "date": "2026-12-23",
+          "title": "1499 元，华为 FreeClip 2 典藏版耳夹耳机全新配色“晨曦金”预售",
+          "desc": "IT之家 12 月 23 日消息，@华为终端 官微宣布，华为 FreeClip 2 典藏版耳夹耳机的全新配色“晨曦金”，于 12 月 23 日 10:08 正式开启预售，价格为 1499 元。根据介绍",
+          "link": "https://www.ithome.com/1/046/078.htm",
+          "source": "IT之家"
+        },
+        {
           "date": "2026-12-21",
-          "title": "开发者为 OPPO Pad Mini 近乎完美移植苹果 macOS 27.3，虚拟键盘 / 原彩显示 / 手写笔 / 自动旋屏都能用",
-          "desc": "IT之家 12 月 21 日消息，开发者 GuangYiDing 联手 hikkiflove 和 NEORUAA，成功将苹果 macOS 27.3 适配至 OPPO Pad Mini，并针对触控屏、虚",
-          "link": "https://www.ithome.com/1/044/890.htm",
+          "title": "A股华为算力概念震荡反弹，浙大网新涨停，彩讯股份、云天励飞、华宇软件、天源迪科、云鼎科技、常山北明跟涨。",
+          "desc": "A股华为算力概念震荡反弹，浙大网新涨停，彩讯股份、云天励飞、华宇软件、天源迪科、云鼎科技、常山北明跟涨。",
+          "link": "#",
+          "source": "金十数据"
+        },
+        {
+          "date": "2026-12-21",
+          "title": "网友许愿 OSTA 小直屏手机：华为星芒刘赫直言“努力规划了好几次了，真的叫好不叫座”",
+          "desc": "IT之家 12 月 21 日消息，华为全新子品牌星芒 OSTA 及品牌首款机型已于今年 11 月正式发布。华为星芒品牌总经理刘赫随后开通了微博，解答用户疑惑。而他也因不回避热议问题而被网友所熟知。 ▲",
+          "link": "https://www.ithome.com/1/044/873.htm",
           "source": "IT之家"
         },
         {
-          "date": "2026-12-20",
-          "title": "苹果新任 CEO 特努斯：不会急于调整战略，iPhone 的发展远未到尽头",
-          "desc": "IT之家 12 月 20 日消息，自接替蒂姆 · 库克（Tim Cook）出任苹果 CEO 以来，约翰 · 特努斯（John Ternus）首次到访伦敦，并在巴特西发电站内新近开业的 Apple Mu",
-          "link": "https://www.ithome.com/1/044/666.htm",
-          "source": "IT之家"
+          "date": "2026-12-16",
+          "title": "中国移动拟266亿元采购AI超节点设备 中标供应商均为华为昇腾合作伙伴",
+          "desc": "中国移动下半年两批超节点设备集采金额合计约383亿元，中国电信同期启动的百亿元级集采亦已公示中标候选人 【财新网】 12月15日，中国移动（600941.SH/00941.HK）公示2026年至202",
+          "link": "https://www.caixin.com/2026-12-16/102516070.html",
+          "source": "财新"
         },
         {
-          "date": "2026-12-20",
-          "title": "Perplexity 为苹果 Mac 版客户端上线 Engineering 编程智能体，支持一键导入 Codex 与 Claude Code 配置",
-          "desc": "IT之家 12 月 20 日消息，Perplexity 本周推出了面向 Mac 用户的 AI 编程智能体 Perplexity for Engineering，同时为 Perplexity Mac 应",
-          "link": "https://www.ithome.com/1/044/664.htm",
-          "source": "IT之家"
-        },
+          "date": "2026-12-14",
+          "title": "Huawei to detail new 64-channel, 4,096-bit custom HBM at trade show",
+          "desc": "Huawei set to detail its custom high-bandwidth memory with a 4,096 interface at the ISSCC 2027.",
+          "link": "https://www.tomshardware.com/pc-components/dram/huawei-to-detail-new-64-channel-4-096-bit-custom-hbm-at-trade-show-5-layer-hybrid-bonded-design-doubles-hbm4-width-to-bypass-chinas-process-limits",
+          "source": "Tom's Hardware"
+        }
+      ],
+      "notes": "",
+      "source": "seed",
+      "score": 1,
+      "priority": false,
+      "last_news": "2026-12-23",
+      "news_digest": "近期动态：2026-12-23 1499 元，华为 FreeClip 2 典藏版耳夹耳机全新配色“晨曦金”预售——IT之家 12 月 23 日消息，@华为终端 官微宣布，华为 FreeClip 2 典藏版耳夹耳机的全新配色“晨曦金”，；2026-12-21 A股华为算力概念震荡反弹，浙大网新涨停，彩讯股份、云天励飞、华宇软件、天源迪科、云鼎科技、常山北明跟涨。——A股华为算力概念震荡反弹，浙大网新涨停，彩讯股份、云天励飞、华宇软件、天源迪科、云鼎科技、常山北明跟涨。；2026-12-21 网友许愿 OSTA 小直屏手机：华为星芒刘赫直言“努力规划了好几次了，真的叫好不叫座”——IT之家 12 月 21 日消息，华为全新子品牌星芒 OSTA 及品牌首款机型已于今年 11 月正式发布。华为星芒品牌总。综合信号：合作签约"
+    },
+    {
+      "id": "江波龙",
+      "name": "江波龙",
+      "pool": "存储模组",
+      "profile": {
+        "主营": "存储模组品牌（FORELEXAR）",
+        "营收区间": "年营收百亿人民币级",
+        "适配场景": "库存融资·应收保理"
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [
         {
-          "date": "2026-12-18",
-          "title": "终结刘海设计：苹果 iPhone 18e 机模曝光，配灵动岛、相机控制按钮",
-          "desc": "IT之家 12 月 18 日消息，消息源 @VadimYuryev 今天（12 月 18 日）在 X 平台发布推文，分享了一组渲染图， 展示了苹果 iPhone 18e 和 iPhone 18 两款手",
-          "link": "https://www.ithome.com/1/043/833.htm",
-          "source": "IT之家"
-        },
+          "date": "2026-12-23",
+          "title": "Longsys fights memory shortages with new LPDIMM form factor",
+          "desc": "Longsys just launched its LPDIMM, LPDDR5/5x on a replaceable SODIMM stick, combining the convenience",
+          "link": "https://www.tomshardware.com/pc-components/ddr5/longsys-fights-memory-shortages-with-new-lpdimm-form-factor-lpddr5x-comes-to-sodimm-style-modules",
+          "source": "Tom's Hardware"
+        }
+      ],
+      "notes": "",
+      "source": "seed",
+      "score": 0,
+      "priority": false,
+      "last_news": "2026-12-23",
+      "news_digest": "近期动态：2026-12-23 Longsys fights memory shortages with new LPDIMM form factor——Longsys just launched its LPDIMM, LPDDR5/5x on a replaceable"
+    },
+    {
+      "id": "佰维存储",
+      "name": "佰维存储",
+      "pool": "存储模组",
+      "profile": {
+        "主营": "存储模组/嵌入式存储",
+        "营收区间": "年营收50亿级",
+        "适配场景": "库存融资"
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [
         {
-          "date": "2026-12-15",
-          "title": "苹果 Apple Music 推出「自拍自唱」功能：用 iPhone 一边 K 歌一边录视频",
-          "desc": "IT之家 12 月 15 日消息，苹果今日宣布为 Apple Music 正式推出「自拍自唱」功能，用户在跟唱部分歌曲时，可以通过 iPhone 前置摄像头录制自己的演唱视频，并将片段分享给亲朋好友。",
-          "link": "https://www.ithome.com/1/042/491.htm",
+          "date": "2026-12-23",
+          "title": "佰维预告其首款 AI SSD M350A：以固态硬盘助力更大模型本地运行",
+          "desc": "IT之家 12 月 23 日消息，佰维 (Biwin) 本月 17 日发布 CES 2027 参展预告，宣布将在本次消费电子展上带来 其首款 AI SSD 产品 M350A 。 这一固态硬盘“ 旨在帮",
+          "link": "https://www.ithome.com/1/046/088.htm",
           "source": "IT之家"
         }
       ],
       "notes": "",
-      "source": "watchlist",
-      "score": 2,
-      "priority": true,
-      "last_news": "2026-12-21",
-      "news_digest": "近期动态：2026-12-21 开发者为 OPPO Pad Mini 近乎完美移植苹果 macOS 27.3，虚拟键盘 / 原彩显示 / 手写笔 / 自动旋屏都能用——IT之家 12 月 21 日消息，开发者 GuangYiDing 联手 hikkiflove 和 NEORUAA，成功将；2026-12-20 苹果新任 CEO 特努斯：不会急于调整战略，iPhone 的发展远未到尽头——IT之家 12 月 20 日消息，自接替蒂姆 · 库克（Tim Cook）出任苹果 CEO 以来，约翰 · 特努斯（Jo；2026-12-20 Perplexity 为苹果 Mac 版客户端上线 Engineering 编程智能体，支持一键导入 Codex 与 Claude Code 配置——IT之家 12 月 20 日消息，Perplexity 本周推出了面向 Mac 用户的 AI 编程智能体 Perplex。综合信号：扩产、合作签约"
+      "source": "seed",
+      "score": 0,
+      "priority": false,
+      "last_news": "2026-12-23",
+      "news_digest": "近期动态：2026-12-23 佰维预告其首款 AI SSD M350A：以固态硬盘助力更大模型本地运行——IT之家 12 月 23 日消息，佰维 (Biwin) 本月 17 日发布 CES 2027 参展预告，宣布将在本次消费"
     },
     {
       "id": "铠侠",
@@ -278,129 +467,6 @@
       "priority": false,
       "last_news": "2026-12-22",
       "news_digest": "近期动态：2026-12-22 Kioxia 将以约 1.86 亿美元以上收购东芝的菲律宾企业级 SSD 组装业务——Kioxia 将收购东芝在菲律宾组装数据中心和企业 SSD 的业务。"
-    },
-    {
-      "id": "英特尔",
-      "name": "英特尔",
-      "pool": "电源IC",
-      "profile": {
-        "主营": "",
-        "下游": "",
-        "营收区间": "",
-        "账期": "",
-        "适配场景": ""
-      },
-      "signals": {
-        "扩产": true,
-        "新进供应链": false,
-        "合作签约": false,
-        "备货囤货": false,
-        "账期拉长": false,
-        "订单爆发小资本": false
-      },
-      "news_hits": [
-        {
-          "date": "2026-12-21",
-          "title": "Intel 支持的开源 AV2 编码器现已可供测试",
-          "desc": "SVT-AV2 发布，潜在采用者现在可以评估 AV2 编码器的可行性。",
-          "link": "https://www.tomshardware.com/service-providers/streaming/intel-backed-open-source-av2-encoder-is-now-available-for-testing-aomedia-claims-av2-is-typically-30-percent-more-efficient-than-av1",
-          "source": "Tom's Hardware"
-        },
-        {
-          "date": "2026-12-21",
-          "title": "Radxa 推出 X5 单板计算机：N150 + RP2350，标准信用卡级尺寸",
-          "desc": "IT之家 12 月 21 日消息，Radxa（瑞莎）近日推出单板计算机 (SBC) 新品 X5。这一型号 基于英特尔 N150 四核 \"Twin Lake\" 处理器 ，搭配 Raspberry Pi ",
-          "link": "https://www.ithome.com/1/044/872.htm",
-          "source": "IT之家"
-        },
-        {
-          "date": "2026-12-20",
-          "title": "装在室外空调装置内的游戏 PC 在 RTX 3080 GPU 上运行 30 摄氏度的冷却器",
-          "desc": "TrashBench 雕刻了一台旧 AC 室外机的内部结构，并在里面放入了 Intel Core i9-14900K 和 RTX 3080。",
-          "link": "https://www.tomshardware.com/pc-components/pc-cases/gaming-pc-stuffed-inside-an-outdoor-air-conditioning-unit-runs-30c-cooler-on-the-rtx-3080-gpu-intel-core-i9-14900k-cpu-temps-drop-to-20c",
-          "source": "Tom's Hardware"
-        },
-        {
-          "date": "2026-12-20",
-          "title": "开源工具为 AMD 和 Intel 游戏 PC 带来多线程 PhysX 效果",
-          "desc": "新的开源工具 UnhobbleX 解锁了对经典 PhysX PC 游戏的多线程 CPU 支持。它为 AMD 和 Intel 系统的游戏玩家提供了机会",
-          "link": "https://www.tomshardware.com/video-games/pc-gaming/open-source-tool-brings-multi-threaded-physx-effects-to-amd-and-intel-gaming-pcs-boosts-metro-last-light-to-245-fps-and-beats-gpu-acceleration",
-          "source": "Tom's Hardware"
-        },
-        {
-          "date": "2026-12-19",
-          "title": "宏碁 Predator Atlas 8 评测：迄今为止价格最优惠的 Arc G3 Extreme 手持设备，但价格仍然昂贵",
-          "desc": "宏碁 Predator Atlas 8 在 1200p 分辨率下与 MSI Claw 8 EX AI+ 和英特尔 Arc G3 Extreme 相匹配，价格便宜 350 美元，为 1,449.99 美",
-          "link": "https://www.tomshardware.com/video-games/handheld-gaming/acer-predator-atlas-8-review-the-best-priced-arc-g3-extreme-handheld-yet-but-still-pricey",
-          "source": "Tom's Hardware"
-        }
-      ],
-      "notes": "",
-      "source": "watchlist",
-      "score": 1,
-      "priority": false,
-      "last_news": "2026-12-21",
-      "news_digest": "近期动态：2026-12-21 Intel 支持的开源 AV2 编码器现已可供测试——SVT-AV2 发布，潜在采用者现在可以评估 AV2 编码器的可行性。；2026-12-21 Radxa 推出 X5 单板计算机：N150 + RP2350，标准信用卡级尺寸——IT之家 12 月 21 日消息，Radxa（瑞莎）近日推出单板计算机 (SBC) 新品 X5。这一型号 基于英特尔 N；2026-12-20 装在室外空调装置内的游戏 PC 在 RTX 3080 GPU 上运行 30 摄氏度的冷却器——TrashBench 雕刻了一台旧 AC 室外机的内部结构，并在里面放入了 Intel Core i9-14900K 和。综合信号：扩产"
-    },
-    {
-      "id": "华为",
-      "name": "华为",
-      "pool": "MLCC代理",
-      "profile": {
-        "主营": "终端/ICT 龙头",
-        "适配场景": "观察：终端需求与国产供应链"
-      },
-      "signals": {
-        "扩产": false,
-        "新进供应链": false,
-        "合作签约": true,
-        "备货囤货": false,
-        "账期拉长": false,
-        "订单爆发小资本": false
-      },
-      "news_hits": [
-        {
-          "date": "2026-12-21",
-          "title": "A股华为算力概念震荡反弹，浙大网新涨停，彩讯股份、云天励飞、华宇软件、天源迪科、云鼎科技、常山北明跟涨。",
-          "desc": "A股华为算力概念震荡反弹，浙大网新涨停，彩讯股份、云天励飞、华宇软件、天源迪科、云鼎科技、常山北明跟涨。",
-          "link": "#",
-          "source": "金十数据"
-        },
-        {
-          "date": "2026-12-21",
-          "title": "网友许愿 OSTA 小直屏手机：华为星芒刘赫直言“努力规划了好几次了，真的叫好不叫座”",
-          "desc": "IT之家 12 月 21 日消息，华为全新子品牌星芒 OSTA 及品牌首款机型已于今年 11 月正式发布。华为星芒品牌总经理刘赫随后开通了微博，解答用户疑惑。而他也因不回避热议问题而被网友所熟知。 ▲",
-          "link": "https://www.ithome.com/1/044/873.htm",
-          "source": "IT之家"
-        },
-        {
-          "date": "2026-12-16",
-          "title": "中国移动拟266亿元采购AI超节点设备 中标供应商均为华为昇腾合作伙伴",
-          "desc": "中国移动下半年两批超节点设备集采金额合计约383亿元，中国电信同期启动的百亿元级集采亦已公示中标候选人 【财新网】 12月15日，中国移动（600941.SH/00941.HK）公示2026年至202",
-          "link": "https://www.caixin.com/2026-12-16/102516070.html",
-          "source": "财新"
-        },
-        {
-          "date": "2026-12-14",
-          "title": "Huawei to detail new 64-channel, 4,096-bit custom HBM at trade show",
-          "desc": "Huawei set to detail its custom high-bandwidth memory with a 4,096 interface at the ISSCC 2027.",
-          "link": "https://www.tomshardware.com/pc-components/dram/huawei-to-detail-new-64-channel-4-096-bit-custom-hbm-at-trade-show-5-layer-hybrid-bonded-design-doubles-hbm4-width-to-bypass-chinas-process-limits",
-          "source": "Tom's Hardware"
-        },
-        {
-          "date": "2026-12-14",
-          "title": "华为2026年营收将首次突破万亿元 昇腾芯片发货量超过百万",
-          "desc": "财新了解到，华为计算业务今年营收已突破1000亿元，研发投入也首次超过无线业务 【财新网】 “华为经受住了最严峻的考验，今年公司经营稳健，规模有望突破历史最高值，超过万亿人民币，整体好于预期。”近日，",
-          "link": "https://www.caixin.com/2026-12-14/102515234.html",
-          "source": "财新"
-        }
-      ],
-      "notes": "",
-      "source": "seed",
-      "score": 1,
-      "priority": false,
-      "last_news": "2026-12-21",
-      "news_digest": "近期动态：2026-12-21 A股华为算力概念震荡反弹，浙大网新涨停，彩讯股份、云天励飞、华宇软件、天源迪科、云鼎科技、常山北明跟涨。——A股华为算力概念震荡反弹，浙大网新涨停，彩讯股份、云天励飞、华宇软件、天源迪科、云鼎科技、常山北明跟涨。；2026-12-21 网友许愿 OSTA 小直屏手机：华为星芒刘赫直言“努力规划了好几次了，真的叫好不叫座”——IT之家 12 月 21 日消息，华为全新子品牌星芒 OSTA 及品牌首款机型已于今年 11 月正式发布。华为星芒品牌总；2026-12-16 中国移动拟266亿元采购AI超节点设备 中标供应商均为华为昇腾合作伙伴——中国移动下半年两批超节点设备集采金额合计约383亿元，中国电信同期启动的百亿元级集采亦已公示中标候选人 【财新网】 12。综合信号：合作签约"
     },
     {
       "id": "德州仪器",
@@ -1332,56 +1398,6 @@
         "主营": "车规/工业元器件代理",
         "营收区间": "年营收十亿级",
         "适配场景": "应收保理"
-      },
-      "signals": {
-        "扩产": false,
-        "新进供应链": false,
-        "合作签约": false,
-        "备货囤货": false,
-        "账期拉长": false,
-        "订单爆发小资本": false
-      },
-      "news_hits": [],
-      "notes": "",
-      "source": "seed",
-      "score": 0,
-      "priority": false,
-      "last_news": "",
-      "news_digest": ""
-    },
-    {
-      "id": "江波龙",
-      "name": "江波龙",
-      "pool": "存储模组",
-      "profile": {
-        "主营": "存储模组品牌（FORELEXAR）",
-        "营收区间": "年营收百亿人民币级",
-        "适配场景": "库存融资·应收保理"
-      },
-      "signals": {
-        "扩产": false,
-        "新进供应链": false,
-        "合作签约": false,
-        "备货囤货": false,
-        "账期拉长": false,
-        "订单爆发小资本": false
-      },
-      "news_hits": [],
-      "notes": "",
-      "source": "seed",
-      "score": 0,
-      "priority": false,
-      "last_news": "",
-      "news_digest": ""
-    },
-    {
-      "id": "佰维存储",
-      "name": "佰维存储",
-      "pool": "存储模组",
-      "profile": {
-        "主营": "存储模组/嵌入式存储",
-        "营收区间": "年营收50亿级",
-        "适配场景": "库存融资"
       },
       "signals": {
         "扩产": false,
