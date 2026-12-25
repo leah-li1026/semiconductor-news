@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24 03:28",
+  "generated_at": "2026-12-25 03:14",
   "window_labels": {
     "d1": "较昨日",
     "d7": "较上周",
@@ -2361,20 +2361,20 @@
       "source": "IT之家"
     },
     {
-      "title": "美国火线收紧AI产业链出口管制的含义",
-      "desc": "短期看，出口管制可能加大全球AI产业链的价格下行压力，并削弱AI投资对美国经济增长的拉动。中国企业获取算力的成本可能上升，但海外市场却可能出现相反的变化 美东时间12月20日凌晨，",
+      "title": "出口管制漏洞让中国企业在美国租用人工智能GPU",
+      "desc": "虽然我们还没有看到这种情况发生的证据，但中国人工智能公司使用多种技术在美国使用人工智能计算仍然不是不可能的",
       "tag": "政策",
       "kind": "news",
-      "link": "https://opinion.caixin.com/2026-12-24/102518440.html",
-      "source": "财新"
+      "link": "https://www.tomshardware.com/tech-industry/policy/export-control-loophole-lets-chinese-firms-rent-ai-gpus-inside-the-us-ex-white-house-official-warns-northern-virginia-could-become-a-chinese-ai-hub",
+      "source": "Tom's Hardware"
     },
     {
-      "title": "T早报｜黄仁勋已制定应急继任计划；商务部回应美国出口管制新法案；京东拟注资追觅纾困",
-      "desc": "推荐：苹果披露安全漏洞或遭利用；Kimi发布首款Flash模型；李开复判断2027年将迎产业AI洗牌 【财新网】 美银CEO称季度网络安全防御支出增加2亿美元 当地时间12月22日",
-      "tag": "政策",
+      "title": "三星电子Exynos 2700处理器已量产，NPU能效最高提升50%",
+      "desc": "三星电子披露新一代移动AP Exynos 2700详细规格并已量产。该产品采用第二代2nm GAA工艺，通过重新设计AP与DRAM封装布局改善散热、提升AI性能与能效。NPU通过改",
+      "tag": "扩产",
       "kind": "news",
-      "link": "https://www.caixin.com/2026-12-23/102517998.html",
-      "source": "财新"
+      "link": "https://www.36kr.com/newsflashes/4127047241914880",
+      "source": "36氪快讯"
     },
     {
       "title": "PCIe4.0 1TB 较上月涨66.9%（对比 09-28）",
@@ -2463,7 +2463,10 @@
         "机构：预计2027年逾5000万部智能手机将搭载翻新存储芯片",
         "机构：下调2027年DRAM及NAND Flash位元需求预期"
       ],
-      "volume": []
+      "volume": [
+        "三星电子Exynos 2700处理器已量产，NPU能效最高提升50%",
+        "第二代 2nm GAA 工艺：三星电子披露 Exynos 2700 处理器已量产，换装双 4.24GHz 核心、NPU "
+      ]
     },
     "rdimm": {
       "shortage": [],

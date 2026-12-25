@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 03:27",
+  "updated_at": "2026-12-25 03:13",
   "companies": [
     {
       "id": "超威半导体",
@@ -21,6 +21,13 @@
         "订单爆发小资本": false
       },
       "news_hits": [
+        {
+          "date": "2026-12-25",
+          "title": "在 AI 发现代码编译器优化后，AMD 十多年的打桩机和挖掘机 CPU 性能提升高达 6.5 倍",
+          "desc": "开发人员分享 GCC 编译器的人工智能辅助补丁，可以为 AMD 十多年的老推土机系列 CPU 提供令人印象深刻的处理性能提升",
+          "link": "https://www.tomshardware.com/pc-components/cpus/amds-decade-old-piledriver-and-excavator-cpus-get-up-to-6-5x-performance-boosts-after-ai-uncovers-code-compiler-optimizations-pending-ai-assisted-gcc-patches-fix-four-missed-optimizations",
+          "source": "Tom's Hardware"
+        },
         {
           "date": "2026-12-24",
           "title": "社区制作的 NoExcuse mod 为 AMD RX 6000 和 7000 GPU 带来 6 倍 ML 多帧生成和 RX 9000 升级",
@@ -48,21 +55,14 @@
           "desc": "IT之家 12 月 22 日消息，AMD 当地时间 21 日宣布， SP8 平台的 EPYC 9006 服务器 CPU 处理器现已投入生产 ，主打的 128 核型号已达到量产就绪状态，合作伙伴平台预计",
           "link": "https://www.ithome.com/1/045/492.htm",
           "source": "IT之家"
-        },
-        {
-          "date": "2026-12-22",
-          "title": "据报道，AMD 最新的 Radeon 驱动程序会破坏 RX 7000 和部分 RX 6000 GPU 上的视频播放",
-          "desc": "据报道，AMD 的 Adrenalin 26.12.1 驱动程序会在 Radeon RX 7000 和某些 RX 6000 卡上造成硬件加速视频卡顿和循环。",
-          "link": "https://www.tomshardware.com/pc-components/gpu-drivers/amds-latest-radeon-driver-reportedly-breaks-video-playback-on-rx-7000-and-some-rx-6000-gpus-a-forum-user-found-the-looping-bug-in-a-test-build-days-before-launch",
-          "source": "Tom's Hardware"
         }
       ],
       "notes": "",
       "source": "watchlist",
       "score": 3,
       "priority": true,
-      "last_news": "2026-12-24",
-      "news_digest": "近期动态：2026-12-24 社区制作的 NoExcuse mod 为 AMD RX 6000 和 7000 GPU 带来 6 倍 ML 多帧生成和 RX 9000 升级——NoExcuse-FG 升级器为 AMD 7000 和 6000 卡提供高达 6 倍的 ML 驱动的多帧生成 — SR ；2026-12-24 极摩客 CES 2027 将展出锐龙 AI Max+ 388 迷你主机，新旗舰 1 月 7 日发布——IT之家 12 月 24 日消息，极摩客 (GMKtec) 当地时间 23 日宣布，该品牌将于 CES 2027 展示 ；2026-12-24 ASUSTOR 预热 CES 2027：桌面、全闪、机架 NAS 三剑客出展——IT之家 12 月 24 日消息，华硕系网络存储品牌 ASUSTOR（华芸 / 爱速特）本月 18 日宣布，将在明年一月。综合信号：扩产、新进供应链、合作签约"
+      "last_news": "2026-12-25",
+      "news_digest": "近期动态：2026-12-25 在 AI 发现代码编译器优化后，AMD 十多年的打桩机和挖掘机 CPU 性能提升高达 6.5 倍——开发人员分享 GCC 编译器的人工智能辅助补丁，可以为 AMD 十多年的老推土机系列 CPU 提供令人印象深刻的处理性能；2026-12-24 社区制作的 NoExcuse mod 为 AMD RX 6000 和 7000 GPU 带来 6 倍 ML 多帧生成和 RX 9000 升级——NoExcuse-FG 升级器为 AMD 7000 和 6000 卡提供高达 6 倍的 ML 驱动的多帧生成 — SR ；2026-12-24 极摩客 CES 2027 将展出锐龙 AI Max+ 388 迷你主机，新旗舰 1 月 7 日发布——IT之家 12 月 24 日消息，极摩客 (GMKtec) 当地时间 23 日宣布，该品牌将于 CES 2027 展示 。综合信号：扩产、新进供应链、合作签约"
     },
     {
       "id": "英伟达",
@@ -82,47 +82,47 @@
       },
       "news_hits": [
         {
+          "date": "2026-12-25",
+          "title": "美国政府出台新的限制措施后，英伟达人工智能芯片出现供过于求——购买服务器的客户减少，二手市场受到冲击",
+          "desc": "政府对人工智能芯片出口的新限制为英伟达芯片创造了一个突然的高供应窗口，扰乱了经销商和经纪人的运营。",
+          "link": "https://www.tomshardware.com/pc-components/gpus/nvidia-ai-chips-hit-glut-in-the-wake-of-fresh-us-government-restrictions-used-market-shocked-with-fewer-customers-to-buy-servers",
+          "source": "Tom's Hardware"
+        },
+        {
+          "date": "2026-12-25",
+          "title": "工作中的英伟达人工智能服务器被宣布“在火灾中被毁”，并作为废品走私到中国",
+          "desc": "一种新的走私方式已经出现，英伟达服务器正在运往中国。",
+          "link": "https://www.tomshardware.com/tech-industry/data-centers/nvidia-servers-that-were-destroyed-in-a-fire-reportedly-turn-up-in-china-in-great-condition-smugglers-may-have-found-a-way-to-bypass-export-controls",
+          "source": "Tom's Hardware"
+        },
+        {
+          "date": "2026-12-25",
+          "title": "软银暂停SB Energy上市计划，5000亿美元美国数据中心项目融资面临考验",
+          "desc": "据报道，软银集团已暂缓旗下数据中心开发商SB Energy的上市计划，可能影响其在美国俄亥俄州建设大型数据中心项目的融资进度。该项目总投资规模达5000亿美元，是美国总统特朗普推动人工智能基础设施建设",
+          "link": "https://www.36kr.com/newsflashes/4127016549604105",
+          "source": "36氪快讯"
+        },
+        {
+          "date": "2026-12-25",
+          "title": "不挑显卡：英特尔光追降噪 OIDN 3.0 开测，计划明年支持 AMD / 英伟达 GPU",
+          "desc": "IT之家 12 月 25 日消息，英特尔首席工程师阿提拉 · 阿弗拉（Attila Áfra）昨日（12 月 24 日）在 X 平台发布推文， 宣布推出开源光线追踪降噪库 Open Image Den",
+          "link": "https://www.ithome.com/1/047/305.htm",
+          "source": "IT之家"
+        },
+        {
           "date": "2026-12-24",
           "title": "据报道，Nvidia 应用程序在一张屏幕截图后重写了一个 5.3MB 的文件约 30,000 次——Windows 在七周内记录了近 7 TB 的覆盖写入",
           "desc": "据报道，Nvidia 应用程序覆盖层中的一个错误导致它在单个屏幕截图后重新索引用户的整个捕获图库。",
           "link": "https://www.tomshardware.com/pc-components/gpu-drivers/nvidia-app-reportedly-rewrites-one-5-3mb-file-about-30-000-times-after-a-single-screenshot-windows-logged-nearly-7-terabytes-of-overlay-writes-in-seven-weeks",
           "source": "Tom's Hardware"
-        },
-        {
-          "date": "2026-12-24",
-          "title": "2023 年至 2026 年，中国企业签署了价值超过 5.12 亿美元的受限 Nvidia 芯片协议",
-          "desc": "对公开文件的调查显示，中国企业在 2023 年至 2026 年期间订购了价值数百万美元的 Nvidia AI 芯片。",
-          "link": "https://www.tomshardware.com/tech-industry/policy/chinese-firms-signed-deals-for-over-usd512-million-of-restricted-nvidia-chips-from-2023-to-2026-public-stock-exchange-filings-reveal-continued-demand-for-ai-chips-despite-export-controls",
-          "source": "Tom's Hardware"
-        },
-        {
-          "date": "2026-12-24",
-          "title": "定制人工智能芯片预计到 2027 年销量将超过 GPU——人工智能代理如何威胁 Nvidia 的 CUDA 护城河、为什么超大规模企业正在构建自己的芯片以及定制的风险",
-          "desc": "定制芯片的激增将如何影响人工智能和高性能计算市场的未来？我们还探讨了专用 GPU 的未来。",
-          "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/custom-ai-chips-projected-to-outsell-gpus-in-2027-how-ai-agents-threaten-nvidias-cuda-moat-why-hyperscalers-are-building-their-own-silicon-and-the-risk-of-going-custom",
-          "source": "Tom's Hardware"
-        },
-        {
-          "date": "2026-12-24",
-          "title": "最新的 SteamOS 预览版使 Nvidia GPU 终于可以使用了",
-          "desc": "Valve 将 SteamOS 3.10.2 称为“一个小更新”，但 Reddit 用户表示，它解锁了近乎稳定的 Nvidia GPU 支持，并且不需要任何破解方法。这是一个",
-          "link": "https://www.tomshardware.com/software/linux/latest-steamos-preview-makes-nvidia-gpus-workable-at-last-near-stable-support-comes-with-the-caveat-of-an-awkward-installation-process",
-          "source": "Tom's Hardware"
-        },
-        {
-          "date": "2026-12-24",
-          "title": "【华尔街原声】SpaceX据报明年将采购2500亿美元英伟达芯片",
-          "desc": "SpaceX已成为英伟达最大客户，预计采购金额约占英伟达明年预期销售额的三分之一",
-          "link": "https://database.caixin.com/2026-12-24/102518462.html",
-          "source": "财新"
         }
       ],
       "notes": "",
       "source": "seed",
       "score": 2,
       "priority": true,
-      "last_news": "2026-12-24",
-      "news_digest": "近期动态：2026-12-24 据报道，Nvidia 应用程序在一张屏幕截图后重写了一个 5.3MB 的文件约 30,000 次——Windows 在七周内记录了近 7 TB 的覆盖写入——据报道，Nvidia 应用程序覆盖层中的一个错误导致它在单个屏幕截图后重新索引用户的整个捕获图库。；2026-12-24 2023 年至 2026 年，中国企业签署了价值超过 5.12 亿美元的受限 Nvidia 芯片协议——对公开文件的调查显示，中国企业在 2023 年至 2026 年期间订购了价值数百万美元的 Nvidia AI 芯片。；2026-12-24 定制人工智能芯片预计到 2027 年销量将超过 GPU——人工智能代理如何威胁 Nvidia 的 CUDA 护城河、为什么超大规模企业正在构建自己的芯片以及定制的风险——定制芯片的激增将如何影响人工智能和高性能计算市场的未来？我们还探讨了专用 GPU 的未来。。综合信号：扩产、合作签约"
+      "last_news": "2026-12-25",
+      "news_digest": "近期动态：2026-12-25 美国政府出台新的限制措施后，英伟达人工智能芯片出现供过于求——购买服务器的客户减少，二手市场受到冲击——政府对人工智能芯片出口的新限制为英伟达芯片创造了一个突然的高供应窗口，扰乱了经销商和经纪人的运营。；2026-12-25 工作中的英伟达人工智能服务器被宣布“在火灾中被毁”，并作为废品走私到中国——一种新的走私方式已经出现，英伟达服务器正在运往中国。；2026-12-25 软银暂停SB Energy上市计划，5000亿美元美国数据中心项目融资面临考验——据报道，软银集团已暂缓旗下数据中心开发商SB Energy的上市计划，可能影响其在美国俄亥俄州建设大型数据中心项目的融资。综合信号：扩产、合作签约"
     },
     {
       "id": "苹果",
@@ -145,6 +145,27 @@
       },
       "news_hits": [
         {
+          "date": "2026-12-25",
+          "title": "购买配备 M5 的 Apple MacBook Air 立减 300 美元",
+          "desc": "Apple 的 M5 MacBook Air 系列产品享受圣诞节折扣，基本 13 英寸型号降至 999 美元，较大的 15 英寸型号起价 1,199 美元。",
+          "link": "https://www.tomshardware.com/laptops/macbooks/grab-apples-macbook-air-with-m5-at-usd300-off-best-buy-discounts-every-13-inch-and-15-inch-configuration-for-christmas",
+          "source": "Tom's Hardware"
+        },
+        {
+          "date": "2026-12-25",
+          "title": "苹果市值逼近德国全年 GDP，有望 2027 年 8 月成全球首家 6 万亿美元公司",
+          "desc": "IT之家 12 月 25 日消息，美股交易平台比较站 Trading Platforms 本月报告，预测苹果公司市值将于 2027 年 8 月 27 日突破 6 万亿美元 （现汇率约合 40.13 万",
+          "link": "https://www.ithome.com/1/047/329.htm",
+          "source": "IT之家"
+        },
+        {
+          "date": "2026-12-25",
+          "title": "苹果 iPhone 20 Pro 四曲面盖板曝光，保留灵动岛开孔",
+          "desc": "IT之家 12 月 25 日消息，数码博主 @i冰宇宙 今天（12 月 25 日）发布微博，分享了一组图片，展示了苹果 iPhone 20 Pro 盖板，并以此制作了真机效果图。 IT之家附上相关截图",
+          "link": "https://www.ithome.com/1/047/322.htm",
+          "source": "IT之家"
+        },
+        {
           "date": "2026-12-23",
           "title": "T早报｜黄仁勋已制定应急继任计划；商务部回应美国出口管制新法案；京东拟注资追觅纾困",
           "desc": "推荐：苹果披露安全漏洞或遭利用；Kimi发布首款Flash模型；李开复判断2027年将迎产业AI洗牌 【财新网】 美银CEO称季度网络安全防御支出增加2亿美元 当地时间12月22日，美国银行CEO布莱",
@@ -157,35 +178,14 @@
           "desc": "IT之家 12 月 21 日消息，开发者 GuangYiDing 联手 hikkiflove 和 NEORUAA，成功将苹果 macOS 27.3 适配至 OPPO Pad Mini，并针对触控屏、虚",
           "link": "https://www.ithome.com/1/044/890.htm",
           "source": "IT之家"
-        },
-        {
-          "date": "2026-12-20",
-          "title": "苹果新任 CEO 特努斯：不会急于调整战略，iPhone 的发展远未到尽头",
-          "desc": "IT之家 12 月 20 日消息，自接替蒂姆 · 库克（Tim Cook）出任苹果 CEO 以来，约翰 · 特努斯（John Ternus）首次到访伦敦，并在巴特西发电站内新近开业的 Apple Mu",
-          "link": "https://www.ithome.com/1/044/666.htm",
-          "source": "IT之家"
-        },
-        {
-          "date": "2026-12-20",
-          "title": "Perplexity 为苹果 Mac 版客户端上线 Engineering 编程智能体，支持一键导入 Codex 与 Claude Code 配置",
-          "desc": "IT之家 12 月 20 日消息，Perplexity 本周推出了面向 Mac 用户的 AI 编程智能体 Perplexity for Engineering，同时为 Perplexity Mac 应",
-          "link": "https://www.ithome.com/1/044/664.htm",
-          "source": "IT之家"
-        },
-        {
-          "date": "2026-12-18",
-          "title": "终结刘海设计：苹果 iPhone 18e 机模曝光，配灵动岛、相机控制按钮",
-          "desc": "IT之家 12 月 18 日消息，消息源 @VadimYuryev 今天（12 月 18 日）在 X 平台发布推文，分享了一组渲染图， 展示了苹果 iPhone 18e 和 iPhone 18 两款手",
-          "link": "https://www.ithome.com/1/043/833.htm",
-          "source": "IT之家"
         }
       ],
       "notes": "",
       "source": "watchlist",
       "score": 2,
       "priority": true,
-      "last_news": "2026-12-23",
-      "news_digest": "近期动态：2026-12-23 T早报｜黄仁勋已制定应急继任计划；商务部回应美国出口管制新法案；京东拟注资追觅纾困——推荐：苹果披露安全漏洞或遭利用；Kimi发布首款Flash模型；李开复判断2027年将迎产业AI洗牌 【财新网】 美银C；2026-12-21 开发者为 OPPO Pad Mini 近乎完美移植苹果 macOS 27.3，虚拟键盘 / 原彩显示 / 手写笔 / 自动旋屏都能用——IT之家 12 月 21 日消息，开发者 GuangYiDing 联手 hikkiflove 和 NEORUAA，成功将；2026-12-20 苹果新任 CEO 特努斯：不会急于调整战略，iPhone 的发展远未到尽头——IT之家 12 月 20 日消息，自接替蒂姆 · 库克（Tim Cook）出任苹果 CEO 以来，约翰 · 特努斯（Jo。综合信号：扩产、合作签约"
+      "last_news": "2026-12-25",
+      "news_digest": "近期动态：2026-12-25 购买配备 M5 的 Apple MacBook Air 立减 300 美元——Apple 的 M5 MacBook Air 系列产品享受圣诞节折扣，基本 13 英寸型号降至 999 美元，较大的 1；2026-12-25 苹果市值逼近德国全年 GDP，有望 2027 年 8 月成全球首家 6 万亿美元公司——IT之家 12 月 25 日消息，美股交易平台比较站 Trading Platforms 本月报告，预测苹果公司市值将于；2026-12-25 苹果 iPhone 20 Pro 四曲面盖板曝光，保留灵动岛开孔——IT之家 12 月 25 日消息，数码博主 @i冰宇宙 今天（12 月 25 日）发布微博，分享了一组图片，展示了苹果 。综合信号：扩产、合作签约"
     },
     {
       "id": "美光科技",
@@ -246,6 +246,254 @@
       "priority": true,
       "last_news": "2026-12-22",
       "news_digest": "近期动态：2026-12-22 美光表示与中国企业零战略协议——公司董事长兼首席执行官 Sanjay Mehrotra 表示，美光预计其收入中只有个位数百分比来自中国。；2026-12-19 用于半导体制造中根本原因分析的代理人工智能（Google、Micron）——谷歌和美光科技的研究人员发表了一篇题为“半导体根本原因分析的多代理验证者验证框架”的技术论文；2026-12-19 美光在内存价格上涨的推动下毛利率跃升 621%，达到令人瞠目结舌的 86.7%——美光科技 (Micron) 公布了财务业绩，收入增长了 366%，但这对人工智能买家来说似乎并不是一个好消息。。综合信号：扩产、合作签约"
+    },
+    {
+      "id": "三星电子",
+      "name": "三星电子",
+      "pool": "存储模组",
+      "profile": {
+        "主营": "存储/终端 原厂",
+        "适配场景": "观察：原厂价格与产能动向"
+      },
+      "signals": {
+        "扩产": true,
+        "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [
+        {
+          "date": "2026-12-25",
+          "title": "三星电子Exynos 2700处理器已量产，NPU能效最高提升50%",
+          "desc": "三星电子披露新一代移动AP Exynos 2700详细规格并已量产。该产品采用第二代2nm GAA工艺，通过重新设计AP与DRAM封装布局改善散热、提升AI性能与能效。NPU通过改进内部存储架构和数据",
+          "link": "https://www.36kr.com/newsflashes/4127047241914880",
+          "source": "36氪快讯"
+        },
+        {
+          "date": "2026-12-25",
+          "title": "第二代 2nm GAA 工艺：三星电子披露 Exynos 2700 处理器已量产，换装双 4.24GHz 核心、NPU 能效暴涨 50%",
+          "desc": "IT之家 12 月 25 日消息，据韩媒 The Elec 报道，三星电子现已在其网站披露新一代移动应用处理器（AP）Exynos 2700 的详细规格，该产品主要通过重新设计 AP 与 DRAM 的",
+          "link": "https://www.ithome.com/1/047/304.htm",
+          "source": "IT之家"
+        },
+        {
+          "date": "2026-12-24",
+          "title": "三星半导体员工在 2026 年下半年获得基本工资 100% 的奖金以及 34 万美元的奖金",
+          "desc": "三星电子将在 2026 年下半年向半导体员工支付高达基本工资 100% 的绩效奖金。",
+          "link": "https://www.tomshardware.com/tech-industry/semiconductors/samsungs-semiconductor-employees-get-a-100-percent-bonus-on-base-salary-for-h2-2026-alongside-usd340-000-payouts-previous-bonus-payouts-reduced-productivity-in-other-samsung-electronics-divisions",
+          "source": "Tom's Hardware"
+        },
+        {
+          "date": "2026-12-17",
+          "title": "三星拟在德克萨斯州半导体业务追加近960亿美元投资",
+          "desc": "三星电子公司宣布，计划在美国德克萨斯州的半导体业务上追加近960亿美元的投资，其中包括新建三座芯片制造工厂。此项投资计划将使这家韩国科技巨头在德克萨斯州的半导体投资总额达到1330亿美元，远高于此前宣",
+          "link": "https://www.36kr.com/newsflashes/4115676339209984",
+          "source": "36氪快讯"
+        },
+        {
+          "date": "2026-12-13",
+          "title": "三星电子李在镕之女入职谷歌担任数据科学家",
+          "desc": "据报道，三星电子会长李在镕之女李沅珠于本周初入职，在加州山景城的谷歌总部担任数据科学家。 报道称，她今年夏天从芝加哥大学数据科学专业毕业，此前曾在美国芯片企业高通实习。 谷歌既是三星电子重要的商业伙伴",
+          "link": "https://www.36kr.com/newsflashes/4110233595627012",
+          "source": "36氪快讯"
+        }
+      ],
+      "notes": "",
+      "source": "seed",
+      "score": 1,
+      "priority": false,
+      "last_news": "2026-12-25",
+      "news_digest": "近期动态：2026-12-25 三星电子Exynos 2700处理器已量产，NPU能效最高提升50%——三星电子披露新一代移动AP Exynos 2700详细规格并已量产。该产品采用第二代2nm GAA工艺，通过重新设计AP；2026-12-25 第二代 2nm GAA 工艺：三星电子披露 Exynos 2700 处理器已量产，换装双 4.24GHz 核心、NPU 能效暴涨 50%——IT之家 12 月 25 日消息，据韩媒 The Elec 报道，三星电子现已在其网站披露新一代移动应用处理器（AP）E；2026-12-24 三星半导体员工在 2026 年下半年获得基本工资 100% 的奖金以及 34 万美元的奖金——三星电子将在 2026 年下半年向半导体员工支付高达基本工资 100% 的绩效奖金。。综合信号：扩产"
+    },
+    {
+      "id": "华为",
+      "name": "华为",
+      "pool": "MLCC代理",
+      "profile": {
+        "主营": "终端/ICT 龙头",
+        "适配场景": "观察：终端需求与国产供应链"
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "合作签约": true,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [
+        {
+          "date": "2026-12-25",
+          "title": "2026 年国内十大科技新闻揭晓：华为“韬定律”、两位中国数学家获菲尔兹奖等入选",
+          "desc": "IT之家 12 月 25 日消息，由科技日报社主办、部分两院院士和媒体负责人共同评选的 2026 年国内、国际十大科技新闻，于昨天（24 日）正式揭晓。 据IT之家了解， 入选的 2026 年国内十大",
+          "link": "https://www.ithome.com/1/047/300.htm",
+          "source": "IT之家"
+        },
+        {
+          "date": "2026-12-23",
+          "title": "1499 元，华为 FreeClip 2 典藏版耳夹耳机全新配色“晨曦金”预售",
+          "desc": "IT之家 12 月 23 日消息，@华为终端 官微宣布，华为 FreeClip 2 典藏版耳夹耳机的全新配色“晨曦金”，于 12 月 23 日 10:08 正式开启预售，价格为 1499 元。根据介绍",
+          "link": "https://www.ithome.com/1/046/078.htm",
+          "source": "IT之家"
+        },
+        {
+          "date": "2026-12-21",
+          "title": "A股华为算力概念震荡反弹，浙大网新涨停，彩讯股份、云天励飞、华宇软件、天源迪科、云鼎科技、常山北明跟涨。",
+          "desc": "A股华为算力概念震荡反弹，浙大网新涨停，彩讯股份、云天励飞、华宇软件、天源迪科、云鼎科技、常山北明跟涨。",
+          "link": "#",
+          "source": "金十数据"
+        },
+        {
+          "date": "2026-12-21",
+          "title": "网友许愿 OSTA 小直屏手机：华为星芒刘赫直言“努力规划了好几次了，真的叫好不叫座”",
+          "desc": "IT之家 12 月 21 日消息，华为全新子品牌星芒 OSTA 及品牌首款机型已于今年 11 月正式发布。华为星芒品牌总经理刘赫随后开通了微博，解答用户疑惑。而他也因不回避热议问题而被网友所熟知。 ▲",
+          "link": "https://www.ithome.com/1/044/873.htm",
+          "source": "IT之家"
+        },
+        {
+          "date": "2026-12-16",
+          "title": "中国移动拟266亿元采购AI超节点设备 中标供应商均为华为昇腾合作伙伴",
+          "desc": "中国移动下半年两批超节点设备集采金额合计约383亿元，中国电信同期启动的百亿元级集采亦已公示中标候选人 【财新网】 12月15日，中国移动（600941.SH/00941.HK）公示2026年至202",
+          "link": "https://www.caixin.com/2026-12-16/102516070.html",
+          "source": "财新"
+        }
+      ],
+      "notes": "",
+      "source": "seed",
+      "score": 1,
+      "priority": false,
+      "last_news": "2026-12-25",
+      "news_digest": "近期动态：2026-12-25 2026 年国内十大科技新闻揭晓：华为“韬定律”、两位中国数学家获菲尔兹奖等入选——IT之家 12 月 25 日消息，由科技日报社主办、部分两院院士和媒体负责人共同评选的 2026 年国内、国际十大科技新；2026-12-23 1499 元，华为 FreeClip 2 典藏版耳夹耳机全新配色“晨曦金”预售——IT之家 12 月 23 日消息，@华为终端 官微宣布，华为 FreeClip 2 典藏版耳夹耳机的全新配色“晨曦金”，；2026-12-21 A股华为算力概念震荡反弹，浙大网新涨停，彩讯股份、云天励飞、华宇软件、天源迪科、云鼎科技、常山北明跟涨。——A股华为算力概念震荡反弹，浙大网新涨停，彩讯股份、云天励飞、华宇软件、天源迪科、云鼎科技、常山北明跟涨。。综合信号：合作签约"
+    },
+    {
+      "id": "SK海力士",
+      "name": "SK海力士",
+      "pool": "存储模组",
+      "profile": {
+        "主营": "DRAM/NAND/HBM 原厂",
+        "适配场景": "观察：原厂价格与产能动向"
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "合作签约": true,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [
+        {
+          "date": "2026-12-25",
+          "title": "三星和 SK 海力士展示了超越当今 DRAM 限制的两条路线",
+          "desc": "三星将 DRAM 单元堆叠为 16 层，而 SK 海力士则以两种方式放弃了电容器，从而实现了当今内存的发展。",
+          "link": "https://www.tomshardware.com/pc-components/dram/samsung-and-sk-hynix-show-two-routes-beyond-todays-dram-limitations-at-iedm-2026-16-stacked-cells-from-one-a-capacitor-less-cell-from-the-other",
+          "source": "Tom's Hardware"
+        },
+        {
+          "date": "2026-12-19",
+          "title": "美股大型科技股盘前涨跌不一，美光科技跌超5%",
+          "desc": "36氪获悉，美股大型科技股盘前涨跌不一，截至发稿，美光科技、闪迪跌超5%，SK海力士跌超4%，谷歌跌0.82%，英伟达跌0.8%，特斯拉跌0.16%，微软涨0.78%，Meta涨0.72%，苹果涨0.",
+          "link": "https://www.36kr.com/newsflashes/4117728572920070",
+          "source": "36氪快讯"
+        },
+        {
+          "date": "2026-12-17",
+          "title": "SK 海力士计划斥资 31 亿美元建设首家日本芯片封装工厂和研发中心",
+          "desc": "据报道，SK海力士打算在日本建立后端工厂，或许是为了开发下一代先进内存封装技术。",
+          "link": "https://www.tomshardware.com/tech-industry/semiconductors/sk-hynix-eyes-up-to-usd3-1-billion-for-its-first-japanese-chip-packaging-plant-and-r-and-d-hub-memory-giant-passed-on-a-full-wafer-fab-over-tech-transfer-concerns",
+          "source": "Tom's Hardware"
+        },
+        {
+          "date": "2026-12-17",
+          "title": "<span class=\"section-news\">1. 美光与苹果签署85亿美元美国制造存储芯片协议。</span><br/><span class=\"section-news\">2. 长约到期迎涨价窗口，大摩：美光HBM...",
+          "desc": "1. 美光与苹果签署85亿美元美国制造存储芯片协议。 2. 长约到期迎涨价窗口，大摩：美光HBM售价明年有望翻倍。 3. 三星将得州投资增至1330亿美元，拟再建三座晶圆厂。 4. 三星展示16层堆叠",
+          "link": "#",
+          "source": "金十数据"
+        },
+        {
+          "date": "2026-12-15",
+          "title": "美股大型科技股盘前多数上涨，甲骨文涨超4%",
+          "desc": "36氪获悉，美股大型科技股盘前多数上涨，截至发稿，甲骨文涨超4%，特斯拉涨超2%，Anthropic、英特尔、微软、亚马逊、Meta涨超1%，谷歌涨0.95%，英伟达涨0.84%；SK海力士跌0.67",
+          "link": "https://www.36kr.com/newsflashes/4113480969258752",
+          "source": "36氪快讯"
+        }
+      ],
+      "notes": "",
+      "source": "seed",
+      "score": 1,
+      "priority": false,
+      "last_news": "2026-12-25",
+      "news_digest": "近期动态：2026-12-25 三星和 SK 海力士展示了超越当今 DRAM 限制的两条路线——三星将 DRAM 单元堆叠为 16 层，而 SK 海力士则以两种方式放弃了电容器，从而实现了当今内存的发展。；2026-12-19 美股大型科技股盘前涨跌不一，美光科技跌超5%——36氪获悉，美股大型科技股盘前涨跌不一，截至发稿，美光科技、闪迪跌超5%，SK海力士跌超4%，谷歌跌0.82%，英伟达跌；2026-12-17 SK 海力士计划斥资 31 亿美元建设首家日本芯片封装工厂和研发中心——据报道，SK海力士打算在日本建立后端工厂，或许是为了开发下一代先进内存封装技术。。综合信号：合作签约"
+    },
+    {
+      "id": "人工智能科技",
+      "name": "人工智能科技",
+      "pool": "存储模组",
+      "profile": {
+        "主营": "",
+        "下游": "",
+        "营收区间": "",
+        "账期": "",
+        "适配场景": ""
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "合作签约": true,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [
+        {
+          "date": "2026-12-25",
+          "title": "报告称，人工智能科技公司现在寻求长达 7 年的长期内存供应协议——来自移动、汽车行业的客户也锁定了多年期合同以确保内存芯片的安全",
+          "desc": "人工智能技术公司希望确保他们有持续的存储芯片供应，以避免数据中心项目因缺乏存储而造成代价高昂的延误。",
+          "link": "https://www.tomshardware.com/tech-industry/semiconductors/ai-tech-companies-now-seek-up-to-7-year-long-term-memory-supply-agreements-report-says-customers-from-mobile-automotive-industries-also-locking-down-multi-year-contracts-to-secure-memory-chips",
+          "source": "Tom's Hardware"
+        }
+      ],
+      "notes": "",
+      "source": "news",
+      "score": 1,
+      "priority": false,
+      "last_news": "2026-12-25",
+      "news_digest": "近期动态：2026-12-25 报告称，人工智能科技公司现在寻求长达 7 年的长期内存供应协议——来自移动、汽车行业的客户也锁定了多年期合同以确保内存芯片的安全——人工智能技术公司希望确保他们有持续的存储芯片供应，以避免数据中心项目因缺乏存储而造成代价高昂的延误。。综合信号：合作签约"
+    },
+    {
+      "id": "深圳华强",
+      "name": "深圳华强",
+      "pool": "MLCC代理",
+      "profile": {
+        "主营": "国内头部元器件分销+电子市场",
+        "营收区间": "年营收百亿人民币级",
+        "适配场景": "应收保理"
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [
+        {
+          "date": "2026-12-25",
+          "title": "华强北存储价格震荡，有商家称电脑比去年低点贵1000元",
+          "desc": "存储颗粒现货价格松动，华强北台式机内存条和固态硬盘近期则陷入价格震荡。12月24日走访深圳华强北了解到，近期存储产品价格震荡明显，本月前十多天价格有所下滑，最近几日又开始小幅抬头。商家难以准确预测接下",
+          "link": "https://www.36kr.com/newsflashes/4126995316759043",
+          "source": "36氪快讯"
+        }
+      ],
+      "notes": "",
+      "source": "seed",
+      "score": 0,
+      "priority": false,
+      "last_news": "2026-12-25",
+      "news_digest": "近期动态：2026-12-25 华强北存储价格震荡，有商家称电脑比去年低点贵1000元——存储颗粒现货价格松动，华强北台式机内存条和固态硬盘近期则陷入价格震荡。12月24日走访深圳华强北了解到，近期存储产品价格"
     },
     {
       "id": "英特尔",
@@ -309,52 +557,6 @@
       "priority": false,
       "last_news": "2026-12-24",
       "news_digest": "近期动态：2026-12-24 2cm 超薄迷你主机 FEVM FNPH1 在售：搭载 X7 处理器 358H，7499 元起——IT之家 12 月 24 日消息，FEVM（奋威）现已在电商平台销售 FNPH1 迷你主机。该型号基于英特尔酷睿 Ult；2026-12-23 Intel reportedly lands up to $22 billion in Crescent Island AI GPU commitments from Chinese cloud giants——Intel hopes to sell at least two million Crescend Island AI ；2026-12-23 Score a $300 saving on this all-white RTX 5060 gaming PC with 32GB DDR5, now $1,699——You can save $300 on this RTX 5060 gaming PC from Newegg's A。综合信号：扩产"
-    },
-    {
-      "id": "三星电子",
-      "name": "三星电子",
-      "pool": "存储模组",
-      "profile": {
-        "主营": "存储/终端 原厂",
-        "适配场景": "观察：原厂价格与产能动向"
-      },
-      "signals": {
-        "扩产": true,
-        "新进供应链": false,
-        "合作签约": false,
-        "备货囤货": false,
-        "账期拉长": false,
-        "订单爆发小资本": false
-      },
-      "news_hits": [
-        {
-          "date": "2026-12-24",
-          "title": "三星半导体员工在 2026 年下半年获得基本工资 100% 的奖金以及 34 万美元的奖金",
-          "desc": "三星电子将在 2026 年下半年向半导体员工支付高达基本工资 100% 的绩效奖金。",
-          "link": "https://www.tomshardware.com/tech-industry/semiconductors/samsungs-semiconductor-employees-get-a-100-percent-bonus-on-base-salary-for-h2-2026-alongside-usd340-000-payouts-previous-bonus-payouts-reduced-productivity-in-other-samsung-electronics-divisions",
-          "source": "Tom's Hardware"
-        },
-        {
-          "date": "2026-12-17",
-          "title": "三星拟在德克萨斯州半导体业务追加近960亿美元投资",
-          "desc": "三星电子公司宣布，计划在美国德克萨斯州的半导体业务上追加近960亿美元的投资，其中包括新建三座芯片制造工厂。此项投资计划将使这家韩国科技巨头在德克萨斯州的半导体投资总额达到1330亿美元，远高于此前宣",
-          "link": "https://www.36kr.com/newsflashes/4115676339209984",
-          "source": "36氪快讯"
-        },
-        {
-          "date": "2026-12-13",
-          "title": "三星电子李在镕之女入职谷歌担任数据科学家",
-          "desc": "据报道，三星电子会长李在镕之女李沅珠于本周初入职，在加州山景城的谷歌总部担任数据科学家。 报道称，她今年夏天从芝加哥大学数据科学专业毕业，此前曾在美国芯片企业高通实习。 谷歌既是三星电子重要的商业伙伴",
-          "link": "https://www.36kr.com/newsflashes/4110233595627012",
-          "source": "36氪快讯"
-        }
-      ],
-      "notes": "",
-      "source": "seed",
-      "score": 1,
-      "priority": false,
-      "last_news": "2026-12-24",
-      "news_digest": "近期动态：2026-12-24 三星半导体员工在 2026 年下半年获得基本工资 100% 的奖金以及 34 万美元的奖金——三星电子将在 2026 年下半年向半导体员工支付高达基本工资 100% 的绩效奖金。；2026-12-17 三星拟在德克萨斯州半导体业务追加近960亿美元投资——三星电子公司宣布，计划在美国德克萨斯州的半导体业务上追加近960亿美元的投资，其中包括新建三座芯片制造工厂。此项投资计划；2026-12-13 三星电子李在镕之女入职谷歌担任数据科学家——据报道，三星电子会长李在镕之女李沅珠于本周初入职，在加州山景城的谷歌总部担任数据科学家。 报道称，她今年夏天从芝加哥大学。综合信号：扩产"
     },
     {
       "id": "兆易创新",
@@ -429,66 +631,6 @@
       "priority": false,
       "last_news": "2026-12-24",
       "news_digest": "近期动态：2026-12-24 Kioxia 正在教授现成 SSD 在轨道上在高达 150°C 的温度下进行自我修复——Kioxia 赢得了 JAXA 的资助，用于开发 SSD 固件，该固件利用近地轨道的高温来恢复磨损的闪存。；2026-12-22 Kioxia 将以约 1.86 亿美元以上收购东芝的菲律宾企业级 SSD 组装业务——Kioxia 将收购东芝在菲律宾组装数据中心和企业 SSD 的业务。"
-    },
-    {
-      "id": "华为",
-      "name": "华为",
-      "pool": "MLCC代理",
-      "profile": {
-        "主营": "终端/ICT 龙头",
-        "适配场景": "观察：终端需求与国产供应链"
-      },
-      "signals": {
-        "扩产": false,
-        "新进供应链": false,
-        "合作签约": true,
-        "备货囤货": false,
-        "账期拉长": false,
-        "订单爆发小资本": false
-      },
-      "news_hits": [
-        {
-          "date": "2026-12-23",
-          "title": "1499 元，华为 FreeClip 2 典藏版耳夹耳机全新配色“晨曦金”预售",
-          "desc": "IT之家 12 月 23 日消息，@华为终端 官微宣布，华为 FreeClip 2 典藏版耳夹耳机的全新配色“晨曦金”，于 12 月 23 日 10:08 正式开启预售，价格为 1499 元。根据介绍",
-          "link": "https://www.ithome.com/1/046/078.htm",
-          "source": "IT之家"
-        },
-        {
-          "date": "2026-12-21",
-          "title": "A股华为算力概念震荡反弹，浙大网新涨停，彩讯股份、云天励飞、华宇软件、天源迪科、云鼎科技、常山北明跟涨。",
-          "desc": "A股华为算力概念震荡反弹，浙大网新涨停，彩讯股份、云天励飞、华宇软件、天源迪科、云鼎科技、常山北明跟涨。",
-          "link": "#",
-          "source": "金十数据"
-        },
-        {
-          "date": "2026-12-21",
-          "title": "网友许愿 OSTA 小直屏手机：华为星芒刘赫直言“努力规划了好几次了，真的叫好不叫座”",
-          "desc": "IT之家 12 月 21 日消息，华为全新子品牌星芒 OSTA 及品牌首款机型已于今年 11 月正式发布。华为星芒品牌总经理刘赫随后开通了微博，解答用户疑惑。而他也因不回避热议问题而被网友所熟知。 ▲",
-          "link": "https://www.ithome.com/1/044/873.htm",
-          "source": "IT之家"
-        },
-        {
-          "date": "2026-12-16",
-          "title": "中国移动拟266亿元采购AI超节点设备 中标供应商均为华为昇腾合作伙伴",
-          "desc": "中国移动下半年两批超节点设备集采金额合计约383亿元，中国电信同期启动的百亿元级集采亦已公示中标候选人 【财新网】 12月15日，中国移动（600941.SH/00941.HK）公示2026年至202",
-          "link": "https://www.caixin.com/2026-12-16/102516070.html",
-          "source": "财新"
-        },
-        {
-          "date": "2026-12-14",
-          "title": "Huawei to detail new 64-channel, 4,096-bit custom HBM at trade show",
-          "desc": "Huawei set to detail its custom high-bandwidth memory with a 4,096 interface at the ISSCC 2027.",
-          "link": "https://www.tomshardware.com/pc-components/dram/huawei-to-detail-new-64-channel-4-096-bit-custom-hbm-at-trade-show-5-layer-hybrid-bonded-design-doubles-hbm4-width-to-bypass-chinas-process-limits",
-          "source": "Tom's Hardware"
-        }
-      ],
-      "notes": "",
-      "source": "seed",
-      "score": 1,
-      "priority": false,
-      "last_news": "2026-12-23",
-      "news_digest": "近期动态：2026-12-23 1499 元，华为 FreeClip 2 典藏版耳夹耳机全新配色“晨曦金”预售——IT之家 12 月 23 日消息，@华为终端 官微宣布，华为 FreeClip 2 典藏版耳夹耳机的全新配色“晨曦金”，；2026-12-21 A股华为算力概念震荡反弹，浙大网新涨停，彩讯股份、云天励飞、华宇软件、天源迪科、云鼎科技、常山北明跟涨。——A股华为算力概念震荡反弹，浙大网新涨停，彩讯股份、云天励飞、华宇软件、天源迪科、云鼎科技、常山北明跟涨。；2026-12-21 网友许愿 OSTA 小直屏手机：华为星芒刘赫直言“努力规划了好几次了，真的叫好不叫座”——IT之家 12 月 21 日消息，华为全新子品牌星芒 OSTA 及品牌首款机型已于今年 11 月正式发布。华为星芒品牌总。综合信号：合作签约"
     },
     {
       "id": "江波龙",
@@ -730,66 +872,6 @@
       "priority": false,
       "last_news": "2026-12-20",
       "news_digest": "近期动态：2026-12-20 近一周76只个股获机构调研 机器人概念股、千亿市值AI硬件龙头均获调研——近一周（12月12日至18日），有76只个股获机构调研，其中20股获得10家及以上机构调研。东微半导获调研的机构数量最多"
-    },
-    {
-      "id": "SK海力士",
-      "name": "SK海力士",
-      "pool": "存储模组",
-      "profile": {
-        "主营": "DRAM/NAND/HBM 原厂",
-        "适配场景": "观察：原厂价格与产能动向"
-      },
-      "signals": {
-        "扩产": false,
-        "新进供应链": false,
-        "合作签约": true,
-        "备货囤货": false,
-        "账期拉长": false,
-        "订单爆发小资本": false
-      },
-      "news_hits": [
-        {
-          "date": "2026-12-19",
-          "title": "美股大型科技股盘前涨跌不一，美光科技跌超5%",
-          "desc": "36氪获悉，美股大型科技股盘前涨跌不一，截至发稿，美光科技、闪迪跌超5%，SK海力士跌超4%，谷歌跌0.82%，英伟达跌0.8%，特斯拉跌0.16%，微软涨0.78%，Meta涨0.72%，苹果涨0.",
-          "link": "https://www.36kr.com/newsflashes/4117728572920070",
-          "source": "36氪快讯"
-        },
-        {
-          "date": "2026-12-17",
-          "title": "SK 海力士计划斥资 31 亿美元建设首家日本芯片封装工厂和研发中心",
-          "desc": "据报道，SK海力士打算在日本建立后端工厂，或许是为了开发下一代先进内存封装技术。",
-          "link": "https://www.tomshardware.com/tech-industry/semiconductors/sk-hynix-eyes-up-to-usd3-1-billion-for-its-first-japanese-chip-packaging-plant-and-r-and-d-hub-memory-giant-passed-on-a-full-wafer-fab-over-tech-transfer-concerns",
-          "source": "Tom's Hardware"
-        },
-        {
-          "date": "2026-12-17",
-          "title": "<span class=\"section-news\">1. 美光与苹果签署85亿美元美国制造存储芯片协议。</span><br/><span class=\"section-news\">2. 长约到期迎涨价窗口，大摩：美光HBM...",
-          "desc": "1. 美光与苹果签署85亿美元美国制造存储芯片协议。 2. 长约到期迎涨价窗口，大摩：美光HBM售价明年有望翻倍。 3. 三星将得州投资增至1330亿美元，拟再建三座晶圆厂。 4. 三星展示16层堆叠",
-          "link": "#",
-          "source": "金十数据"
-        },
-        {
-          "date": "2026-12-15",
-          "title": "美股大型科技股盘前多数上涨，甲骨文涨超4%",
-          "desc": "36氪获悉，美股大型科技股盘前多数上涨，截至发稿，甲骨文涨超4%，特斯拉涨超2%，Anthropic、英特尔、微软、亚马逊、Meta涨超1%，谷歌涨0.95%，英伟达涨0.84%；SK海力士跌0.67",
-          "link": "https://www.36kr.com/newsflashes/4113480969258752",
-          "source": "36氪快讯"
-        },
-        {
-          "date": "2026-12-14",
-          "title": "SK海力士20万亿韩元股票回购计划预计本周提前完成",
-          "desc": "12月14日，据报道，SK海力士追加实施的20万亿韩元（约合150亿美元）股票回购计划预计将于本周提前完成。三星证券预计，按照当前回购速度，该计划可能于12月15日完成，NH投资证券则预计完成时间为1",
-          "link": "https://www.36kr.com/newsflashes/4111359208867589",
-          "source": "36氪快讯"
-        }
-      ],
-      "notes": "",
-      "source": "seed",
-      "score": 1,
-      "priority": false,
-      "last_news": "2026-12-19",
-      "news_digest": "近期动态：2026-12-19 美股大型科技股盘前涨跌不一，美光科技跌超5%——36氪获悉，美股大型科技股盘前涨跌不一，截至发稿，美光科技、闪迪跌超5%，SK海力士跌超4%，谷歌跌0.82%，英伟达跌；2026-12-17 SK 海力士计划斥资 31 亿美元建设首家日本芯片封装工厂和研发中心——据报道，SK海力士打算在日本建立后端工厂，或许是为了开发下一代先进内存封装技术。；2026-12-17 <span class=\"section-news\">1. 美光与苹果签署85亿美元美国制造存储芯片协议。</span><br/><span class=\"section-news\">2. 长约到期迎涨价窗口，大摩：美光HBM...——1. 美光与苹果签署85亿美元美国制造存储芯片协议。 2. 长约到期迎涨价窗口，大摩：美光HBM售价明年有望翻倍。 3.。综合信号：合作签约"
     },
     {
       "id": "意法半导体",
@@ -1272,31 +1354,6 @@
         "主营": "国内最大本土元器件分销平台",
         "营收区间": "年营收百亿人民币级",
         "适配场景": "应收保理·库存融资"
-      },
-      "signals": {
-        "扩产": false,
-        "新进供应链": false,
-        "合作签约": false,
-        "备货囤货": false,
-        "账期拉长": false,
-        "订单爆发小资本": false
-      },
-      "news_hits": [],
-      "notes": "",
-      "source": "seed",
-      "score": 0,
-      "priority": false,
-      "last_news": "",
-      "news_digest": ""
-    },
-    {
-      "id": "深圳华强",
-      "name": "深圳华强",
-      "pool": "MLCC代理",
-      "profile": {
-        "主营": "国内头部元器件分销+电子市场",
-        "营收区间": "年营收百亿人民币级",
-        "适配场景": "应收保理"
       },
       "signals": {
         "扩产": false,
