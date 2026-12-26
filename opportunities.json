@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 03:13",
+  "updated_at": "2026-12-26 03:08",
   "companies": [
     {
       "id": "超威半导体",
@@ -22,6 +22,27 @@
       },
       "news_hits": [
         {
+          "date": "2026-12-26",
+          "title": "7 年没撕的保护膜：一张 AMD Radeon VII 显卡被发现出厂疏漏",
+          "desc": "IT之家 12 月 26 日消息，科技媒体 Tom's Hardware 昨日（12 月 25 日）发布博文，报道称在一张二手 AMD Radeon VII 显卡上发现出厂疏漏， VRM（供电模块）导",
+          "link": "https://www.ithome.com/1/047/804.htm",
+          "source": "IT之家"
+        },
+        {
+          "date": "2026-12-26",
+          "title": "使用七年的 Radeon VII 的 VRM 散热垫上仍然粘有“移除”塑料",
+          "desc": "一位 Reddit 用户从 eBay 拆开一台二手 AMD Radeon VII，发现其导热垫上仍残留有工厂塑料薄膜。",
+          "link": "https://www.tomshardware.com/pc-components/gpus/apparent-factory-blunder-left-plastic-on-radeon-viis-thermal-pads-for-seven-years-film-printed-with-remove-was-behind-an-intact-amd-warranty-sticker",
+          "source": "Tom's Hardware"
+        },
+        {
+          "date": "2026-12-26",
+          "title": "删除 67 行 Linux 代码后 AMD Zen 1 至 Zen 4 CPU 性能提升",
+          "desc": "Linux 7.5 将受益于一个补丁，该补丁使 AMD Zen CPU 上的某些内存管理操作速度提高了 8%。",
+          "link": "https://www.tomshardware.com/software/linux/amd-zen-1-to-zen-4-cpus-to-get-performance-boost-after-67-lines-of-linux-code-deleted-certain-memory-operations-up-to-8-percent-faster-with-no-new-code-added",
+          "source": "Tom's Hardware"
+        },
+        {
           "date": "2026-12-25",
           "title": "在 AI 发现代码编译器优化后，AMD 十多年的打桩机和挖掘机 CPU 性能提升高达 6.5 倍",
           "desc": "开发人员分享 GCC 编译器的人工智能辅助补丁，可以为 AMD 十多年的老推土机系列 CPU 提供令人印象深刻的处理性能提升",
@@ -34,35 +55,77 @@
           "desc": "NoExcuse-FG 升级器为 AMD 7000 和 6000 卡提供高达 6 倍的 ML 驱动的多帧生成 — SR 变体还升级了 FSR 升级",
           "link": "https://www.tomshardware.com/pc-components/gpu-drivers/community-made-noexcuse-mod-brings-6x-ml-multi-frame-generation-and-rx-9000-upscaling-to-amd-rx-6000-and-7000-gpus-works-on-rx-9000-cards-too",
           "source": "Tom's Hardware"
-        },
-        {
-          "date": "2026-12-24",
-          "title": "极摩客 CES 2027 将展出锐龙 AI Max+ 388 迷你主机，新旗舰 1 月 7 日发布",
-          "desc": "IT之家 12 月 24 日消息，极摩客 (GMKtec) 当地时间 23 日宣布，该品牌将于 CES 2027 展示 搭载 AMD 锐龙 AI Max+ 388 的迷你主机 NEO-X3 。该处理器",
-          "link": "https://www.ithome.com/1/046/675.htm",
-          "source": "IT之家"
-        },
-        {
-          "date": "2026-12-24",
-          "title": "ASUSTOR 预热 CES 2027：桌面、全闪、机架 NAS 三剑客出展",
-          "desc": "IT之家 12 月 24 日消息，华硕系网络存储品牌 ASUSTOR（华芸 / 爱速特）本月 18 日宣布，将在明年一月的 CES 2027 消费电子展上展出多款 NAS 新品。 LOCKERSTOR",
-          "link": "https://www.ithome.com/1/046/667.htm",
-          "source": "IT之家"
-        },
-        {
-          "date": "2026-12-22",
-          "title": "AMD EPYC 9006 SP8 服务器处理器投产，SP7 版本此前已发货",
-          "desc": "IT之家 12 月 22 日消息，AMD 当地时间 21 日宣布， SP8 平台的 EPYC 9006 服务器 CPU 处理器现已投入生产 ，主打的 128 核型号已达到量产就绪状态，合作伙伴平台预计",
-          "link": "https://www.ithome.com/1/045/492.htm",
-          "source": "IT之家"
         }
       ],
       "notes": "",
       "source": "watchlist",
       "score": 3,
       "priority": true,
-      "last_news": "2026-12-25",
-      "news_digest": "近期动态：2026-12-25 在 AI 发现代码编译器优化后，AMD 十多年的打桩机和挖掘机 CPU 性能提升高达 6.5 倍——开发人员分享 GCC 编译器的人工智能辅助补丁，可以为 AMD 十多年的老推土机系列 CPU 提供令人印象深刻的处理性能；2026-12-24 社区制作的 NoExcuse mod 为 AMD RX 6000 和 7000 GPU 带来 6 倍 ML 多帧生成和 RX 9000 升级——NoExcuse-FG 升级器为 AMD 7000 和 6000 卡提供高达 6 倍的 ML 驱动的多帧生成 — SR ；2026-12-24 极摩客 CES 2027 将展出锐龙 AI Max+ 388 迷你主机，新旗舰 1 月 7 日发布——IT之家 12 月 24 日消息，极摩客 (GMKtec) 当地时间 23 日宣布，该品牌将于 CES 2027 展示 。综合信号：扩产、新进供应链、合作签约"
+      "last_news": "2026-12-26",
+      "news_digest": "近期动态：2026-12-26 7 年没撕的保护膜：一张 AMD Radeon VII 显卡被发现出厂疏漏——IT之家 12 月 26 日消息，科技媒体 Tom's Hardware 昨日（12 月 25 日）发布博文，报道称在一；2026-12-26 使用七年的 Radeon VII 的 VRM 散热垫上仍然粘有“移除”塑料——一位 Reddit 用户从 eBay 拆开一台二手 AMD Radeon VII，发现其导热垫上仍残留有工厂塑料薄膜。；2026-12-26 删除 67 行 Linux 代码后 AMD Zen 1 至 Zen 4 CPU 性能提升——Linux 7.5 将受益于一个补丁，该补丁使 AMD Zen CPU 上的某些内存管理操作速度提高了 8%。。综合信号：扩产、新进供应链、合作签约"
+    },
+    {
+      "id": "苹果",
+      "name": "苹果",
+      "pool": "MLCC代理",
+      "profile": {
+        "主营": "",
+        "下游": "",
+        "营收区间": "",
+        "账期": "",
+        "适配场景": ""
+      },
+      "signals": {
+        "扩产": true,
+        "新进供应链": false,
+        "合作签约": true,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [
+        {
+          "date": "2026-12-26",
+          "title": "终于接住流量的苹果糖，开始“反噬”了？｜饮食",
+          "desc": "当一款食物只因流量而火时，势必有新的流量将其取代，已经有一些网友在品尝后表示不会复购这种杯装苹果糖，这也是为什么网红食物最终沦为月抛产品 秋冬仪式感总少不了糖葫芦身影，超长名字“咒语版”糖葫芦位居流量",
+          "link": "https://mini.caixin.com/2026-12-26/102519127.html",
+          "source": "财新"
+        },
+        {
+          "date": "2026-12-25",
+          "title": "购买配备 M5 的 Apple MacBook Air 立减 300 美元",
+          "desc": "Apple 的 M5 MacBook Air 系列产品享受圣诞节折扣，基本 13 英寸型号降至 999 美元，较大的 15 英寸型号起价 1,199 美元。",
+          "link": "https://www.tomshardware.com/laptops/macbooks/grab-apples-macbook-air-with-m5-at-usd300-off-best-buy-discounts-every-13-inch-and-15-inch-configuration-for-christmas",
+          "source": "Tom's Hardware"
+        },
+        {
+          "date": "2026-12-25",
+          "title": "苹果市值逼近德国全年 GDP，有望 2027 年 8 月成全球首家 6 万亿美元公司",
+          "desc": "IT之家 12 月 25 日消息，美股交易平台比较站 Trading Platforms 本月报告，预测苹果公司市值将于 2027 年 8 月 27 日突破 6 万亿美元 （现汇率约合 40.13 万",
+          "link": "https://www.ithome.com/1/047/329.htm",
+          "source": "IT之家"
+        },
+        {
+          "date": "2026-12-25",
+          "title": "苹果 iPhone 20 Pro 四曲面盖板曝光，保留灵动岛开孔",
+          "desc": "IT之家 12 月 25 日消息，数码博主 @i冰宇宙 今天（12 月 25 日）发布微博，分享了一组图片，展示了苹果 iPhone 20 Pro 盖板，并以此制作了真机效果图。 IT之家附上相关截图",
+          "link": "https://www.ithome.com/1/047/322.htm",
+          "source": "IT之家"
+        },
+        {
+          "date": "2026-12-23",
+          "title": "T早报｜黄仁勋已制定应急继任计划；商务部回应美国出口管制新法案；京东拟注资追觅纾困",
+          "desc": "推荐：苹果披露安全漏洞或遭利用；Kimi发布首款Flash模型；李开复判断2027年将迎产业AI洗牌 【财新网】 美银CEO称季度网络安全防御支出增加2亿美元 当地时间12月22日，美国银行CEO布莱",
+          "link": "https://www.caixin.com/2026-12-23/102517998.html",
+          "source": "财新"
+        }
+      ],
+      "notes": "",
+      "source": "watchlist",
+      "score": 2,
+      "priority": true,
+      "last_news": "2026-12-26",
+      "news_digest": "近期动态：2026-12-26 终于接住流量的苹果糖，开始“反噬”了？｜饮食——当一款食物只因流量而火时，势必有新的流量将其取代，已经有一些网友在品尝后表示不会复购这种杯装苹果糖，这也是为什么网红食物；2026-12-25 购买配备 M5 的 Apple MacBook Air 立减 300 美元——Apple 的 M5 MacBook Air 系列产品享受圣诞节折扣，基本 13 英寸型号降至 999 美元，较大的 1；2026-12-25 苹果市值逼近德国全年 GDP，有望 2027 年 8 月成全球首家 6 万亿美元公司——IT之家 12 月 25 日消息，美股交易平台比较站 Trading Platforms 本月报告，预测苹果公司市值将于。综合信号：扩产、合作签约"
     },
     {
       "id": "英伟达",
@@ -125,69 +188,6 @@
       "news_digest": "近期动态：2026-12-25 美国政府出台新的限制措施后，英伟达人工智能芯片出现供过于求——购买服务器的客户减少，二手市场受到冲击——政府对人工智能芯片出口的新限制为英伟达芯片创造了一个突然的高供应窗口，扰乱了经销商和经纪人的运营。；2026-12-25 工作中的英伟达人工智能服务器被宣布“在火灾中被毁”，并作为废品走私到中国——一种新的走私方式已经出现，英伟达服务器正在运往中国。；2026-12-25 软银暂停SB Energy上市计划，5000亿美元美国数据中心项目融资面临考验——据报道，软银集团已暂缓旗下数据中心开发商SB Energy的上市计划，可能影响其在美国俄亥俄州建设大型数据中心项目的融资。综合信号：扩产、合作签约"
     },
     {
-      "id": "苹果",
-      "name": "苹果",
-      "pool": "MLCC代理",
-      "profile": {
-        "主营": "",
-        "下游": "",
-        "营收区间": "",
-        "账期": "",
-        "适配场景": ""
-      },
-      "signals": {
-        "扩产": true,
-        "新进供应链": false,
-        "合作签约": true,
-        "备货囤货": false,
-        "账期拉长": false,
-        "订单爆发小资本": false
-      },
-      "news_hits": [
-        {
-          "date": "2026-12-25",
-          "title": "购买配备 M5 的 Apple MacBook Air 立减 300 美元",
-          "desc": "Apple 的 M5 MacBook Air 系列产品享受圣诞节折扣，基本 13 英寸型号降至 999 美元，较大的 15 英寸型号起价 1,199 美元。",
-          "link": "https://www.tomshardware.com/laptops/macbooks/grab-apples-macbook-air-with-m5-at-usd300-off-best-buy-discounts-every-13-inch-and-15-inch-configuration-for-christmas",
-          "source": "Tom's Hardware"
-        },
-        {
-          "date": "2026-12-25",
-          "title": "苹果市值逼近德国全年 GDP，有望 2027 年 8 月成全球首家 6 万亿美元公司",
-          "desc": "IT之家 12 月 25 日消息，美股交易平台比较站 Trading Platforms 本月报告，预测苹果公司市值将于 2027 年 8 月 27 日突破 6 万亿美元 （现汇率约合 40.13 万",
-          "link": "https://www.ithome.com/1/047/329.htm",
-          "source": "IT之家"
-        },
-        {
-          "date": "2026-12-25",
-          "title": "苹果 iPhone 20 Pro 四曲面盖板曝光，保留灵动岛开孔",
-          "desc": "IT之家 12 月 25 日消息，数码博主 @i冰宇宙 今天（12 月 25 日）发布微博，分享了一组图片，展示了苹果 iPhone 20 Pro 盖板，并以此制作了真机效果图。 IT之家附上相关截图",
-          "link": "https://www.ithome.com/1/047/322.htm",
-          "source": "IT之家"
-        },
-        {
-          "date": "2026-12-23",
-          "title": "T早报｜黄仁勋已制定应急继任计划；商务部回应美国出口管制新法案；京东拟注资追觅纾困",
-          "desc": "推荐：苹果披露安全漏洞或遭利用；Kimi发布首款Flash模型；李开复判断2027年将迎产业AI洗牌 【财新网】 美银CEO称季度网络安全防御支出增加2亿美元 当地时间12月22日，美国银行CEO布莱",
-          "link": "https://www.caixin.com/2026-12-23/102517998.html",
-          "source": "财新"
-        },
-        {
-          "date": "2026-12-21",
-          "title": "开发者为 OPPO Pad Mini 近乎完美移植苹果 macOS 27.3，虚拟键盘 / 原彩显示 / 手写笔 / 自动旋屏都能用",
-          "desc": "IT之家 12 月 21 日消息，开发者 GuangYiDing 联手 hikkiflove 和 NEORUAA，成功将苹果 macOS 27.3 适配至 OPPO Pad Mini，并针对触控屏、虚",
-          "link": "https://www.ithome.com/1/044/890.htm",
-          "source": "IT之家"
-        }
-      ],
-      "notes": "",
-      "source": "watchlist",
-      "score": 2,
-      "priority": true,
-      "last_news": "2026-12-25",
-      "news_digest": "近期动态：2026-12-25 购买配备 M5 的 Apple MacBook Air 立减 300 美元——Apple 的 M5 MacBook Air 系列产品享受圣诞节折扣，基本 13 英寸型号降至 999 美元，较大的 1；2026-12-25 苹果市值逼近德国全年 GDP，有望 2027 年 8 月成全球首家 6 万亿美元公司——IT之家 12 月 25 日消息，美股交易平台比较站 Trading Platforms 本月报告，预测苹果公司市值将于；2026-12-25 苹果 iPhone 20 Pro 四曲面盖板曝光，保留灵动岛开孔——IT之家 12 月 25 日消息，数码博主 @i冰宇宙 今天（12 月 25 日）发布微博，分享了一组图片，展示了苹果 。综合信号：扩产、合作签约"
-    },
-    {
       "id": "美光科技",
       "name": "美光科技",
       "pool": "存储模组",
@@ -246,6 +246,178 @@
       "priority": true,
       "last_news": "2026-12-22",
       "news_digest": "近期动态：2026-12-22 美光表示与中国企业零战略协议——公司董事长兼首席执行官 Sanjay Mehrotra 表示，美光预计其收入中只有个位数百分比来自中国。；2026-12-19 用于半导体制造中根本原因分析的代理人工智能（Google、Micron）——谷歌和美光科技的研究人员发表了一篇题为“半导体根本原因分析的多代理验证者验证框架”的技术论文；2026-12-19 美光在内存价格上涨的推动下毛利率跃升 621%，达到令人瞠目结舌的 86.7%——美光科技 (Micron) 公布了财务业绩，收入增长了 366%，但这对人工智能买家来说似乎并不是一个好消息。。综合信号：扩产、合作签约"
+    },
+    {
+      "id": "SK海力士",
+      "name": "SK海力士",
+      "pool": "存储模组",
+      "profile": {
+        "主营": "DRAM/NAND/HBM 原厂",
+        "适配场景": "观察：原厂价格与产能动向"
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "合作签约": true,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [
+        {
+          "date": "2026-12-26",
+          "title": "三星电子、SK海力士2027年绩效奖金预计超3000亿元 人均超250万元",
+          "desc": "两家企业预计发放的绩效奖金总额较2026年增长近7.5倍 当地时间2026年12月16日，韩国首尔，位于瑞草区的三星电子办公楼。韩国央行预计，三星电子半导体部门2027年发放的绩效奖金总额将达到39.",
+          "link": "https://www.caixin.com/2026-12-26/102519122.html",
+          "source": "财新"
+        },
+        {
+          "date": "2026-12-25",
+          "title": "三星和 SK 海力士展示了超越当今 DRAM 限制的两条路线",
+          "desc": "三星将 DRAM 单元堆叠为 16 层，而 SK 海力士则以两种方式放弃了电容器，从而实现了当今内存的发展。",
+          "link": "https://www.tomshardware.com/pc-components/dram/samsung-and-sk-hynix-show-two-routes-beyond-todays-dram-limitations-at-iedm-2026-16-stacked-cells-from-one-a-capacitor-less-cell-from-the-other",
+          "source": "Tom's Hardware"
+        },
+        {
+          "date": "2026-12-19",
+          "title": "美股大型科技股盘前涨跌不一，美光科技跌超5%",
+          "desc": "36氪获悉，美股大型科技股盘前涨跌不一，截至发稿，美光科技、闪迪跌超5%，SK海力士跌超4%，谷歌跌0.82%，英伟达跌0.8%，特斯拉跌0.16%，微软涨0.78%，Meta涨0.72%，苹果涨0.",
+          "link": "https://www.36kr.com/newsflashes/4117728572920070",
+          "source": "36氪快讯"
+        },
+        {
+          "date": "2026-12-17",
+          "title": "SK 海力士计划斥资 31 亿美元建设首家日本芯片封装工厂和研发中心",
+          "desc": "据报道，SK海力士打算在日本建立后端工厂，或许是为了开发下一代先进内存封装技术。",
+          "link": "https://www.tomshardware.com/tech-industry/semiconductors/sk-hynix-eyes-up-to-usd3-1-billion-for-its-first-japanese-chip-packaging-plant-and-r-and-d-hub-memory-giant-passed-on-a-full-wafer-fab-over-tech-transfer-concerns",
+          "source": "Tom's Hardware"
+        },
+        {
+          "date": "2026-12-17",
+          "title": "<span class=\"section-news\">1. 美光与苹果签署85亿美元美国制造存储芯片协议。</span><br/><span class=\"section-news\">2. 长约到期迎涨价窗口，大摩：美光HBM...",
+          "desc": "1. 美光与苹果签署85亿美元美国制造存储芯片协议。 2. 长约到期迎涨价窗口，大摩：美光HBM售价明年有望翻倍。 3. 三星将得州投资增至1330亿美元，拟再建三座晶圆厂。 4. 三星展示16层堆叠",
+          "link": "#",
+          "source": "金十数据"
+        }
+      ],
+      "notes": "",
+      "source": "seed",
+      "score": 1,
+      "priority": false,
+      "last_news": "2026-12-26",
+      "news_digest": "近期动态：2026-12-26 三星电子、SK海力士2027年绩效奖金预计超3000亿元 人均超250万元——两家企业预计发放的绩效奖金总额较2026年增长近7.5倍 当地时间2026年12月16日，韩国首尔，位于瑞草区的三星电子；2026-12-25 三星和 SK 海力士展示了超越当今 DRAM 限制的两条路线——三星将 DRAM 单元堆叠为 16 层，而 SK 海力士则以两种方式放弃了电容器，从而实现了当今内存的发展。；2026-12-19 美股大型科技股盘前涨跌不一，美光科技跌超5%——36氪获悉，美股大型科技股盘前涨跌不一，截至发稿，美光科技、闪迪跌超5%，SK海力士跌超4%，谷歌跌0.82%，英伟达跌。综合信号：合作签约"
+    },
+    {
+      "id": "英特尔",
+      "name": "英特尔",
+      "pool": "电源IC",
+      "profile": {
+        "主营": "",
+        "下游": "",
+        "营收区间": "",
+        "账期": "",
+        "适配场景": ""
+      },
+      "signals": {
+        "扩产": true,
+        "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [
+        {
+          "date": "2026-12-26",
+          "title": "UNITCOM 饭山 PC 集成折叠支架游戏本配置上新，换装 AMD 锐龙 AI 7 450 处理器",
+          "desc": "IT之家 12 月 26 日消息，继今年 9 月发布的 英特尔酷睿 Ultra 9 处理器 185H 款 后，日本企业 UNITCOM 在年末的 12 月 24 日再次通过旗下 iiyama PC（饭",
+          "link": "https://www.ithome.com/1/047/806.htm",
+          "source": "IT之家"
+        },
+        {
+          "date": "2026-12-26",
+          "title": "映泰推出 \"Wildcat Lake\" 工业主板，采用 Thin Mini-ITX 板型",
+          "desc": "IT之家 12 月 26 日消息，映泰 (BIOSTAR) 本月 24 日宣布推出 BIWCL-IHT 工业主板。其采用 Thin Mini-ITX 板型， 基于第 3 代英特尔酷睿处理器 \"Wild",
+          "link": "https://www.ithome.com/1/047/799.htm",
+          "source": "IT之家"
+        },
+        {
+          "date": "2026-12-24",
+          "title": "2cm 超薄迷你主机 FEVM FNPH1 在售：搭载 X7 处理器 358H，7499 元起",
+          "desc": "IT之家 12 月 24 日消息，FEVM（奋威）现已在电商平台销售 FNPH1 迷你主机。该型号基于英特尔酷睿 Ultra X7 处理器 358H，机身三维 120×175×20 (mm)，质量 4",
+          "link": "https://www.ithome.com/1/046/662.htm",
+          "source": "IT之家"
+        },
+        {
+          "date": "2026-12-23",
+          "title": "Intel reportedly lands up to $22 billion in Crescent Island AI GPU commitments from Chinese cloud giants",
+          "desc": "Intel hopes to sell at least two million Crescend Island AI accelerators to China, but export contro",
+          "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/intel-reportedly-lands-up-to-usd22-billion-in-crescent-island-ai-gpu-commitments-from-chinese-cloud-giants-alibaba-bytedance-and-tencent-said-to-want-over-two-million-accelerators",
+          "source": "Tom's Hardware"
+        },
+        {
+          "date": "2026-12-23",
+          "title": "Score a $300 saving on this all-white RTX 5060 gaming PC with 32GB DDR5, now $1,699",
+          "desc": "You can save $300 on this RTX 5060 gaming PC from Newegg's ABS brand, with an exclusive Intel CPU, 3",
+          "link": "https://www.tomshardware.com/desktops/gaming-pcs/score-a-usd300-saving-on-this-all-white-rtx-5060-gaming-pc-with-32gb-ddr5-now-usd1-699-liquid-cooled-abs-rig-ships-with-an-exclusive-20-core-intel-cpu-and-a-1tb-ssd",
+          "source": "Tom's Hardware"
+        }
+      ],
+      "notes": "",
+      "source": "watchlist",
+      "score": 1,
+      "priority": false,
+      "last_news": "2026-12-26",
+      "news_digest": "近期动态：2026-12-26 UNITCOM 饭山 PC 集成折叠支架游戏本配置上新，换装 AMD 锐龙 AI 7 450 处理器——IT之家 12 月 26 日消息，继今年 9 月发布的 英特尔酷睿 Ultra 9 处理器 185H 款 后，日本企业 ；2026-12-26 映泰推出 \"Wildcat Lake\" 工业主板，采用 Thin Mini-ITX 板型——IT之家 12 月 26 日消息，映泰 (BIOSTAR) 本月 24 日宣布推出 BIWCL-IHT 工业主板。其采用；2026-12-24 2cm 超薄迷你主机 FEVM FNPH1 在售：搭载 X7 处理器 358H，7499 元起——IT之家 12 月 24 日消息，FEVM（奋威）现已在电商平台销售 FNPH1 迷你主机。该型号基于英特尔酷睿 Ult。综合信号：扩产"
+    },
+    {
+      "id": "德州仪器",
+      "name": "德州仪器",
+      "pool": "电源IC",
+      "profile": {
+        "主营": "",
+        "下游": "",
+        "营收区间": "",
+        "账期": "",
+        "适配场景": ""
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [
+        {
+          "date": "2026-12-26",
+          "title": "《GTA 6》非官方 PC 项目迎来路径追踪技术：性能损耗约 40%，RTX 3060 Ti 仅 16～17 帧",
+          "desc": "IT之家 12 月 26 日消息，第三方开发者 noasden 宣布为《GTA 6》的非官方 PC 移植版本 VODKA 加入了路径追踪（Path Tracing）技术，为部分场景带来了相当明显的画面",
+          "link": "https://www.ithome.com/1/047/800.htm",
+          "source": "IT之家"
+        },
+        {
+          "date": "2026-12-21",
+          "title": "功耗 320W：微星推出 GeForce RTX 3070 Ti VENTUS 3X Plus 8G (OC) 显卡",
+          "desc": "IT之家 12 月 21 日消息，微星 (MSI) 近期推出了 GeForce RTX 3070 Ti VENTUS 3X Plus 8G 显卡，提供标准和超频 (OC) 变体。从当前的时间来看， 这",
+          "link": "https://www.ithome.com/1/044/879.htm",
+          "source": "IT之家"
+        },
+        {
+          "date": "2026-12-18",
+          "title": "“经典”回归：耕升推出 GeForce RTX 3070 Ti 追风 X3 OC 显卡",
+          "desc": "IT之家 12 月 18 日消息，耕升 (Gainward) 现已在电商平台上架 GeForce RTX 3070 Ti 追风 X3 OC 显卡。其配备 8GB GDDR6X 显存， 标价 3,649",
+          "link": "https://www.ithome.com/1/043/824.htm",
+          "source": "IT之家"
+        }
+      ],
+      "notes": "",
+      "source": "watchlist",
+      "score": 0,
+      "priority": false,
+      "last_news": "2026-12-26",
+      "news_digest": "近期动态：2026-12-26 《GTA 6》非官方 PC 项目迎来路径追踪技术：性能损耗约 40%，RTX 3060 Ti 仅 16～17 帧——IT之家 12 月 26 日消息，第三方开发者 noasden 宣布为《GTA 6》的非官方 PC 移植版本 VODKA；2026-12-21 功耗 320W：微星推出 GeForce RTX 3070 Ti VENTUS 3X Plus 8G (OC) 显卡——IT之家 12 月 21 日消息，微星 (MSI) 近期推出了 GeForce RTX 3070 Ti VENTUS 3；2026-12-18 “经典”回归：耕升推出 GeForce RTX 3070 Ti 追风 X3 OC 显卡——IT之家 12 月 18 日消息，耕升 (Gainward) 现已在电商平台上架 GeForce RTX 3070 Ti"
     },
     {
       "id": "三星电子",
@@ -368,66 +540,6 @@
       "news_digest": "近期动态：2026-12-25 2026 年国内十大科技新闻揭晓：华为“韬定律”、两位中国数学家获菲尔兹奖等入选——IT之家 12 月 25 日消息，由科技日报社主办、部分两院院士和媒体负责人共同评选的 2026 年国内、国际十大科技新；2026-12-23 1499 元，华为 FreeClip 2 典藏版耳夹耳机全新配色“晨曦金”预售——IT之家 12 月 23 日消息，@华为终端 官微宣布，华为 FreeClip 2 典藏版耳夹耳机的全新配色“晨曦金”，；2026-12-21 A股华为算力概念震荡反弹，浙大网新涨停，彩讯股份、云天励飞、华宇软件、天源迪科、云鼎科技、常山北明跟涨。——A股华为算力概念震荡反弹，浙大网新涨停，彩讯股份、云天励飞、华宇软件、天源迪科、云鼎科技、常山北明跟涨。。综合信号：合作签约"
     },
     {
-      "id": "SK海力士",
-      "name": "SK海力士",
-      "pool": "存储模组",
-      "profile": {
-        "主营": "DRAM/NAND/HBM 原厂",
-        "适配场景": "观察：原厂价格与产能动向"
-      },
-      "signals": {
-        "扩产": false,
-        "新进供应链": false,
-        "合作签约": true,
-        "备货囤货": false,
-        "账期拉长": false,
-        "订单爆发小资本": false
-      },
-      "news_hits": [
-        {
-          "date": "2026-12-25",
-          "title": "三星和 SK 海力士展示了超越当今 DRAM 限制的两条路线",
-          "desc": "三星将 DRAM 单元堆叠为 16 层，而 SK 海力士则以两种方式放弃了电容器，从而实现了当今内存的发展。",
-          "link": "https://www.tomshardware.com/pc-components/dram/samsung-and-sk-hynix-show-two-routes-beyond-todays-dram-limitations-at-iedm-2026-16-stacked-cells-from-one-a-capacitor-less-cell-from-the-other",
-          "source": "Tom's Hardware"
-        },
-        {
-          "date": "2026-12-19",
-          "title": "美股大型科技股盘前涨跌不一，美光科技跌超5%",
-          "desc": "36氪获悉，美股大型科技股盘前涨跌不一，截至发稿，美光科技、闪迪跌超5%，SK海力士跌超4%，谷歌跌0.82%，英伟达跌0.8%，特斯拉跌0.16%，微软涨0.78%，Meta涨0.72%，苹果涨0.",
-          "link": "https://www.36kr.com/newsflashes/4117728572920070",
-          "source": "36氪快讯"
-        },
-        {
-          "date": "2026-12-17",
-          "title": "SK 海力士计划斥资 31 亿美元建设首家日本芯片封装工厂和研发中心",
-          "desc": "据报道，SK海力士打算在日本建立后端工厂，或许是为了开发下一代先进内存封装技术。",
-          "link": "https://www.tomshardware.com/tech-industry/semiconductors/sk-hynix-eyes-up-to-usd3-1-billion-for-its-first-japanese-chip-packaging-plant-and-r-and-d-hub-memory-giant-passed-on-a-full-wafer-fab-over-tech-transfer-concerns",
-          "source": "Tom's Hardware"
-        },
-        {
-          "date": "2026-12-17",
-          "title": "<span class=\"section-news\">1. 美光与苹果签署85亿美元美国制造存储芯片协议。</span><br/><span class=\"section-news\">2. 长约到期迎涨价窗口，大摩：美光HBM...",
-          "desc": "1. 美光与苹果签署85亿美元美国制造存储芯片协议。 2. 长约到期迎涨价窗口，大摩：美光HBM售价明年有望翻倍。 3. 三星将得州投资增至1330亿美元，拟再建三座晶圆厂。 4. 三星展示16层堆叠",
-          "link": "#",
-          "source": "金十数据"
-        },
-        {
-          "date": "2026-12-15",
-          "title": "美股大型科技股盘前多数上涨，甲骨文涨超4%",
-          "desc": "36氪获悉，美股大型科技股盘前多数上涨，截至发稿，甲骨文涨超4%，特斯拉涨超2%，Anthropic、英特尔、微软、亚马逊、Meta涨超1%，谷歌涨0.95%，英伟达涨0.84%；SK海力士跌0.67",
-          "link": "https://www.36kr.com/newsflashes/4113480969258752",
-          "source": "36氪快讯"
-        }
-      ],
-      "notes": "",
-      "source": "seed",
-      "score": 1,
-      "priority": false,
-      "last_news": "2026-12-25",
-      "news_digest": "近期动态：2026-12-25 三星和 SK 海力士展示了超越当今 DRAM 限制的两条路线——三星将 DRAM 单元堆叠为 16 层，而 SK 海力士则以两种方式放弃了电容器，从而实现了当今内存的发展。；2026-12-19 美股大型科技股盘前涨跌不一，美光科技跌超5%——36氪获悉，美股大型科技股盘前涨跌不一，截至发稿，美光科技、闪迪跌超5%，SK海力士跌超4%，谷歌跌0.82%，英伟达跌；2026-12-17 SK 海力士计划斥资 31 亿美元建设首家日本芯片封装工厂和研发中心——据报道，SK海力士打算在日本建立后端工厂，或许是为了开发下一代先进内存封装技术。。综合信号：合作签约"
-    },
-    {
       "id": "人工智能科技",
       "name": "人工智能科技",
       "pool": "存储模组",
@@ -494,69 +606,6 @@
       "priority": false,
       "last_news": "2026-12-25",
       "news_digest": "近期动态：2026-12-25 华强北存储价格震荡，有商家称电脑比去年低点贵1000元——存储颗粒现货价格松动，华强北台式机内存条和固态硬盘近期则陷入价格震荡。12月24日走访深圳华强北了解到，近期存储产品价格"
-    },
-    {
-      "id": "英特尔",
-      "name": "英特尔",
-      "pool": "电源IC",
-      "profile": {
-        "主营": "",
-        "下游": "",
-        "营收区间": "",
-        "账期": "",
-        "适配场景": ""
-      },
-      "signals": {
-        "扩产": true,
-        "新进供应链": false,
-        "合作签约": false,
-        "备货囤货": false,
-        "账期拉长": false,
-        "订单爆发小资本": false
-      },
-      "news_hits": [
-        {
-          "date": "2026-12-24",
-          "title": "2cm 超薄迷你主机 FEVM FNPH1 在售：搭载 X7 处理器 358H，7499 元起",
-          "desc": "IT之家 12 月 24 日消息，FEVM（奋威）现已在电商平台销售 FNPH1 迷你主机。该型号基于英特尔酷睿 Ultra X7 处理器 358H，机身三维 120×175×20 (mm)，质量 4",
-          "link": "https://www.ithome.com/1/046/662.htm",
-          "source": "IT之家"
-        },
-        {
-          "date": "2026-12-23",
-          "title": "Intel reportedly lands up to $22 billion in Crescent Island AI GPU commitments from Chinese cloud giants",
-          "desc": "Intel hopes to sell at least two million Crescend Island AI accelerators to China, but export contro",
-          "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/intel-reportedly-lands-up-to-usd22-billion-in-crescent-island-ai-gpu-commitments-from-chinese-cloud-giants-alibaba-bytedance-and-tencent-said-to-want-over-two-million-accelerators",
-          "source": "Tom's Hardware"
-        },
-        {
-          "date": "2026-12-23",
-          "title": "Score a $300 saving on this all-white RTX 5060 gaming PC with 32GB DDR5, now $1,699",
-          "desc": "You can save $300 on this RTX 5060 gaming PC from Newegg's ABS brand, with an exclusive Intel CPU, 3",
-          "link": "https://www.tomshardware.com/desktops/gaming-pcs/score-a-usd300-saving-on-this-all-white-rtx-5060-gaming-pc-with-32gb-ddr5-now-usd1-699-liquid-cooled-abs-rig-ships-with-an-exclusive-20-core-intel-cpu-and-a-1tb-ssd",
-          "source": "Tom's Hardware"
-        },
-        {
-          "date": "2026-12-21",
-          "title": "Intel 支持的开源 AV2 编码器现已可供测试",
-          "desc": "SVT-AV2 发布，潜在采用者现在可以评估 AV2 编码器的可行性。",
-          "link": "https://www.tomshardware.com/service-providers/streaming/intel-backed-open-source-av2-encoder-is-now-available-for-testing-aomedia-claims-av2-is-typically-30-percent-more-efficient-than-av1",
-          "source": "Tom's Hardware"
-        },
-        {
-          "date": "2026-12-21",
-          "title": "Radxa 推出 X5 单板计算机：N150 + RP2350，标准信用卡级尺寸",
-          "desc": "IT之家 12 月 21 日消息，Radxa（瑞莎）近日推出单板计算机 (SBC) 新品 X5。这一型号 基于英特尔 N150 四核 \"Twin Lake\" 处理器 ，搭配 Raspberry Pi ",
-          "link": "https://www.ithome.com/1/044/872.htm",
-          "source": "IT之家"
-        }
-      ],
-      "notes": "",
-      "source": "watchlist",
-      "score": 1,
-      "priority": false,
-      "last_news": "2026-12-24",
-      "news_digest": "近期动态：2026-12-24 2cm 超薄迷你主机 FEVM FNPH1 在售：搭载 X7 处理器 358H，7499 元起——IT之家 12 月 24 日消息，FEVM（奋威）现已在电商平台销售 FNPH1 迷你主机。该型号基于英特尔酷睿 Ult；2026-12-23 Intel reportedly lands up to $22 billion in Crescent Island AI GPU commitments from Chinese cloud giants——Intel hopes to sell at least two million Crescend Island AI ；2026-12-23 Score a $300 saving on this all-white RTX 5060 gaming PC with 32GB DDR5, now $1,699——You can save $300 on this RTX 5060 gaming PC from Newegg's A。综合信号：扩产"
     },
     {
       "id": "兆易创新",
@@ -697,48 +746,6 @@
       "priority": false,
       "last_news": "2026-12-23",
       "news_digest": "近期动态：2026-12-23 佰维预告其首款 AI SSD M350A：以固态硬盘助力更大模型本地运行——IT之家 12 月 23 日消息，佰维 (Biwin) 本月 17 日发布 CES 2027 参展预告，宣布将在本次消费"
-    },
-    {
-      "id": "德州仪器",
-      "name": "德州仪器",
-      "pool": "电源IC",
-      "profile": {
-        "主营": "",
-        "下游": "",
-        "营收区间": "",
-        "账期": "",
-        "适配场景": ""
-      },
-      "signals": {
-        "扩产": false,
-        "新进供应链": false,
-        "合作签约": false,
-        "备货囤货": false,
-        "账期拉长": false,
-        "订单爆发小资本": false
-      },
-      "news_hits": [
-        {
-          "date": "2026-12-21",
-          "title": "功耗 320W：微星推出 GeForce RTX 3070 Ti VENTUS 3X Plus 8G (OC) 显卡",
-          "desc": "IT之家 12 月 21 日消息，微星 (MSI) 近期推出了 GeForce RTX 3070 Ti VENTUS 3X Plus 8G 显卡，提供标准和超频 (OC) 变体。从当前的时间来看， 这",
-          "link": "https://www.ithome.com/1/044/879.htm",
-          "source": "IT之家"
-        },
-        {
-          "date": "2026-12-18",
-          "title": "“经典”回归：耕升推出 GeForce RTX 3070 Ti 追风 X3 OC 显卡",
-          "desc": "IT之家 12 月 18 日消息，耕升 (Gainward) 现已在电商平台上架 GeForce RTX 3070 Ti 追风 X3 OC 显卡。其配备 8GB GDDR6X 显存， 标价 3,649",
-          "link": "https://www.ithome.com/1/043/824.htm",
-          "source": "IT之家"
-        }
-      ],
-      "notes": "",
-      "source": "watchlist",
-      "score": 0,
-      "priority": false,
-      "last_news": "2026-12-21",
-      "news_digest": "近期动态：2026-12-21 功耗 320W：微星推出 GeForce RTX 3070 Ti VENTUS 3X Plus 8G (OC) 显卡——IT之家 12 月 21 日消息，微星 (MSI) 近期推出了 GeForce RTX 3070 Ti VENTUS 3；2026-12-18 “经典”回归：耕升推出 GeForce RTX 3070 Ti 追风 X3 OC 显卡——IT之家 12 月 18 日消息，耕升 (Gainward) 现已在电商平台上架 GeForce RTX 3070 Ti"
     },
     {
       "id": "高通",

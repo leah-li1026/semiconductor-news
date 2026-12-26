@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25 03:14",
+  "generated_at": "2026-12-26 03:09",
   "window_labels": {
     "d1": "较昨日",
     "d7": "较上周",
@@ -2361,20 +2361,20 @@
       "source": "IT之家"
     },
     {
-      "title": "出口管制漏洞让中国企业在美国租用人工智能GPU",
-      "desc": "虽然我们还没有看到这种情况发生的证据，但中国人工智能公司使用多种技术在美国使用人工智能计算仍然不是不可能的",
+      "title": "特朗普不顾经济警告签署全面的人工智能芯片和工具出口法案",
+      "desc": "特朗普总统表示，该法案将损害美国经济。",
       "tag": "政策",
       "kind": "news",
-      "link": "https://www.tomshardware.com/tech-industry/policy/export-control-loophole-lets-chinese-firms-rent-ai-gpus-inside-the-us-ex-white-house-official-warns-northern-virginia-could-become-a-chinese-ai-hub",
+      "link": "https://www.tomshardware.com/tech-industry/policy/trump-to-sign-sweeping-ai-chip-and-tool-export-bill-despite-economic-warnings-calls-it-unnecessary-as-china-threatens-resolute-countermeasures",
       "source": "Tom's Hardware"
     },
     {
-      "title": "三星电子Exynos 2700处理器已量产，NPU能效最高提升50%",
-      "desc": "三星电子披露新一代移动AP Exynos 2700详细规格并已量产。该产品采用第二代2nm GAA工艺，通过重新设计AP与DRAM封装布局改善散热、提升AI性能与能效。NPU通过改",
-      "tag": "扩产",
+      "title": "下周前瞻：美加关税战再起；美国新一届国会启幕",
+      "desc": "2026年12月28日—2027年1月3日全球大事预报 【财新网】 12月28日 十四届全国人大常委会第二十六次会议举行 十四届全国人大常委会第二十六次会议于12月28日至31日在",
+      "tag": "政策",
       "kind": "news",
-      "link": "https://www.36kr.com/newsflashes/4127047241914880",
-      "source": "36氪快讯"
+      "link": "https://china.caixin.com/2026-12-25/102519094.html",
+      "source": "财新"
     },
     {
       "title": "PCIe4.0 1TB 较上月涨66.9%（对比 09-28）",
