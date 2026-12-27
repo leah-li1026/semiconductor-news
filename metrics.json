@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26 03:09",
+  "generated_at": "2026-12-27 02:41",
   "window_labels": {
     "d1": "较昨日",
     "d7": "较上周",
@@ -2353,28 +2353,28 @@
   ],
   "highlights": [
     {
-      "title": "索尼获 800 亿日元关税退款，玩家要求退还 PS5 涨价差额遭法院驳回",
-      "desc": "IT之家 12 月 22 日消息，据 PC Gamer 报道，针对索尼拒绝将约 800 亿日元 （IT之家注：现汇率约合 33.21 亿元人民币） 的关税退款返还给消费者而提起的诉",
-      "tag": "涨价",
+      "title": "SK海力士宣布完成HBM4E的研发并提前启动量产",
+      "desc": "SK海力士12月27日宣布，公司已完成面向AI的下一代超高性能DRAM新产品HBM4E的开发，并提前开始量产。该产品较上一代HBM4，性能和能效均实现全面提升。其引脚速率达16Gb",
+      "tag": "扩产",
       "kind": "news",
-      "link": "https://www.ithome.com/1/045/485.htm",
+      "link": "https://www.36kr.com/newsflashes/4129752780072456",
+      "source": "36氪快讯"
+    },
+    {
+      "title": "SK 海力士宣布完成 HBM4E 研发，正式进入量产",
+      "desc": "IT之家 12 月 27 日消息，SK 海力士今日宣布，其新一代超高性能 DRAM 产品 HBM4E 的研发工作已完成， 正式进入量产阶段 。 IT之家了解到，SK 海力士此次率先",
+      "tag": "扩产",
+      "kind": "news",
+      "link": "https://www.ithome.com/1/048/009.htm",
       "source": "IT之家"
     },
     {
-      "title": "特朗普不顾经济警告签署全面的人工智能芯片和工具出口法案",
-      "desc": "特朗普总统表示，该法案将损害美国经济。",
-      "tag": "政策",
+      "title": "年产6万片晶圆，星钥光子8英寸硅光量产线通线",
+      "desc": "12月26日，太湖光谷集成光路重大平台——星钥光子8英寸硅光量产线在江苏苏州通线，填补了国内高端硅光集成制造量产缺口，有望突破传统电互连的带宽瓶颈，支撑更大规模、更低功耗的算力调度",
+      "tag": "扩产",
       "kind": "news",
-      "link": "https://www.tomshardware.com/tech-industry/policy/trump-to-sign-sweeping-ai-chip-and-tool-export-bill-despite-economic-warnings-calls-it-unnecessary-as-china-threatens-resolute-countermeasures",
-      "source": "Tom's Hardware"
-    },
-    {
-      "title": "下周前瞻：美加关税战再起；美国新一届国会启幕",
-      "desc": "2026年12月28日—2027年1月3日全球大事预报 【财新网】 12月28日 十四届全国人大常委会第二十六次会议举行 十四届全国人大常委会第二十六次会议于12月28日至31日在",
-      "tag": "政策",
-      "kind": "news",
-      "link": "https://china.caixin.com/2026-12-25/102519094.html",
-      "source": "财新"
+      "link": "https://www.36kr.com/newsflashes/4128784037521152",
+      "source": "36氪快讯"
     },
     {
       "title": "PCIe4.0 1TB 较上月涨66.9%（对比 09-28）",
@@ -2464,8 +2464,9 @@
         "机构：下调2027年DRAM及NAND Flash位元需求预期"
       ],
       "volume": [
-        "三星电子Exynos 2700处理器已量产，NPU能效最高提升50%",
-        "第二代 2nm GAA 工艺：三星电子披露 Exynos 2700 处理器已量产，换装双 4.24GHz 核心、NPU "
+        "SK海力士宣布完成HBM4E的研发并提前启动量产",
+        "SK 海力士宣布完成 HBM4E 研发，正式进入量产",
+        "三星电子Exynos 2700处理器已量产，NPU能效最高提升50%"
       ]
     },
     "rdimm": {
@@ -2488,7 +2489,9 @@
       "shortage": [
         "机构：下调2027年DRAM及NAND Flash位元需求预期"
       ],
-      "volume": []
+      "volume": [
+        "年产6万片晶圆，星钥光子8英寸硅光量产线通线"
+      ]
     },
     "MLCC": {
       "shortage": [],

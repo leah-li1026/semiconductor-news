@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 03:09",
+  "updated_at": "2026-12-27 02:41",
   "items": [
     {
       "key": "UDI",
@@ -46,7 +46,7 @@
     {
       "key": "USDCNY_REF",
       "name": "USD/CNY 中间价",
-      "value": 6.6886,
+      "value": 6.6903,
       "change_pct": null,
       "unit": ""
     }
