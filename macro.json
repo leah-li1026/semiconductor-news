@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-27 02:41",
+  "updated_at": "2026-12-28 02:56",
   "items": [
     {
       "key": "UDI",
       "name": "美元指数",
-      "value": 105.96,
-      "change_pct": -0.16,
+      "value": 106.27,
+      "change_pct": 0.29,
       "unit": ""
     },
     {
       "key": "USDCNH",
       "name": "美元/人民币(离岸)",
-      "value": 6.6841,
+      "value": 6.6881,
       "change_pct": 0.06,
       "unit": ""
     },
@@ -46,7 +46,7 @@
     {
       "key": "USDCNY_REF",
       "name": "USD/CNY 中间价",
-      "value": 6.6903,
+      "value": 6.6857,
       "change_pct": null,
       "unit": ""
     }

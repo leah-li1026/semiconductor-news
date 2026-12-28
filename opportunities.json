@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 02:40",
+  "updated_at": "2026-12-28 02:55",
   "companies": [
     {
       "id": "超威半导体",
@@ -21,6 +21,13 @@
         "订单爆发小资本": false
       },
       "news_hits": [
+        {
+          "date": "2026-12-28",
+          "title": "越狱的 PS5 和 PS5 Pro 在 Geekbench 7 中原生运行 Windows 11",
+          "desc": "Geekbench 7 提交的数据显示，索尼的游戏机运行 Windows 11，其 AMD GPU 的 Vulkan 得分仅低于 RTX 4060 的平均得分。",
+          "link": "https://www.tomshardware.com/video-games/playstation/jailbroken-ps5-and-ps5-pro-run-windows-11-natively-in-geekbench-7-vulkan-score-of-101-048-rivals-desktop-rtx-4060",
+          "source": "Tom's Hardware"
+        },
         {
           "date": "2026-12-27",
           "title": "通过这款三件套套装节省 184 美元，开始您的 AMD 游戏之旅 – 高速 Ryzen 7 7800X3D CPU、32GB V-Color DDR5-6000 和优质 Asus TUF X870E 主板（折扣价）",
@@ -48,21 +55,14 @@
           "desc": "Linux 7.5 将受益于一个补丁，该补丁使 AMD Zen CPU 上的某些内存管理操作速度提高了 8%。",
           "link": "https://www.tomshardware.com/software/linux/amd-zen-1-to-zen-4-cpus-to-get-performance-boost-after-67-lines-of-linux-code-deleted-certain-memory-operations-up-to-8-percent-faster-with-no-new-code-added",
           "source": "Tom's Hardware"
-        },
-        {
-          "date": "2026-12-25",
-          "title": "在 AI 发现代码编译器优化后，AMD 十多年的打桩机和挖掘机 CPU 性能提升高达 6.5 倍",
-          "desc": "开发人员分享 GCC 编译器的人工智能辅助补丁，可以为 AMD 十多年的老推土机系列 CPU 提供令人印象深刻的处理性能提升",
-          "link": "https://www.tomshardware.com/pc-components/cpus/amds-decade-old-piledriver-and-excavator-cpus-get-up-to-6-5x-performance-boosts-after-ai-uncovers-code-compiler-optimizations-pending-ai-assisted-gcc-patches-fix-four-missed-optimizations",
-          "source": "Tom's Hardware"
         }
       ],
       "notes": "",
       "source": "watchlist",
       "score": 3,
       "priority": true,
-      "last_news": "2026-12-27",
-      "news_digest": "近期动态：2026-12-27 通过这款三件套套装节省 184 美元，开始您的 AMD 游戏之旅 – 高速 Ryzen 7 7800X3D CPU、32GB V-Color DDR5-6000 和优质 Asus TUF X870E 主板（折扣价）——错过了黑色星期五/网络星期一优惠？节省 184 美元，仅需 1,004 美元即可获得 3 件组合，包括 Ryzen 7 ；2026-12-26 7 年没撕的保护膜：一张 AMD Radeon VII 显卡被发现出厂疏漏——IT之家 12 月 26 日消息，科技媒体 Tom's Hardware 昨日（12 月 25 日）发布博文，报道称在一；2026-12-26 使用七年的 Radeon VII 的 VRM 散热垫上仍然粘有“移除”塑料——一位 Reddit 用户从 eBay 拆开一台二手 AMD Radeon VII，发现其导热垫上仍残留有工厂塑料薄膜。。综合信号：扩产、新进供应链、合作签约"
+      "last_news": "2026-12-28",
+      "news_digest": "近期动态：2026-12-28 越狱的 PS5 和 PS5 Pro 在 Geekbench 7 中原生运行 Windows 11——Geekbench 7 提交的数据显示，索尼的游戏机运行 Windows 11，其 AMD GPU 的 Vulkan 得；2026-12-27 通过这款三件套套装节省 184 美元，开始您的 AMD 游戏之旅 – 高速 Ryzen 7 7800X3D CPU、32GB V-Color DDR5-6000 和优质 Asus TUF X870E 主板（折扣价）——错过了黑色星期五/网络星期一优惠？节省 184 美元，仅需 1,004 美元即可获得 3 件组合，包括 Ryzen 7 ；2026-12-26 7 年没撕的保护膜：一张 AMD Radeon VII 显卡被发现出厂疏漏——IT之家 12 月 26 日消息，科技媒体 Tom's Hardware 昨日（12 月 25 日）发布博文，报道称在一。综合信号：扩产、新进供应链、合作签约"
     },
     {
       "id": "苹果",
@@ -85,6 +85,20 @@
       },
       "news_hits": [
         {
+          "date": "2026-12-28",
+          "title": "天上掉下近万美元苹果手机：美国男子接连收到未订购的 iPhone 18 Pro，已攒够 8 台却退不掉",
+          "desc": "IT之家 12 月 28 日消息，据 PhoneArena 报道，一名美国 AT&amp;T 用户 ecnalubman 近日在 Reddit 发帖称，自己几乎每隔一天就会收到一台全新的 iPhone",
+          "link": "https://www.ithome.com/1/048/326.htm",
+          "source": "IT之家"
+        },
+        {
+          "date": "2026-12-28",
+          "title": "仍在铺路：开发者放出微软 Surface Duo 2 刷苹果 iOS 27 脚本",
+          "desc": "IT之家 12 月 28 日消息，博主 @none25smu 现已放出了微软 Surface Duo 2 刷苹果 iOS 27.1 完整脚本。该项目已针对 Surface Duo 双屏进行适配，目前能",
+          "link": "https://www.ithome.com/1/048/303.htm",
+          "source": "IT之家"
+        },
+        {
           "date": "2026-12-27",
           "title": "曝苹果 iPhone Duo 销量最新突破 68 万台，国行定价 15,999 元起",
           "desc": "IT之家 12 月 27 日消息，长期关注国内手机市场份额的数码博主 @RD观测 昨日发文，曝光了苹果 iPhone Duo 折叠屏手机的最新销量数据， 截至 2026 年第 50 周（12 月 7 ",
@@ -104,28 +118,14 @@
           "desc": "Apple 的 M5 MacBook Air 系列产品享受圣诞节折扣，基本 13 英寸型号降至 999 美元，较大的 15 英寸型号起价 1,199 美元。",
           "link": "https://www.tomshardware.com/laptops/macbooks/grab-apples-macbook-air-with-m5-at-usd300-off-best-buy-discounts-every-13-inch-and-15-inch-configuration-for-christmas",
           "source": "Tom's Hardware"
-        },
-        {
-          "date": "2026-12-25",
-          "title": "苹果市值逼近德国全年 GDP，有望 2027 年 8 月成全球首家 6 万亿美元公司",
-          "desc": "IT之家 12 月 25 日消息，美股交易平台比较站 Trading Platforms 本月报告，预测苹果公司市值将于 2027 年 8 月 27 日突破 6 万亿美元 （现汇率约合 40.13 万",
-          "link": "https://www.ithome.com/1/047/329.htm",
-          "source": "IT之家"
-        },
-        {
-          "date": "2026-12-25",
-          "title": "苹果 iPhone 20 Pro 四曲面盖板曝光，保留灵动岛开孔",
-          "desc": "IT之家 12 月 25 日消息，数码博主 @i冰宇宙 今天（12 月 25 日）发布微博，分享了一组图片，展示了苹果 iPhone 20 Pro 盖板，并以此制作了真机效果图。 IT之家附上相关截图",
-          "link": "https://www.ithome.com/1/047/322.htm",
-          "source": "IT之家"
         }
       ],
       "notes": "",
       "source": "watchlist",
       "score": 2,
       "priority": true,
-      "last_news": "2026-12-27",
-      "news_digest": "近期动态：2026-12-27 曝苹果 iPhone Duo 销量最新突破 68 万台，国行定价 15,999 元起——IT之家 12 月 27 日消息，长期关注国内手机市场份额的数码博主 @RD观测 昨日发文，曝光了苹果 iPhone D；2026-12-26 终于接住流量的苹果糖，开始“反噬”了？｜饮食——当一款食物只因流量而火时，势必有新的流量将其取代，已经有一些网友在品尝后表示不会复购这种杯装苹果糖，这也是为什么网红食物；2026-12-25 购买配备 M5 的 Apple MacBook Air 立减 300 美元——Apple 的 M5 MacBook Air 系列产品享受圣诞节折扣，基本 13 英寸型号降至 999 美元，较大的 1。综合信号：扩产、合作签约"
+      "last_news": "2026-12-28",
+      "news_digest": "近期动态：2026-12-28 天上掉下近万美元苹果手机：美国男子接连收到未订购的 iPhone 18 Pro，已攒够 8 台却退不掉——IT之家 12 月 28 日消息，据 PhoneArena 报道，一名美国 AT&amp;T 用户 ecnalubman；2026-12-28 仍在铺路：开发者放出微软 Surface Duo 2 刷苹果 iOS 27 脚本——IT之家 12 月 28 日消息，博主 @none25smu 现已放出了微软 Surface Duo 2 刷苹果 iOS；2026-12-27 曝苹果 iPhone Duo 销量最新突破 68 万台，国行定价 15,999 元起——IT之家 12 月 27 日消息，长期关注国内手机市场份额的数码博主 @RD观测 昨日发文，曝光了苹果 iPhone D。综合信号：扩产、合作签约"
     },
     {
       "id": "英伟达",
@@ -145,6 +145,27 @@
       },
       "news_hits": [
         {
+          "date": "2026-12-28",
+          "title": "MSI RTX 5070 游戏笔记本电脑在百思买大幅降价 900 美元",
+          "desc": "MSI 的经济型游戏笔记本电脑结合了 144 Hz 全高清显示屏、Ryzen 7 处理器和 Nvidia RTX 5070 显卡。",
+          "link": "https://www.tomshardware.com/pc-components/msis-rtx-5070-gaming-laptop-gets-massive-usd900-price-cut-at-best-buy-grab-the-thin-and-light-cyborg-a15-ai-for-just-usd1-199",
+          "source": "Tom's Hardware"
+        },
+        {
+          "date": "2026-12-28",
+          "title": "英伟达计划成为前沿典范公司，将出租AI硬件和监控芯片数十年",
+          "desc": "Nvidia将成为前沿的AI模型公司，并出租其AI芯片，从而与AWS、OpenAI等公司竞争。",
+          "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers",
+          "source": "Tom's Hardware"
+        },
+        {
+          "date": "2026-12-28",
+          "title": "假期期间购买 RTX 50 系列游戏笔记本电脑最高可节省 1,000 美元",
+          "desc": "假期期间提供的最佳游戏笔记本电脑优惠。 Nvidia 图形解决方案以及基于 AMD 或 Intel 的 CPU 的选择。",
+          "link": "https://www.tomshardware.com/laptops/gaming-laptops/save-up-to-usd1-000-on-rtx-50-series-gaming-laptops-over-the-holidays-intel-and-amd-deals-start-at-usd899-99",
+          "source": "Tom's Hardware"
+        },
+        {
           "date": "2026-12-27",
           "title": "AI 初创公司将 26.4B 推理模型填充到无风扇 MacBook Air 和 8GB Nvidia GPU 的 4.8GB 文件中",
           "desc": "Fermion Research 的 Neutrino-2 将 Thinking Machines Lab 的 Inkling 2 Mini 缩小至 4.8GB，足够容纳 16GB MacBook A",
@@ -157,35 +178,14 @@
           "desc": "Nova 维护者 Alexandre Courbot 拒绝了 Open-IOV 用于 GeForce 卡的内核 GPU 共享驱动程序，称它属于用户空间。",
           "link": "https://www.tomshardware.com/pc-components/gpu-drivers/nvidia-engineer-rejects-free-geforce-gpu-sharing-driver-for-the-linux-kernel-calls-its-developers-email-nonsensical-llm-word-salad-open-iov-dev-alleges-conflict-of-interest-is-told-to-stop-harassing-this-project",
           "source": "Tom's Hardware"
-        },
-        {
-          "date": "2026-12-25",
-          "title": "美国政府出台新的限制措施后，英伟达人工智能芯片出现供过于求——购买服务器的客户减少，二手市场受到冲击",
-          "desc": "政府对人工智能芯片出口的新限制为英伟达芯片创造了一个突然的高供应窗口，扰乱了经销商和经纪人的运营。",
-          "link": "https://www.tomshardware.com/pc-components/gpus/nvidia-ai-chips-hit-glut-in-the-wake-of-fresh-us-government-restrictions-used-market-shocked-with-fewer-customers-to-buy-servers",
-          "source": "Tom's Hardware"
-        },
-        {
-          "date": "2026-12-25",
-          "title": "工作中的英伟达人工智能服务器被宣布“在火灾中被毁”，并作为废品走私到中国",
-          "desc": "一种新的走私方式已经出现，英伟达服务器正在运往中国。",
-          "link": "https://www.tomshardware.com/tech-industry/data-centers/nvidia-servers-that-were-destroyed-in-a-fire-reportedly-turn-up-in-china-in-great-condition-smugglers-may-have-found-a-way-to-bypass-export-controls",
-          "source": "Tom's Hardware"
-        },
-        {
-          "date": "2026-12-25",
-          "title": "软银暂停SB Energy上市计划，5000亿美元美国数据中心项目融资面临考验",
-          "desc": "据报道，软银集团已暂缓旗下数据中心开发商SB Energy的上市计划，可能影响其在美国俄亥俄州建设大型数据中心项目的融资进度。该项目总投资规模达5000亿美元，是美国总统特朗普推动人工智能基础设施建设",
-          "link": "https://www.36kr.com/newsflashes/4127016549604105",
-          "source": "36氪快讯"
         }
       ],
       "notes": "",
       "source": "seed",
       "score": 2,
       "priority": true,
-      "last_news": "2026-12-27",
-      "news_digest": "近期动态：2026-12-27 AI 初创公司将 26.4B 推理模型填充到无风扇 MacBook Air 和 8GB Nvidia GPU 的 4.8GB 文件中——Fermion Research 的 Neutrino-2 将 Thinking Machines Lab 的 Inkl；2026-12-27 Nvidia 工程师拒绝为 Linux 内核提供免费的 GeForce GPU 共享驱动程序，称其开发人员的电子邮件是“无意义的 LLM 文字沙拉”——Nova 维护者 Alexandre Courbot 拒绝了 Open-IOV 用于 GeForce 卡的内核 GPU ；2026-12-25 美国政府出台新的限制措施后，英伟达人工智能芯片出现供过于求——购买服务器的客户减少，二手市场受到冲击——政府对人工智能芯片出口的新限制为英伟达芯片创造了一个突然的高供应窗口，扰乱了经销商和经纪人的运营。。综合信号：扩产、合作签约"
+      "last_news": "2026-12-28",
+      "news_digest": "近期动态：2026-12-28 MSI RTX 5070 游戏笔记本电脑在百思买大幅降价 900 美元——MSI 的经济型游戏笔记本电脑结合了 144 Hz 全高清显示屏、Ryzen 7 处理器和 Nvidia RTX 507；2026-12-28 英伟达计划成为前沿典范公司，将出租AI硬件和监控芯片数十年——Nvidia将成为前沿的AI模型公司，并出租其AI芯片，从而与AWS、OpenAI等公司竞争。；2026-12-28 假期期间购买 RTX 50 系列游戏笔记本电脑最高可节省 1,000 美元——假期期间提供的最佳游戏笔记本电脑优惠。 Nvidia 图形解决方案以及基于 AMD 或 Intel 的 CPU 的选择。。综合信号：扩产、合作签约"
     },
     {
       "id": "SK海力士",
@@ -204,6 +204,20 @@
         "订单爆发小资本": false
       },
       "news_hits": [
+        {
+          "date": "2026-12-28",
+          "title": "【市场动态】SK海力士提前量产HBM4E AI内存竞争日趋升温",
+          "desc": "扩大这种高带宽内存的产量，将有助于SK海力士满足人工智能(AI)加速器制造商日益增长的需求，并应对最大竞争对手三星电子的挑战",
+          "link": "https://database.caixin.com/2026-12-28/102519470.html",
+          "source": "财新"
+        },
+        {
+          "date": "2026-12-28",
+          "title": "T早报｜特朗普改口称将不签署、亦不否决出口管制措施；黑客借助AI攻击多家银企直联支付账户；国家数据局将加快支持合法获取的数据用于AI训练和推理",
+          "desc": "推荐：SK海力士提前量产HBM4E；三星电子、SK海力士人均年终奖超250万元；比亚迪追加投资地平线 【财新网】 特朗普改口称将不签署、不否决出口管制措施 当地时间12月27日，特朗普在 Truth ",
+          "link": "https://www.caixin.com/2026-12-28/102519448.html",
+          "source": "财新"
+        },
         {
           "date": "2026-12-27",
           "title": "SK海力士宣布完成HBM4E的研发并提前启动量产",
@@ -224,28 +238,14 @@
           "desc": "三星将 DRAM 单元堆叠为 16 层，而 SK 海力士则以两种方式放弃了电容器，从而实现了当今内存的发展。",
           "link": "https://www.tomshardware.com/pc-components/dram/samsung-and-sk-hynix-show-two-routes-beyond-todays-dram-limitations-at-iedm-2026-16-stacked-cells-from-one-a-capacitor-less-cell-from-the-other",
           "source": "Tom's Hardware"
-        },
-        {
-          "date": "2026-12-25",
-          "title": "<span class=\"section-news\">1. 华强北存储价格震荡，有商家称电脑比去年低点贵1000元。</span><br/><span class=\"section-news\">2. 机构：原厂扩大供应、加速产...",
-          "desc": "1. 华强北存储价格震荡，有商家称电脑比去年低点贵1000元。 2. 机构：原厂扩大供应、加速产品迭代，三星明年有望重返HBM营收第一。 3. IDC预计2030年中国AI云市场接近万亿元，带动存储基",
-          "link": "#",
-          "source": "金十数据"
-        },
-        {
-          "date": "2026-12-19",
-          "title": "美股大型科技股盘前涨跌不一，美光科技跌超5%",
-          "desc": "36氪获悉，美股大型科技股盘前涨跌不一，截至发稿，美光科技、闪迪跌超5%，SK海力士跌超4%，谷歌跌0.82%，英伟达跌0.8%，特斯拉跌0.16%，微软涨0.78%，Meta涨0.72%，苹果涨0.",
-          "link": "https://www.36kr.com/newsflashes/4117728572920070",
-          "source": "36氪快讯"
         }
       ],
       "notes": "",
       "source": "seed",
       "score": 2,
       "priority": true,
-      "last_news": "2026-12-27",
-      "news_digest": "近期动态：2026-12-27 SK海力士宣布完成HBM4E的研发并提前启动量产——SK海力士12月27日宣布，公司已完成面向AI的下一代超高性能DRAM新产品HBM4E的开发，并提前开始量产。该产品较上；2026-12-26 三星电子、SK海力士2027年绩效奖金预计超3000亿元 人均超250万元——两家企业预计发放的绩效奖金总额较2026年增长近7.5倍 当地时间2026年12月16日，韩国首尔，位于瑞草区的三星电子；2026-12-25 三星和 SK 海力士展示了超越当今 DRAM 限制的两条路线——三星将 DRAM 单元堆叠为 16 层，而 SK 海力士则以两种方式放弃了电容器，从而实现了当今内存的发展。。综合信号：扩产、合作签约"
+      "last_news": "2026-12-28",
+      "news_digest": "近期动态：2026-12-28 【市场动态】SK海力士提前量产HBM4E AI内存竞争日趋升温——扩大这种高带宽内存的产量，将有助于SK海力士满足人工智能(AI)加速器制造商日益增长的需求，并应对最大竞争对手三星电子的；2026-12-28 T早报｜特朗普改口称将不签署、亦不否决出口管制措施；黑客借助AI攻击多家银企直联支付账户；国家数据局将加快支持合法获取的数据用于AI训练和推理——推荐：SK海力士提前量产HBM4E；三星电子、SK海力士人均年终奖超250万元；比亚迪追加投资地平线 【财新网】 特朗普；2026-12-27 SK海力士宣布完成HBM4E的研发并提前启动量产——SK海力士12月27日宣布，公司已完成面向AI的下一代超高性能DRAM新产品HBM4E的开发，并提前开始量产。该产品较上。综合信号：扩产、合作签约"
     },
     {
       "id": "美光科技",
@@ -328,6 +328,13 @@
       },
       "news_hits": [
         {
+          "date": "2026-12-28",
+          "title": "改装者打破了 Windows 11 “牢不可破”的 CPU 要求",
+          "desc": "WinPOPBit 1.1 修补了 Windows 11，通过模拟 AMD 的 Athlon 64 和英特尔的 Core 2 Duo 缺少的 CPU 指令来启动它们。",
+          "link": "https://www.tomshardware.com/software/windows/modders-break-windows-11s-unbreakable-cpu-requirement-now-boots-on-core-2-duo-athlon-64-and-64-bit-pentium-4-cpus",
+          "source": "Tom's Hardware"
+        },
+        {
           "date": "2026-12-27",
           "title": "购买 RTX 5060 Ti 16GB 预装游戏电脑可节省 400 美元 – 完整的液冷 Micro-ATX 装备，配备 32GB DDR5、1TB SSD 和 20 核 Intel Core Ultra 7 260K",
           "desc": "使用预装的 ABS Kaze II Mini Aqua 游戏电脑，可节省 400 美元，并免去组装自己电脑的麻烦。 Snag 260K、32GB RAM、1TB M.2 SSD 和 RTX 5060 ",
@@ -354,21 +361,49 @@
           "desc": "IT之家 12 月 24 日消息，FEVM（奋威）现已在电商平台销售 FNPH1 迷你主机。该型号基于英特尔酷睿 Ultra X7 处理器 358H，机身三维 120×175×20 (mm)，质量 4",
           "link": "https://www.ithome.com/1/046/662.htm",
           "source": "IT之家"
-        },
-        {
-          "date": "2026-12-23",
-          "title": "Intel reportedly lands up to $22 billion in Crescent Island AI GPU commitments from Chinese cloud giants",
-          "desc": "Intel hopes to sell at least two million Crescend Island AI accelerators to China, but export contro",
-          "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/intel-reportedly-lands-up-to-usd22-billion-in-crescent-island-ai-gpu-commitments-from-chinese-cloud-giants-alibaba-bytedance-and-tencent-said-to-want-over-two-million-accelerators",
-          "source": "Tom's Hardware"
         }
       ],
       "notes": "",
       "source": "watchlist",
       "score": 1,
       "priority": false,
-      "last_news": "2026-12-27",
-      "news_digest": "近期动态：2026-12-27 购买 RTX 5060 Ti 16GB 预装游戏电脑可节省 400 美元 – 完整的液冷 Micro-ATX 装备，配备 32GB DDR5、1TB SSD 和 20 核 Intel Core Ultra 7 260K——使用预装的 ABS Kaze II Mini Aqua 游戏电脑，可节省 400 美元，并免去组装自己电脑的麻烦。 Sn；2026-12-26 UNITCOM 饭山 PC 集成折叠支架游戏本配置上新，换装 AMD 锐龙 AI 7 450 处理器——IT之家 12 月 26 日消息，继今年 9 月发布的 英特尔酷睿 Ultra 9 处理器 185H 款 后，日本企业 ；2026-12-26 映泰推出 \"Wildcat Lake\" 工业主板，采用 Thin Mini-ITX 板型——IT之家 12 月 26 日消息，映泰 (BIOSTAR) 本月 24 日宣布推出 BIWCL-IHT 工业主板。其采用。综合信号：扩产"
+      "last_news": "2026-12-28",
+      "news_digest": "近期动态：2026-12-28 改装者打破了 Windows 11 “牢不可破”的 CPU 要求——WinPOPBit 1.1 修补了 Windows 11，通过模拟 AMD 的 Athlon 64 和英特尔的 Core；2026-12-27 购买 RTX 5060 Ti 16GB 预装游戏电脑可节省 400 美元 – 完整的液冷 Micro-ATX 装备，配备 32GB DDR5、1TB SSD 和 20 核 Intel Core Ultra 7 260K——使用预装的 ABS Kaze II Mini Aqua 游戏电脑，可节省 400 美元，并免去组装自己电脑的麻烦。 Sn；2026-12-26 UNITCOM 饭山 PC 集成折叠支架游戏本配置上新，换装 AMD 锐龙 AI 7 450 处理器——IT之家 12 月 26 日消息，继今年 9 月发布的 英特尔酷睿 Ultra 9 处理器 185H 款 后，日本企业 。综合信号：扩产"
+    },
+    {
+      "id": "三星电机",
+      "name": "三星电机",
+      "pool": "MLCC代理",
+      "profile": {
+        "主营": "",
+        "下游": "",
+        "营收区间": "",
+        "账期": "",
+        "适配场景": ""
+      },
+      "signals": {
+        "扩产": true,
+        "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [
+        {
+          "date": "2026-12-28",
+          "title": "消息称三星电机拟斥资 8000 亿韩元在釜山建设新 MLCC 产线，目标 2028 年量产",
+          "desc": "IT之家 12 月 28 日消息，《韩国经济日报》当地时间 25 日报道称， 三星电机 (SEM) 拟在其韩国釜山生产基地的闲置厂房中建设一条新的 MLCC（多层陶瓷电容器）生产线 ，应对 AI、自动",
+          "link": "https://www.ithome.com/1/048/305.htm",
+          "source": "IT之家"
+        }
+      ],
+      "notes": "",
+      "source": "watchlist",
+      "score": 1,
+      "priority": false,
+      "last_news": "2026-12-28",
+      "news_digest": "近期动态：2026-12-28 消息称三星电机拟斥资 8000 亿韩元在釜山建设新 MLCC 产线，目标 2028 年量产——IT之家 12 月 28 日消息，《韩国经济日报》当地时间 25 日报道称， 三星电机 (SEM) 拟在其韩国釜山生产基。综合信号：扩产"
     },
     {
       "id": "德州仪器",
@@ -1691,33 +1726,6 @@
     {
       "id": "村田",
       "name": "村田",
-      "pool": "MLCC代理",
-      "profile": {
-        "主营": "",
-        "下游": "",
-        "营收区间": "",
-        "账期": "",
-        "适配场景": ""
-      },
-      "signals": {
-        "扩产": false,
-        "新进供应链": false,
-        "合作签约": false,
-        "备货囤货": false,
-        "账期拉长": false,
-        "订单爆发小资本": false
-      },
-      "news_hits": [],
-      "notes": "",
-      "source": "watchlist",
-      "score": 0,
-      "priority": false,
-      "last_news": "",
-      "news_digest": ""
-    },
-    {
-      "id": "三星电机",
-      "name": "三星电机",
       "pool": "MLCC代理",
       "profile": {
         "主营": "",
