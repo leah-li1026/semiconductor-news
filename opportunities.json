@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 02:55",
+  "updated_at": "2026-12-29 04:42",
   "companies": [
     {
       "id": "超威半导体",
@@ -21,6 +21,13 @@
         "订单爆发小资本": false
       },
       "news_hits": [
+        {
+          "date": "2026-12-29",
+          "title": "早期 Linux 7.5 基准测试比 AMD Strix Halo 提升高达 35%",
+          "desc": "真正的应用程序收益会较小，但无论如何，软件升级带来的性能提升总是受欢迎的。",
+          "link": "https://www.tomshardware.com/software/linux/early-linux-7-5-benchmarks-deliver-up-to-35-percent-gains-on-amd-strix-halo-synthetic-system-workloads-lead-while-lighter-games-see-a-3-percent-bump",
+          "source": "Tom's Hardware"
+        },
         {
           "date": "2026-12-28",
           "title": "越狱的 PS5 和 PS5 Pro 在 Geekbench 7 中原生运行 Windows 11",
@@ -48,21 +55,74 @@
           "desc": "一位 Reddit 用户从 eBay 拆开一台二手 AMD Radeon VII，发现其导热垫上仍残留有工厂塑料薄膜。",
           "link": "https://www.tomshardware.com/pc-components/gpus/apparent-factory-blunder-left-plastic-on-radeon-viis-thermal-pads-for-seven-years-film-printed-with-remove-was-behind-an-intact-amd-warranty-sticker",
           "source": "Tom's Hardware"
-        },
-        {
-          "date": "2026-12-26",
-          "title": "删除 67 行 Linux 代码后 AMD Zen 1 至 Zen 4 CPU 性能提升",
-          "desc": "Linux 7.5 将受益于一个补丁，该补丁使 AMD Zen CPU 上的某些内存管理操作速度提高了 8%。",
-          "link": "https://www.tomshardware.com/software/linux/amd-zen-1-to-zen-4-cpus-to-get-performance-boost-after-67-lines-of-linux-code-deleted-certain-memory-operations-up-to-8-percent-faster-with-no-new-code-added",
-          "source": "Tom's Hardware"
         }
       ],
       "notes": "",
       "source": "watchlist",
       "score": 3,
       "priority": true,
-      "last_news": "2026-12-28",
-      "news_digest": "近期动态：2026-12-28 越狱的 PS5 和 PS5 Pro 在 Geekbench 7 中原生运行 Windows 11——Geekbench 7 提交的数据显示，索尼的游戏机运行 Windows 11，其 AMD GPU 的 Vulkan 得；2026-12-27 通过这款三件套套装节省 184 美元，开始您的 AMD 游戏之旅 – 高速 Ryzen 7 7800X3D CPU、32GB V-Color DDR5-6000 和优质 Asus TUF X870E 主板（折扣价）——错过了黑色星期五/网络星期一优惠？节省 184 美元，仅需 1,004 美元即可获得 3 件组合，包括 Ryzen 7 ；2026-12-26 7 年没撕的保护膜：一张 AMD Radeon VII 显卡被发现出厂疏漏——IT之家 12 月 26 日消息，科技媒体 Tom's Hardware 昨日（12 月 25 日）发布博文，报道称在一。综合信号：扩产、新进供应链、合作签约"
+      "last_news": "2026-12-29",
+      "news_digest": "近期动态：2026-12-29 早期 Linux 7.5 基准测试比 AMD Strix Halo 提升高达 35%——真正的应用程序收益会较小，但无论如何，软件升级带来的性能提升总是受欢迎的。；2026-12-28 越狱的 PS5 和 PS5 Pro 在 Geekbench 7 中原生运行 Windows 11——Geekbench 7 提交的数据显示，索尼的游戏机运行 Windows 11，其 AMD GPU 的 Vulkan 得；2026-12-27 通过这款三件套套装节省 184 美元，开始您的 AMD 游戏之旅 – 高速 Ryzen 7 7800X3D CPU、32GB V-Color DDR5-6000 和优质 Asus TUF X870E 主板（折扣价）——错过了黑色星期五/网络星期一优惠？节省 184 美元，仅需 1,004 美元即可获得 3 件组合，包括 Ryzen 7 。综合信号：扩产、新进供应链、合作签约"
+    },
+    {
+      "id": "英伟达",
+      "name": "英伟达",
+      "pool": "存储模组",
+      "profile": {
+        "主营": "AI GPU 龙头",
+        "适配场景": "观察：AI 需求与供应链动向"
+      },
+      "signals": {
+        "扩产": true,
+        "新进供应链": true,
+        "合作签约": true,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [
+        {
+          "date": "2026-12-29",
+          "title": "恒指午间休盘涨0.98%，恒生科技指数涨1.57%",
+          "desc": "36氪获悉，恒指午间休盘涨0.98%，恒生科技指数涨1.57%；CPO、英伟达产业链领涨，东山精密、联想集团涨超8%，中际旭创涨超7%，剑桥科技涨超6%；医疗设备、石油石化板块跌幅居前，亮晴控股、元亨",
+          "link": "https://www.36kr.com/newsflashes/4132781170763524",
+          "source": "36氪快讯"
+        },
+        {
+          "date": "2026-12-29",
+          "title": "火线评论｜[回眸与展望] AI焦虑全线蔓延 科技双刃威力初显",
+          "desc": "科技公司在“不敢慢了”和“害怕错过”中全力拼杀，模型突破开始反噬，灰黑产和裁员潮中，AI已入无主之地 当地时间2026年3月18日，美国加利福尼亚州圣何塞，英伟达公司加速计算副总裁伊恩·巴克在英伟达G",
+          "link": "https://opinion.caixin.com/2026-12-29/102519528.html",
+          "source": "财新"
+        },
+        {
+          "date": "2026-12-29",
+          "title": "美国制裁的爱尔兰 Kinahan 卡特尔涉嫌贿赂 Nvidia 高级员工，以获得中东供应链的人工智能芯片",
+          "desc": "英伟达的中东供应链可能已被基纳汉卡特尔渗透，据称一名高级员工已被贿赂以换取奖金",
+          "link": "https://www.tomshardware.com/tech-industry/big-tech/u-s-sanctioned-irish-kinahan-cartel-allegedly-bribed-senior-nvidia-employee-for-ai-chips-for-middle-eastern-supply-chain-report-cites-usd100-000-cash-payment-perks-and-fixer-photo",
+          "source": "Tom's Hardware"
+        },
+        {
+          "date": "2026-12-29",
+          "title": "据一项估计，Nvidia 的 AI 芯片现在使用的 EUV 内存容量比 GPU 芯片更多",
+          "desc": "Epoch AI 估计，HBM 约占 Nvidia 2026 年 AI 芯片背后 EUV 暴露的 58%。",
+          "link": "https://www.tomshardware.com/tech-industry/semiconductors/nvidia-ai-chips-set-to-account-for-up-to-9-percent-of-all-total-euv-capacity-by-q2-2027-with-more-than-half-dedicated-to-memory-production-report-claims-hbm-production-comes-into-focus-as-ai-demand-continues-to-swell",
+          "source": "Tom's Hardware"
+        },
+        {
+          "date": "2026-12-29",
+          "title": "陷入困境的前 Nvidia 客户 Megaspeed 因 AI 服务器移动索赔 1.62 亿美元而被新加坡指控",
+          "desc": "Nvidia 前客户 Megaspeed 在新加坡面临指控，指控其涉嫌串谋转让 576 台人工智能服务器，价值 1.6184 亿美元。",
+          "link": "https://www.tomshardware.com/tech-industry/big-tech/singapore-charges-former-nvidia-customer-megaspeed-over-usd162-million-ai-server-smuggling-conspiracy-embattled-firm-faces-fines-up-to-twice-the-alleged-fraud-proceeds",
+          "source": "Tom's Hardware"
+        }
+      ],
+      "notes": "",
+      "source": "seed",
+      "score": 3,
+      "priority": true,
+      "last_news": "2026-12-29",
+      "news_digest": "近期动态：2026-12-29 恒指午间休盘涨0.98%，恒生科技指数涨1.57%——36氪获悉，恒指午间休盘涨0.98%，恒生科技指数涨1.57%；CPO、英伟达产业链领涨，东山精密、联想集团涨超8%，中；2026-12-29 火线评论｜[回眸与展望] AI焦虑全线蔓延 科技双刃威力初显——科技公司在“不敢慢了”和“害怕错过”中全力拼杀，模型突破开始反噬，灰黑产和裁员潮中，AI已入无主之地 当地时间2026年；2026-12-29 美国制裁的爱尔兰 Kinahan 卡特尔涉嫌贿赂 Nvidia 高级员工，以获得中东供应链的人工智能芯片——英伟达的中东供应链可能已被基纳汉卡特尔渗透，据称一名高级员工已被贿赂以换取奖金。综合信号：扩产、新进供应链、合作签约"
     },
     {
       "id": "苹果",
@@ -84,6 +144,13 @@
         "订单爆发小资本": false
       },
       "news_hits": [
+        {
+          "date": "2026-12-29",
+          "title": "Galaxy S27 Ultra 和 iPhone 20 Pro Max 对比，博主喊话三星效仿苹果跟进四曲面设计",
+          "desc": "IT之家 12 月 29 日消息，数码博主 @i冰宇宙 今天（12 月 29 日）发布微博，分享了一张渲染图，展示了三星 Galaxy S27 Ultra 和苹果 iPhone 20 Pro Max ",
+          "link": "https://www.ithome.com/1/048/953.htm",
+          "source": "IT之家"
+        },
         {
           "date": "2026-12-28",
           "title": "天上掉下近万美元苹果手机：美国男子接连收到未订购的 iPhone 18 Pro，已攒够 8 台却退不掉",
@@ -111,81 +178,14 @@
           "desc": "当一款食物只因流量而火时，势必有新的流量将其取代，已经有一些网友在品尝后表示不会复购这种杯装苹果糖，这也是为什么网红食物最终沦为月抛产品 秋冬仪式感总少不了糖葫芦身影，超长名字“咒语版”糖葫芦位居流量",
           "link": "https://mini.caixin.com/2026-12-26/102519127.html",
           "source": "财新"
-        },
-        {
-          "date": "2026-12-25",
-          "title": "购买配备 M5 的 Apple MacBook Air 立减 300 美元",
-          "desc": "Apple 的 M5 MacBook Air 系列产品享受圣诞节折扣，基本 13 英寸型号降至 999 美元，较大的 15 英寸型号起价 1,199 美元。",
-          "link": "https://www.tomshardware.com/laptops/macbooks/grab-apples-macbook-air-with-m5-at-usd300-off-best-buy-discounts-every-13-inch-and-15-inch-configuration-for-christmas",
-          "source": "Tom's Hardware"
         }
       ],
       "notes": "",
       "source": "watchlist",
       "score": 2,
       "priority": true,
-      "last_news": "2026-12-28",
-      "news_digest": "近期动态：2026-12-28 天上掉下近万美元苹果手机：美国男子接连收到未订购的 iPhone 18 Pro，已攒够 8 台却退不掉——IT之家 12 月 28 日消息，据 PhoneArena 报道，一名美国 AT&amp;T 用户 ecnalubman；2026-12-28 仍在铺路：开发者放出微软 Surface Duo 2 刷苹果 iOS 27 脚本——IT之家 12 月 28 日消息，博主 @none25smu 现已放出了微软 Surface Duo 2 刷苹果 iOS；2026-12-27 曝苹果 iPhone Duo 销量最新突破 68 万台，国行定价 15,999 元起——IT之家 12 月 27 日消息，长期关注国内手机市场份额的数码博主 @RD观测 昨日发文，曝光了苹果 iPhone D。综合信号：扩产、合作签约"
-    },
-    {
-      "id": "英伟达",
-      "name": "英伟达",
-      "pool": "存储模组",
-      "profile": {
-        "主营": "AI GPU 龙头",
-        "适配场景": "观察：AI 需求与供应链动向"
-      },
-      "signals": {
-        "扩产": true,
-        "新进供应链": false,
-        "合作签约": true,
-        "备货囤货": false,
-        "账期拉长": false,
-        "订单爆发小资本": false
-      },
-      "news_hits": [
-        {
-          "date": "2026-12-28",
-          "title": "MSI RTX 5070 游戏笔记本电脑在百思买大幅降价 900 美元",
-          "desc": "MSI 的经济型游戏笔记本电脑结合了 144 Hz 全高清显示屏、Ryzen 7 处理器和 Nvidia RTX 5070 显卡。",
-          "link": "https://www.tomshardware.com/pc-components/msis-rtx-5070-gaming-laptop-gets-massive-usd900-price-cut-at-best-buy-grab-the-thin-and-light-cyborg-a15-ai-for-just-usd1-199",
-          "source": "Tom's Hardware"
-        },
-        {
-          "date": "2026-12-28",
-          "title": "英伟达计划成为前沿典范公司，将出租AI硬件和监控芯片数十年",
-          "desc": "Nvidia将成为前沿的AI模型公司，并出租其AI芯片，从而与AWS、OpenAI等公司竞争。",
-          "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers",
-          "source": "Tom's Hardware"
-        },
-        {
-          "date": "2026-12-28",
-          "title": "假期期间购买 RTX 50 系列游戏笔记本电脑最高可节省 1,000 美元",
-          "desc": "假期期间提供的最佳游戏笔记本电脑优惠。 Nvidia 图形解决方案以及基于 AMD 或 Intel 的 CPU 的选择。",
-          "link": "https://www.tomshardware.com/laptops/gaming-laptops/save-up-to-usd1-000-on-rtx-50-series-gaming-laptops-over-the-holidays-intel-and-amd-deals-start-at-usd899-99",
-          "source": "Tom's Hardware"
-        },
-        {
-          "date": "2026-12-27",
-          "title": "AI 初创公司将 26.4B 推理模型填充到无风扇 MacBook Air 和 8GB Nvidia GPU 的 4.8GB 文件中",
-          "desc": "Fermion Research 的 Neutrino-2 将 Thinking Machines Lab 的 Inkling 2 Mini 缩小至 4.8GB，足够容纳 16GB MacBook A",
-          "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-startup-crams-26-4b-reasoning-model-into-4-8gb-file-for-fanless-macbook-air-and-8gb-nvidia-gpus-neutrino-2-hits-102-tokens-per-second-but-early-testers-report-endless-loops",
-          "source": "Tom's Hardware"
-        },
-        {
-          "date": "2026-12-27",
-          "title": "Nvidia 工程师拒绝为 Linux 内核提供免费的 GeForce GPU 共享驱动程序，称其开发人员的电子邮件是“无意义的 LLM 文字沙拉”",
-          "desc": "Nova 维护者 Alexandre Courbot 拒绝了 Open-IOV 用于 GeForce 卡的内核 GPU 共享驱动程序，称它属于用户空间。",
-          "link": "https://www.tomshardware.com/pc-components/gpu-drivers/nvidia-engineer-rejects-free-geforce-gpu-sharing-driver-for-the-linux-kernel-calls-its-developers-email-nonsensical-llm-word-salad-open-iov-dev-alleges-conflict-of-interest-is-told-to-stop-harassing-this-project",
-          "source": "Tom's Hardware"
-        }
-      ],
-      "notes": "",
-      "source": "seed",
-      "score": 2,
-      "priority": true,
-      "last_news": "2026-12-28",
-      "news_digest": "近期动态：2026-12-28 MSI RTX 5070 游戏笔记本电脑在百思买大幅降价 900 美元——MSI 的经济型游戏笔记本电脑结合了 144 Hz 全高清显示屏、Ryzen 7 处理器和 Nvidia RTX 507；2026-12-28 英伟达计划成为前沿典范公司，将出租AI硬件和监控芯片数十年——Nvidia将成为前沿的AI模型公司，并出租其AI芯片，从而与AWS、OpenAI等公司竞争。；2026-12-28 假期期间购买 RTX 50 系列游戏笔记本电脑最高可节省 1,000 美元——假期期间提供的最佳游戏笔记本电脑优惠。 Nvidia 图形解决方案以及基于 AMD 或 Intel 的 CPU 的选择。。综合信号：扩产、合作签约"
+      "last_news": "2026-12-29",
+      "news_digest": "近期动态：2026-12-29 Galaxy S27 Ultra 和 iPhone 20 Pro Max 对比，博主喊话三星效仿苹果跟进四曲面设计——IT之家 12 月 29 日消息，数码博主 @i冰宇宙 今天（12 月 29 日）发布微博，分享了一张渲染图，展示了三星；2026-12-28 天上掉下近万美元苹果手机：美国男子接连收到未订购的 iPhone 18 Pro，已攒够 8 台却退不掉——IT之家 12 月 28 日消息，据 PhoneArena 报道，一名美国 AT&amp;T 用户 ecnalubman；2026-12-28 仍在铺路：开发者放出微软 Surface Duo 2 刷苹果 iOS 27 脚本——IT之家 12 月 28 日消息，博主 @none25smu 现已放出了微软 Surface Duo 2 刷苹果 iOS。综合信号：扩产、合作签约"
     },
     {
       "id": "SK海力士",
@@ -204,6 +204,13 @@
         "订单爆发小资本": false
       },
       "news_hits": [
+        {
+          "date": "2026-12-29",
+          "title": "SK 海力士比三星公布的 3 月份目标提前几个月开始 HBM4E 量产",
+          "desc": "SK 海力士已开始批量生产用于 AI 芯片的 8 高 32GB HBM4E 内存，比三星公布的 3 月份目标还要早。",
+          "link": "https://www.tomshardware.com/pc-components/dram/sk-hynix-starts-hbm4e-mass-production-months-ahead-of-samsungs-reported-march-target-32gb-stacks-use-eight-dram-dies-instead-of-12-as-ai-chipmakers-chase-supply",
+          "source": "Tom's Hardware"
+        },
         {
           "date": "2026-12-28",
           "title": "【市场动态】SK海力士提前量产HBM4E AI内存竞争日趋升温",
@@ -231,21 +238,14 @@
           "desc": "两家企业预计发放的绩效奖金总额较2026年增长近7.5倍 当地时间2026年12月16日，韩国首尔，位于瑞草区的三星电子办公楼。韩国央行预计，三星电子半导体部门2027年发放的绩效奖金总额将达到39.",
           "link": "https://www.caixin.com/2026-12-26/102519122.html",
           "source": "财新"
-        },
-        {
-          "date": "2026-12-25",
-          "title": "三星和 SK 海力士展示了超越当今 DRAM 限制的两条路线",
-          "desc": "三星将 DRAM 单元堆叠为 16 层，而 SK 海力士则以两种方式放弃了电容器，从而实现了当今内存的发展。",
-          "link": "https://www.tomshardware.com/pc-components/dram/samsung-and-sk-hynix-show-two-routes-beyond-todays-dram-limitations-at-iedm-2026-16-stacked-cells-from-one-a-capacitor-less-cell-from-the-other",
-          "source": "Tom's Hardware"
         }
       ],
       "notes": "",
       "source": "seed",
       "score": 2,
       "priority": true,
-      "last_news": "2026-12-28",
-      "news_digest": "近期动态：2026-12-28 【市场动态】SK海力士提前量产HBM4E AI内存竞争日趋升温——扩大这种高带宽内存的产量，将有助于SK海力士满足人工智能(AI)加速器制造商日益增长的需求，并应对最大竞争对手三星电子的；2026-12-28 T早报｜特朗普改口称将不签署、亦不否决出口管制措施；黑客借助AI攻击多家银企直联支付账户；国家数据局将加快支持合法获取的数据用于AI训练和推理——推荐：SK海力士提前量产HBM4E；三星电子、SK海力士人均年终奖超250万元；比亚迪追加投资地平线 【财新网】 特朗普；2026-12-27 SK海力士宣布完成HBM4E的研发并提前启动量产——SK海力士12月27日宣布，公司已完成面向AI的下一代超高性能DRAM新产品HBM4E的开发，并提前开始量产。该产品较上。综合信号：扩产、合作签约"
+      "last_news": "2026-12-29",
+      "news_digest": "近期动态：2026-12-29 SK 海力士比三星公布的 3 月份目标提前几个月开始 HBM4E 量产——SK 海力士已开始批量生产用于 AI 芯片的 8 高 32GB HBM4E 内存，比三星公布的 3 月份目标还要早。；2026-12-28 【市场动态】SK海力士提前量产HBM4E AI内存竞争日趋升温——扩大这种高带宽内存的产量，将有助于SK海力士满足人工智能(AI)加速器制造商日益增长的需求，并应对最大竞争对手三星电子的；2026-12-28 T早报｜特朗普改口称将不签署、亦不否决出口管制措施；黑客借助AI攻击多家银企直联支付账户；国家数据局将加快支持合法获取的数据用于AI训练和推理——推荐：SK海力士提前量产HBM4E；三星电子、SK海力士人均年终奖超250万元；比亚迪追加投资地平线 【财新网】 特朗普。综合信号：扩产、合作签约"
     },
     {
       "id": "美光科技",
@@ -328,6 +328,20 @@
       },
       "news_hits": [
         {
+          "date": "2026-12-29",
+          "title": "华擎在 CES 2027 之前展示新款英特尔 Z990 主板和其他 PC 组件",
+          "desc": "华擎的先睹为快让我们对 CES 2027 有很多期待。从 PCIe 插槽上方配备 M.2 插槽的新型 Z990 主板到 3,000W 的超大电源，n",
+          "link": "https://www.tomshardware.com/pc-components/motherboards/asrock-shows-off-new-intel-z990-motherboards-other-pc-components-ahead-of-ces-2027-next-gen-boards-520hz-triple-mode-gaming-monitor-3-000w-supply-and-more-teased-before-the-show-opens",
+          "source": "Tom's Hardware"
+        },
+        {
+          "date": "2026-12-29",
+          "title": "英国早期上市的英特尔 144MB 缓存 Nova Lake BFC CPU 价格为 500 至 713 美元",
+          "desc": "一家英国零售商公布了新款英特尔 Nova Lake BFC 芯片的定价，但准确性和可用性仍存在疑问。",
+          "link": "https://www.tomshardware.com/pc-components/cpus/early-uk-listings-peg-intels-144mb-cache-nova-lake-bfc-cpus-at-usd500-to-usd713-core-ultra-9-4970k-and-core-ultra-7-4870k-hint-at-higher-prices",
+          "source": "Tom's Hardware"
+        },
+        {
           "date": "2026-12-28",
           "title": "改装者打破了 Windows 11 “牢不可破”的 CPU 要求",
           "desc": "WinPOPBit 1.1 修补了 Windows 11，通过模拟 AMD 的 Athlon 64 和英特尔的 Core 2 Duo 缺少的 CPU 指令来启动它们。",
@@ -347,28 +361,74 @@
           "desc": "IT之家 12 月 26 日消息，继今年 9 月发布的 英特尔酷睿 Ultra 9 处理器 185H 款 后，日本企业 UNITCOM 在年末的 12 月 24 日再次通过旗下 iiyama PC（饭",
           "link": "https://www.ithome.com/1/047/806.htm",
           "source": "IT之家"
-        },
-        {
-          "date": "2026-12-26",
-          "title": "映泰推出 \"Wildcat Lake\" 工业主板，采用 Thin Mini-ITX 板型",
-          "desc": "IT之家 12 月 26 日消息，映泰 (BIOSTAR) 本月 24 日宣布推出 BIWCL-IHT 工业主板。其采用 Thin Mini-ITX 板型， 基于第 3 代英特尔酷睿处理器 \"Wild",
-          "link": "https://www.ithome.com/1/047/799.htm",
-          "source": "IT之家"
-        },
-        {
-          "date": "2026-12-24",
-          "title": "2cm 超薄迷你主机 FEVM FNPH1 在售：搭载 X7 处理器 358H，7499 元起",
-          "desc": "IT之家 12 月 24 日消息，FEVM（奋威）现已在电商平台销售 FNPH1 迷你主机。该型号基于英特尔酷睿 Ultra X7 处理器 358H，机身三维 120×175×20 (mm)，质量 4",
-          "link": "https://www.ithome.com/1/046/662.htm",
-          "source": "IT之家"
         }
       ],
       "notes": "",
       "source": "watchlist",
       "score": 1,
       "priority": false,
-      "last_news": "2026-12-28",
-      "news_digest": "近期动态：2026-12-28 改装者打破了 Windows 11 “牢不可破”的 CPU 要求——WinPOPBit 1.1 修补了 Windows 11，通过模拟 AMD 的 Athlon 64 和英特尔的 Core；2026-12-27 购买 RTX 5060 Ti 16GB 预装游戏电脑可节省 400 美元 – 完整的液冷 Micro-ATX 装备，配备 32GB DDR5、1TB SSD 和 20 核 Intel Core Ultra 7 260K——使用预装的 ABS Kaze II Mini Aqua 游戏电脑，可节省 400 美元，并免去组装自己电脑的麻烦。 Sn；2026-12-26 UNITCOM 饭山 PC 集成折叠支架游戏本配置上新，换装 AMD 锐龙 AI 7 450 处理器——IT之家 12 月 26 日消息，继今年 9 月发布的 英特尔酷睿 Ultra 9 处理器 185H 款 后，日本企业 。综合信号：扩产"
+      "last_news": "2026-12-29",
+      "news_digest": "近期动态：2026-12-29 华擎在 CES 2027 之前展示新款英特尔 Z990 主板和其他 PC 组件——华擎的先睹为快让我们对 CES 2027 有很多期待。从 PCIe 插槽上方配备 M.2 插槽的新型 Z990 主板到 ；2026-12-29 英国早期上市的英特尔 144MB 缓存 Nova Lake BFC CPU 价格为 500 至 713 美元——一家英国零售商公布了新款英特尔 Nova Lake BFC 芯片的定价，但准确性和可用性仍存在疑问。；2026-12-28 改装者打破了 Windows 11 “牢不可破”的 CPU 要求——WinPOPBit 1.1 修补了 Windows 11，通过模拟 AMD 的 Athlon 64 和英特尔的 Core。综合信号：扩产"
+    },
+    {
+      "id": "华为",
+      "name": "华为",
+      "pool": "MLCC代理",
+      "profile": {
+        "主营": "终端/ICT 龙头",
+        "适配场景": "观察：终端需求与国产供应链"
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "合作签约": true,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [
+        {
+          "date": "2026-12-29",
+          "title": "WIPO 公布华为全新车型外观设计专利，或为鸿蒙智行尊界首款旗舰 SUV",
+          "desc": "IT之家 12 月 29 日消息，当地时间 12 月 25 日，华为技术有限公司申请的“汽车及汽车部件”专利获世界知识产权组织（WIPO）公布。 该专利的国际注册号为 DM/243607，国际申请日、",
+          "link": "https://www.ithome.com/1/048/935.htm",
+          "source": "IT之家"
+        },
+        {
+          "date": "2026-12-29",
+          "title": "华为的专利提出了一条无需 EUV 即可实现 1.4 纳米级芯片互连的规避制裁之路",
+          "desc": "华为可以使用 6X 多重图案化和浸入式 DUV 扫描仪来开发类似 1.4nm 级的节点，而无需 EUV 光刻。可以用干式 ArF 扫描仪做同样的事情",
+          "link": "https://www.tomshardware.com/tech-industry/semiconductors/huaweis-patent-suggests-a-sanctions-swerving-path-to-1-4nm-class-chip-interconnects-without-euv-even-dry-duv-scanners-could-theoretically-do-the-job-though-overlay-limits-and-yields-loom-large",
+          "source": "Tom's Hardware"
+        },
+        {
+          "date": "2026-12-25",
+          "title": "2026 年国内十大科技新闻揭晓：华为“韬定律”、两位中国数学家获菲尔兹奖等入选",
+          "desc": "IT之家 12 月 25 日消息，由科技日报社主办、部分两院院士和媒体负责人共同评选的 2026 年国内、国际十大科技新闻，于昨天（24 日）正式揭晓。 据IT之家了解， 入选的 2026 年国内十大",
+          "link": "https://www.ithome.com/1/047/300.htm",
+          "source": "IT之家"
+        },
+        {
+          "date": "2026-12-23",
+          "title": "1499 元，华为 FreeClip 2 典藏版耳夹耳机全新配色“晨曦金”预售",
+          "desc": "IT之家 12 月 23 日消息，@华为终端 官微宣布，华为 FreeClip 2 典藏版耳夹耳机的全新配色“晨曦金”，于 12 月 23 日 10:08 正式开启预售，价格为 1499 元。根据介绍",
+          "link": "https://www.ithome.com/1/046/078.htm",
+          "source": "IT之家"
+        },
+        {
+          "date": "2026-12-21",
+          "title": "A股华为算力概念震荡反弹，浙大网新涨停，彩讯股份、云天励飞、华宇软件、天源迪科、云鼎科技、常山北明跟涨。",
+          "desc": "A股华为算力概念震荡反弹，浙大网新涨停，彩讯股份、云天励飞、华宇软件、天源迪科、云鼎科技、常山北明跟涨。",
+          "link": "#",
+          "source": "金十数据"
+        }
+      ],
+      "notes": "",
+      "source": "seed",
+      "score": 1,
+      "priority": false,
+      "last_news": "2026-12-29",
+      "news_digest": "近期动态：2026-12-29 WIPO 公布华为全新车型外观设计专利，或为鸿蒙智行尊界首款旗舰 SUV——IT之家 12 月 29 日消息，当地时间 12 月 25 日，华为技术有限公司申请的“汽车及汽车部件”专利获世界知识产；2026-12-29 华为的专利提出了一条无需 EUV 即可实现 1.4 纳米级芯片互连的规避制裁之路——华为可以使用 6X 多重图案化和浸入式 DUV 扫描仪来开发类似 1.4nm 级的节点，而无需 EUV 光刻。可以用干式；2026-12-25 2026 年国内十大科技新闻揭晓：华为“韬定律”、两位中国数学家获菲尔兹奖等入选——IT之家 12 月 25 日消息，由科技日报社主办、部分两院院士和媒体负责人共同评选的 2026 年国内、国际十大科技新。综合信号：合作签约"
     },
     {
       "id": "三星电机",
@@ -513,66 +573,6 @@
       "priority": false,
       "last_news": "2026-12-25",
       "news_digest": "近期动态：2026-12-25 三星电子Exynos 2700处理器已量产，NPU能效最高提升50%——三星电子披露新一代移动AP Exynos 2700详细规格并已量产。该产品采用第二代2nm GAA工艺，通过重新设计AP；2026-12-25 第二代 2nm GAA 工艺：三星电子披露 Exynos 2700 处理器已量产，换装双 4.24GHz 核心、NPU 能效暴涨 50%——IT之家 12 月 25 日消息，据韩媒 The Elec 报道，三星电子现已在其网站披露新一代移动应用处理器（AP）E；2026-12-24 三星半导体员工在 2026 年下半年获得基本工资 100% 的奖金以及 34 万美元的奖金——三星电子将在 2026 年下半年向半导体员工支付高达基本工资 100% 的绩效奖金。。综合信号：扩产"
-    },
-    {
-      "id": "华为",
-      "name": "华为",
-      "pool": "MLCC代理",
-      "profile": {
-        "主营": "终端/ICT 龙头",
-        "适配场景": "观察：终端需求与国产供应链"
-      },
-      "signals": {
-        "扩产": false,
-        "新进供应链": false,
-        "合作签约": true,
-        "备货囤货": false,
-        "账期拉长": false,
-        "订单爆发小资本": false
-      },
-      "news_hits": [
-        {
-          "date": "2026-12-25",
-          "title": "2026 年国内十大科技新闻揭晓：华为“韬定律”、两位中国数学家获菲尔兹奖等入选",
-          "desc": "IT之家 12 月 25 日消息，由科技日报社主办、部分两院院士和媒体负责人共同评选的 2026 年国内、国际十大科技新闻，于昨天（24 日）正式揭晓。 据IT之家了解， 入选的 2026 年国内十大",
-          "link": "https://www.ithome.com/1/047/300.htm",
-          "source": "IT之家"
-        },
-        {
-          "date": "2026-12-23",
-          "title": "1499 元，华为 FreeClip 2 典藏版耳夹耳机全新配色“晨曦金”预售",
-          "desc": "IT之家 12 月 23 日消息，@华为终端 官微宣布，华为 FreeClip 2 典藏版耳夹耳机的全新配色“晨曦金”，于 12 月 23 日 10:08 正式开启预售，价格为 1499 元。根据介绍",
-          "link": "https://www.ithome.com/1/046/078.htm",
-          "source": "IT之家"
-        },
-        {
-          "date": "2026-12-21",
-          "title": "A股华为算力概念震荡反弹，浙大网新涨停，彩讯股份、云天励飞、华宇软件、天源迪科、云鼎科技、常山北明跟涨。",
-          "desc": "A股华为算力概念震荡反弹，浙大网新涨停，彩讯股份、云天励飞、华宇软件、天源迪科、云鼎科技、常山北明跟涨。",
-          "link": "#",
-          "source": "金十数据"
-        },
-        {
-          "date": "2026-12-21",
-          "title": "网友许愿 OSTA 小直屏手机：华为星芒刘赫直言“努力规划了好几次了，真的叫好不叫座”",
-          "desc": "IT之家 12 月 21 日消息，华为全新子品牌星芒 OSTA 及品牌首款机型已于今年 11 月正式发布。华为星芒品牌总经理刘赫随后开通了微博，解答用户疑惑。而他也因不回避热议问题而被网友所熟知。 ▲",
-          "link": "https://www.ithome.com/1/044/873.htm",
-          "source": "IT之家"
-        },
-        {
-          "date": "2026-12-16",
-          "title": "中国移动拟266亿元采购AI超节点设备 中标供应商均为华为昇腾合作伙伴",
-          "desc": "中国移动下半年两批超节点设备集采金额合计约383亿元，中国电信同期启动的百亿元级集采亦已公示中标候选人 【财新网】 12月15日，中国移动（600941.SH/00941.HK）公示2026年至202",
-          "link": "https://www.caixin.com/2026-12-16/102516070.html",
-          "source": "财新"
-        }
-      ],
-      "notes": "",
-      "source": "seed",
-      "score": 1,
-      "priority": false,
-      "last_news": "2026-12-25",
-      "news_digest": "近期动态：2026-12-25 2026 年国内十大科技新闻揭晓：华为“韬定律”、两位中国数学家获菲尔兹奖等入选——IT之家 12 月 25 日消息，由科技日报社主办、部分两院院士和媒体负责人共同评选的 2026 年国内、国际十大科技新；2026-12-23 1499 元，华为 FreeClip 2 典藏版耳夹耳机全新配色“晨曦金”预售——IT之家 12 月 23 日消息，@华为终端 官微宣布，华为 FreeClip 2 典藏版耳夹耳机的全新配色“晨曦金”，；2026-12-21 A股华为算力概念震荡反弹，浙大网新涨停，彩讯股份、云天励飞、华宇软件、天源迪科、云鼎科技、常山北明跟涨。——A股华为算力概念震荡反弹，浙大网新涨停，彩讯股份、云天励飞、华宇软件、天源迪科、云鼎科技、常山北明跟涨。。综合信号：合作签约"
     },
     {
       "id": "人工智能科技",

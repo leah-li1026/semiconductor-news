@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28 12:43",
+  "generated_at": "2026-12-29 04:43",
   "window_labels": {
     "d1": "较昨日",
     "d7": "较上周",
@@ -2353,28 +2353,28 @@
   ],
   "highlights": [
     {
-      "title": "消息称三星电机拟斥资 8000 亿韩元在釜山建设新 MLCC 产线，目标 2028 年量产",
-      "desc": "IT之家 12 月 28 日消息，《韩国经济日报》当地时间 25 日报道称， 三星电机 (SEM) 拟在其韩国釜山生产基地的闲置厂房中建设一条新的 MLCC（多层陶瓷电容器）生产线",
-      "tag": "扩产",
-      "kind": "news",
-      "link": "https://www.ithome.com/1/048/305.htm",
-      "source": "IT之家"
-    },
-    {
-      "title": "【市场动态】SK海力士提前量产HBM4E AI内存竞争日趋升温",
-      "desc": "扩大这种高带宽内存的产量，将有助于SK海力士满足人工智能(AI)加速器制造商日益增长的需求，并应对最大竞争对手三星电子的挑战",
-      "tag": "扩产",
-      "kind": "news",
-      "link": "https://database.caixin.com/2026-12-28/102519470.html",
-      "source": "财新"
-    },
-    {
-      "title": "T早报｜特朗普改口称将不签署、亦不否决出口管制措施；黑客借助AI攻击多家银企直联支付账户；国家数据局将加快支持合法获取的",
-      "desc": "推荐：SK海力士提前量产HBM4E；三星电子、SK海力士人均年终奖超250万元；比亚迪追加投资地平线 【财新网】 特朗普改口称将不签署、不否决出口管制措施 当地时间12月27日，特",
+      "title": "美国制裁的爱尔兰 Kinahan 卡特尔涉嫌贿赂 Nvidia 高级员工，以获得中东供应链的人工智能芯片",
+      "desc": "英伟达的中东供应链可能已被基纳汉卡特尔渗透，据称一名高级员工已被贿赂以换取奖金",
       "tag": "政策",
       "kind": "news",
-      "link": "https://www.caixin.com/2026-12-28/102519448.html",
-      "source": "财新"
+      "link": "https://www.tomshardware.com/tech-industry/big-tech/u-s-sanctioned-irish-kinahan-cartel-allegedly-bribed-senior-nvidia-employee-for-ai-chips-for-middle-eastern-supply-chain-report-cites-usd100-000-cash-payment-perks-and-fixer-photo",
+      "source": "Tom's Hardware"
+    },
+    {
+      "title": "华为的专利提出了一条无需 EUV 即可实现 1.4 纳米级芯片互连的规避制裁之路",
+      "desc": "华为可以使用 6X 多重图案化和浸入式 DUV 扫描仪来开发类似 1.4nm 级的节点，而无需 EUV 光刻。可以用干式 ArF 扫描仪做同样的事情",
+      "tag": "政策",
+      "kind": "news",
+      "link": "https://www.tomshardware.com/tech-industry/semiconductors/huaweis-patent-suggests-a-sanctions-swerving-path-to-1-4nm-class-chip-interconnects-without-euv-even-dry-duv-scanners-could-theoretically-do-the-job-though-overlay-limits-and-yields-loom-large",
+      "source": "Tom's Hardware"
+    },
+    {
+      "title": "SK 海力士比三星公布的 3 月份目标提前几个月开始 HBM4E 量产",
+      "desc": "SK 海力士已开始批量生产用于 AI 芯片的 8 高 32GB HBM4E 内存，比三星公布的 3 月份目标还要早。",
+      "tag": "扩产",
+      "kind": "news",
+      "link": "https://www.tomshardware.com/pc-components/dram/sk-hynix-starts-hbm4e-mass-production-months-ahead-of-samsungs-reported-march-target-32gb-stacks-use-eight-dram-dies-instead-of-12-as-ai-chipmakers-chase-supply",
+      "source": "Tom's Hardware"
     },
     {
       "title": "PCIe4.0 1TB 较上月涨64.6%（对比 09-28）",
