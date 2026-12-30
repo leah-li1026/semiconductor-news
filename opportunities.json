@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 04:42",
+  "updated_at": "2026-12-30 03:34",
   "companies": [
     {
       "id": "超威半导体",
@@ -21,6 +21,13 @@
         "订单爆发小资本": false
       },
       "news_hits": [
+        {
+          "date": "2026-12-30",
+          "title": "RTX 3090 compiles 1.46 million lines of Linux kernel code 49x faster than an AMD EPYC CPU",
+          "desc": "The new gpucc, a CUDA-based C compiler, can tear through compilation up to 61x faster than an AMD Ep",
+          "link": "https://www.tomshardware.com/software/programming/gpu-accelerated-c-compiler-produces-a-linux-kernel-49x-faster-than-an-epyc-cpu-with-only-an-rtx-3090-experimental-effort-yields-impressive-results-but-currently-produces-in-slower-binaries",
+          "source": "Tom's Hardware"
+        },
         {
           "date": "2026-12-29",
           "title": "早期 Linux 7.5 基准测试比 AMD Strix Halo 提升高达 35%",
@@ -48,21 +55,14 @@
           "desc": "IT之家 12 月 26 日消息，科技媒体 Tom's Hardware 昨日（12 月 25 日）发布博文，报道称在一张二手 AMD Radeon VII 显卡上发现出厂疏漏， VRM（供电模块）导",
           "link": "https://www.ithome.com/1/047/804.htm",
           "source": "IT之家"
-        },
-        {
-          "date": "2026-12-26",
-          "title": "使用七年的 Radeon VII 的 VRM 散热垫上仍然粘有“移除”塑料",
-          "desc": "一位 Reddit 用户从 eBay 拆开一台二手 AMD Radeon VII，发现其导热垫上仍残留有工厂塑料薄膜。",
-          "link": "https://www.tomshardware.com/pc-components/gpus/apparent-factory-blunder-left-plastic-on-radeon-viis-thermal-pads-for-seven-years-film-printed-with-remove-was-behind-an-intact-amd-warranty-sticker",
-          "source": "Tom's Hardware"
         }
       ],
       "notes": "",
       "source": "watchlist",
       "score": 3,
       "priority": true,
-      "last_news": "2026-12-29",
-      "news_digest": "近期动态：2026-12-29 早期 Linux 7.5 基准测试比 AMD Strix Halo 提升高达 35%——真正的应用程序收益会较小，但无论如何，软件升级带来的性能提升总是受欢迎的。；2026-12-28 越狱的 PS5 和 PS5 Pro 在 Geekbench 7 中原生运行 Windows 11——Geekbench 7 提交的数据显示，索尼的游戏机运行 Windows 11，其 AMD GPU 的 Vulkan 得；2026-12-27 通过这款三件套套装节省 184 美元，开始您的 AMD 游戏之旅 – 高速 Ryzen 7 7800X3D CPU、32GB V-Color DDR5-6000 和优质 Asus TUF X870E 主板（折扣价）——错过了黑色星期五/网络星期一优惠？节省 184 美元，仅需 1,004 美元即可获得 3 件组合，包括 Ryzen 7 。综合信号：扩产、新进供应链、合作签约"
+      "last_news": "2026-12-30",
+      "news_digest": "近期动态：2026-12-30 RTX 3090 compiles 1.46 million lines of Linux kernel code 49x faster than an AMD EPYC CPU——The new gpucc, a CUDA-based C compiler, can tear through com；2026-12-29 早期 Linux 7.5 基准测试比 AMD Strix Halo 提升高达 35%——真正的应用程序收益会较小，但无论如何，软件升级带来的性能提升总是受欢迎的。；2026-12-28 越狱的 PS5 和 PS5 Pro 在 Geekbench 7 中原生运行 Windows 11——Geekbench 7 提交的数据显示，索尼的游戏机运行 Windows 11，其 AMD GPU 的 Vulkan 得。综合信号：扩产、新进供应链、合作签约"
     },
     {
       "id": "英伟达",
@@ -81,6 +81,20 @@
         "订单爆发小资本": false
       },
       "news_hits": [
+        {
+          "date": "2026-12-30",
+          "title": "Elon Musk denies that SpaceXSI gets discounts from Nvidia on AI hardware — ‘We’re paying the same price as everyone else’, says CEO, but doesn't address other possible perks",
+          "desc": "SpaceXSI CEO Elon Musk has denied that his company receives discounts from Nvidia on the company's A",
+          "link": "https://www.tomshardware.com/tech-industry/data-centers/elon-musk-denies-that-spacexsi-gets-discounts-from-nvidia-on-ai-hardware-were-paying-the-same-price-as-everyone-else-says-ceo-but-doesnt-address-other-possible-perks",
+          "source": "Tom's Hardware"
+        },
+        {
+          "date": "2026-12-30",
+          "title": "Free tool unlocks disabled CUDA cores on RTX 40-series GPUs without a VBIOS flash",
+          "desc": "Modders are enabling disabled CUDA cores on Nvidia GeForce RTX 40-series GPUs with the free nv-uefi-",
+          "link": "https://www.tomshardware.com/pc-components/gpus/free-tool-unlocks-disabled-cuda-cores-on-rtx-40-series-gpus-without-a-vbios-flash-rtx-4080-hits-rtx-4080-super-core-count-while-rtx-4050-laptop-gains-20-percent-more-cores",
+          "source": "Tom's Hardware"
+        },
         {
           "date": "2026-12-29",
           "title": "恒指午间休盘涨0.98%，恒生科技指数涨1.57%",
@@ -101,28 +115,14 @@
           "desc": "英伟达的中东供应链可能已被基纳汉卡特尔渗透，据称一名高级员工已被贿赂以换取奖金",
           "link": "https://www.tomshardware.com/tech-industry/big-tech/u-s-sanctioned-irish-kinahan-cartel-allegedly-bribed-senior-nvidia-employee-for-ai-chips-for-middle-eastern-supply-chain-report-cites-usd100-000-cash-payment-perks-and-fixer-photo",
           "source": "Tom's Hardware"
-        },
-        {
-          "date": "2026-12-29",
-          "title": "据一项估计，Nvidia 的 AI 芯片现在使用的 EUV 内存容量比 GPU 芯片更多",
-          "desc": "Epoch AI 估计，HBM 约占 Nvidia 2026 年 AI 芯片背后 EUV 暴露的 58%。",
-          "link": "https://www.tomshardware.com/tech-industry/semiconductors/nvidia-ai-chips-set-to-account-for-up-to-9-percent-of-all-total-euv-capacity-by-q2-2027-with-more-than-half-dedicated-to-memory-production-report-claims-hbm-production-comes-into-focus-as-ai-demand-continues-to-swell",
-          "source": "Tom's Hardware"
-        },
-        {
-          "date": "2026-12-29",
-          "title": "陷入困境的前 Nvidia 客户 Megaspeed 因 AI 服务器移动索赔 1.62 亿美元而被新加坡指控",
-          "desc": "Nvidia 前客户 Megaspeed 在新加坡面临指控，指控其涉嫌串谋转让 576 台人工智能服务器，价值 1.6184 亿美元。",
-          "link": "https://www.tomshardware.com/tech-industry/big-tech/singapore-charges-former-nvidia-customer-megaspeed-over-usd162-million-ai-server-smuggling-conspiracy-embattled-firm-faces-fines-up-to-twice-the-alleged-fraud-proceeds",
-          "source": "Tom's Hardware"
         }
       ],
       "notes": "",
       "source": "seed",
       "score": 3,
       "priority": true,
-      "last_news": "2026-12-29",
-      "news_digest": "近期动态：2026-12-29 恒指午间休盘涨0.98%，恒生科技指数涨1.57%——36氪获悉，恒指午间休盘涨0.98%，恒生科技指数涨1.57%；CPO、英伟达产业链领涨，东山精密、联想集团涨超8%，中；2026-12-29 火线评论｜[回眸与展望] AI焦虑全线蔓延 科技双刃威力初显——科技公司在“不敢慢了”和“害怕错过”中全力拼杀，模型突破开始反噬，灰黑产和裁员潮中，AI已入无主之地 当地时间2026年；2026-12-29 美国制裁的爱尔兰 Kinahan 卡特尔涉嫌贿赂 Nvidia 高级员工，以获得中东供应链的人工智能芯片——英伟达的中东供应链可能已被基纳汉卡特尔渗透，据称一名高级员工已被贿赂以换取奖金。综合信号：扩产、新进供应链、合作签约"
+      "last_news": "2026-12-30",
+      "news_digest": "近期动态：2026-12-30 Elon Musk denies that SpaceXSI gets discounts from Nvidia on AI hardware — ‘We’re paying the same price as everyone else’, says CEO, but doesn't address other possible perks——SpaceXSI CEO Elon Musk has denied that his company receives ；2026-12-30 Free tool unlocks disabled CUDA cores on RTX 40-series GPUs without a VBIOS flash——Modders are enabling disabled CUDA cores on Nvidia GeForce R；2026-12-29 恒指午间休盘涨0.98%，恒生科技指数涨1.57%——36氪获悉，恒指午间休盘涨0.98%，恒生科技指数涨1.57%；CPO、英伟达产业链领涨，东山精密、联想集团涨超8%，中。综合信号：扩产、新进供应链、合作签约"
     },
     {
       "id": "苹果",
@@ -144,6 +144,13 @@
         "订单爆发小资本": false
       },
       "news_hits": [
+        {
+          "date": "2026-12-30",
+          "title": "早盘收盘，国内期货主力合约跌多涨少，液化石油气（LPG）跌超4%，沪锡跌近4%，钯跌超3%，甲醇、聚乙烯、沪铝、聚丙烯、SC原油跌超2%。涨幅方面，焦煤、聚氯乙烯...",
+          "desc": "早盘收盘，国内期货主力合约跌多涨少，液化石油气（LPG）跌超4%，沪锡跌近4%，钯跌超3%，甲醇、聚乙烯、沪铝、聚丙烯、SC原油跌超2%。涨幅方面，焦煤、聚氯乙烯（PVC）、氧化铝、锰硅涨超1%，棉纱",
+          "link": "https://flash.jin10.com/detail/20261230113038644800",
+          "source": "金十数据"
+        },
         {
           "date": "2026-12-29",
           "title": "Galaxy S27 Ultra 和 iPhone 20 Pro Max 对比，博主喊话三星效仿苹果跟进四曲面设计",
@@ -171,21 +178,14 @@
           "desc": "IT之家 12 月 27 日消息，长期关注国内手机市场份额的数码博主 @RD观测 昨日发文，曝光了苹果 iPhone Duo 折叠屏手机的最新销量数据， 截至 2026 年第 50 周（12 月 7 ",
           "link": "https://www.ithome.com/1/048/016.htm",
           "source": "IT之家"
-        },
-        {
-          "date": "2026-12-26",
-          "title": "终于接住流量的苹果糖，开始“反噬”了？｜饮食",
-          "desc": "当一款食物只因流量而火时，势必有新的流量将其取代，已经有一些网友在品尝后表示不会复购这种杯装苹果糖，这也是为什么网红食物最终沦为月抛产品 秋冬仪式感总少不了糖葫芦身影，超长名字“咒语版”糖葫芦位居流量",
-          "link": "https://mini.caixin.com/2026-12-26/102519127.html",
-          "source": "财新"
         }
       ],
       "notes": "",
       "source": "watchlist",
       "score": 2,
       "priority": true,
-      "last_news": "2026-12-29",
-      "news_digest": "近期动态：2026-12-29 Galaxy S27 Ultra 和 iPhone 20 Pro Max 对比，博主喊话三星效仿苹果跟进四曲面设计——IT之家 12 月 29 日消息，数码博主 @i冰宇宙 今天（12 月 29 日）发布微博，分享了一张渲染图，展示了三星；2026-12-28 天上掉下近万美元苹果手机：美国男子接连收到未订购的 iPhone 18 Pro，已攒够 8 台却退不掉——IT之家 12 月 28 日消息，据 PhoneArena 报道，一名美国 AT&amp;T 用户 ecnalubman；2026-12-28 仍在铺路：开发者放出微软 Surface Duo 2 刷苹果 iOS 27 脚本——IT之家 12 月 28 日消息，博主 @none25smu 现已放出了微软 Surface Duo 2 刷苹果 iOS。综合信号：扩产、合作签约"
+      "last_news": "2026-12-30",
+      "news_digest": "近期动态：2026-12-30 早盘收盘，国内期货主力合约跌多涨少，液化石油气（LPG）跌超4%，沪锡跌近4%，钯跌超3%，甲醇、聚乙烯、沪铝、聚丙烯、SC原油跌超2%。涨幅方面，焦煤、聚氯乙烯...——早盘收盘，国内期货主力合约跌多涨少，液化石油气（LPG）跌超4%，沪锡跌近4%，钯跌超3%，甲醇、聚乙烯、沪铝、聚丙烯、；2026-12-29 Galaxy S27 Ultra 和 iPhone 20 Pro Max 对比，博主喊话三星效仿苹果跟进四曲面设计——IT之家 12 月 29 日消息，数码博主 @i冰宇宙 今天（12 月 29 日）发布微博，分享了一张渲染图，展示了三星；2026-12-28 天上掉下近万美元苹果手机：美国男子接连收到未订购的 iPhone 18 Pro，已攒够 8 台却退不掉——IT之家 12 月 28 日消息，据 PhoneArena 报道，一名美国 AT&amp;T 用户 ecnalubman。综合信号：扩产、合作签约"
     },
     {
       "id": "SK海力士",
@@ -204,6 +204,13 @@
         "订单爆发小资本": false
       },
       "news_hits": [
+        {
+          "date": "2026-12-30",
+          "title": "金十数据整理：每日存储市场要闻速递（2026-12-30）",
+          "desc": "1. 机构：预估明年一季度DRAM合约价涨幅收敛，NAND Flash转为下跌。 2. 三星、SK海力士据传调整NAND投资，重心转向现有产线升级。 3. 摩尔线程发布新旗舰GPU，显存容量与带宽升级",
+          "link": "https://flash.jin10.com/detail/20261230110539596800",
+          "source": "金十数据"
+        },
         {
           "date": "2026-12-29",
           "title": "SK 海力士比三星公布的 3 月份目标提前几个月开始 HBM4E 量产",
@@ -231,21 +238,14 @@
           "desc": "SK海力士12月27日宣布，公司已完成面向AI的下一代超高性能DRAM新产品HBM4E的开发，并提前开始量产。该产品较上一代HBM4，性能和能效均实现全面提升。其引脚速率达16Gbps以上，实现了业界",
           "link": "https://www.36kr.com/newsflashes/4129752780072456",
           "source": "36氪快讯"
-        },
-        {
-          "date": "2026-12-26",
-          "title": "三星电子、SK海力士2027年绩效奖金预计超3000亿元 人均超250万元",
-          "desc": "两家企业预计发放的绩效奖金总额较2026年增长近7.5倍 当地时间2026年12月16日，韩国首尔，位于瑞草区的三星电子办公楼。韩国央行预计，三星电子半导体部门2027年发放的绩效奖金总额将达到39.",
-          "link": "https://www.caixin.com/2026-12-26/102519122.html",
-          "source": "财新"
         }
       ],
       "notes": "",
       "source": "seed",
       "score": 2,
       "priority": true,
-      "last_news": "2026-12-29",
-      "news_digest": "近期动态：2026-12-29 SK 海力士比三星公布的 3 月份目标提前几个月开始 HBM4E 量产——SK 海力士已开始批量生产用于 AI 芯片的 8 高 32GB HBM4E 内存，比三星公布的 3 月份目标还要早。；2026-12-28 【市场动态】SK海力士提前量产HBM4E AI内存竞争日趋升温——扩大这种高带宽内存的产量，将有助于SK海力士满足人工智能(AI)加速器制造商日益增长的需求，并应对最大竞争对手三星电子的；2026-12-28 T早报｜特朗普改口称将不签署、亦不否决出口管制措施；黑客借助AI攻击多家银企直联支付账户；国家数据局将加快支持合法获取的数据用于AI训练和推理——推荐：SK海力士提前量产HBM4E；三星电子、SK海力士人均年终奖超250万元；比亚迪追加投资地平线 【财新网】 特朗普。综合信号：扩产、合作签约"
+      "last_news": "2026-12-30",
+      "news_digest": "近期动态：2026-12-30 金十数据整理：每日存储市场要闻速递（2026-12-30）——1. 机构：预估明年一季度DRAM合约价涨幅收敛，NAND Flash转为下跌。 2. 三星、SK海力士据传调整NAND；2026-12-29 SK 海力士比三星公布的 3 月份目标提前几个月开始 HBM4E 量产——SK 海力士已开始批量生产用于 AI 芯片的 8 高 32GB HBM4E 内存，比三星公布的 3 月份目标还要早。；2026-12-28 【市场动态】SK海力士提前量产HBM4E AI内存竞争日趋升温——扩大这种高带宽内存的产量，将有助于SK海力士满足人工智能(AI)加速器制造商日益增长的需求，并应对最大竞争对手三星电子的。综合信号：扩产、合作签约"
     },
     {
       "id": "美光科技",
@@ -328,6 +328,13 @@
       },
       "news_hits": [
         {
+          "date": "2026-12-30",
+          "title": "七彩虹 1kg 轻薄本源 Air 14 Pro 开卖：搭载 Ultra 7 256V，6299 元起",
+          "desc": "IT之家 12 月 30 日消息，七彩虹 (Colorful) 此前上架的源 Air 14 Pro 轻薄笔记本电脑现已正式开售。其基于英特尔酷睿 Ultra 7 处理器 256V，集成 16GB 内存",
+          "link": "https://www.ithome.com/1/049/481.htm",
+          "source": "IT之家"
+        },
+        {
           "date": "2026-12-29",
           "title": "华擎在 CES 2027 之前展示新款英特尔 Z990 主板和其他 PC 组件",
           "desc": "华擎的先睹为快让我们对 CES 2027 有很多期待。从 PCIe 插槽上方配备 M.2 插槽的新型 Z990 主板到 3,000W 的超大电源，n",
@@ -354,21 +361,14 @@
           "desc": "使用预装的 ABS Kaze II Mini Aqua 游戏电脑，可节省 400 美元，并免去组装自己电脑的麻烦。 Snag 260K、32GB RAM、1TB M.2 SSD 和 RTX 5060 ",
           "link": "https://www.tomshardware.com/pc-components/save-usd400-on-an-rtx-5060-ti-16gb-prebuilt-gaming-pc-complete-liquid-cooled-micro-atx-rig-with-32gb-ddr5-1tb-ssd-and-20-core-intel-core-ultra-7-260k",
           "source": "Tom's Hardware"
-        },
-        {
-          "date": "2026-12-26",
-          "title": "UNITCOM 饭山 PC 集成折叠支架游戏本配置上新，换装 AMD 锐龙 AI 7 450 处理器",
-          "desc": "IT之家 12 月 26 日消息，继今年 9 月发布的 英特尔酷睿 Ultra 9 处理器 185H 款 后，日本企业 UNITCOM 在年末的 12 月 24 日再次通过旗下 iiyama PC（饭",
-          "link": "https://www.ithome.com/1/047/806.htm",
-          "source": "IT之家"
         }
       ],
       "notes": "",
       "source": "watchlist",
       "score": 1,
       "priority": false,
-      "last_news": "2026-12-29",
-      "news_digest": "近期动态：2026-12-29 华擎在 CES 2027 之前展示新款英特尔 Z990 主板和其他 PC 组件——华擎的先睹为快让我们对 CES 2027 有很多期待。从 PCIe 插槽上方配备 M.2 插槽的新型 Z990 主板到 ；2026-12-29 英国早期上市的英特尔 144MB 缓存 Nova Lake BFC CPU 价格为 500 至 713 美元——一家英国零售商公布了新款英特尔 Nova Lake BFC 芯片的定价，但准确性和可用性仍存在疑问。；2026-12-28 改装者打破了 Windows 11 “牢不可破”的 CPU 要求——WinPOPBit 1.1 修补了 Windows 11，通过模拟 AMD 的 Athlon 64 和英特尔的 Core。综合信号：扩产"
+      "last_news": "2026-12-30",
+      "news_digest": "近期动态：2026-12-30 七彩虹 1kg 轻薄本源 Air 14 Pro 开卖：搭载 Ultra 7 256V，6299 元起——IT之家 12 月 30 日消息，七彩虹 (Colorful) 此前上架的源 Air 14 Pro 轻薄笔记本电脑现已正；2026-12-29 华擎在 CES 2027 之前展示新款英特尔 Z990 主板和其他 PC 组件——华擎的先睹为快让我们对 CES 2027 有很多期待。从 PCIe 插槽上方配备 M.2 插槽的新型 Z990 主板到 ；2026-12-29 英国早期上市的英特尔 144MB 缓存 Nova Lake BFC CPU 价格为 500 至 713 美元——一家英国零售商公布了新款英特尔 Nova Lake BFC 芯片的定价，但准确性和可用性仍存在疑问。。综合信号：扩产"
     },
     {
       "id": "华为",
@@ -387,6 +387,20 @@
         "订单爆发小资本": false
       },
       "news_hits": [
+        {
+          "date": "2026-12-30",
+          "title": "华为轮值董事长徐直军：供应决定格局，我们要与供应商共建高质量、有竞争力的健康产业链",
+          "desc": "36氪获悉，华为轮值董事长徐直军发表2027年新年致辞其中提到，供应决定格局，我们要与供应商共建高质量、有竞争力的健康产业链。全球AI关键供应资源争夺进入白热化，地缘政治的不确定性导致半导体先进制程、",
+          "link": "https://www.36kr.com/newsflashes/4134102352864770",
+          "source": "36氪快讯"
+        },
+        {
+          "date": "2026-12-30",
+          "title": "华为轮值董事长徐直军：把有限资源投入到构筑AI工厂竞争力、解决供应瓶颈、抓住算力基础设施建设的机会上来",
+          "desc": "36氪获悉，华为轮值董事长徐直军发表2027年新年致辞其中提到，把有限资源投入到构筑AI工厂竞争力、解决供应瓶颈、抓住算力基础设施建设的机会上来。同时，各产业都要面向AI时代提升竞争力，抓住智能化机会",
+          "link": "https://www.36kr.com/newsflashes/4134097351796485",
+          "source": "36氪快讯"
+        },
         {
           "date": "2026-12-29",
           "title": "WIPO 公布华为全新车型外观设计专利，或为鸿蒙智行尊界首款旗舰 SUV",
@@ -407,28 +421,120 @@
           "desc": "IT之家 12 月 25 日消息，由科技日报社主办、部分两院院士和媒体负责人共同评选的 2026 年国内、国际十大科技新闻，于昨天（24 日）正式揭晓。 据IT之家了解， 入选的 2026 年国内十大",
           "link": "https://www.ithome.com/1/047/300.htm",
           "source": "IT之家"
-        },
-        {
-          "date": "2026-12-23",
-          "title": "1499 元，华为 FreeClip 2 典藏版耳夹耳机全新配色“晨曦金”预售",
-          "desc": "IT之家 12 月 23 日消息，@华为终端 官微宣布，华为 FreeClip 2 典藏版耳夹耳机的全新配色“晨曦金”，于 12 月 23 日 10:08 正式开启预售，价格为 1499 元。根据介绍",
-          "link": "https://www.ithome.com/1/046/078.htm",
-          "source": "IT之家"
-        },
-        {
-          "date": "2026-12-21",
-          "title": "A股华为算力概念震荡反弹，浙大网新涨停，彩讯股份、云天励飞、华宇软件、天源迪科、云鼎科技、常山北明跟涨。",
-          "desc": "A股华为算力概念震荡反弹，浙大网新涨停，彩讯股份、云天励飞、华宇软件、天源迪科、云鼎科技、常山北明跟涨。",
-          "link": "#",
-          "source": "金十数据"
         }
       ],
       "notes": "",
       "source": "seed",
       "score": 1,
       "priority": false,
-      "last_news": "2026-12-29",
-      "news_digest": "近期动态：2026-12-29 WIPO 公布华为全新车型外观设计专利，或为鸿蒙智行尊界首款旗舰 SUV——IT之家 12 月 29 日消息，当地时间 12 月 25 日，华为技术有限公司申请的“汽车及汽车部件”专利获世界知识产；2026-12-29 华为的专利提出了一条无需 EUV 即可实现 1.4 纳米级芯片互连的规避制裁之路——华为可以使用 6X 多重图案化和浸入式 DUV 扫描仪来开发类似 1.4nm 级的节点，而无需 EUV 光刻。可以用干式；2026-12-25 2026 年国内十大科技新闻揭晓：华为“韬定律”、两位中国数学家获菲尔兹奖等入选——IT之家 12 月 25 日消息，由科技日报社主办、部分两院院士和媒体负责人共同评选的 2026 年国内、国际十大科技新。综合信号：合作签约"
+      "last_news": "2026-12-30",
+      "news_digest": "近期动态：2026-12-30 华为轮值董事长徐直军：供应决定格局，我们要与供应商共建高质量、有竞争力的健康产业链——36氪获悉，华为轮值董事长徐直军发表2027年新年致辞其中提到，供应决定格局，我们要与供应商共建高质量、有竞争力的健康产；2026-12-30 华为轮值董事长徐直军：把有限资源投入到构筑AI工厂竞争力、解决供应瓶颈、抓住算力基础设施建设的机会上来——36氪获悉，华为轮值董事长徐直军发表2027年新年致辞其中提到，把有限资源投入到构筑AI工厂竞争力、解决供应瓶颈、抓住算；2026-12-29 WIPO 公布华为全新车型外观设计专利，或为鸿蒙智行尊界首款旗舰 SUV——IT之家 12 月 29 日消息，当地时间 12 月 25 日，华为技术有限公司申请的“汽车及汽车部件”专利获世界知识产。综合信号：合作签约"
+    },
+    {
+      "id": "三星电子",
+      "name": "三星电子",
+      "pool": "存储模组",
+      "profile": {
+        "主营": "存储/终端 原厂",
+        "适配场景": "观察：原厂价格与产能动向"
+      },
+      "signals": {
+        "扩产": true,
+        "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [
+        {
+          "date": "2026-12-30",
+          "title": "三星电子预览 CES 2027 显示器阵容：57\" DUHD 时隔 4 年迎更新",
+          "desc": "IT之家 12 月 30 日消息，三星电子韩国当地时间今日预览了 CES 2027 显示器新品阵容。除此前在 Gamescom 2026 科隆游戏展上展出的 多款产品 外，还有一系列新规格型号也将亮相",
+          "link": "https://www.ithome.com/1/049/471.htm",
+          "source": "IT之家"
+        },
+        {
+          "date": "2026-12-25",
+          "title": "三星电子Exynos 2700处理器已量产，NPU能效最高提升50%",
+          "desc": "三星电子披露新一代移动AP Exynos 2700详细规格并已量产。该产品采用第二代2nm GAA工艺，通过重新设计AP与DRAM封装布局改善散热、提升AI性能与能效。NPU通过改进内部存储架构和数据",
+          "link": "https://www.36kr.com/newsflashes/4127047241914880",
+          "source": "36氪快讯"
+        },
+        {
+          "date": "2026-12-25",
+          "title": "第二代 2nm GAA 工艺：三星电子披露 Exynos 2700 处理器已量产，换装双 4.24GHz 核心、NPU 能效暴涨 50%",
+          "desc": "IT之家 12 月 25 日消息，据韩媒 The Elec 报道，三星电子现已在其网站披露新一代移动应用处理器（AP）Exynos 2700 的详细规格，该产品主要通过重新设计 AP 与 DRAM 的",
+          "link": "https://www.ithome.com/1/047/304.htm",
+          "source": "IT之家"
+        },
+        {
+          "date": "2026-12-24",
+          "title": "三星半导体员工在 2026 年下半年获得基本工资 100% 的奖金以及 34 万美元的奖金",
+          "desc": "三星电子将在 2026 年下半年向半导体员工支付高达基本工资 100% 的绩效奖金。",
+          "link": "https://www.tomshardware.com/tech-industry/semiconductors/samsungs-semiconductor-employees-get-a-100-percent-bonus-on-base-salary-for-h2-2026-alongside-usd340-000-payouts-previous-bonus-payouts-reduced-productivity-in-other-samsung-electronics-divisions",
+          "source": "Tom's Hardware"
+        },
+        {
+          "date": "2026-12-17",
+          "title": "三星拟在德克萨斯州半导体业务追加近960亿美元投资",
+          "desc": "三星电子公司宣布，计划在美国德克萨斯州的半导体业务上追加近960亿美元的投资，其中包括新建三座芯片制造工厂。此项投资计划将使这家韩国科技巨头在德克萨斯州的半导体投资总额达到1330亿美元，远高于此前宣",
+          "link": "https://www.36kr.com/newsflashes/4115676339209984",
+          "source": "36氪快讯"
+        }
+      ],
+      "notes": "",
+      "source": "seed",
+      "score": 1,
+      "priority": false,
+      "last_news": "2026-12-30",
+      "news_digest": "近期动态：2026-12-30 三星电子预览 CES 2027 显示器阵容：57\" DUHD 时隔 4 年迎更新——IT之家 12 月 30 日消息，三星电子韩国当地时间今日预览了 CES 2027 显示器新品阵容。除此前在 Games；2026-12-25 三星电子Exynos 2700处理器已量产，NPU能效最高提升50%——三星电子披露新一代移动AP Exynos 2700详细规格并已量产。该产品采用第二代2nm GAA工艺，通过重新设计AP；2026-12-25 第二代 2nm GAA 工艺：三星电子披露 Exynos 2700 处理器已量产，换装双 4.24GHz 核心、NPU 能效暴涨 50%——IT之家 12 月 25 日消息，据韩媒 The Elec 报道，三星电子现已在其网站披露新一代移动应用处理器（AP）E。综合信号：扩产"
+    },
+    {
+      "id": "铠侠",
+      "name": "铠侠",
+      "pool": "存储模组",
+      "profile": {
+        "主营": "NAND 原厂",
+        "适配场景": "观察：原厂价格与产能动向"
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [
+        {
+          "date": "2026-12-30",
+          "title": "Kioxia Exceria G3 4TB SSD review: PCIe 5.0 Speed, QLC Limits",
+          "desc": "Kioxia’s Exceria G3 brings PCIe 5.0 speeds to the value end of the market and our ample 4TB sample p",
+          "link": "https://www.tomshardware.com/pc-components/ssds/kioxia-exceria-g3-4tb-ssd-review",
+          "source": "Tom's Hardware"
+        },
+        {
+          "date": "2026-12-24",
+          "title": "Kioxia 正在教授现成 SSD 在轨道上在高达 150°C 的温度下进行自我修复",
+          "desc": "Kioxia 赢得了 JAXA 的资助，用于开发 SSD 固件，该固件利用近地轨道的高温来恢复磨损的闪存。",
+          "link": "https://www.tomshardware.com/pc-components/ssds/kioxia-is-teaching-off-the-shelf-ssds-to-self-heal-at-up-to-150-c-in-orbit-japan-backed-project-targets-orbiting-data-centers-and-cosmic-ray-resilience",
+          "source": "Tom's Hardware"
+        },
+        {
+          "date": "2026-12-22",
+          "title": "Kioxia 将以约 1.86 亿美元以上收购东芝的菲律宾企业级 SSD 组装业务",
+          "desc": "Kioxia 将收购东芝在菲律宾组装数据中心和企业 SSD 的业务。",
+          "link": "https://www.tomshardware.com/pc-components/ssds/kioxia-to-buy-the-toshiba-business-that-assembles-its-data-center-ssds-as-ai-demand-grows-toshiba-keeps-hard-drives-and-aims-to-nearly-double-production-capacity",
+          "source": "Tom's Hardware"
+        }
+      ],
+      "notes": "",
+      "source": "seed",
+      "score": 0,
+      "priority": false,
+      "last_news": "2026-12-30",
+      "news_digest": "近期动态：2026-12-30 Kioxia Exceria G3 4TB SSD review: PCIe 5.0 Speed, QLC Limits——Kioxia’s Exceria G3 brings PCIe 5.0 speeds to the value end ；2026-12-24 Kioxia 正在教授现成 SSD 在轨道上在高达 150°C 的温度下进行自我修复——Kioxia 赢得了 JAXA 的资助，用于开发 SSD 固件，该固件利用近地轨道的高温来恢复磨损的闪存。；2026-12-22 Kioxia 将以约 1.86 亿美元以上收购东芝的菲律宾企业级 SSD 组装业务——Kioxia 将收购东芝在菲律宾组装数据中心和企业 SSD 的业务。"
     },
     {
       "id": "三星电机",
@@ -513,66 +619,6 @@
       "priority": false,
       "last_news": "2026-12-26",
       "news_digest": "近期动态：2026-12-26 《GTA 6》非官方 PC 项目迎来路径追踪技术：性能损耗约 40%，RTX 3060 Ti 仅 16～17 帧——IT之家 12 月 26 日消息，第三方开发者 noasden 宣布为《GTA 6》的非官方 PC 移植版本 VODKA；2026-12-21 功耗 320W：微星推出 GeForce RTX 3070 Ti VENTUS 3X Plus 8G (OC) 显卡——IT之家 12 月 21 日消息，微星 (MSI) 近期推出了 GeForce RTX 3070 Ti VENTUS 3；2026-12-18 “经典”回归：耕升推出 GeForce RTX 3070 Ti 追风 X3 OC 显卡——IT之家 12 月 18 日消息，耕升 (Gainward) 现已在电商平台上架 GeForce RTX 3070 Ti"
-    },
-    {
-      "id": "三星电子",
-      "name": "三星电子",
-      "pool": "存储模组",
-      "profile": {
-        "主营": "存储/终端 原厂",
-        "适配场景": "观察：原厂价格与产能动向"
-      },
-      "signals": {
-        "扩产": true,
-        "新进供应链": false,
-        "合作签约": false,
-        "备货囤货": false,
-        "账期拉长": false,
-        "订单爆发小资本": false
-      },
-      "news_hits": [
-        {
-          "date": "2026-12-25",
-          "title": "三星电子Exynos 2700处理器已量产，NPU能效最高提升50%",
-          "desc": "三星电子披露新一代移动AP Exynos 2700详细规格并已量产。该产品采用第二代2nm GAA工艺，通过重新设计AP与DRAM封装布局改善散热、提升AI性能与能效。NPU通过改进内部存储架构和数据",
-          "link": "https://www.36kr.com/newsflashes/4127047241914880",
-          "source": "36氪快讯"
-        },
-        {
-          "date": "2026-12-25",
-          "title": "第二代 2nm GAA 工艺：三星电子披露 Exynos 2700 处理器已量产，换装双 4.24GHz 核心、NPU 能效暴涨 50%",
-          "desc": "IT之家 12 月 25 日消息，据韩媒 The Elec 报道，三星电子现已在其网站披露新一代移动应用处理器（AP）Exynos 2700 的详细规格，该产品主要通过重新设计 AP 与 DRAM 的",
-          "link": "https://www.ithome.com/1/047/304.htm",
-          "source": "IT之家"
-        },
-        {
-          "date": "2026-12-24",
-          "title": "三星半导体员工在 2026 年下半年获得基本工资 100% 的奖金以及 34 万美元的奖金",
-          "desc": "三星电子将在 2026 年下半年向半导体员工支付高达基本工资 100% 的绩效奖金。",
-          "link": "https://www.tomshardware.com/tech-industry/semiconductors/samsungs-semiconductor-employees-get-a-100-percent-bonus-on-base-salary-for-h2-2026-alongside-usd340-000-payouts-previous-bonus-payouts-reduced-productivity-in-other-samsung-electronics-divisions",
-          "source": "Tom's Hardware"
-        },
-        {
-          "date": "2026-12-17",
-          "title": "三星拟在德克萨斯州半导体业务追加近960亿美元投资",
-          "desc": "三星电子公司宣布，计划在美国德克萨斯州的半导体业务上追加近960亿美元的投资，其中包括新建三座芯片制造工厂。此项投资计划将使这家韩国科技巨头在德克萨斯州的半导体投资总额达到1330亿美元，远高于此前宣",
-          "link": "https://www.36kr.com/newsflashes/4115676339209984",
-          "source": "36氪快讯"
-        },
-        {
-          "date": "2026-12-13",
-          "title": "三星电子李在镕之女入职谷歌担任数据科学家",
-          "desc": "据报道，三星电子会长李在镕之女李沅珠于本周初入职，在加州山景城的谷歌总部担任数据科学家。 报道称，她今年夏天从芝加哥大学数据科学专业毕业，此前曾在美国芯片企业高通实习。 谷歌既是三星电子重要的商业伙伴",
-          "link": "https://www.36kr.com/newsflashes/4110233595627012",
-          "source": "36氪快讯"
-        }
-      ],
-      "notes": "",
-      "source": "seed",
-      "score": 1,
-      "priority": false,
-      "last_news": "2026-12-25",
-      "news_digest": "近期动态：2026-12-25 三星电子Exynos 2700处理器已量产，NPU能效最高提升50%——三星电子披露新一代移动AP Exynos 2700详细规格并已量产。该产品采用第二代2nm GAA工艺，通过重新设计AP；2026-12-25 第二代 2nm GAA 工艺：三星电子披露 Exynos 2700 处理器已量产，换装双 4.24GHz 核心、NPU 能效暴涨 50%——IT之家 12 月 25 日消息，据韩媒 The Elec 报道，三星电子现已在其网站披露新一代移动应用处理器（AP）E；2026-12-24 三星半导体员工在 2026 年下半年获得基本工资 100% 的奖金以及 34 万美元的奖金——三星电子将在 2026 年下半年向半导体员工支付高达基本工资 100% 的绩效奖金。。综合信号：扩产"
     },
     {
       "id": "人工智能科技",
@@ -676,45 +722,6 @@
       "priority": false,
       "last_news": "2026-12-24",
       "news_digest": "近期动态：2026-12-24 兆易创新发布NORD工艺SPI NOR Flash新品——36氪获悉，兆易创新宣布推出全新NORD工艺的GD25QxxM与GD25WQxxM系列SPI NOR Flash。其中，。综合信号：扩产"
-    },
-    {
-      "id": "铠侠",
-      "name": "铠侠",
-      "pool": "存储模组",
-      "profile": {
-        "主营": "NAND 原厂",
-        "适配场景": "观察：原厂价格与产能动向"
-      },
-      "signals": {
-        "扩产": false,
-        "新进供应链": false,
-        "合作签约": false,
-        "备货囤货": false,
-        "账期拉长": false,
-        "订单爆发小资本": false
-      },
-      "news_hits": [
-        {
-          "date": "2026-12-24",
-          "title": "Kioxia 正在教授现成 SSD 在轨道上在高达 150°C 的温度下进行自我修复",
-          "desc": "Kioxia 赢得了 JAXA 的资助，用于开发 SSD 固件，该固件利用近地轨道的高温来恢复磨损的闪存。",
-          "link": "https://www.tomshardware.com/pc-components/ssds/kioxia-is-teaching-off-the-shelf-ssds-to-self-heal-at-up-to-150-c-in-orbit-japan-backed-project-targets-orbiting-data-centers-and-cosmic-ray-resilience",
-          "source": "Tom's Hardware"
-        },
-        {
-          "date": "2026-12-22",
-          "title": "Kioxia 将以约 1.86 亿美元以上收购东芝的菲律宾企业级 SSD 组装业务",
-          "desc": "Kioxia 将收购东芝在菲律宾组装数据中心和企业 SSD 的业务。",
-          "link": "https://www.tomshardware.com/pc-components/ssds/kioxia-to-buy-the-toshiba-business-that-assembles-its-data-center-ssds-as-ai-demand-grows-toshiba-keeps-hard-drives-and-aims-to-nearly-double-production-capacity",
-          "source": "Tom's Hardware"
-        }
-      ],
-      "notes": "",
-      "source": "seed",
-      "score": 0,
-      "priority": false,
-      "last_news": "2026-12-24",
-      "news_digest": "近期动态：2026-12-24 Kioxia 正在教授现成 SSD 在轨道上在高达 150°C 的温度下进行自我修复——Kioxia 赢得了 JAXA 的资助，用于开发 SSD 固件，该固件利用近地轨道的高温来恢复磨损的闪存。；2026-12-22 Kioxia 将以约 1.86 亿美元以上收购东芝的菲律宾企业级 SSD 组装业务——Kioxia 将收购东芝在菲律宾组装数据中心和企业 SSD 的业务。"
     },
     {
       "id": "江波龙",
