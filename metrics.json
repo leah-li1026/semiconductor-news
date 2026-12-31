@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30 03:35",
+  "generated_at": "2026-12-31 03:45",
   "window_labels": {
     "d1": "较昨日",
     "d7": "较上周",
@@ -2353,28 +2353,28 @@
   ],
   "highlights": [
     {
-      "title": "美国制裁的爱尔兰 Kinahan 卡特尔涉嫌贿赂 Nvidia 高级员工，以获得中东供应链的人工智能芯片",
-      "desc": "英伟达的中东供应链可能已被基纳汉卡特尔渗透，据称一名高级员工已被贿赂以换取奖金",
+      "title": "美国宣布对铜进口加征关税后，铜价大幅飙升",
+      "desc": "金十数据12月31日讯，美国宣布自1月1日起对精炼铜进口征收15%的关税后，铜价大幅上涨。伦敦金属交易所（LME）铜价一度上涨8.1%，至每吨12,974.50美元，随后回吐部分涨",
       "tag": "政策",
       "kind": "news",
-      "link": "https://www.tomshardware.com/tech-industry/big-tech/u-s-sanctioned-irish-kinahan-cartel-allegedly-bribed-senior-nvidia-employee-for-ai-chips-for-middle-eastern-supply-chain-report-cites-usd100-000-cash-payment-perks-and-fixer-photo",
-      "source": "Tom's Hardware"
+      "link": "https://flash.jin10.com/detail/20261231112222148800",
+      "source": "金十数据"
     },
     {
-      "title": "华为的专利提出了一条无需 EUV 即可实现 1.4 纳米级芯片互连的规避制裁之路",
-      "desc": "华为可以使用 6X 多重图案化和浸入式 DUV 扫描仪来开发类似 1.4nm 级的节点，而无需 EUV 光刻。可以用干式 ArF 扫描仪做同样的事情",
-      "tag": "政策",
+      "title": "韩媒称苹果接受三星电子提价，手机内存供货价上调约30%",
+      "desc": "据韩国《首尔经济日报》援引市场调研机构群智咨询的消息，三星电子要求将供应苹果的移动DRAM价格上调约30%。该机构还称，苹果已接受涨价。报道指出，主要存储芯片厂商将更多产能转向利润",
+      "tag": "涨价",
       "kind": "news",
-      "link": "https://www.tomshardware.com/tech-industry/semiconductors/huaweis-patent-suggests-a-sanctions-swerving-path-to-1-4nm-class-chip-interconnects-without-euv-even-dry-duv-scanners-could-theoretically-do-the-job-though-overlay-limits-and-yields-loom-large",
-      "source": "Tom's Hardware"
+      "link": "https://www.36kr.com/newsflashes/4135528765908744",
+      "source": "36氪快讯"
     },
     {
-      "title": "SK 海力士比三星公布的 3 月份目标提前几个月开始 HBM4E 量产",
-      "desc": "SK 海力士已开始批量生产用于 AI 芯片的 8 高 32GB HBM4E 内存，比三星公布的 3 月份目标还要早。",
+      "title": "思特威推出 6800 万像素 1:1 方形手机 CMOS 传感器，明年 Q2 量产",
+      "desc": "IT之家 12 月 31 日消息，思特威今日推出 6800 万像素 1:1 方形手机应用 CMOS 图像传感器 SC612HS，目前已接受送样， 将于 2027 年第二季度实现量产",
       "tag": "扩产",
       "kind": "news",
-      "link": "https://www.tomshardware.com/pc-components/dram/sk-hynix-starts-hbm4e-mass-production-months-ahead-of-samsungs-reported-march-target-32gb-stacks-use-eight-dram-dies-instead-of-12-as-ai-chipmakers-chase-supply",
-      "source": "Tom's Hardware"
+      "link": "https://www.ithome.com/1/050/148.htm",
+      "source": "IT之家"
     },
     {
       "title": "PCIe4.0 1TB 较上月涨64.6%（对比 09-28）",

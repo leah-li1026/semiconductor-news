@@ -1,6 +1,189 @@
 {
-  "updated_at": "2026-12-30 03:34",
+  "updated_at": "2026-12-31 03:44",
   "companies": [
+    {
+      "id": "英伟达",
+      "name": "英伟达",
+      "pool": "存储模组",
+      "profile": {
+        "主营": "AI GPU 龙头",
+        "适配场景": "观察：AI 需求与供应链动向"
+      },
+      "signals": {
+        "扩产": true,
+        "新进供应链": true,
+        "合作签约": true,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [
+        {
+          "date": "2026-12-31",
+          "title": "中国芯片走私者一边建立合法的数据中心业务，一边出售价值 4 亿美元的被禁 Nvidia 芯片",
+          "desc": "芯片走私与合法业务的交叉凸显了美国出口管制面临的复杂性。",
+          "link": "https://www.tomshardware.com/tech-industry/policy/chinese-chip-smuggler-builds-legitimate-data-center-business-while-selling-usd400-million-worth-of-banned-b200-chips-increasingly-common-scheme-gives-front-companies-financing-and-political-backing-to-buy-substantial-quantity-of-ai-chips",
+          "source": "Tom's Hardware"
+        },
+        {
+          "date": "2026-12-31",
+          "title": "免费工具为 Nvidia RTX 20 系列和 16 系列卡提供了 Nvidia 从未提供过的可调整大小 BAR 支持 - RTX 2070 用户报告在驱动程序调整后，《死亡空间》重制版中的 FPS 提高了 17%",
+          "desc": "Scorpion 的 Rebar 可通过 U 盘在 Nvidia GeForce RTX 20 和 GTX 16 系列显卡上启用可调整大小的 BAR，无需 BIOS 闪存。",
+          "link": "https://www.tomshardware.com/pc-components/gpus/free-tool-gives-nvidia-rtx-20-series-and-16-series-cards-the-resizable-bar-support-nvidia-never-did-rtx-2070-owner-reports-17-percent-higher-fps-in-dead-space-remake-after-driver-tweaks",
+          "source": "Tom's Hardware"
+        },
+        {
+          "date": "2026-12-31",
+          "title": "RTX 4080/5080 实测：开源 Linux 驱动跑出英伟达官方 60% 性能",
+          "desc": "IT之家 12 月 31 日消息，科技媒体 phoronix 昨日（12 月 30 日）发布博文，通过最新基准测试，发现在 Linux 平台上， 开源英伟达（NVIDIA）驱动已缩短性能差距，已达到官",
+          "link": "https://www.ithome.com/1/050/175.htm",
+          "source": "IT之家"
+        },
+        {
+          "date": "2026-12-30",
+          "title": "Elon Musk denies that SpaceXSI gets discounts from Nvidia on AI hardware — ‘We’re paying the same price as everyone else’, says CEO, but doesn't address other possible perks",
+          "desc": "SpaceXSI CEO Elon Musk has denied that his company receives discounts from Nvidia on the company's A",
+          "link": "https://www.tomshardware.com/tech-industry/data-centers/elon-musk-denies-that-spacexsi-gets-discounts-from-nvidia-on-ai-hardware-were-paying-the-same-price-as-everyone-else-says-ceo-but-doesnt-address-other-possible-perks",
+          "source": "Tom's Hardware"
+        },
+        {
+          "date": "2026-12-30",
+          "title": "Free tool unlocks disabled CUDA cores on RTX 40-series GPUs without a VBIOS flash",
+          "desc": "Modders are enabling disabled CUDA cores on Nvidia GeForce RTX 40-series GPUs with the free nv-uefi-",
+          "link": "https://www.tomshardware.com/pc-components/gpus/free-tool-unlocks-disabled-cuda-cores-on-rtx-40-series-gpus-without-a-vbios-flash-rtx-4080-hits-rtx-4080-super-core-count-while-rtx-4050-laptop-gains-20-percent-more-cores",
+          "source": "Tom's Hardware"
+        }
+      ],
+      "notes": "",
+      "source": "seed",
+      "score": 3,
+      "priority": true,
+      "last_news": "2026-12-31",
+      "news_digest": "近期动态：2026-12-31 中国芯片走私者一边建立合法的数据中心业务，一边出售价值 4 亿美元的被禁 Nvidia 芯片——芯片走私与合法业务的交叉凸显了美国出口管制面临的复杂性。；2026-12-31 免费工具为 Nvidia RTX 20 系列和 16 系列卡提供了 Nvidia 从未提供过的可调整大小 BAR 支持 - RTX 2070 用户报告在驱动程序调整后，《死亡空间》重制版中的 FPS 提高了 17%——Scorpion 的 Rebar 可通过 U 盘在 Nvidia GeForce RTX 20 和 GTX 16 系列显；2026-12-31 RTX 4080/5080 实测：开源 Linux 驱动跑出英伟达官方 60% 性能——IT之家 12 月 31 日消息，科技媒体 phoronix 昨日（12 月 30 日）发布博文，通过最新基准测试，发现。综合信号：扩产、新进供应链、合作签约"
+    },
+    {
+      "id": "苹果",
+      "name": "苹果",
+      "pool": "MLCC代理",
+      "profile": {
+        "主营": "",
+        "下游": "",
+        "营收区间": "",
+        "账期": "",
+        "适配场景": ""
+      },
+      "signals": {
+        "扩产": true,
+        "新进供应链": false,
+        "合作签约": true,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [
+        {
+          "date": "2026-12-31",
+          "title": "安卓运行 iOS 体验大飞跃：iDroid 连发两版，小米 17 手机控制中心帧率提升 233%",
+          "desc": "IT之家 12 月 31 日消息，开源项目 iDroid 现已更新至 0.14.1 版本，针对小米等安卓手机做了多项图形与性能优化。 IT之家注：iDroid 可以让安卓手机在不刷机、不 root、也",
+          "link": "https://www.ithome.com/1/050/144.htm",
+          "source": "IT之家"
+        },
+        {
+          "date": "2026-12-30",
+          "title": "早盘收盘，国内期货主力合约跌多涨少，液化石油气（LPG）跌超4%，沪锡跌近4%，钯跌超3%，甲醇、聚乙烯、沪铝、聚丙烯、SC原油跌超2%。涨幅方面，焦煤、聚氯乙烯...",
+          "desc": "早盘收盘，国内期货主力合约跌多涨少，液化石油气（LPG）跌超4%，沪锡跌近4%，钯跌超3%，甲醇、聚乙烯、沪铝、聚丙烯、SC原油跌超2%。涨幅方面，焦煤、聚氯乙烯（PVC）、氧化铝、锰硅涨超1%，棉纱",
+          "link": "https://flash.jin10.com/detail/20261230113038644800",
+          "source": "金十数据"
+        },
+        {
+          "date": "2026-12-29",
+          "title": "Galaxy S27 Ultra 和 iPhone 20 Pro Max 对比，博主喊话三星效仿苹果跟进四曲面设计",
+          "desc": "IT之家 12 月 29 日消息，数码博主 @i冰宇宙 今天（12 月 29 日）发布微博，分享了一张渲染图，展示了三星 Galaxy S27 Ultra 和苹果 iPhone 20 Pro Max ",
+          "link": "https://www.ithome.com/1/048/953.htm",
+          "source": "IT之家"
+        },
+        {
+          "date": "2026-12-28",
+          "title": "天上掉下近万美元苹果手机：美国男子接连收到未订购的 iPhone 18 Pro，已攒够 8 台却退不掉",
+          "desc": "IT之家 12 月 28 日消息，据 PhoneArena 报道，一名美国 AT&amp;T 用户 ecnalubman 近日在 Reddit 发帖称，自己几乎每隔一天就会收到一台全新的 iPhone",
+          "link": "https://www.ithome.com/1/048/326.htm",
+          "source": "IT之家"
+        },
+        {
+          "date": "2026-12-28",
+          "title": "仍在铺路：开发者放出微软 Surface Duo 2 刷苹果 iOS 27 脚本",
+          "desc": "IT之家 12 月 28 日消息，博主 @none25smu 现已放出了微软 Surface Duo 2 刷苹果 iOS 27.1 完整脚本。该项目已针对 Surface Duo 双屏进行适配，目前能",
+          "link": "https://www.ithome.com/1/048/303.htm",
+          "source": "IT之家"
+        }
+      ],
+      "notes": "",
+      "source": "watchlist",
+      "score": 2,
+      "priority": true,
+      "last_news": "2026-12-31",
+      "news_digest": "近期动态：2026-12-31 安卓运行 iOS 体验大飞跃：iDroid 连发两版，小米 17 手机控制中心帧率提升 233%——IT之家 12 月 31 日消息，开源项目 iDroid 现已更新至 0.14.1 版本，针对小米等安卓手机做了多项图形；2026-12-30 早盘收盘，国内期货主力合约跌多涨少，液化石油气（LPG）跌超4%，沪锡跌近4%，钯跌超3%，甲醇、聚乙烯、沪铝、聚丙烯、SC原油跌超2%。涨幅方面，焦煤、聚氯乙烯...——早盘收盘，国内期货主力合约跌多涨少，液化石油气（LPG）跌超4%，沪锡跌近4%，钯跌超3%，甲醇、聚乙烯、沪铝、聚丙烯、；2026-12-29 Galaxy S27 Ultra 和 iPhone 20 Pro Max 对比，博主喊话三星效仿苹果跟进四曲面设计——IT之家 12 月 29 日消息，数码博主 @i冰宇宙 今天（12 月 29 日）发布微博，分享了一张渲染图，展示了三星。综合信号：扩产、合作签约"
+    },
+    {
+      "id": "SK海力士",
+      "name": "SK海力士",
+      "pool": "存储模组",
+      "profile": {
+        "主营": "DRAM/NAND/HBM 原厂",
+        "适配场景": "观察：原厂价格与产能动向"
+      },
+      "signals": {
+        "扩产": true,
+        "新进供应链": false,
+        "合作签约": true,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [
+        {
+          "date": "2026-12-31",
+          "title": "T早报｜华为预计2026年销售收入破万亿元；美团外卖、淘宝闪购被罚款；市场监管总局规范外卖平台补贴",
+          "desc": "推荐：小米发布新一代具身智能模型Xiaomi-Robotics-2；SK海力士斥资约69亿美元采购ASML光刻设备；特斯拉Robotaxi累计自动驾驶里程突破2000万英里 【财新网】 小米发布新一代",
+          "link": "https://www.caixin.com/2026-12-31/102520783.html",
+          "source": "财新"
+        },
+        {
+          "date": "2026-12-30",
+          "title": "金十数据整理：每日存储市场要闻速递（2026-12-30）",
+          "desc": "1. 机构：预估明年一季度DRAM合约价涨幅收敛，NAND Flash转为下跌。 2. 三星、SK海力士据传调整NAND投资，重心转向现有产线升级。 3. 摩尔线程发布新旗舰GPU，显存容量与带宽升级",
+          "link": "https://flash.jin10.com/detail/20261230110539596800",
+          "source": "金十数据"
+        },
+        {
+          "date": "2026-12-29",
+          "title": "SK 海力士比三星公布的 3 月份目标提前几个月开始 HBM4E 量产",
+          "desc": "SK 海力士已开始批量生产用于 AI 芯片的 8 高 32GB HBM4E 内存，比三星公布的 3 月份目标还要早。",
+          "link": "https://www.tomshardware.com/pc-components/dram/sk-hynix-starts-hbm4e-mass-production-months-ahead-of-samsungs-reported-march-target-32gb-stacks-use-eight-dram-dies-instead-of-12-as-ai-chipmakers-chase-supply",
+          "source": "Tom's Hardware"
+        },
+        {
+          "date": "2026-12-28",
+          "title": "【市场动态】SK海力士提前量产HBM4E AI内存竞争日趋升温",
+          "desc": "扩大这种高带宽内存的产量，将有助于SK海力士满足人工智能(AI)加速器制造商日益增长的需求，并应对最大竞争对手三星电子的挑战",
+          "link": "https://database.caixin.com/2026-12-28/102519470.html",
+          "source": "财新"
+        },
+        {
+          "date": "2026-12-28",
+          "title": "T早报｜特朗普改口称将不签署、亦不否决出口管制措施；黑客借助AI攻击多家银企直联支付账户；国家数据局将加快支持合法获取的数据用于AI训练和推理",
+          "desc": "推荐：SK海力士提前量产HBM4E；三星电子、SK海力士人均年终奖超250万元；比亚迪追加投资地平线 【财新网】 特朗普改口称将不签署、不否决出口管制措施 当地时间12月27日，特朗普在 Truth ",
+          "link": "https://www.caixin.com/2026-12-28/102519448.html",
+          "source": "财新"
+        }
+      ],
+      "notes": "",
+      "source": "seed",
+      "score": 2,
+      "priority": true,
+      "last_news": "2026-12-31",
+      "news_digest": "近期动态：2026-12-31 T早报｜华为预计2026年销售收入破万亿元；美团外卖、淘宝闪购被罚款；市场监管总局规范外卖平台补贴——推荐：小米发布新一代具身智能模型Xiaomi-Robotics-2；SK海力士斥资约69亿美元采购ASML光刻设备；特斯；2026-12-30 金十数据整理：每日存储市场要闻速递（2026-12-30）——1. 机构：预估明年一季度DRAM合约价涨幅收敛，NAND Flash转为下跌。 2. 三星、SK海力士据传调整NAND；2026-12-29 SK 海力士比三星公布的 3 月份目标提前几个月开始 HBM4E 量产——SK 海力士已开始批量生产用于 AI 芯片的 8 高 32GB HBM4E 内存，比三星公布的 3 月份目标还要早。。综合信号：扩产、合作签约"
+    },
     {
       "id": "超威半导体",
       "name": "超威半导体",
@@ -65,189 +248,6 @@
       "news_digest": "近期动态：2026-12-30 RTX 3090 compiles 1.46 million lines of Linux kernel code 49x faster than an AMD EPYC CPU——The new gpucc, a CUDA-based C compiler, can tear through com；2026-12-29 早期 Linux 7.5 基准测试比 AMD Strix Halo 提升高达 35%——真正的应用程序收益会较小，但无论如何，软件升级带来的性能提升总是受欢迎的。；2026-12-28 越狱的 PS5 和 PS5 Pro 在 Geekbench 7 中原生运行 Windows 11——Geekbench 7 提交的数据显示，索尼的游戏机运行 Windows 11，其 AMD GPU 的 Vulkan 得。综合信号：扩产、新进供应链、合作签约"
     },
     {
-      "id": "英伟达",
-      "name": "英伟达",
-      "pool": "存储模组",
-      "profile": {
-        "主营": "AI GPU 龙头",
-        "适配场景": "观察：AI 需求与供应链动向"
-      },
-      "signals": {
-        "扩产": true,
-        "新进供应链": true,
-        "合作签约": true,
-        "备货囤货": false,
-        "账期拉长": false,
-        "订单爆发小资本": false
-      },
-      "news_hits": [
-        {
-          "date": "2026-12-30",
-          "title": "Elon Musk denies that SpaceXSI gets discounts from Nvidia on AI hardware — ‘We’re paying the same price as everyone else’, says CEO, but doesn't address other possible perks",
-          "desc": "SpaceXSI CEO Elon Musk has denied that his company receives discounts from Nvidia on the company's A",
-          "link": "https://www.tomshardware.com/tech-industry/data-centers/elon-musk-denies-that-spacexsi-gets-discounts-from-nvidia-on-ai-hardware-were-paying-the-same-price-as-everyone-else-says-ceo-but-doesnt-address-other-possible-perks",
-          "source": "Tom's Hardware"
-        },
-        {
-          "date": "2026-12-30",
-          "title": "Free tool unlocks disabled CUDA cores on RTX 40-series GPUs without a VBIOS flash",
-          "desc": "Modders are enabling disabled CUDA cores on Nvidia GeForce RTX 40-series GPUs with the free nv-uefi-",
-          "link": "https://www.tomshardware.com/pc-components/gpus/free-tool-unlocks-disabled-cuda-cores-on-rtx-40-series-gpus-without-a-vbios-flash-rtx-4080-hits-rtx-4080-super-core-count-while-rtx-4050-laptop-gains-20-percent-more-cores",
-          "source": "Tom's Hardware"
-        },
-        {
-          "date": "2026-12-29",
-          "title": "恒指午间休盘涨0.98%，恒生科技指数涨1.57%",
-          "desc": "36氪获悉，恒指午间休盘涨0.98%，恒生科技指数涨1.57%；CPO、英伟达产业链领涨，东山精密、联想集团涨超8%，中际旭创涨超7%，剑桥科技涨超6%；医疗设备、石油石化板块跌幅居前，亮晴控股、元亨",
-          "link": "https://www.36kr.com/newsflashes/4132781170763524",
-          "source": "36氪快讯"
-        },
-        {
-          "date": "2026-12-29",
-          "title": "火线评论｜[回眸与展望] AI焦虑全线蔓延 科技双刃威力初显",
-          "desc": "科技公司在“不敢慢了”和“害怕错过”中全力拼杀，模型突破开始反噬，灰黑产和裁员潮中，AI已入无主之地 当地时间2026年3月18日，美国加利福尼亚州圣何塞，英伟达公司加速计算副总裁伊恩·巴克在英伟达G",
-          "link": "https://opinion.caixin.com/2026-12-29/102519528.html",
-          "source": "财新"
-        },
-        {
-          "date": "2026-12-29",
-          "title": "美国制裁的爱尔兰 Kinahan 卡特尔涉嫌贿赂 Nvidia 高级员工，以获得中东供应链的人工智能芯片",
-          "desc": "英伟达的中东供应链可能已被基纳汉卡特尔渗透，据称一名高级员工已被贿赂以换取奖金",
-          "link": "https://www.tomshardware.com/tech-industry/big-tech/u-s-sanctioned-irish-kinahan-cartel-allegedly-bribed-senior-nvidia-employee-for-ai-chips-for-middle-eastern-supply-chain-report-cites-usd100-000-cash-payment-perks-and-fixer-photo",
-          "source": "Tom's Hardware"
-        }
-      ],
-      "notes": "",
-      "source": "seed",
-      "score": 3,
-      "priority": true,
-      "last_news": "2026-12-30",
-      "news_digest": "近期动态：2026-12-30 Elon Musk denies that SpaceXSI gets discounts from Nvidia on AI hardware — ‘We’re paying the same price as everyone else’, says CEO, but doesn't address other possible perks——SpaceXSI CEO Elon Musk has denied that his company receives ；2026-12-30 Free tool unlocks disabled CUDA cores on RTX 40-series GPUs without a VBIOS flash——Modders are enabling disabled CUDA cores on Nvidia GeForce R；2026-12-29 恒指午间休盘涨0.98%，恒生科技指数涨1.57%——36氪获悉，恒指午间休盘涨0.98%，恒生科技指数涨1.57%；CPO、英伟达产业链领涨，东山精密、联想集团涨超8%，中。综合信号：扩产、新进供应链、合作签约"
-    },
-    {
-      "id": "苹果",
-      "name": "苹果",
-      "pool": "MLCC代理",
-      "profile": {
-        "主营": "",
-        "下游": "",
-        "营收区间": "",
-        "账期": "",
-        "适配场景": ""
-      },
-      "signals": {
-        "扩产": true,
-        "新进供应链": false,
-        "合作签约": true,
-        "备货囤货": false,
-        "账期拉长": false,
-        "订单爆发小资本": false
-      },
-      "news_hits": [
-        {
-          "date": "2026-12-30",
-          "title": "早盘收盘，国内期货主力合约跌多涨少，液化石油气（LPG）跌超4%，沪锡跌近4%，钯跌超3%，甲醇、聚乙烯、沪铝、聚丙烯、SC原油跌超2%。涨幅方面，焦煤、聚氯乙烯...",
-          "desc": "早盘收盘，国内期货主力合约跌多涨少，液化石油气（LPG）跌超4%，沪锡跌近4%，钯跌超3%，甲醇、聚乙烯、沪铝、聚丙烯、SC原油跌超2%。涨幅方面，焦煤、聚氯乙烯（PVC）、氧化铝、锰硅涨超1%，棉纱",
-          "link": "https://flash.jin10.com/detail/20261230113038644800",
-          "source": "金十数据"
-        },
-        {
-          "date": "2026-12-29",
-          "title": "Galaxy S27 Ultra 和 iPhone 20 Pro Max 对比，博主喊话三星效仿苹果跟进四曲面设计",
-          "desc": "IT之家 12 月 29 日消息，数码博主 @i冰宇宙 今天（12 月 29 日）发布微博，分享了一张渲染图，展示了三星 Galaxy S27 Ultra 和苹果 iPhone 20 Pro Max ",
-          "link": "https://www.ithome.com/1/048/953.htm",
-          "source": "IT之家"
-        },
-        {
-          "date": "2026-12-28",
-          "title": "天上掉下近万美元苹果手机：美国男子接连收到未订购的 iPhone 18 Pro，已攒够 8 台却退不掉",
-          "desc": "IT之家 12 月 28 日消息，据 PhoneArena 报道，一名美国 AT&amp;T 用户 ecnalubman 近日在 Reddit 发帖称，自己几乎每隔一天就会收到一台全新的 iPhone",
-          "link": "https://www.ithome.com/1/048/326.htm",
-          "source": "IT之家"
-        },
-        {
-          "date": "2026-12-28",
-          "title": "仍在铺路：开发者放出微软 Surface Duo 2 刷苹果 iOS 27 脚本",
-          "desc": "IT之家 12 月 28 日消息，博主 @none25smu 现已放出了微软 Surface Duo 2 刷苹果 iOS 27.1 完整脚本。该项目已针对 Surface Duo 双屏进行适配，目前能",
-          "link": "https://www.ithome.com/1/048/303.htm",
-          "source": "IT之家"
-        },
-        {
-          "date": "2026-12-27",
-          "title": "曝苹果 iPhone Duo 销量最新突破 68 万台，国行定价 15,999 元起",
-          "desc": "IT之家 12 月 27 日消息，长期关注国内手机市场份额的数码博主 @RD观测 昨日发文，曝光了苹果 iPhone Duo 折叠屏手机的最新销量数据， 截至 2026 年第 50 周（12 月 7 ",
-          "link": "https://www.ithome.com/1/048/016.htm",
-          "source": "IT之家"
-        }
-      ],
-      "notes": "",
-      "source": "watchlist",
-      "score": 2,
-      "priority": true,
-      "last_news": "2026-12-30",
-      "news_digest": "近期动态：2026-12-30 早盘收盘，国内期货主力合约跌多涨少，液化石油气（LPG）跌超4%，沪锡跌近4%，钯跌超3%，甲醇、聚乙烯、沪铝、聚丙烯、SC原油跌超2%。涨幅方面，焦煤、聚氯乙烯...——早盘收盘，国内期货主力合约跌多涨少，液化石油气（LPG）跌超4%，沪锡跌近4%，钯跌超3%，甲醇、聚乙烯、沪铝、聚丙烯、；2026-12-29 Galaxy S27 Ultra 和 iPhone 20 Pro Max 对比，博主喊话三星效仿苹果跟进四曲面设计——IT之家 12 月 29 日消息，数码博主 @i冰宇宙 今天（12 月 29 日）发布微博，分享了一张渲染图，展示了三星；2026-12-28 天上掉下近万美元苹果手机：美国男子接连收到未订购的 iPhone 18 Pro，已攒够 8 台却退不掉——IT之家 12 月 28 日消息，据 PhoneArena 报道，一名美国 AT&amp;T 用户 ecnalubman。综合信号：扩产、合作签约"
-    },
-    {
-      "id": "SK海力士",
-      "name": "SK海力士",
-      "pool": "存储模组",
-      "profile": {
-        "主营": "DRAM/NAND/HBM 原厂",
-        "适配场景": "观察：原厂价格与产能动向"
-      },
-      "signals": {
-        "扩产": true,
-        "新进供应链": false,
-        "合作签约": true,
-        "备货囤货": false,
-        "账期拉长": false,
-        "订单爆发小资本": false
-      },
-      "news_hits": [
-        {
-          "date": "2026-12-30",
-          "title": "金十数据整理：每日存储市场要闻速递（2026-12-30）",
-          "desc": "1. 机构：预估明年一季度DRAM合约价涨幅收敛，NAND Flash转为下跌。 2. 三星、SK海力士据传调整NAND投资，重心转向现有产线升级。 3. 摩尔线程发布新旗舰GPU，显存容量与带宽升级",
-          "link": "https://flash.jin10.com/detail/20261230110539596800",
-          "source": "金十数据"
-        },
-        {
-          "date": "2026-12-29",
-          "title": "SK 海力士比三星公布的 3 月份目标提前几个月开始 HBM4E 量产",
-          "desc": "SK 海力士已开始批量生产用于 AI 芯片的 8 高 32GB HBM4E 内存，比三星公布的 3 月份目标还要早。",
-          "link": "https://www.tomshardware.com/pc-components/dram/sk-hynix-starts-hbm4e-mass-production-months-ahead-of-samsungs-reported-march-target-32gb-stacks-use-eight-dram-dies-instead-of-12-as-ai-chipmakers-chase-supply",
-          "source": "Tom's Hardware"
-        },
-        {
-          "date": "2026-12-28",
-          "title": "【市场动态】SK海力士提前量产HBM4E AI内存竞争日趋升温",
-          "desc": "扩大这种高带宽内存的产量，将有助于SK海力士满足人工智能(AI)加速器制造商日益增长的需求，并应对最大竞争对手三星电子的挑战",
-          "link": "https://database.caixin.com/2026-12-28/102519470.html",
-          "source": "财新"
-        },
-        {
-          "date": "2026-12-28",
-          "title": "T早报｜特朗普改口称将不签署、亦不否决出口管制措施；黑客借助AI攻击多家银企直联支付账户；国家数据局将加快支持合法获取的数据用于AI训练和推理",
-          "desc": "推荐：SK海力士提前量产HBM4E；三星电子、SK海力士人均年终奖超250万元；比亚迪追加投资地平线 【财新网】 特朗普改口称将不签署、不否决出口管制措施 当地时间12月27日，特朗普在 Truth ",
-          "link": "https://www.caixin.com/2026-12-28/102519448.html",
-          "source": "财新"
-        },
-        {
-          "date": "2026-12-27",
-          "title": "SK海力士宣布完成HBM4E的研发并提前启动量产",
-          "desc": "SK海力士12月27日宣布，公司已完成面向AI的下一代超高性能DRAM新产品HBM4E的开发，并提前开始量产。该产品较上一代HBM4，性能和能效均实现全面提升。其引脚速率达16Gbps以上，实现了业界",
-          "link": "https://www.36kr.com/newsflashes/4129752780072456",
-          "source": "36氪快讯"
-        }
-      ],
-      "notes": "",
-      "source": "seed",
-      "score": 2,
-      "priority": true,
-      "last_news": "2026-12-30",
-      "news_digest": "近期动态：2026-12-30 金十数据整理：每日存储市场要闻速递（2026-12-30）——1. 机构：预估明年一季度DRAM合约价涨幅收敛，NAND Flash转为下跌。 2. 三星、SK海力士据传调整NAND；2026-12-29 SK 海力士比三星公布的 3 月份目标提前几个月开始 HBM4E 量产——SK 海力士已开始批量生产用于 AI 芯片的 8 高 32GB HBM4E 内存，比三星公布的 3 月份目标还要早。；2026-12-28 【市场动态】SK海力士提前量产HBM4E AI内存竞争日趋升温——扩大这种高带宽内存的产量，将有助于SK海力士满足人工智能(AI)加速器制造商日益增长的需求，并应对最大竞争对手三星电子的。综合信号：扩产、合作签约"
-    },
-    {
       "id": "美光科技",
       "name": "美光科技",
       "pool": "存储模组",
@@ -306,6 +306,168 @@
       "priority": true,
       "last_news": "2026-12-22",
       "news_digest": "近期动态：2026-12-22 美光表示与中国企业零战略协议——公司董事长兼首席执行官 Sanjay Mehrotra 表示，美光预计其收入中只有个位数百分比来自中国。；2026-12-19 用于半导体制造中根本原因分析的代理人工智能（Google、Micron）——谷歌和美光科技的研究人员发表了一篇题为“半导体根本原因分析的多代理验证者验证框架”的技术论文；2026-12-19 美光在内存价格上涨的推动下毛利率跃升 621%，达到令人瞠目结舌的 86.7%——美光科技 (Micron) 公布了财务业绩，收入增长了 366%，但这对人工智能买家来说似乎并不是一个好消息。。综合信号：扩产、合作签约"
+    },
+    {
+      "id": "三星电子",
+      "name": "三星电子",
+      "pool": "存储模组",
+      "profile": {
+        "主营": "存储/终端 原厂",
+        "适配场景": "观察：原厂价格与产能动向"
+      },
+      "signals": {
+        "扩产": true,
+        "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [
+        {
+          "date": "2026-12-31",
+          "title": "韩媒称苹果接受三星电子提价，手机内存供货价上调约30%",
+          "desc": "据韩国《首尔经济日报》援引市场调研机构群智咨询的消息，三星电子要求将供应苹果的移动DRAM价格上调约30%。该机构还称，苹果已接受涨价。报道指出，主要存储芯片厂商将更多产能转向利润率较高的高带宽存储器",
+          "link": "https://www.36kr.com/newsflashes/4135528765908744",
+          "source": "36氪快讯"
+        },
+        {
+          "date": "2026-12-30",
+          "title": "三星电子预览 CES 2027 显示器阵容：57\" DUHD 时隔 4 年迎更新",
+          "desc": "IT之家 12 月 30 日消息，三星电子韩国当地时间今日预览了 CES 2027 显示器新品阵容。除此前在 Gamescom 2026 科隆游戏展上展出的 多款产品 外，还有一系列新规格型号也将亮相",
+          "link": "https://www.ithome.com/1/049/471.htm",
+          "source": "IT之家"
+        },
+        {
+          "date": "2026-12-25",
+          "title": "三星电子Exynos 2700处理器已量产，NPU能效最高提升50%",
+          "desc": "三星电子披露新一代移动AP Exynos 2700详细规格并已量产。该产品采用第二代2nm GAA工艺，通过重新设计AP与DRAM封装布局改善散热、提升AI性能与能效。NPU通过改进内部存储架构和数据",
+          "link": "https://www.36kr.com/newsflashes/4127047241914880",
+          "source": "36氪快讯"
+        },
+        {
+          "date": "2026-12-25",
+          "title": "第二代 2nm GAA 工艺：三星电子披露 Exynos 2700 处理器已量产，换装双 4.24GHz 核心、NPU 能效暴涨 50%",
+          "desc": "IT之家 12 月 25 日消息，据韩媒 The Elec 报道，三星电子现已在其网站披露新一代移动应用处理器（AP）Exynos 2700 的详细规格，该产品主要通过重新设计 AP 与 DRAM 的",
+          "link": "https://www.ithome.com/1/047/304.htm",
+          "source": "IT之家"
+        },
+        {
+          "date": "2026-12-24",
+          "title": "三星半导体员工在 2026 年下半年获得基本工资 100% 的奖金以及 34 万美元的奖金",
+          "desc": "三星电子将在 2026 年下半年向半导体员工支付高达基本工资 100% 的绩效奖金。",
+          "link": "https://www.tomshardware.com/tech-industry/semiconductors/samsungs-semiconductor-employees-get-a-100-percent-bonus-on-base-salary-for-h2-2026-alongside-usd340-000-payouts-previous-bonus-payouts-reduced-productivity-in-other-samsung-electronics-divisions",
+          "source": "Tom's Hardware"
+        }
+      ],
+      "notes": "",
+      "source": "seed",
+      "score": 1,
+      "priority": false,
+      "last_news": "2026-12-31",
+      "news_digest": "近期动态：2026-12-31 韩媒称苹果接受三星电子提价，手机内存供货价上调约30%——据韩国《首尔经济日报》援引市场调研机构群智咨询的消息，三星电子要求将供应苹果的移动DRAM价格上调约30%。该机构还称，；2026-12-30 三星电子预览 CES 2027 显示器阵容：57\" DUHD 时隔 4 年迎更新——IT之家 12 月 30 日消息，三星电子韩国当地时间今日预览了 CES 2027 显示器新品阵容。除此前在 Games；2026-12-25 三星电子Exynos 2700处理器已量产，NPU能效最高提升50%——三星电子披露新一代移动AP Exynos 2700详细规格并已量产。该产品采用第二代2nm GAA工艺，通过重新设计AP。综合信号：扩产"
+    },
+    {
+      "id": "高通",
+      "name": "高通",
+      "pool": "连接器",
+      "profile": {
+        "主营": "",
+        "下游": "",
+        "营收区间": "",
+        "账期": "",
+        "适配场景": ""
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [
+        {
+          "date": "2026-12-31",
+          "title": "【华尔街原声】美联储会议纪要：部分官员上调未来利率预期",
+          "desc": "若通胀回落未取得明显进展，未来单次加息幅度可能超过25个基点，AI数据中心建设亦推高通胀压力",
+          "link": "https://database.caixin.com/2026-12-31/102520823.html",
+          "source": "财新"
+        },
+        {
+          "date": "2026-12-21",
+          "title": "实测 Skydive，CyboPal Lab发布DuplexCUA-Bench发布",
+          "desc": "近日，CyboPal Lab 联合中科院、清华、华科等机构研究人员发布全双工电脑操作基准 DuplexCUA-Bench，实测含 OpenAI Skydive 在内的10个系统。9款实时语音系统在英文",
+          "link": "https://www.36kr.com/newsflashes/4120279236349959",
+          "source": "36氪快讯"
+        },
+        {
+          "date": "2026-12-17",
+          "title": "【市场动态】贝森特：美联储过于关注过去",
+          "desc": "美联储决策者在拜登政府时期的高通胀环境下“栽过跟头，辜负了美国人民”,“如今一直盯着自己脚下，这会让他们栽更多跟头”",
+          "link": "https://database.caixin.com/2026-12-17/102516317.html",
+          "source": "财新"
+        },
+        {
+          "date": "2026-12-15",
+          "title": "海光发布国产高端GPU深算四号（DCU-4G）",
+          "desc": "36氪获悉，12月15日，在北京举行的光合组织2026人工智能创新大会（HAIC 2026）上，海光信息发布新一代加速芯片深算四号（DCU-4G）。面向前沿大模型训练、高通量推理及多智能体协作，深算四",
+          "link": "https://www.36kr.com/newsflashes/4113409743291913",
+          "source": "36氪快讯"
+        },
+        {
+          "date": "2026-12-14",
+          "title": "“百曜科技”完成连续两轮融资",
+          "desc": "36氪获悉，12月14日，“百曜科技”宣布完成连续两轮融资，股东方包括华控基金、康君资本、零一创投、凯泰资本、齐济投资。公司在半年内已相继完成四轮融资交割。资金将重点用于虚拟细胞底层算法创新、两条独家",
+          "link": "https://www.36kr.com/newsflashes/4111380998997509",
+          "source": "36氪快讯"
+        }
+      ],
+      "notes": "",
+      "source": "watchlist",
+      "score": 0,
+      "priority": false,
+      "last_news": "2026-12-31",
+      "news_digest": "近期动态：2026-12-31 【华尔街原声】美联储会议纪要：部分官员上调未来利率预期——若通胀回落未取得明显进展，未来单次加息幅度可能超过25个基点，AI数据中心建设亦推高通胀压力；2026-12-21 实测 Skydive，CyboPal Lab发布DuplexCUA-Bench发布——近日，CyboPal Lab 联合中科院、清华、华科等机构研究人员发布全双工电脑操作基准 DuplexCUA-Bench；2026-12-17 【市场动态】贝森特：美联储过于关注过去——美联储决策者在拜登政府时期的高通胀环境下“栽过跟头，辜负了美国人民”,“如今一直盯着自己脚下，这会让他们栽更多跟头”"
+    },
+    {
+      "id": "小米集团",
+      "name": "小米集团",
+      "pool": "MLCC代理",
+      "profile": {
+        "主营": "终端龙头",
+        "适配场景": "观察：终端需求与备货信号"
+      },
+      "signals": {
+        "扩产": false,
+        "新进供应链": false,
+        "合作签约": false,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [
+        {
+          "date": "2026-12-31",
+          "title": "卢伟冰发文告别 2026：明年内存还要涨，Q3 是从业以来最难一季",
+          "desc": "IT之家 12 月 31 日消息，小米集团总裁卢伟冰今日在社交平台发布 2026 年终总结，称 2027 年将重点关注内存价格走势、AI 应用进展与生态价值体验三个话题。 在技术节点上，卢伟冰列举了几",
+          "link": "https://www.ithome.com/1/050/145.htm",
+          "source": "IT之家"
+        },
+        {
+          "date": "2026-12-14",
+          "title": "港股科网股持续走强，哔哩哔哩(09626.HK)涨超5%，小米集团(01810.HK)涨超4%，网易-S(09999.HK)、百度(09888.HK)等跟涨。",
+          "desc": "港股科网股持续走强，哔哩哔哩(09626.HK)涨超5%，小米集团(01810.HK)涨超4%，网易-S(09999.HK)、百度(09888.HK)等跟涨。",
+          "link": "#",
+          "source": "金十数据"
+        }
+      ],
+      "notes": "",
+      "source": "seed",
+      "score": 0,
+      "priority": false,
+      "last_news": "2026-12-31",
+      "news_digest": "近期动态：2026-12-31 卢伟冰发文告别 2026：明年内存还要涨，Q3 是从业以来最难一季——IT之家 12 月 31 日消息，小米集团总裁卢伟冰今日在社交平台发布 2026 年终总结，称 2027 年将重点关注内；2026-12-14 港股科网股持续走强，哔哩哔哩(09626.HK)涨超5%，小米集团(01810.HK)涨超4%，网易-S(09999.HK)、百度(09888.HK)等跟涨。——港股科网股持续走强，哔哩哔哩(09626.HK)涨超5%，小米集团(01810.HK)涨超4%，网易-S(09999.H"
     },
     {
       "id": "英特尔",
@@ -429,66 +591,6 @@
       "priority": false,
       "last_news": "2026-12-30",
       "news_digest": "近期动态：2026-12-30 华为轮值董事长徐直军：供应决定格局，我们要与供应商共建高质量、有竞争力的健康产业链——36氪获悉，华为轮值董事长徐直军发表2027年新年致辞其中提到，供应决定格局，我们要与供应商共建高质量、有竞争力的健康产；2026-12-30 华为轮值董事长徐直军：把有限资源投入到构筑AI工厂竞争力、解决供应瓶颈、抓住算力基础设施建设的机会上来——36氪获悉，华为轮值董事长徐直军发表2027年新年致辞其中提到，把有限资源投入到构筑AI工厂竞争力、解决供应瓶颈、抓住算；2026-12-29 WIPO 公布华为全新车型外观设计专利，或为鸿蒙智行尊界首款旗舰 SUV——IT之家 12 月 29 日消息，当地时间 12 月 25 日，华为技术有限公司申请的“汽车及汽车部件”专利获世界知识产。综合信号：合作签约"
-    },
-    {
-      "id": "三星电子",
-      "name": "三星电子",
-      "pool": "存储模组",
-      "profile": {
-        "主营": "存储/终端 原厂",
-        "适配场景": "观察：原厂价格与产能动向"
-      },
-      "signals": {
-        "扩产": true,
-        "新进供应链": false,
-        "合作签约": false,
-        "备货囤货": false,
-        "账期拉长": false,
-        "订单爆发小资本": false
-      },
-      "news_hits": [
-        {
-          "date": "2026-12-30",
-          "title": "三星电子预览 CES 2027 显示器阵容：57\" DUHD 时隔 4 年迎更新",
-          "desc": "IT之家 12 月 30 日消息，三星电子韩国当地时间今日预览了 CES 2027 显示器新品阵容。除此前在 Gamescom 2026 科隆游戏展上展出的 多款产品 外，还有一系列新规格型号也将亮相",
-          "link": "https://www.ithome.com/1/049/471.htm",
-          "source": "IT之家"
-        },
-        {
-          "date": "2026-12-25",
-          "title": "三星电子Exynos 2700处理器已量产，NPU能效最高提升50%",
-          "desc": "三星电子披露新一代移动AP Exynos 2700详细规格并已量产。该产品采用第二代2nm GAA工艺，通过重新设计AP与DRAM封装布局改善散热、提升AI性能与能效。NPU通过改进内部存储架构和数据",
-          "link": "https://www.36kr.com/newsflashes/4127047241914880",
-          "source": "36氪快讯"
-        },
-        {
-          "date": "2026-12-25",
-          "title": "第二代 2nm GAA 工艺：三星电子披露 Exynos 2700 处理器已量产，换装双 4.24GHz 核心、NPU 能效暴涨 50%",
-          "desc": "IT之家 12 月 25 日消息，据韩媒 The Elec 报道，三星电子现已在其网站披露新一代移动应用处理器（AP）Exynos 2700 的详细规格，该产品主要通过重新设计 AP 与 DRAM 的",
-          "link": "https://www.ithome.com/1/047/304.htm",
-          "source": "IT之家"
-        },
-        {
-          "date": "2026-12-24",
-          "title": "三星半导体员工在 2026 年下半年获得基本工资 100% 的奖金以及 34 万美元的奖金",
-          "desc": "三星电子将在 2026 年下半年向半导体员工支付高达基本工资 100% 的绩效奖金。",
-          "link": "https://www.tomshardware.com/tech-industry/semiconductors/samsungs-semiconductor-employees-get-a-100-percent-bonus-on-base-salary-for-h2-2026-alongside-usd340-000-payouts-previous-bonus-payouts-reduced-productivity-in-other-samsung-electronics-divisions",
-          "source": "Tom's Hardware"
-        },
-        {
-          "date": "2026-12-17",
-          "title": "三星拟在德克萨斯州半导体业务追加近960亿美元投资",
-          "desc": "三星电子公司宣布，计划在美国德克萨斯州的半导体业务上追加近960亿美元的投资，其中包括新建三座芯片制造工厂。此项投资计划将使这家韩国科技巨头在德克萨斯州的半导体投资总额达到1330亿美元，远高于此前宣",
-          "link": "https://www.36kr.com/newsflashes/4115676339209984",
-          "source": "36氪快讯"
-        }
-      ],
-      "notes": "",
-      "source": "seed",
-      "score": 1,
-      "priority": false,
-      "last_news": "2026-12-30",
-      "news_digest": "近期动态：2026-12-30 三星电子预览 CES 2027 显示器阵容：57\" DUHD 时隔 4 年迎更新——IT之家 12 月 30 日消息，三星电子韩国当地时间今日预览了 CES 2027 显示器新品阵容。除此前在 Games；2026-12-25 三星电子Exynos 2700处理器已量产，NPU能效最高提升50%——三星电子披露新一代移动AP Exynos 2700详细规格并已量产。该产品采用第二代2nm GAA工艺，通过重新设计AP；2026-12-25 第二代 2nm GAA 工艺：三星电子披露 Exynos 2700 处理器已量产，换装双 4.24GHz 核心、NPU 能效暴涨 50%——IT之家 12 月 25 日消息，据韩媒 The Elec 报道，三星电子现已在其网站披露新一代移动应用处理器（AP）E。综合信号：扩产"
     },
     {
       "id": "铠侠",
@@ -790,69 +892,6 @@
       "news_digest": "近期动态：2026-12-23 佰维预告其首款 AI SSD M350A：以固态硬盘助力更大模型本地运行——IT之家 12 月 23 日消息，佰维 (Biwin) 本月 17 日发布 CES 2027 参展预告，宣布将在本次消费"
     },
     {
-      "id": "高通",
-      "name": "高通",
-      "pool": "连接器",
-      "profile": {
-        "主营": "",
-        "下游": "",
-        "营收区间": "",
-        "账期": "",
-        "适配场景": ""
-      },
-      "signals": {
-        "扩产": false,
-        "新进供应链": false,
-        "合作签约": false,
-        "备货囤货": false,
-        "账期拉长": false,
-        "订单爆发小资本": false
-      },
-      "news_hits": [
-        {
-          "date": "2026-12-21",
-          "title": "实测 Skydive，CyboPal Lab发布DuplexCUA-Bench发布",
-          "desc": "近日，CyboPal Lab 联合中科院、清华、华科等机构研究人员发布全双工电脑操作基准 DuplexCUA-Bench，实测含 OpenAI Skydive 在内的10个系统。9款实时语音系统在英文",
-          "link": "https://www.36kr.com/newsflashes/4120279236349959",
-          "source": "36氪快讯"
-        },
-        {
-          "date": "2026-12-17",
-          "title": "【市场动态】贝森特：美联储过于关注过去",
-          "desc": "美联储决策者在拜登政府时期的高通胀环境下“栽过跟头，辜负了美国人民”,“如今一直盯着自己脚下，这会让他们栽更多跟头”",
-          "link": "https://database.caixin.com/2026-12-17/102516317.html",
-          "source": "财新"
-        },
-        {
-          "date": "2026-12-15",
-          "title": "海光发布国产高端GPU深算四号（DCU-4G）",
-          "desc": "36氪获悉，12月15日，在北京举行的光合组织2026人工智能创新大会（HAIC 2026）上，海光信息发布新一代加速芯片深算四号（DCU-4G）。面向前沿大模型训练、高通量推理及多智能体协作，深算四",
-          "link": "https://www.36kr.com/newsflashes/4113409743291913",
-          "source": "36氪快讯"
-        },
-        {
-          "date": "2026-12-14",
-          "title": "“百曜科技”完成连续两轮融资",
-          "desc": "36氪获悉，12月14日，“百曜科技”宣布完成连续两轮融资，股东方包括华控基金、康君资本、零一创投、凯泰资本、齐济投资。公司在半年内已相继完成四轮融资交割。资金将重点用于虚拟细胞底层算法创新、两条独家",
-          "link": "https://www.36kr.com/newsflashes/4111380998997509",
-          "source": "36氪快讯"
-        },
-        {
-          "date": "2026-12-14",
-          "title": "海光信息：新一代 DCU 深算四号发布，满足大规模参数的模型训练及高并发云端推理场景",
-          "desc": "IT之家 12 月 14 日消息，海光信息今日公告，海光发布自主研发的新一代深度计算处理器（DCU）产品“深算四号（DCU-4G）”，目前处于客户送样及生态适配阶段。 深算四号延续了海光 DCU 系列",
-          "link": "https://www.ithome.com/1/041/745.htm",
-          "source": "IT之家"
-        }
-      ],
-      "notes": "",
-      "source": "watchlist",
-      "score": 0,
-      "priority": false,
-      "last_news": "2026-12-21",
-      "news_digest": "近期动态：2026-12-21 实测 Skydive，CyboPal Lab发布DuplexCUA-Bench发布——近日，CyboPal Lab 联合中科院、清华、华科等机构研究人员发布全双工电脑操作基准 DuplexCUA-Bench；2026-12-17 【市场动态】贝森特：美联储过于关注过去——美联储决策者在拜登政府时期的高通胀环境下“栽过跟头，辜负了美国人民”,“如今一直盯着自己脚下，这会让他们栽更多跟头”；2026-12-15 海光发布国产高端GPU深算四号（DCU-4G）——36氪获悉，12月15日，在北京举行的光合组织2026人工智能创新大会（HAIC 2026）上，海光信息发布新一代加速芯"
-    },
-    {
       "id": "烽火通信",
       "name": "烽火通信",
       "pool": "液冷散热",
@@ -1086,38 +1125,6 @@
       "priority": false,
       "last_news": "2026-12-14",
       "news_digest": "近期动态：2026-12-14 恒指开盘涨0.72%，恒生科技指数涨1.38%——36氪获悉，恒指开盘涨0.72%，恒生科技指数涨1.38%；半导体、科技板块领涨，骏码半导体涨近14%，澜起科技涨超3%"
-    },
-    {
-      "id": "小米集团",
-      "name": "小米集团",
-      "pool": "MLCC代理",
-      "profile": {
-        "主营": "终端龙头",
-        "适配场景": "观察：终端需求与备货信号"
-      },
-      "signals": {
-        "扩产": false,
-        "新进供应链": false,
-        "合作签约": false,
-        "备货囤货": false,
-        "账期拉长": false,
-        "订单爆发小资本": false
-      },
-      "news_hits": [
-        {
-          "date": "2026-12-14",
-          "title": "港股科网股持续走强，哔哩哔哩(09626.HK)涨超5%，小米集团(01810.HK)涨超4%，网易-S(09999.HK)、百度(09888.HK)等跟涨。",
-          "desc": "港股科网股持续走强，哔哩哔哩(09626.HK)涨超5%，小米集团(01810.HK)涨超4%，网易-S(09999.HK)、百度(09888.HK)等跟涨。",
-          "link": "#",
-          "source": "金十数据"
-        }
-      ],
-      "notes": "",
-      "source": "seed",
-      "score": 0,
-      "priority": false,
-      "last_news": "2026-12-14",
-      "news_digest": "近期动态：2026-12-14 港股科网股持续走强，哔哩哔哩(09626.HK)涨超5%，小米集团(01810.HK)涨超4%，网易-S(09999.HK)、百度(09888.HK)等跟涨。——港股科网股持续走强，哔哩哔哩(09626.HK)涨超5%，小米集团(01810.HK)涨超4%，网易-S(09999.H"
     },
     {
       "id": "联发科",
