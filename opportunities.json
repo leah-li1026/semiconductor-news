@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 03:44",
+  "updated_at": "2027-01-01 03:51",
   "companies": [
     {
       "id": "英伟达",
@@ -19,47 +19,167 @@
       },
       "news_hits": [
         {
-          "date": "2026-12-31",
-          "title": "中国芯片走私者一边建立合法的数据中心业务，一边出售价值 4 亿美元的被禁 Nvidia 芯片",
-          "desc": "芯片走私与合法业务的交叉凸显了美国出口管制面临的复杂性。",
-          "link": "https://www.tomshardware.com/tech-industry/policy/chinese-chip-smuggler-builds-legitimate-data-center-business-while-selling-usd400-million-worth-of-banned-b200-chips-increasingly-common-scheme-gives-front-companies-financing-and-political-backing-to-buy-substantial-quantity-of-ai-chips",
+          "date": "2027-01-01",
+          "title": "Open-source Nouveau Linux driver reaches 60% of Nvidia's binary performance",
+          "desc": "Nouveau Linux graphics driver bumps performance to 60% of Nvidia's 620.73 binaries — year-on-year 10",
+          "link": "https://www.tomshardware.com/software/linux/open-source-nouveau-linux-driver-reaches-60-percent-of-nvidias-binary-performance-year-on-year-10-percent-speed-bump-is-welcome-news-for-open-source-gamers",
           "source": "Tom's Hardware"
         },
         {
-          "date": "2026-12-31",
-          "title": "免费工具为 Nvidia RTX 20 系列和 16 系列卡提供了 Nvidia 从未提供过的可调整大小 BAR 支持 - RTX 2070 用户报告在驱动程序调整后，《死亡空间》重制版中的 FPS 提高了 17%",
-          "desc": "Scorpion 的 Rebar 可通过 U 盘在 Nvidia GeForce RTX 20 和 GTX 16 系列显卡上启用可调整大小的 BAR，无需 BIOS 闪存。",
-          "link": "https://www.tomshardware.com/pc-components/gpus/free-tool-gives-nvidia-rtx-20-series-and-16-series-cards-the-resizable-bar-support-nvidia-never-did-rtx-2070-owner-reports-17-percent-higher-fps-in-dead-space-remake-after-driver-tweaks",
+          "date": "2027-01-01",
+          "title": "Budget GTX 1650 unlocked to full RTX 2070 core count via USB tool",
+          "desc": "A GeForce GTX 1650 owner has used the free nv-uefi-unlocker tool to enable 2,304 CUDA cores and dorm",
+          "link": "https://www.tomshardware.com/pc-components/gpus/gtx-1650-owner-unlocks-full-rtx-2070-core-count-from-salvaged-tu106-silicon-on-budget-card-software-tool-takes-card-from-896-to-2-304-cuda-cores-and-wakes-up-dormant-tensor-cores",
           "source": "Tom's Hardware"
         },
         {
-          "date": "2026-12-31",
-          "title": "RTX 4080/5080 实测：开源 Linux 驱动跑出英伟达官方 60% 性能",
-          "desc": "IT之家 12 月 31 日消息，科技媒体 phoronix 昨日（12 月 30 日）发布博文，通过最新基准测试，发现在 Linux 平台上， 开源英伟达（NVIDIA）驱动已缩短性能差距，已达到官",
-          "link": "https://www.ithome.com/1/050/175.htm",
+          "date": "2027-01-01",
+          "title": "美股大型科技股盘前普跌，谷歌跌超1%",
+          "desc": "36氪获悉，美股大型科技股盘前普跌，截至发稿，英特尔、谷歌跌超1%，英伟达跌0.91%，Meta跌0.81%，特斯拉跌0.71%，微软跌0.55%，苹果跌0.34%，奈飞跌0.3%。",
+          "link": "https://www.36kr.com/newsflashes/4136133454866185",
+          "source": "36氪快讯"
+        },
+        {
+          "date": "2027-01-01",
+          "title": "Smuggling operation sets fire to data center as part of ploy to move Nvidia AI chips into China",
+          "desc": "How far would smugglers go now that the U.S. Congress passed a much tighter export control law?",
+          "link": "https://www.tomshardware.com/tech-industry/data-centers/smuggling-operation-sets-fire-to-data-center-as-part-of-ploy-to-move-nvidia-ai-chips-into-china-chips-allegedly-sold-at-a-50-percent-markup-fire-erases-paper-trail",
+          "source": "Tom's Hardware"
+        },
+        {
+          "date": "2027-01-01",
+          "title": "马斯克不再独舞：美国批准第二座太空数据中心，英伟达押注、最多 8.8 万颗 AI 算力卫星",
+          "desc": "IT之家 1 月 1 日消息，美国联邦通信委员会（FCC）昨日（2026 年 12 月 31 日）发布公告，批准英伟达投资的 Starcloud 公司建设太空数据中心， 最多运营 8.8 万颗算力卫星",
+          "link": "https://www.ithome.com/1/050/721.htm",
           "source": "IT之家"
-        },
-        {
-          "date": "2026-12-30",
-          "title": "Elon Musk denies that SpaceXSI gets discounts from Nvidia on AI hardware — ‘We’re paying the same price as everyone else’, says CEO, but doesn't address other possible perks",
-          "desc": "SpaceXSI CEO Elon Musk has denied that his company receives discounts from Nvidia on the company's A",
-          "link": "https://www.tomshardware.com/tech-industry/data-centers/elon-musk-denies-that-spacexsi-gets-discounts-from-nvidia-on-ai-hardware-were-paying-the-same-price-as-everyone-else-says-ceo-but-doesnt-address-other-possible-perks",
-          "source": "Tom's Hardware"
-        },
-        {
-          "date": "2026-12-30",
-          "title": "Free tool unlocks disabled CUDA cores on RTX 40-series GPUs without a VBIOS flash",
-          "desc": "Modders are enabling disabled CUDA cores on Nvidia GeForce RTX 40-series GPUs with the free nv-uefi-",
-          "link": "https://www.tomshardware.com/pc-components/gpus/free-tool-unlocks-disabled-cuda-cores-on-rtx-40-series-gpus-without-a-vbios-flash-rtx-4080-hits-rtx-4080-super-core-count-while-rtx-4050-laptop-gains-20-percent-more-cores",
-          "source": "Tom's Hardware"
         }
       ],
       "notes": "",
       "source": "seed",
       "score": 3,
       "priority": true,
-      "last_news": "2026-12-31",
-      "news_digest": "近期动态：2026-12-31 中国芯片走私者一边建立合法的数据中心业务，一边出售价值 4 亿美元的被禁 Nvidia 芯片——芯片走私与合法业务的交叉凸显了美国出口管制面临的复杂性。；2026-12-31 免费工具为 Nvidia RTX 20 系列和 16 系列卡提供了 Nvidia 从未提供过的可调整大小 BAR 支持 - RTX 2070 用户报告在驱动程序调整后，《死亡空间》重制版中的 FPS 提高了 17%——Scorpion 的 Rebar 可通过 U 盘在 Nvidia GeForce RTX 20 和 GTX 16 系列显；2026-12-31 RTX 4080/5080 实测：开源 Linux 驱动跑出英伟达官方 60% 性能——IT之家 12 月 31 日消息，科技媒体 phoronix 昨日（12 月 30 日）发布博文，通过最新基准测试，发现。综合信号：扩产、新进供应链、合作签约"
+      "last_news": "2027-01-01",
+      "news_digest": "近期动态：2027-01-01 Open-source Nouveau Linux driver reaches 60% of Nvidia's binary performance——Nouveau Linux graphics driver bumps performance to 60% of Nv；2027-01-01 Budget GTX 1650 unlocked to full RTX 2070 core count via USB tool——A GeForce GTX 1650 owner has used the free nv-uefi-unlocker ；2027-01-01 美股大型科技股盘前普跌，谷歌跌超1%——36氪获悉，美股大型科技股盘前普跌，截至发稿，英特尔、谷歌跌超1%，英伟达跌0.91%，Meta跌0.81%，特斯拉跌0。综合信号：扩产、新进供应链、合作签约"
+    },
+    {
+      "id": "SK海力士",
+      "name": "SK海力士",
+      "pool": "存储模组",
+      "profile": {
+        "主营": "DRAM/NAND/HBM 原厂",
+        "适配场景": "观察：原厂价格与产能动向"
+      },
+      "signals": {
+        "扩产": true,
+        "新进供应链": true,
+        "合作签约": true,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [
+        {
+          "date": "2027-01-01",
+          "title": "Chip Industry Two Weeks In Review",
+          "desc": "Google challenges Nvidia; Intel eyes China’s AI chip market; sweeping U.S. export controls unsettle ",
+          "link": "https://semiengineering.com/chip-industry-two-weeks-in-review/",
+          "source": "Semiconductor Engineering"
+        },
+        {
+          "date": "2026-12-31",
+          "title": "T早报｜华为预计2026年销售收入破万亿元；美团外卖、淘宝闪购被罚款；市场监管总局规范外卖平台补贴",
+          "desc": "推荐：小米发布新一代具身智能模型Xiaomi-Robotics-2；SK海力士斥资约69亿美元采购ASML光刻设备；特斯拉Robotaxi累计自动驾驶里程突破2000万英里 【财新网】 小米发布新一代",
+          "link": "https://www.caixin.com/2026-12-31/102520783.html",
+          "source": "财新"
+        },
+        {
+          "date": "2026-12-30",
+          "title": "金十数据整理：每日存储市场要闻速递（2026-12-30）",
+          "desc": "1. 机构：预估明年一季度DRAM合约价涨幅收敛，NAND Flash转为下跌。 2. 三星、SK海力士据传调整NAND投资，重心转向现有产线升级。 3. 摩尔线程发布新旗舰GPU，显存容量与带宽升级",
+          "link": "https://flash.jin10.com/detail/20261230110539596800",
+          "source": "金十数据"
+        },
+        {
+          "date": "2026-12-29",
+          "title": "SK 海力士比三星公布的 3 月份目标提前几个月开始 HBM4E 量产",
+          "desc": "SK 海力士已开始批量生产用于 AI 芯片的 8 高 32GB HBM4E 内存，比三星公布的 3 月份目标还要早。",
+          "link": "https://www.tomshardware.com/pc-components/dram/sk-hynix-starts-hbm4e-mass-production-months-ahead-of-samsungs-reported-march-target-32gb-stacks-use-eight-dram-dies-instead-of-12-as-ai-chipmakers-chase-supply",
+          "source": "Tom's Hardware"
+        },
+        {
+          "date": "2026-12-28",
+          "title": "【市场动态】SK海力士提前量产HBM4E AI内存竞争日趋升温",
+          "desc": "扩大这种高带宽内存的产量，将有助于SK海力士满足人工智能(AI)加速器制造商日益增长的需求，并应对最大竞争对手三星电子的挑战",
+          "link": "https://database.caixin.com/2026-12-28/102519470.html",
+          "source": "财新"
+        }
+      ],
+      "notes": "",
+      "source": "seed",
+      "score": 3,
+      "priority": true,
+      "last_news": "2027-01-01",
+      "news_digest": "近期动态：2027-01-01 Chip Industry Two Weeks In Review——Google challenges Nvidia; Intel eyes China’s AI chip market;；2026-12-31 T早报｜华为预计2026年销售收入破万亿元；美团外卖、淘宝闪购被罚款；市场监管总局规范外卖平台补贴——推荐：小米发布新一代具身智能模型Xiaomi-Robotics-2；SK海力士斥资约69亿美元采购ASML光刻设备；特斯；2026-12-30 金十数据整理：每日存储市场要闻速递（2026-12-30）——1. 机构：预估明年一季度DRAM合约价涨幅收敛，NAND Flash转为下跌。 2. 三星、SK海力士据传调整NAND。综合信号：扩产、新进供应链、合作签约"
+    },
+    {
+      "id": "美光科技",
+      "name": "美光科技",
+      "pool": "存储模组",
+      "profile": {
+        "主营": "DRAM/NAND 原厂",
+        "适配场景": "观察：原厂价格与产能动向"
+      },
+      "signals": {
+        "扩产": true,
+        "新进供应链": false,
+        "合作签约": true,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [
+        {
+          "date": "2027-01-01",
+          "title": "Micron swaps eight-year-old 2TB SATA SSD for a 4TB PCIe 5.0 Crucial T710 worth $794",
+          "desc": "A Tom's Hardware reader recently sent off his Crucial MX500 SATA SSD for a warranty replacement. But",
+          "link": "https://www.tomshardware.com/pc-components/storage/micron-swaps-eight-year-old-2tb-sata-ssd-for-a-4tb-pcie-5-0-crucial-t710-worth-usd794-customer-endures-57-day-rma-ordeal-and-contacts-regulators-to-get-warranty-honored",
+          "source": "Tom's Hardware"
+        },
+        {
+          "date": "2026-12-22",
+          "title": "美光表示与中国企业零战略协议",
+          "desc": "公司董事长兼首席执行官 Sanjay Mehrotra 表示，美光预计其收入中只有个位数百分比来自中国。",
+          "link": "https://www.tomshardware.com/tech-industry/semiconductors/micron-says-it-holds-zero-strategic-agreements-with-chinese-firms-company-says-china-expected-to-account-for-less-than-10-percent-of-2027-revenue",
+          "source": "Tom's Hardware"
+        },
+        {
+          "date": "2026-12-19",
+          "title": "用于半导体制造中根本原因分析的代理人工智能（Google、Micron）",
+          "desc": "谷歌和美光科技的研究人员发表了一篇题为“半导体根本原因分析的多代理验证者验证框架”的技术论文",
+          "link": "https://semiengineering.com/agentic-ai-for-root-cause-analysis-in-semiconductor-manufacturing-google-micron/",
+          "source": "Semiconductor Engineering"
+        },
+        {
+          "date": "2026-12-19",
+          "title": "美光在内存价格上涨的推动下毛利率跃升 621%，达到令人瞠目结舌的 86.7%",
+          "desc": "美光科技 (Micron) 公布了财务业绩，收入增长了 366%，但这对人工智能买家来说似乎并不是一个好消息。",
+          "link": "https://www.tomshardware.com/pc-components/dram/micron-hits-an-eye-watering-86-7-percent-gross-margin-after-a-621-percent-jump-driven-by-increased-memory-pricing-company-is-already-sold-out-for-2027-and-half-of-2028",
+          "source": "Tom's Hardware"
+        },
+        {
+          "date": "2026-12-18",
+          "title": "美光宣布在纽约州投资 250 亿美元建设 HBM 封装工厂",
+          "desc": "该地点距离美光公司在纽约克莱市建造的耗资 1000 亿美元的“巨型工厂”不到 50 英里。",
+          "link": "https://www.tomshardware.com/tech-industry/semiconductors/micron-announces-usd25-billion-hbm-packaging-facility-in-new-york-state-site-expected-to-begin-production-in-2031-create-18-000-jobs",
+          "source": "Tom's Hardware"
+        }
+      ],
+      "notes": "",
+      "source": "seed",
+      "score": 2,
+      "priority": true,
+      "last_news": "2027-01-01",
+      "news_digest": "近期动态：2027-01-01 Micron swaps eight-year-old 2TB SATA SSD for a 4TB PCIe 5.0 Crucial T710 worth $794——A Tom's Hardware reader recently sent off his Crucial MX500 ；2026-12-22 美光表示与中国企业零战略协议——公司董事长兼首席执行官 Sanjay Mehrotra 表示，美光预计其收入中只有个位数百分比来自中国。；2026-12-19 用于半导体制造中根本原因分析的代理人工智能（Google、Micron）——谷歌和美光科技的研究人员发表了一篇题为“半导体根本原因分析的多代理验证者验证框架”的技术论文。综合信号：扩产、合作签约"
     },
     {
       "id": "苹果",
@@ -125,66 +245,6 @@
       "news_digest": "近期动态：2026-12-31 安卓运行 iOS 体验大飞跃：iDroid 连发两版，小米 17 手机控制中心帧率提升 233%——IT之家 12 月 31 日消息，开源项目 iDroid 现已更新至 0.14.1 版本，针对小米等安卓手机做了多项图形；2026-12-30 早盘收盘，国内期货主力合约跌多涨少，液化石油气（LPG）跌超4%，沪锡跌近4%，钯跌超3%，甲醇、聚乙烯、沪铝、聚丙烯、SC原油跌超2%。涨幅方面，焦煤、聚氯乙烯...——早盘收盘，国内期货主力合约跌多涨少，液化石油气（LPG）跌超4%，沪锡跌近4%，钯跌超3%，甲醇、聚乙烯、沪铝、聚丙烯、；2026-12-29 Galaxy S27 Ultra 和 iPhone 20 Pro Max 对比，博主喊话三星效仿苹果跟进四曲面设计——IT之家 12 月 29 日消息，数码博主 @i冰宇宙 今天（12 月 29 日）发布微博，分享了一张渲染图，展示了三星。综合信号：扩产、合作签约"
     },
     {
-      "id": "SK海力士",
-      "name": "SK海力士",
-      "pool": "存储模组",
-      "profile": {
-        "主营": "DRAM/NAND/HBM 原厂",
-        "适配场景": "观察：原厂价格与产能动向"
-      },
-      "signals": {
-        "扩产": true,
-        "新进供应链": false,
-        "合作签约": true,
-        "备货囤货": false,
-        "账期拉长": false,
-        "订单爆发小资本": false
-      },
-      "news_hits": [
-        {
-          "date": "2026-12-31",
-          "title": "T早报｜华为预计2026年销售收入破万亿元；美团外卖、淘宝闪购被罚款；市场监管总局规范外卖平台补贴",
-          "desc": "推荐：小米发布新一代具身智能模型Xiaomi-Robotics-2；SK海力士斥资约69亿美元采购ASML光刻设备；特斯拉Robotaxi累计自动驾驶里程突破2000万英里 【财新网】 小米发布新一代",
-          "link": "https://www.caixin.com/2026-12-31/102520783.html",
-          "source": "财新"
-        },
-        {
-          "date": "2026-12-30",
-          "title": "金十数据整理：每日存储市场要闻速递（2026-12-30）",
-          "desc": "1. 机构：预估明年一季度DRAM合约价涨幅收敛，NAND Flash转为下跌。 2. 三星、SK海力士据传调整NAND投资，重心转向现有产线升级。 3. 摩尔线程发布新旗舰GPU，显存容量与带宽升级",
-          "link": "https://flash.jin10.com/detail/20261230110539596800",
-          "source": "金十数据"
-        },
-        {
-          "date": "2026-12-29",
-          "title": "SK 海力士比三星公布的 3 月份目标提前几个月开始 HBM4E 量产",
-          "desc": "SK 海力士已开始批量生产用于 AI 芯片的 8 高 32GB HBM4E 内存，比三星公布的 3 月份目标还要早。",
-          "link": "https://www.tomshardware.com/pc-components/dram/sk-hynix-starts-hbm4e-mass-production-months-ahead-of-samsungs-reported-march-target-32gb-stacks-use-eight-dram-dies-instead-of-12-as-ai-chipmakers-chase-supply",
-          "source": "Tom's Hardware"
-        },
-        {
-          "date": "2026-12-28",
-          "title": "【市场动态】SK海力士提前量产HBM4E AI内存竞争日趋升温",
-          "desc": "扩大这种高带宽内存的产量，将有助于SK海力士满足人工智能(AI)加速器制造商日益增长的需求，并应对最大竞争对手三星电子的挑战",
-          "link": "https://database.caixin.com/2026-12-28/102519470.html",
-          "source": "财新"
-        },
-        {
-          "date": "2026-12-28",
-          "title": "T早报｜特朗普改口称将不签署、亦不否决出口管制措施；黑客借助AI攻击多家银企直联支付账户；国家数据局将加快支持合法获取的数据用于AI训练和推理",
-          "desc": "推荐：SK海力士提前量产HBM4E；三星电子、SK海力士人均年终奖超250万元；比亚迪追加投资地平线 【财新网】 特朗普改口称将不签署、不否决出口管制措施 当地时间12月27日，特朗普在 Truth ",
-          "link": "https://www.caixin.com/2026-12-28/102519448.html",
-          "source": "财新"
-        }
-      ],
-      "notes": "",
-      "source": "seed",
-      "score": 2,
-      "priority": true,
-      "last_news": "2026-12-31",
-      "news_digest": "近期动态：2026-12-31 T早报｜华为预计2026年销售收入破万亿元；美团外卖、淘宝闪购被罚款；市场监管总局规范外卖平台补贴——推荐：小米发布新一代具身智能模型Xiaomi-Robotics-2；SK海力士斥资约69亿美元采购ASML光刻设备；特斯；2026-12-30 金十数据整理：每日存储市场要闻速递（2026-12-30）——1. 机构：预估明年一季度DRAM合约价涨幅收敛，NAND Flash转为下跌。 2. 三星、SK海力士据传调整NAND；2026-12-29 SK 海力士比三星公布的 3 月份目标提前几个月开始 HBM4E 量产——SK 海力士已开始批量生产用于 AI 芯片的 8 高 32GB HBM4E 内存，比三星公布的 3 月份目标还要早。。综合信号：扩产、合作签约"
-    },
-    {
       "id": "超威半导体",
       "name": "超威半导体",
       "pool": "电源IC",
@@ -248,64 +308,67 @@
       "news_digest": "近期动态：2026-12-30 RTX 3090 compiles 1.46 million lines of Linux kernel code 49x faster than an AMD EPYC CPU——The new gpucc, a CUDA-based C compiler, can tear through com；2026-12-29 早期 Linux 7.5 基准测试比 AMD Strix Halo 提升高达 35%——真正的应用程序收益会较小，但无论如何，软件升级带来的性能提升总是受欢迎的。；2026-12-28 越狱的 PS5 和 PS5 Pro 在 Geekbench 7 中原生运行 Windows 11——Geekbench 7 提交的数据显示，索尼的游戏机运行 Windows 11，其 AMD GPU 的 Vulkan 得。综合信号：扩产、新进供应链、合作签约"
     },
     {
-      "id": "美光科技",
-      "name": "美光科技",
-      "pool": "存储模组",
+      "id": "英特尔",
+      "name": "英特尔",
+      "pool": "电源IC",
       "profile": {
-        "主营": "DRAM/NAND 原厂",
-        "适配场景": "观察：原厂价格与产能动向"
+        "主营": "",
+        "下游": "",
+        "营收区间": "",
+        "账期": "",
+        "适配场景": ""
       },
       "signals": {
         "扩产": true,
         "新进供应链": false,
-        "合作签约": true,
+        "合作签约": false,
         "备货囤货": false,
         "账期拉长": false,
         "订单爆发小资本": false
       },
       "news_hits": [
         {
-          "date": "2026-12-22",
-          "title": "美光表示与中国企业零战略协议",
-          "desc": "公司董事长兼首席执行官 Sanjay Mehrotra 表示，美光预计其收入中只有个位数百分比来自中国。",
-          "link": "https://www.tomshardware.com/tech-industry/semiconductors/micron-says-it-holds-zero-strategic-agreements-with-chinese-firms-company-says-china-expected-to-account-for-less-than-10-percent-of-2027-revenue",
+          "date": "2027-01-01",
+          "title": "Lexar NQ780 2TB SSD review: Fast enough, but steep pricing",
+          "desc": "The Lexar NQ780 pairs a DRAM-less InnoGrit IG5236 with older Intel 144-layer QLC for merely passable",
+          "link": "https://www.tomshardware.com/pc-components/ssds/lexar-nq780-2tb-ssd-review",
           "source": "Tom's Hardware"
         },
         {
-          "date": "2026-12-19",
-          "title": "用于半导体制造中根本原因分析的代理人工智能（Google、Micron）",
-          "desc": "谷歌和美光科技的研究人员发表了一篇题为“半导体根本原因分析的多代理验证者验证框架”的技术论文",
-          "link": "https://semiengineering.com/agentic-ai-for-root-cause-analysis-in-semiconductor-manufacturing-google-micron/",
-          "source": "Semiconductor Engineering"
+          "date": "2026-12-30",
+          "title": "七彩虹 1kg 轻薄本源 Air 14 Pro 开卖：搭载 Ultra 7 256V，6299 元起",
+          "desc": "IT之家 12 月 30 日消息，七彩虹 (Colorful) 此前上架的源 Air 14 Pro 轻薄笔记本电脑现已正式开售。其基于英特尔酷睿 Ultra 7 处理器 256V，集成 16GB 内存",
+          "link": "https://www.ithome.com/1/049/481.htm",
+          "source": "IT之家"
         },
         {
-          "date": "2026-12-19",
-          "title": "美光在内存价格上涨的推动下毛利率跃升 621%，达到令人瞠目结舌的 86.7%",
-          "desc": "美光科技 (Micron) 公布了财务业绩，收入增长了 366%，但这对人工智能买家来说似乎并不是一个好消息。",
-          "link": "https://www.tomshardware.com/pc-components/dram/micron-hits-an-eye-watering-86-7-percent-gross-margin-after-a-621-percent-jump-driven-by-increased-memory-pricing-company-is-already-sold-out-for-2027-and-half-of-2028",
+          "date": "2026-12-29",
+          "title": "华擎在 CES 2027 之前展示新款英特尔 Z990 主板和其他 PC 组件",
+          "desc": "华擎的先睹为快让我们对 CES 2027 有很多期待。从 PCIe 插槽上方配备 M.2 插槽的新型 Z990 主板到 3,000W 的超大电源，n",
+          "link": "https://www.tomshardware.com/pc-components/motherboards/asrock-shows-off-new-intel-z990-motherboards-other-pc-components-ahead-of-ces-2027-next-gen-boards-520hz-triple-mode-gaming-monitor-3-000w-supply-and-more-teased-before-the-show-opens",
           "source": "Tom's Hardware"
         },
         {
-          "date": "2026-12-18",
-          "title": "美光宣布在纽约州投资 250 亿美元建设 HBM 封装工厂",
-          "desc": "该地点距离美光公司在纽约克莱市建造的耗资 1000 亿美元的“巨型工厂”不到 50 英里。",
-          "link": "https://www.tomshardware.com/tech-industry/semiconductors/micron-announces-usd25-billion-hbm-packaging-facility-in-new-york-state-site-expected-to-begin-production-in-2031-create-18-000-jobs",
+          "date": "2026-12-29",
+          "title": "英国早期上市的英特尔 144MB 缓存 Nova Lake BFC CPU 价格为 500 至 713 美元",
+          "desc": "一家英国零售商公布了新款英特尔 Nova Lake BFC 芯片的定价，但准确性和可用性仍存在疑问。",
+          "link": "https://www.tomshardware.com/pc-components/cpus/early-uk-listings-peg-intels-144mb-cache-nova-lake-bfc-cpus-at-usd500-to-usd713-core-ultra-9-4970k-and-core-ultra-7-4870k-hint-at-higher-prices",
           "source": "Tom's Hardware"
         },
         {
-          "date": "2026-12-18",
-          "title": "美光CEO：预计2027年HBM潜在市场规模同比增长两倍，接近2000亿美元",
-          "desc": "当地时间12月17日，美光科技公司总裁兼首席执行官桑杰·梅赫罗特拉在财报电话会上表示，在HBM赛道，预计2027日历年行业潜在市场规模（TAM）同比增长两倍，接近2000亿美元；同时，2027、202",
-          "link": "https://www.36kr.com/newsflashes/4117071208990980",
-          "source": "36氪快讯"
+          "date": "2026-12-28",
+          "title": "改装者打破了 Windows 11 “牢不可破”的 CPU 要求",
+          "desc": "WinPOPBit 1.1 修补了 Windows 11，通过模拟 AMD 的 Athlon 64 和英特尔的 Core 2 Duo 缺少的 CPU 指令来启动它们。",
+          "link": "https://www.tomshardware.com/software/windows/modders-break-windows-11s-unbreakable-cpu-requirement-now-boots-on-core-2-duo-athlon-64-and-64-bit-pentium-4-cpus",
+          "source": "Tom's Hardware"
         }
       ],
       "notes": "",
-      "source": "seed",
-      "score": 2,
-      "priority": true,
-      "last_news": "2026-12-22",
-      "news_digest": "近期动态：2026-12-22 美光表示与中国企业零战略协议——公司董事长兼首席执行官 Sanjay Mehrotra 表示，美光预计其收入中只有个位数百分比来自中国。；2026-12-19 用于半导体制造中根本原因分析的代理人工智能（Google、Micron）——谷歌和美光科技的研究人员发表了一篇题为“半导体根本原因分析的多代理验证者验证框架”的技术论文；2026-12-19 美光在内存价格上涨的推动下毛利率跃升 621%，达到令人瞠目结舌的 86.7%——美光科技 (Micron) 公布了财务业绩，收入增长了 366%，但这对人工智能买家来说似乎并不是一个好消息。。综合信号：扩产、合作签约"
+      "source": "watchlist",
+      "score": 1,
+      "priority": false,
+      "last_news": "2027-01-01",
+      "news_digest": "近期动态：2027-01-01 Lexar NQ780 2TB SSD review: Fast enough, but steep pricing——The Lexar NQ780 pairs a DRAM-less InnoGrit IG5236 with older；2026-12-30 七彩虹 1kg 轻薄本源 Air 14 Pro 开卖：搭载 Ultra 7 256V，6299 元起——IT之家 12 月 30 日消息，七彩虹 (Colorful) 此前上架的源 Air 14 Pro 轻薄笔记本电脑现已正；2026-12-29 华擎在 CES 2027 之前展示新款英特尔 Z990 主板和其他 PC 组件——华擎的先睹为快让我们对 CES 2027 有很多期待。从 PCIe 插槽上方配备 M.2 插槽的新型 Z990 主板到 。综合信号：扩产"
     },
     {
       "id": "三星电子",
@@ -468,69 +531,6 @@
       "priority": false,
       "last_news": "2026-12-31",
       "news_digest": "近期动态：2026-12-31 卢伟冰发文告别 2026：明年内存还要涨，Q3 是从业以来最难一季——IT之家 12 月 31 日消息，小米集团总裁卢伟冰今日在社交平台发布 2026 年终总结，称 2027 年将重点关注内；2026-12-14 港股科网股持续走强，哔哩哔哩(09626.HK)涨超5%，小米集团(01810.HK)涨超4%，网易-S(09999.HK)、百度(09888.HK)等跟涨。——港股科网股持续走强，哔哩哔哩(09626.HK)涨超5%，小米集团(01810.HK)涨超4%，网易-S(09999.H"
-    },
-    {
-      "id": "英特尔",
-      "name": "英特尔",
-      "pool": "电源IC",
-      "profile": {
-        "主营": "",
-        "下游": "",
-        "营收区间": "",
-        "账期": "",
-        "适配场景": ""
-      },
-      "signals": {
-        "扩产": true,
-        "新进供应链": false,
-        "合作签约": false,
-        "备货囤货": false,
-        "账期拉长": false,
-        "订单爆发小资本": false
-      },
-      "news_hits": [
-        {
-          "date": "2026-12-30",
-          "title": "七彩虹 1kg 轻薄本源 Air 14 Pro 开卖：搭载 Ultra 7 256V，6299 元起",
-          "desc": "IT之家 12 月 30 日消息，七彩虹 (Colorful) 此前上架的源 Air 14 Pro 轻薄笔记本电脑现已正式开售。其基于英特尔酷睿 Ultra 7 处理器 256V，集成 16GB 内存",
-          "link": "https://www.ithome.com/1/049/481.htm",
-          "source": "IT之家"
-        },
-        {
-          "date": "2026-12-29",
-          "title": "华擎在 CES 2027 之前展示新款英特尔 Z990 主板和其他 PC 组件",
-          "desc": "华擎的先睹为快让我们对 CES 2027 有很多期待。从 PCIe 插槽上方配备 M.2 插槽的新型 Z990 主板到 3,000W 的超大电源，n",
-          "link": "https://www.tomshardware.com/pc-components/motherboards/asrock-shows-off-new-intel-z990-motherboards-other-pc-components-ahead-of-ces-2027-next-gen-boards-520hz-triple-mode-gaming-monitor-3-000w-supply-and-more-teased-before-the-show-opens",
-          "source": "Tom's Hardware"
-        },
-        {
-          "date": "2026-12-29",
-          "title": "英国早期上市的英特尔 144MB 缓存 Nova Lake BFC CPU 价格为 500 至 713 美元",
-          "desc": "一家英国零售商公布了新款英特尔 Nova Lake BFC 芯片的定价，但准确性和可用性仍存在疑问。",
-          "link": "https://www.tomshardware.com/pc-components/cpus/early-uk-listings-peg-intels-144mb-cache-nova-lake-bfc-cpus-at-usd500-to-usd713-core-ultra-9-4970k-and-core-ultra-7-4870k-hint-at-higher-prices",
-          "source": "Tom's Hardware"
-        },
-        {
-          "date": "2026-12-28",
-          "title": "改装者打破了 Windows 11 “牢不可破”的 CPU 要求",
-          "desc": "WinPOPBit 1.1 修补了 Windows 11，通过模拟 AMD 的 Athlon 64 和英特尔的 Core 2 Duo 缺少的 CPU 指令来启动它们。",
-          "link": "https://www.tomshardware.com/software/windows/modders-break-windows-11s-unbreakable-cpu-requirement-now-boots-on-core-2-duo-athlon-64-and-64-bit-pentium-4-cpus",
-          "source": "Tom's Hardware"
-        },
-        {
-          "date": "2026-12-27",
-          "title": "购买 RTX 5060 Ti 16GB 预装游戏电脑可节省 400 美元 – 完整的液冷 Micro-ATX 装备，配备 32GB DDR5、1TB SSD 和 20 核 Intel Core Ultra 7 260K",
-          "desc": "使用预装的 ABS Kaze II Mini Aqua 游戏电脑，可节省 400 美元，并免去组装自己电脑的麻烦。 Snag 260K、32GB RAM、1TB M.2 SSD 和 RTX 5060 ",
-          "link": "https://www.tomshardware.com/pc-components/save-usd400-on-an-rtx-5060-ti-16gb-prebuilt-gaming-pc-complete-liquid-cooled-micro-atx-rig-with-32gb-ddr5-1tb-ssd-and-20-core-intel-core-ultra-7-260k",
-          "source": "Tom's Hardware"
-        }
-      ],
-      "notes": "",
-      "source": "watchlist",
-      "score": 1,
-      "priority": false,
-      "last_news": "2026-12-30",
-      "news_digest": "近期动态：2026-12-30 七彩虹 1kg 轻薄本源 Air 14 Pro 开卖：搭载 Ultra 7 256V，6299 元起——IT之家 12 月 30 日消息，七彩虹 (Colorful) 此前上架的源 Air 14 Pro 轻薄笔记本电脑现已正；2026-12-29 华擎在 CES 2027 之前展示新款英特尔 Z990 主板和其他 PC 组件——华擎的先睹为快让我们对 CES 2027 有很多期待。从 PCIe 插槽上方配备 M.2 插槽的新型 Z990 主板到 ；2026-12-29 英国早期上市的英特尔 144MB 缓存 Nova Lake BFC CPU 价格为 500 至 713 美元——一家英国零售商公布了新款英特尔 Nova Lake BFC 芯片的定价，但准确性和可用性仍存在疑问。。综合信号：扩产"
     },
     {
       "id": "华为",
