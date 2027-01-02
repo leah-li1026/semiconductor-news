@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 03:51",
+  "updated_at": "2027-01-02 03:33",
   "companies": [
     {
       "id": "英伟达",
@@ -19,47 +19,110 @@
       },
       "news_hits": [
         {
+          "date": "2027-01-02",
+          "title": "报告称，到 2026 年中期，谷歌的 TPU 将成为 Nvidia 在 AI 竞赛中的主要竞争对手，其计算量将占到 25% 以上",
+          "desc": "根据 Epoch AI 的市场份额估算，到 2026 年中期，谷歌的 TPU 将占据超过四分之一的 AI 计算能力，成为关键的竞争者",
+          "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/googles-tpus-emerge-as-nvidias-chief-rival-in-the-ai-race-with-over-25-percent-of-compute-in-mid-2026-report-claims-the-green-team-slid-slightly-but-still-provided-over-62-percent-of-ai-compute",
+          "source": "Tom's Hardware"
+        },
+        {
+          "date": "2027-01-02",
+          "title": "开源驱动程序支持将 Nvidia 和 AMD GPU 与 Apple M4 一起使用",
+          "desc": "时尚的 Apple MacBook Air M4 已经加速，可与使用 USB4 eGPU 和 Jeff Geerling 的 Windfall 驱动器的 M5 Ultra Mac Studio 等重量",
+          "link": "https://www.tomshardware.com/pc-components/gpu-drivers/open-source-driver-supports-using-nvidia-and-amd-gpus-with-apple-m4-windfall-metal-driver-demoed-pairing-macbook-air-m4-with-rtx-pro-6000-egpu-rivaling-m5-ultra-mac-studio-performance-in-some-workloads",
+          "source": "Tom's Hardware"
+        },
+        {
+          "date": "2027-01-02",
+          "title": "Startup 的免费 DLSS 竞争对手为 Nvidia、AMD 和 Intel GPU 带来了 AI 升级和光线重建",
+          "desc": "Apex Compute 将超分辨率和光线重建添加到其适用于 Nvidia、AMD 和 Intel GPU 的免费 DLSS 替代方案中。",
+          "link": "https://www.tomshardware.com/pc-components/gpus/startups-free-dlss-rival-brings-ai-upscaling-and-ray-reconstruction-to-nvidia-amd-and-intel-gpus-claims-up-to-30-percent-speed-lead-over-nvidia-but-only-at-native-4k",
+          "source": "Tom's Hardware"
+        },
+        {
+          "date": "2027-01-02",
+          "title": "价值 2,100 美元的铜质 PC 机箱重 52 磅，无需风扇即可冷却 RTX 5060 和 Core Ultra 7 265K",
+          "desc": "铜制 VC2300 DT-S PC 机箱可冷却 Intel Core Ultra 7 265K CPU 和 Nvidia GeForce RTX 5060 GPU，无需风扇，售价约为 2,100 美元",
+          "link": "https://www.tomshardware.com/pc-components/pc-cases/usd2-100-copper-pc-case-weighs-52-pounds-cools-an-rtx-5060-and-core-ultra-7-265k-without-fans-usd420-aluminum-version-is-superior-once-a-fan-is-added",
+          "source": "Tom's Hardware"
+        },
+        {
           "date": "2027-01-01",
           "title": "Open-source Nouveau Linux driver reaches 60% of Nvidia's binary performance",
           "desc": "Nouveau Linux graphics driver bumps performance to 60% of Nvidia's 620.73 binaries — year-on-year 10",
           "link": "https://www.tomshardware.com/software/linux/open-source-nouveau-linux-driver-reaches-60-percent-of-nvidias-binary-performance-year-on-year-10-percent-speed-bump-is-welcome-news-for-open-source-gamers",
           "source": "Tom's Hardware"
-        },
-        {
-          "date": "2027-01-01",
-          "title": "Budget GTX 1650 unlocked to full RTX 2070 core count via USB tool",
-          "desc": "A GeForce GTX 1650 owner has used the free nv-uefi-unlocker tool to enable 2,304 CUDA cores and dorm",
-          "link": "https://www.tomshardware.com/pc-components/gpus/gtx-1650-owner-unlocks-full-rtx-2070-core-count-from-salvaged-tu106-silicon-on-budget-card-software-tool-takes-card-from-896-to-2-304-cuda-cores-and-wakes-up-dormant-tensor-cores",
-          "source": "Tom's Hardware"
-        },
-        {
-          "date": "2027-01-01",
-          "title": "美股大型科技股盘前普跌，谷歌跌超1%",
-          "desc": "36氪获悉，美股大型科技股盘前普跌，截至发稿，英特尔、谷歌跌超1%，英伟达跌0.91%，Meta跌0.81%，特斯拉跌0.71%，微软跌0.55%，苹果跌0.34%，奈飞跌0.3%。",
-          "link": "https://www.36kr.com/newsflashes/4136133454866185",
-          "source": "36氪快讯"
-        },
-        {
-          "date": "2027-01-01",
-          "title": "Smuggling operation sets fire to data center as part of ploy to move Nvidia AI chips into China",
-          "desc": "How far would smugglers go now that the U.S. Congress passed a much tighter export control law?",
-          "link": "https://www.tomshardware.com/tech-industry/data-centers/smuggling-operation-sets-fire-to-data-center-as-part-of-ploy-to-move-nvidia-ai-chips-into-china-chips-allegedly-sold-at-a-50-percent-markup-fire-erases-paper-trail",
-          "source": "Tom's Hardware"
-        },
-        {
-          "date": "2027-01-01",
-          "title": "马斯克不再独舞：美国批准第二座太空数据中心，英伟达押注、最多 8.8 万颗 AI 算力卫星",
-          "desc": "IT之家 1 月 1 日消息，美国联邦通信委员会（FCC）昨日（2026 年 12 月 31 日）发布公告，批准英伟达投资的 Starcloud 公司建设太空数据中心， 最多运营 8.8 万颗算力卫星",
-          "link": "https://www.ithome.com/1/050/721.htm",
-          "source": "IT之家"
         }
       ],
       "notes": "",
       "source": "seed",
       "score": 3,
       "priority": true,
-      "last_news": "2027-01-01",
-      "news_digest": "近期动态：2027-01-01 Open-source Nouveau Linux driver reaches 60% of Nvidia's binary performance——Nouveau Linux graphics driver bumps performance to 60% of Nv；2027-01-01 Budget GTX 1650 unlocked to full RTX 2070 core count via USB tool——A GeForce GTX 1650 owner has used the free nv-uefi-unlocker ；2027-01-01 美股大型科技股盘前普跌，谷歌跌超1%——36氪获悉，美股大型科技股盘前普跌，截至发稿，英特尔、谷歌跌超1%，英伟达跌0.91%，Meta跌0.81%，特斯拉跌0。综合信号：扩产、新进供应链、合作签约"
+      "last_news": "2027-01-02",
+      "news_digest": "近期动态：2027-01-02 报告称，到 2026 年中期，谷歌的 TPU 将成为 Nvidia 在 AI 竞赛中的主要竞争对手，其计算量将占到 25% 以上——根据 Epoch AI 的市场份额估算，到 2026 年中期，谷歌的 TPU 将占据超过四分之一的 AI 计算能力，成为；2027-01-02 开源驱动程序支持将 Nvidia 和 AMD GPU 与 Apple M4 一起使用——时尚的 Apple MacBook Air M4 已经加速，可与使用 USB4 eGPU 和 Jeff Geerling；2027-01-02 Startup 的免费 DLSS 竞争对手为 Nvidia、AMD 和 Intel GPU 带来了 AI 升级和光线重建——Apex Compute 将超分辨率和光线重建添加到其适用于 Nvidia、AMD 和 Intel GPU 的免费 DL。综合信号：扩产、新进供应链、合作签约"
+    },
+    {
+      "id": "超威半导体",
+      "name": "超威半导体",
+      "pool": "电源IC",
+      "profile": {
+        "主营": "",
+        "下游": "",
+        "营收区间": "",
+        "账期": "",
+        "适配场景": ""
+      },
+      "signals": {
+        "扩产": true,
+        "新进供应链": true,
+        "合作签约": true,
+        "备货囤货": false,
+        "账期拉长": false,
+        "订单爆发小资本": false
+      },
+      "news_hits": [
+        {
+          "date": "2027-01-02",
+          "title": "AMD 的下一代 RDNA 5 GPU 的计算单元数量是旗舰产品 RX 9070 XT 的 3 倍——据报道，最新的 Adrenalin 驱动程序可容纳多达 192 个计算单元",
+          "desc": "据报道，AMD 的 Adrenalin 26.12.1 驱动程序允许在 RDNA 5 上运行 12 个着色器引擎，理论上足以支持下一代 GPU 上的 192 个计算单元。",
+          "link": "https://www.tomshardware.com/pc-components/gpus/amds-next-gen-rdna-5-gpus-could-pack-3x-the-compute-units-of-the-flagship-rx-9070-xt-latest-adrenalin-driver-reportedly-leaves-room-for-up-to-192",
+          "source": "Tom's Hardware"
+        },
+        {
+          "date": "2027-01-02",
+          "title": "AMD Ryzen 7 7800X3D在亚马逊跌至329美元，创11月以来最低价",
+          "desc": "Ryzen 7 7800X3D 仍然是一款非常稳定的 CPU，现在您可以以 120 美元的价格购买它。",
+          "link": "https://www.tomshardware.com/pc-components/amds-ryzen-7-7800x3d-drops-to-usd329-at-amazon-hitting-the-lowest-price-since-november-get-usd120-off-one-of-the-best-gaming-cpus-on-am5",
+          "source": "Tom's Hardware"
+        },
+        {
+          "date": "2026-12-30",
+          "title": "RTX 3090 compiles 1.46 million lines of Linux kernel code 49x faster than an AMD EPYC CPU",
+          "desc": "The new gpucc, a CUDA-based C compiler, can tear through compilation up to 61x faster than an AMD Ep",
+          "link": "https://www.tomshardware.com/software/programming/gpu-accelerated-c-compiler-produces-a-linux-kernel-49x-faster-than-an-epyc-cpu-with-only-an-rtx-3090-experimental-effort-yields-impressive-results-but-currently-produces-in-slower-binaries",
+          "source": "Tom's Hardware"
+        },
+        {
+          "date": "2026-12-29",
+          "title": "早期 Linux 7.5 基准测试比 AMD Strix Halo 提升高达 35%",
+          "desc": "真正的应用程序收益会较小，但无论如何，软件升级带来的性能提升总是受欢迎的。",
+          "link": "https://www.tomshardware.com/software/linux/early-linux-7-5-benchmarks-deliver-up-to-35-percent-gains-on-amd-strix-halo-synthetic-system-workloads-lead-while-lighter-games-see-a-3-percent-bump",
+          "source": "Tom's Hardware"
+        },
+        {
+          "date": "2026-12-28",
+          "title": "越狱的 PS5 和 PS5 Pro 在 Geekbench 7 中原生运行 Windows 11",
+          "desc": "Geekbench 7 提交的数据显示，索尼的游戏机运行 Windows 11，其 AMD GPU 的 Vulkan 得分仅低于 RTX 4060 的平均得分。",
+          "link": "https://www.tomshardware.com/video-games/playstation/jailbroken-ps5-and-ps5-pro-run-windows-11-natively-in-geekbench-7-vulkan-score-of-101-048-rivals-desktop-rtx-4060",
+          "source": "Tom's Hardware"
+        }
+      ],
+      "notes": "",
+      "source": "watchlist",
+      "score": 3,
+      "priority": true,
+      "last_news": "2027-01-02",
+      "news_digest": "近期动态：2027-01-02 AMD 的下一代 RDNA 5 GPU 的计算单元数量是旗舰产品 RX 9070 XT 的 3 倍——据报道，最新的 Adrenalin 驱动程序可容纳多达 192 个计算单元——据报道，AMD 的 Adrenalin 26.12.1 驱动程序允许在 RDNA 5 上运行 12 个着色器引擎，理论上；2027-01-02 AMD Ryzen 7 7800X3D在亚马逊跌至329美元，创11月以来最低价——Ryzen 7 7800X3D 仍然是一款非常稳定的 CPU，现在您可以以 120 美元的价格购买它。；2026-12-30 RTX 3090 compiles 1.46 million lines of Linux kernel code 49x faster than an AMD EPYC CPU——The new gpucc, a CUDA-based C compiler, can tear through com。综合信号：扩产、新进供应链、合作签约"
     },
     {
       "id": "SK海力士",
@@ -243,69 +306,6 @@
       "priority": true,
       "last_news": "2026-12-31",
       "news_digest": "近期动态：2026-12-31 安卓运行 iOS 体验大飞跃：iDroid 连发两版，小米 17 手机控制中心帧率提升 233%——IT之家 12 月 31 日消息，开源项目 iDroid 现已更新至 0.14.1 版本，针对小米等安卓手机做了多项图形；2026-12-30 早盘收盘，国内期货主力合约跌多涨少，液化石油气（LPG）跌超4%，沪锡跌近4%，钯跌超3%，甲醇、聚乙烯、沪铝、聚丙烯、SC原油跌超2%。涨幅方面，焦煤、聚氯乙烯...——早盘收盘，国内期货主力合约跌多涨少，液化石油气（LPG）跌超4%，沪锡跌近4%，钯跌超3%，甲醇、聚乙烯、沪铝、聚丙烯、；2026-12-29 Galaxy S27 Ultra 和 iPhone 20 Pro Max 对比，博主喊话三星效仿苹果跟进四曲面设计——IT之家 12 月 29 日消息，数码博主 @i冰宇宙 今天（12 月 29 日）发布微博，分享了一张渲染图，展示了三星。综合信号：扩产、合作签约"
-    },
-    {
-      "id": "超威半导体",
-      "name": "超威半导体",
-      "pool": "电源IC",
-      "profile": {
-        "主营": "",
-        "下游": "",
-        "营收区间": "",
-        "账期": "",
-        "适配场景": ""
-      },
-      "signals": {
-        "扩产": true,
-        "新进供应链": true,
-        "合作签约": true,
-        "备货囤货": false,
-        "账期拉长": false,
-        "订单爆发小资本": false
-      },
-      "news_hits": [
-        {
-          "date": "2026-12-30",
-          "title": "RTX 3090 compiles 1.46 million lines of Linux kernel code 49x faster than an AMD EPYC CPU",
-          "desc": "The new gpucc, a CUDA-based C compiler, can tear through compilation up to 61x faster than an AMD Ep",
-          "link": "https://www.tomshardware.com/software/programming/gpu-accelerated-c-compiler-produces-a-linux-kernel-49x-faster-than-an-epyc-cpu-with-only-an-rtx-3090-experimental-effort-yields-impressive-results-but-currently-produces-in-slower-binaries",
-          "source": "Tom's Hardware"
-        },
-        {
-          "date": "2026-12-29",
-          "title": "早期 Linux 7.5 基准测试比 AMD Strix Halo 提升高达 35%",
-          "desc": "真正的应用程序收益会较小，但无论如何，软件升级带来的性能提升总是受欢迎的。",
-          "link": "https://www.tomshardware.com/software/linux/early-linux-7-5-benchmarks-deliver-up-to-35-percent-gains-on-amd-strix-halo-synthetic-system-workloads-lead-while-lighter-games-see-a-3-percent-bump",
-          "source": "Tom's Hardware"
-        },
-        {
-          "date": "2026-12-28",
-          "title": "越狱的 PS5 和 PS5 Pro 在 Geekbench 7 中原生运行 Windows 11",
-          "desc": "Geekbench 7 提交的数据显示，索尼的游戏机运行 Windows 11，其 AMD GPU 的 Vulkan 得分仅低于 RTX 4060 的平均得分。",
-          "link": "https://www.tomshardware.com/video-games/playstation/jailbroken-ps5-and-ps5-pro-run-windows-11-natively-in-geekbench-7-vulkan-score-of-101-048-rivals-desktop-rtx-4060",
-          "source": "Tom's Hardware"
-        },
-        {
-          "date": "2026-12-27",
-          "title": "通过这款三件套套装节省 184 美元，开始您的 AMD 游戏之旅 – 高速 Ryzen 7 7800X3D CPU、32GB V-Color DDR5-6000 和优质 Asus TUF X870E 主板（折扣价）",
-          "desc": "错过了黑色星期五/网络星期一优惠？节省 184 美元，仅需 1,004 美元即可获得 3 件组合，包括 Ryzen 7 7800X3D、32GB DDR5-6000 RAM 和 Asus X8",
-          "link": "https://www.tomshardware.com/pc-components/start-your-amd-gaming-build-off-right-by-saving-usd184-with-this-three-item-bundle-speedy-ryzen-7-7800x3d-cpu-32gb-v-color-ddr5-6000-and-quality-asus-tuf-x870e-motherboard-at-a-discount",
-          "source": "Tom's Hardware"
-        },
-        {
-          "date": "2026-12-26",
-          "title": "7 年没撕的保护膜：一张 AMD Radeon VII 显卡被发现出厂疏漏",
-          "desc": "IT之家 12 月 26 日消息，科技媒体 Tom's Hardware 昨日（12 月 25 日）发布博文，报道称在一张二手 AMD Radeon VII 显卡上发现出厂疏漏， VRM（供电模块）导",
-          "link": "https://www.ithome.com/1/047/804.htm",
-          "source": "IT之家"
-        }
-      ],
-      "notes": "",
-      "source": "watchlist",
-      "score": 3,
-      "priority": true,
-      "last_news": "2026-12-30",
-      "news_digest": "近期动态：2026-12-30 RTX 3090 compiles 1.46 million lines of Linux kernel code 49x faster than an AMD EPYC CPU——The new gpucc, a CUDA-based C compiler, can tear through com；2026-12-29 早期 Linux 7.5 基准测试比 AMD Strix Halo 提升高达 35%——真正的应用程序收益会较小，但无论如何，软件升级带来的性能提升总是受欢迎的。；2026-12-28 越狱的 PS5 和 PS5 Pro 在 Geekbench 7 中原生运行 Windows 11——Geekbench 7 提交的数据显示，索尼的游戏机运行 Windows 11，其 AMD GPU 的 Vulkan 得。综合信号：扩产、新进供应链、合作签约"
     },
     {
       "id": "英特尔",
